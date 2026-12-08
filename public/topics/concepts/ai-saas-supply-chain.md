@@ -13,7 +13,7 @@ AI SaaS Supply Chain describes the security and operational risk created when AI
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties** and **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell**.
+- [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**, **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell**, and **Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface**.
 - [[Sovereign AI Club - November 25, 2026]]: **Canary prompts expose broken Zero Data Retention across AI routers** and **Fireworks breach cascades into a fake Claude Code inside Cursor**.
 - [[Sovereign AI Club - November 11, 2026]]: **Railway's final report: abliterated models and $740,000 of stolen AI spend**.
 - [[Sovereign AI Club - May 13, 2026]]: **Vercel's Context.ai breach**.

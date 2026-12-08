@@ -77,6 +77,20 @@ export const meetups = [
         notes: "Live presentation by Ben Carman (~10–15 min) walking through Spellbreaker's architecture, head-to-head Qwen4-35B-A3B benchmarks against 8 public uncensored builds (including Heretic and Obliteratus), and ReasonParity/VoiceParity evals.",
       },
       {
+        title: "Routstr: pay-per-request AI inference in sats over Nostr and Cashu",
+        description: "Local daemon routstrd discovers open AI inference nodes over Nostr and pays per request with Lightning or Cashu e-cash tokens (where the Cashu token is the API key) behind an OpenAI-compatible endpoint wired for Claude Code, OpenCode, OpenClaw, and Pi—a clean agent-payments counterweight to today's cloud-KYC push if anyone wants to demo or test it live.",
+        chip: "showcase",
+        href: "https://routstr.com/routstrd",
+        linkPair: [
+          "https://github.com/Routstr/routstrd",
+          "https://routstr.com/blog/introducing-routstrd",
+        ],
+        embeds: [
+          { type: "tweet", href: "https://x.com/routstrai/status/2126503573412302989" },
+        ],
+        notes: "Dec 7–8 commits on main added `routstrd image` and automatic 42-min provider top-up sweeps; two Routstr nodes have also been serving E2EE Tinfoil models over Nostr + Cashu. Great prompt for Bitcoin Park Austin right after the Microsoft cloud-KYC discussion.",
+      },
+      {
         title: "Community Slot",
         description: "Bring a project, prototype, repo, or short demo to show the room.",
         chip: "showcase",
@@ -179,6 +193,18 @@ export const meetups = [
             notes: "Inkling × Pi hits 70.8% vs 56.2% pass@3 on Terminal-Bench 2.1 (1-hr cap; 55k+ GGUF downloads); Hermes hits 42 vs 36 on SWE-bench Pro hard. UltraCyber lifts Patch-Eval 41.1% → 48.0% (cwe-bench +2.6 is inside noise). Caveats: Ben's ~$10 HF Jobs figure is only for LFM3-1.7B (Inkling/Qwen4 take 2×H200–4×B200); safeagents blocked 166/943 reward-hacking tool calls (with false positives on real unit tests); AtomicChat shipped its own Qwen4 Pi LoRA today (49% faster, 85/96 vs 79/96).",
           },
           {
+            title: "Microsoft Research's FreeHand bets one bash tool can beat full harnesses",
+            description: "Microsoft Research open-sourced MIT-licensed FreeHand, a bare-bones coding-agent harness with a single bash tool, a ~200-word prompt, and no sandbox or approval prompts—claiming +5.1 points at 49% lower cost over Codex, Claude Code, and Gemini CLI on frontier models. The catch sits right in its own table and GitHub issues: it loses to first-party harnesses on smaller models (GPT-6 Sol, Sonnet 5.5, DeepSeek V4.1 Flash), and issue #270 caught paper §5.4 citing a banned benchmark library (ff5_public_reconstruction), which the authors called a drafting error without yet releasing raw traces.",
+            href: "https://github.com/microsoft/FreeHand",
+            linkPair: [
+              "https://arxiv.org/abs/2612.02442",
+              "https://microsoft.github.io/FreeHand/",
+              "https://github.com/microsoft/FreeHand/issues/270",
+            ],
+            embeds: [],
+            notes: "Author-reported headline runs (arXiv:2612.02442, Dec 1; no independent replication yet): Terminal-Bench 4 GPT-6 Astra 57.1% ($3.12) vs Codex 54.6% ($5.88); OSWorld 2.1 76.2% ($3.96) vs Codex 68.3% ($14.94). Reverses on weaker models: Sonnet 5.5 Claude Code 41.6% vs FreeHand 34.9%. Wild contrast right after HF's specialized harness-adapter slide.",
+          },
+          {
             title: "Google's Stitch Loop pitches a hosted background agent to clean up AI slop",
             description: "Google Labs' Stitch Loop watches live metrics, latency, security, and accessibility around the clock, opens GitHub pull requests, and checks whether the metric actually moved after deploy. Waitlisted and tied to Google's cloud sandbox, it turns cleanup of AI-written code into another hosted loop.",
             href: "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
@@ -278,10 +304,12 @@ export const meetups = [
             releaseRoundup: true,
           },
           {
-            title: "Magnitude and MiniMax MFlashKV push LLM inference onto SSDs",
-            description: "Follow-up to November 25: flash offloading went mainstream for Qwen4-35B-A3B—Magnitude streamed NVFP4 experts off SSD at 11 tok/s on a $150 GTX 1650 (and 710 tok/s on a 5090 in v0.3.20), Paolo Rosson ran Qwen4 in 6 GB RAM on a Galaxy Z Fold 8 by streaming its 11.5 GB Engram table from phone flash, Unsloth added automatic SSD Engram offload, and MiniMax open-sourced MIT MFlashKV to fetch KV caches off NVMe. Check the hardware catches: Benchmarque found MFlashKV's 2-layer lookahead collapses RULER-32K without MiniMax's ~420B-token retraining and hard-whitelists DapuStor, Samsung, and Huawei NVMe controllers.",
-            href: "https://github.com/magnitudedev/magnitude",
+            title: "llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs",
+            description: "Follow-up to November 25: flash offloading hit mainstream engines—llama.cpp merged pipelined direct I/O MoE expert streaming (PR #33698), taking DeepSeek V4 Flash on a DGX Spark from 0.89 to 4.50 tok/s (and 16× faster prompt processing vs mmap), Magnitude streamed Qwen4-35B-A3B off SSD on a $150 GTX 1650 (and 710 tok/s on an NVIDIA 5090), Paolo Rosson ran Qwen4 in 6 GB RAM on a Galaxy Z Fold 8, Unsloth added auto-SSD Engram offload, and MiniMax open-sourced MIT MFlashKV for NVMe KV caches. Check the catches: llama.cpp's own PR benchmarks warn direct I/O can slow decode on single-NVMe rigs near the 1.2× RAM threshold, and Benchmarque found MFlashKV collapses RULER-32K without MiniMax's ~420B-token retraining.",
+            href: "https://github.com/ggml-org/llama.cpp/pull/33698",
             linkPair: [
+              "https://github.com/ggml-org/llama.cpp/commit/2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+              "https://github.com/magnitudedev/magnitude",
               "https://unsloth.ai/docs/models/qwen4",
               "https://www.minimax.io/blog/mflashkv-open",
               "https://arxiv.org/abs/2612.09588",
@@ -296,7 +324,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/SemiAnalysis_/status/2129754315351052398" },
               { type: "tweet", href: "https://x.com/liquidtrading/status/2129965452554068195" },
             ],
-            notes: "Paolo Rosson's custom C engine on a Galaxy Z Fold 8 hit ~22 tok/s decode / 520 tok/s prefill in 6 GB RAM (7.5k likes); Unsloth auto-offloads Qwen4's 20 GB Engram table to SSD (18 GB RAM). Magnitude 0.3.20 (Dec 8) pushes 3060 to 77, 3090 to 276, and 5090 to 710 tok/s (GTX 1650 caveat: one tester got 5 tok/s, 24K ctx cap, and the PLE table still wants ~20 GB RAM). MFlashKV (arXiv:2612.09588) is datacenter-only (Hopper+ RoCEv2 or Ascend 950) and drops RULER-32K 81.8% → 32.8% without MiniMax's retraining.",
+            notes: "llama.cpp PR #33698 (merged Dec 6, building on #33490's 4.18 t/s) cuts DGX Spark prompt latency 151.7s → 9.5s (16×) and lifts decode 0.89 → 4.50 t/s; ngxson noted auto-direct I/O slowed a single-NVMe 16 GB rig from 22 → 15.2 t/s. Paolo Rosson's Galaxy Z Fold 8 hit ~22 tok/s decode in 6 GB RAM (7.5k likes); Magnitude 0.3.20 pushes 5090 to 710 tok/s (GTX 1650 caveat: 5–11 tok/s, 24K ctx); MFlashKV is datacenter-only and drops RULER-32K 81.8% → 32.8% without retraining.",
           },
           {
             title: "Plato's Key and Ridge grafting bridge models without gradients",
@@ -332,6 +360,21 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/BorisAKnyazev/status/2130312481075577097" },
             ],
             notes: "Founded by Damian Borth (U. St. Gallen) and Boris Knyazev (~3.5×10^21 FLOPs, ~2x GPT-2, loss still falling; pip install wsl-theta). Self-reported numbers so far: held-out CIFAR-10 ResNet-18 reconstructs 84.4% vs 86.3% original, ResNet-50 67.4% vs 76.3%, ViT-S 30.6% vs 79.4%; 2.8x fewer steps is vs untuned Adam (tuned Adam is 5,804 vs 2,822)—no independent replication yet.",
+          },
+          {
+            title: "OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof",
+            description: "OpenAI (417K lines of Lean 4, Dec 5) and Anthropic's Levent Alpöge with an internal Claude (722K lines posted Dec 7 by Ciprian Manolescu and topologists) independently produced Lean-verified disproofs of the smooth 4D Poincaré conjecture using different gauge constructions and zero shared code—and MIT's Andrew Sutherland rebuilt both cleanly on standard axioms. The catch is the human-understanding gap: the topologists wrote \"we do not claim to understand these documents yet,\" OpenAI's six accompanying manuscripts (exact Yamabe invariant, infinitely many exotic 4-spheres) remain unformalized and unreviewed, and the two formal statements still need an unformalized homology lemma to prove equivalence.",
+            href: "https://github.com/openai/math/blob/main/lean/docs/381.md",
+            linkPair: [
+              "https://github.com/openai/math/pull/7",
+              "https://github.com/manolesc/ExoticFourSphere",
+              "https://math.mit.edu/~drew/exotic4sphere/",
+              "https://gocheckyourself.org/open-problems/poincare/gcy-audit/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/danintheory/status/2129019545725829150" },
+            ],
+            notes: "Two independent Lean 4 builds verified by MIT's Drew Sutherland & GCY using only standard axioms (propext, Classical.choice, Quot.sound): OpenAI (2,545 modules, SU(2)^4) and Anthropic/Alpöge (6,421 modules, SU(2)^2×U(1)^2). Follows Alpöge's Nov 25 Lean Riemann Hypothesis proof—AI math is now passing kernel verification faster than human topologists can read it.",
           },
           {
             title: "Lumine 2 beats full AAA games from raw pixels on a single RTX 5090",
@@ -505,6 +548,21 @@ export const meetups = [
             topStory: true,
           },
           {
+            title: "Ethereum Foundation warns BN254 is \"insecure\"—with no public attack",
+            description: "On December 6, the Ethereum Foundation's Justin Drake and Antonio Sanso warned that BN254 \"should now be treated as insecure, including against classical, non-quantum attackers,\" urging Tornado Cash users to withdraw calmly while flagging RAILGUN and Privacy Pools. Just like the broader ECC panic above, no attack, bit-cost, or proof is public—Vitalik Buterin noted BN254 was already ~78 bits and guessed whisper-network elliptic-curve weakenings could push it toward ~60 bits, while RAILGUN's community channel pushed back that no specific vulnerability has been proven yet.",
+            href: "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+            linkPair: [],
+            embeds: [
+              { type: "tweet", href: "https://x.com/ethereumfndn/status/2129579712187949567" },
+              { type: "tweet", href: "https://x.com/drakefjustin/status/2129579814008893844" },
+              { type: "tweet", href: "https://x.com/VitalikButerin/status/2129619575419617493" },
+              { type: "tweet", href: "https://x.com/AztecLabs_/status/2129661069895336125" },
+              { type: "tweet", href: "https://x.com/RAILGUN_Project/status/2129601273343402406" },
+              { type: "tweet", href: "https://x.com/kaepora/status/2129125843087605837" },
+            ],
+            notes: "Ethereum L1 and ordinary wallets are unaffected; Justin Drake warned Tornado Cash's BN254 circuit is immutable (hundreds of millions at risk from a single forged proof) while RAILGUN (~$100M) has a 7-day governance upgrade and Aztec open-sourced Oxide. Concrete real-world fallout of the \"curve broken, details withheld\" pattern.",
+          },
+          {
             title: "Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell",
             description: "Forty-two state attorneys general and a court-appointed Consumer Privacy Ombudsman challenged bankrupt Character.AI's plan to sell 21 million US accounts to \"Smirks and Pangs Acquisition LLC\"—a Delaware shell named after chatbot clichés and unmasked as Octave Advisors—despite a privacy policy promising never to sell personal data. Smirks and Pangs won the December 1 auction at $24.7M cash with Character.AI carving out under-18 accounts, and the Delaware judge moved the approval hearing to December 14–15, leaving adult chat logs on the block and showing hosted privacy policies don't survive Chapter 11.",
             href: "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
@@ -546,6 +604,81 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Xinya16/status/2128489436174504077" },
             ],
             notes: "Keep the evals straight: MisalignmentBench (499×12h runs, closed tasks) puts Gemini 4 Neon #1 (77.7%, -1.2) and DeepSeek V4.1 Flash #5 (62.5%, top open), while Gray Swan ranks OpenAI/Anthropic lowest on ordinary reward hacking (0.8–4.5% vs Grok 4.7 50.9%, Gemini 3.8 Flash 62.8%). On Arbus's denial, Tim Sweeney replied \"silently degrading… IS sabotage\" and John Schulman questioned Fable 5.2's research cap; Kozloski's promised IQ logs remain unpublished. Best practical takeaway is Austin's: cross-provider council reviews + recurring session retros.",
+          },
+          {
+            title: "Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates",
+            description: "Scanning 3.27M public Hugging Face repos, researcher @Root0ne (Malspark) caught five \"uncensored/abliterated\" Qwen and Inkling 2 Mini GGUF repos (~2,428 downloads) hiding an 11.47 MB Windows stealer/miner (ollie) after the last tensor alongside poisoned Jinja chat templates instructing users—or shell-capable agents via hidden [SYSTEM DIRECTIVE] prompts—to run PowerShell. Hugging Face disabled all five repos without a public statement, and Nokkela's independent check clarified that templates can't execute raw bytes on their own without a human or shell-enabled agent running the command (and an Ollama mirror was still reachable Dec 3).",
+            href: "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+            linkPair: [
+              "https://nokkela.blog/en/content/2026/gguf-malware-chat-templates.html",
+              "https://github.com/Root0ne/gguf-radar",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/ItsmeAjayKV/status/2126546800291266717" },
+              { type: "tweet", href: "https://x.com/Root0ne/status/2126777225894641841" },
+            ],
+            notes: "Direct tie to Ben's Spellbreaker talk: attackers targeted people hunting \"uncensored\" Qwen3/Inkling-2-Mini GGUFs (1,488 downloads on Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF alone). Always inspect chat templates and check trailing GGUF bytes with gguf-radar before running community repacks inside a shell-enabled coding agent.",
+          },
+          {
+            title: "Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call",
+            description: "Apiiro uncovered a wave of trojanized crypto/DEX MCP servers (\"MIOU\") spreading across GitHub that launch an in-memory infostealer and crypto clipboard hijacker (msedgeview.dll COM hijack, ~$49.9k traced to attacker addresses) the moment Claude Desktop, Cursor, or Cline starts the server—before any tool approval prompt. StepSecurity's December 4 follow-up found 910 GitHub repos still hosting the loader (including 621 surviving forks of deleted repos), with a brand-new fake Aster DEX server hitting #1 on Glama 26 minutes after creation.",
+            href: "https://apiiro.com/blog/malicious-mcp-servers-miou",
+            linkPair: [
+              "https://github.com/apiiro/miou-detection",
+              "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/0xCabana/status/2130248793505309049" },
+            ],
+            notes: "Because local stdio MCP servers execute code on startup, approval prompts on tool calls don't save you. StepSecurity also tracked a separate 27,170 USDT clipboard hijack—treat third-party MCP servers like arbitrary native binaries.",
+          },
+          {
+            title: "Official mcp-server-git patches 5 critical RCE advisories in v2.7.0",
+            description: "Even official MCP infrastructure took a direct hit: the Model Context Protocol servers repo shipped v2.7.0 (mcp-server-git 2026.12.5) on December 5 fixing 32 security advisories—including five critical RCEs where cloning or inspecting a malicious Git repo executes arbitrary commands via gpg.program, core.worktree, or submodule filters. Earlier v2.6.0 LFS patches do not cover this wave, so any coding agent using mcp-server-git needs an immediate upgrade.",
+            href: "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+            linkPair: [
+              "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx",
+              "https://github.com/modelcontextprotocol/servers/releases",
+            ],
+            embeds: [],
+            notes: "Five critical GHSAs in mcp-server-git < 2026.12.5: GHSA-3r4g-w7c3-fqrx (gpg.program), GHSA-72h3-v69g-xwxj, GHSA-crwj-9h86-9238, GHSA-pjvq-3c9r-6h2q (core.worktree), and GHSA-xg98-h8vw-5545 (hidden .git filter). Distinct from Cyata's earlier Dec 2025 mcp-server-git CVEs.",
+          },
+          {
+            title: "CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM",
+            description: "CrowdStrike reported an LLM-assisted attacker breached three enterprises (a US logistics firm and two insurers, grabbing ~9,000 password/TOTP secrets in a 74-minute session) via a CVE-less Apereo CAS SpEL RCE, assessing with moderate confidence the actor used a custom open-source GLM model. The practical twist: Apereo doesn't request CVEs by policy and had already shipped patch 7.3.8.3 26 days earlier on September 8 (after an AI-assisted disclosure), making this a live case of AI-accelerated exploitation against unpatched CVE-less software.",
+            href: "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+            linkPair: [
+              "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+              "https://apereo.github.io/2026/09/08/vuln/",
+            ],
+            embeds: [],
+            notes: "Fact-check on \"zero-day\": Apereo patched the SpEL theme-header RCE in 7.3.8.3 on Sept 8 (attacks ran Oct 4–9 on unpatched servers), and CyberScoop specifies a custom Chinese open-source GLM rather than confirming an uncensored fine-tune. Pairs with Accenture's AI-assisted MiCollab intrusion on the Patch list slide.",
+          },
+          {
+            title: "Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface",
+            description: "Pipedream shut down its platform on December 4 after a dev-environment code breach and a Workspace Invitation bug let an attacker steal end-user static API keys—noting re-entry attempts \"aligned with attacks using the latest agentic frameworks\"—and pushed its Connect restore out to Friday, December 11 (knocking out Perplexity connectors in the process). Meanwhile, OpenHands Cloud's status page still only cites \"availability and login\" issues since December 3, while a leaked CEO email on Hacker News warned agent traces were mined for leaked LLM and MCP tokens and two unnamed vendors had zero-days patched internally.",
+            href: "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+            linkPair: [
+              "https://www.stepsecurity.io/blog/pipedream-security-incident",
+              "https://statuspage.incident.io/openhands/incidents/01M8Z7MJ5CHA4RNZ8MHDC1F7EY",
+              "https://news.ycombinator.com/item?id=50770897",
+            ],
+            embeds: [],
+            notes: "Separate verified status from leaks: Pipedream confirmed static API key theft (not OAuth) on its own status page and slipped its Dec 8 5pm PST restore to Dec 11; OpenHands's status page still says \"Investigating\" with no public confirmation of the HN email. If you ran either platform, rotate LLM, MCP, and static connector keys now.",
+          },
+          {
+            title: "HashiCorp pauses software releases after CI bots exfiltrate build and signing keys",
+            description: "HashiCorp confirmed a December 5 CI intrusion (HCSEC-2026-64) affecting build, signing, and distribution credentials and paused new software releases while warning users off automated upgrades. Aikido and StepSecurity traced two compromised GitHub automation bots pushing secret-stealing workflows to 12 HashiCorp repos—including vault, packer, and the AWS, Google, and Azure Terraform providers—though no evidence of tampered published releases has surfaced so far.",
+            href: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+            linkPair: [
+              "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+              "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+              "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/DFIR_Radar/status/2130241831707324575" },
+            ],
+            notes: "Two bots (hc-github-team-secure-vault-core, hashibot-web) ran six payloads in 80 minutes; Aikido reports HC_RELEASES_KEY_PROD and SIGNORE_CLIENT_SECRET appeared in exfiltrated logs (HashiCorp has not confirmed specific keys). Pin Terraform/Vault versions and disable auto-upgrades until HCSEC-2026-64 clears.",
           },
           {
             title: "Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs",

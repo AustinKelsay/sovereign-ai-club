@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-08 | Total pages: 229
+> Last updated: 2026-12-08 | Total pages: 231
 
 ## Meetups
 
@@ -74,6 +74,7 @@
 - [[Figure AI]]
 - [[Fish Audio]]
 - [[FLUX 3]]
+- [[FreeHand]]
 - [[Gemini Omni Flash]]
 - [[Gemini]]
 - [[Gemma]]
@@ -159,6 +160,7 @@
 - [[REA]]
 - [[React Native ExecuTorch]]
 - [[Reason Network]]
+- [[Routstr]]
 - [[Sakana AI]]
 - [[Sakana Fugu]]
 - [[Salesforce]]

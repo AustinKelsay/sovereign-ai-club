@@ -1,10 +1,10 @@
 ---
 title: Agent Payments
 created: 2026-06-24
-updated: 2026-07-08
+updated: 2026-12-08
 type: concept
 tags: [concept, agent-infrastructure, cost-control]
-sources: [raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Agent Payments
@@ -13,6 +13,7 @@ Agent Payments covers payment rails, spend limits, API purchasing, subscription 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
 - [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats** and **Hermes Agent gets a Stripe wallet**.
 - [[Sovereign AI Club - June 10, 2026]]: **Claude gets its cloud-bill moment**.
 - [[Sovereign AI Club - May 27, 2026]]: **Anthropic cuts the programmatic subsidy** and **Grok API gets X Premium OAuth integration**.

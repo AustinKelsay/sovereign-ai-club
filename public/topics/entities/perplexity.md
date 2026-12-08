@@ -1,10 +1,10 @@
 ---
 title: Perplexity
 created: 2026-10-20
-updated: 2026-10-21
+updated: 2026-12-08
 type: entity
 tags: [entity, company, product, agent-infrastructure, privacy]
-sources: [raw/articles/2026-10-21-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 
 # Perplexity
@@ -13,6 +13,7 @@ Perplexity makes Computer, an agent that can work across a Mac's local files and
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface**.
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**, **Perplexity Computer goes fully local on Mac**, and **Open model releases**.
 
 ## Related

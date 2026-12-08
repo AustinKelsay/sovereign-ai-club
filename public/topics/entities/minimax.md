@@ -15,7 +15,7 @@ In December 2026, MiniMax launched its 2.74T/66B-active MiniMax M4 API (holding 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**.
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases**.

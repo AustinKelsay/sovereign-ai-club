@@ -13,7 +13,7 @@ Local AI covers models, tools, laptops, desktop apps, and privacy-preserving wor
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.
 

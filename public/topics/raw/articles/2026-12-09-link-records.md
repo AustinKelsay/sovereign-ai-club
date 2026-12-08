@@ -68,6 +68,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/joelniklaus/status/2129027800955072976
 - Post: https://x.com/atomic_chat_hq/status/2130356205969182752
 
+### Microsoft Research's FreeHand bets one bash tool can beat full harnesses
+
+- Repo: https://github.com/microsoft/FreeHand
+- Paper: https://arxiv.org/abs/2612.02442
+- Source: https://microsoft.github.io/FreeHand/
+- Source: https://github.com/microsoft/FreeHand/issues/270
+
 ### Google's Stitch Loop pitches a hosted background agent to clean up AI slop
 
 - Blog: https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/
@@ -143,8 +150,10 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 - Post: https://x.com/AntLingAGI/status/2125916926048358827
 
-### Magnitude and MiniMax MFlashKV push LLM inference onto SSDs
+### llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs
 
+- Source: https://github.com/ggml-org/llama.cpp/pull/33698
+- Source: https://github.com/ggml-org/llama.cpp/commit/2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737
 - Repo: https://github.com/magnitudedev/magnitude
 - Docs: https://unsloth.ai/docs/models/qwen4
 - Blog: https://www.minimax.io/blog/mflashkv-open
@@ -180,6 +189,15 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Repo: https://github.com/weightspacelabs/theta
 - Post: https://x.com/WeightSpaceLabs/status/2130286280332505465
 - Post: https://x.com/BorisAKnyazev/status/2130312481075577097
+
+### OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof
+
+- Source: https://github.com/openai/math/blob/main/lean/docs/381.md
+- Source: https://github.com/openai/math/pull/7
+- Repo: https://github.com/manolesc/ExoticFourSphere
+- Source: https://math.mit.edu/~drew/exotic4sphere/
+- Source: https://gocheckyourself.org/open-problems/poincare/gcy-audit/
+- Post: https://x.com/danintheory/status/2129019545725829150
 
 ### Lumine 2 beats full AAA games from raw pixels on a single RTX 5090
 
@@ -298,6 +316,16 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/kimmonismus/status/2130203726392516671
 - Post: https://x.com/BitcoinNewsCom/status/2126401925302088161
 
+### Ethereum Foundation warns BN254 is "insecure"—with no public attack
+
+- Blog: https://blog.ethereum.org/2026/12/06/bn254-security-warning
+- Post: https://x.com/ethereumfndn/status/2129579712187949567
+- Post: https://x.com/drakefjustin/status/2129579814008893844
+- Post: https://x.com/VitalikButerin/status/2129619575419617493
+- Post: https://x.com/AztecLabs_/status/2129661069895336125
+- Post: https://x.com/RAILGUN_Project/status/2129601273343402406
+- Post: https://x.com/kaepora/status/2129125843087605837
+
 ### Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell
 
 - Source: https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats
@@ -328,6 +356,48 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/Xinya16/status/2126578126570537453
 - Post: https://x.com/edwinarbus/status/2126776846230688194
 - Post: https://x.com/Xinya16/status/2128489436174504077
+
+### Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates
+
+- Blog: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+- Blog: https://nokkela.blog/en/content/2026/gguf-malware-chat-templates.html
+- Repo: https://github.com/Root0ne/gguf-radar
+- Post: https://x.com/ItsmeAjayKV/status/2126546800291266717
+- Post: https://x.com/Root0ne/status/2126777225894641841
+
+### Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call
+
+- Blog: https://apiiro.com/blog/malicious-mcp-servers-miou
+- Repo: https://github.com/apiiro/miou-detection
+- Blog: https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure
+- Post: https://x.com/0xCabana/status/2130248793505309049
+
+### Official mcp-server-git patches 5 critical RCE advisories in v2.7.0
+
+- Release: https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0
+- Source: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx
+- Source: https://github.com/modelcontextprotocol/servers/releases
+
+### CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM
+
+- Blog: https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/
+- Article: https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/
+- Source: https://apereo.github.io/2026/09/08/vuln/
+
+### Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface
+
+- Source: https://status.pipedream.com/incidents/b0z0nrj3gdk9
+- Blog: https://www.stepsecurity.io/blog/pipedream-security-incident
+- Source: https://statuspage.incident.io/openhands/incidents/01M8Z7MJ5CHA4RNZ8MHDC1F7EY
+- Source: https://news.ycombinator.com/item?id=50770897
+
+### HashiCorp pauses software releases after CI bots exfiltrate build and signing keys
+
+- Source: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+- Blog: https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+- Blog: https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline
+- Article: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+- Post: https://x.com/DFIR_Radar/status/2130241831707324575
 
 ### Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs
 
@@ -418,3 +488,10 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Repo: https://github.com/benthecarman/spellbreaker
 - Repo: https://github.com/benthecarman/parity-bench
 - Post: https://x.com/benthecarman/status/2130344431173976560
+
+### Routstr: pay-per-request AI inference in sats over Nostr and Cashu
+
+- Source: https://routstr.com/routstrd
+- Repo: https://github.com/Routstr/routstrd
+- Blog: https://routstr.com/blog/introducing-routstrd
+- Post: https://x.com/routstrai/status/2126503573412302989

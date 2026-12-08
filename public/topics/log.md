@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Add 10 late-breaking Dec 9 stories (+ Routstr) with live-verified links, FreeHand/Routstr wiki pages, and reciprocal graph sync
+
+- Added 9 new topics + 1 upgraded SSD slide + 1 Community Slot item across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`: OpenAI & Anthropic/Levent Alpöge independent Lean 4 smooth 4D Poincaré disproofs (+ MIT Drew Sutherland & GCY audits), Ethereum Foundation's Dec 6 BN254 "insecure" warning (Vitalik, Justin Drake, Aztec, RAILGUN), Microsoft Research's FreeHand single-bash harness (`arXiv:2612.02442` + issue `#270` caveat), `llama.cpp` PR #33698 SSD MoE streaming merged into the SSD-inference slide, Malspark/Nokkela malicious Hugging Face GGUFs (`gguf-radar`), Apiiro/StepSecurity MIOU fake DEX MCP servers (910 live repos), official `mcp-server-git` `v2.7.0` 5 critical RCEs, CrowdStrike/Apereo CAS GLM-assisted breaches (fact-checked against Sept 8 patch `7.3.8.3`), Pipedream & OpenHands Cloud key-theft incidents, HashiCorp `HCSEC-2026-64` CI bot compromise (Aikido/StepSecurity), and Routstr (`routstrd`) in Community Slot.
+- Created new durable entity pages `[[FreeHand]]` and `[[Routstr]]`, registered both in `index.md` (`Total pages: 231`), updated durable prose on `[[Levent Alpöge]]`, `[[Post-Quantum Cryptography]]`, and `[[Supply Chain Security]]`, and synchronized all 27+ reciprocal `Mentioned In` entries and renamed SSD slide titles.
+
 ## [2026-12-08] garden | Whole-wiki health pass: backfill historical wikilinks, add missing Related sections, and normalize index.md
 
 - Backfilled `[[wikilinks]]` to newly created durable pages across August–November 2026 meetups (`[[Maple AI]]`, `[[Magnitude]]`, `[[Confidential Inference]]` in `2026-11-25.md`; `[[CISA]]` in `2026-11-11.md`; `[[METR]]` and `[[Post-Quantum Cryptography]]` in `2026-10-21.md`; `[[METR]]` in `2026-09-30.md`; `[[Heretic]]` in `2026-08-26.md`) so the Wiki Graph and Presentation Mode's "Previously On…" spine connect across meetups cleanly.

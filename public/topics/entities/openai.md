@@ -17,7 +17,7 @@ In December 2026, OpenAI announced gated early access to GPT-6.2 Cyber at AWS re
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, and **OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases**, **OpenAI claims 0.2% chain-of-thought leakage in its anti-distillation push**, **UC pays OpenAI $1.2M a year over faculty objections**, **OpenAI pays local AI builders to onboard small businesses**, **OpenAI and Cisco launch Shirudo for agent-written Linux shields**, and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases** and **OpenAI claims three discoveries, including a refutation of ETH**.
 

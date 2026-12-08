@@ -15,7 +15,7 @@ First covered in November 2026 alongside Baseten's datacenter inference push, Ma
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Baseten and Magnitude push open-model speed from opposite ends** and **Praxis brings general witness encryption down to 8 GB**.
 
 ## Related

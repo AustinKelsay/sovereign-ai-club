@@ -13,7 +13,7 @@ Agent Security covers the security controls, trust boundaries, governance toolin
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
+- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.
 - [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**.
 

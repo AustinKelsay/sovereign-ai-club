@@ -13,7 +13,7 @@ Unsloth publishes Dynamic GGUF quantizations and a desktop app for running open 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 

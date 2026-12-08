@@ -13,7 +13,7 @@ Pi is Earendil's minimal, MIT-licensed agent harness. Pi 1.0, shipped October 1,
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
+- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** and **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 
 - [[Sovereign AI Club - October 21, 2026]]: **Earendil's Pi 1.0 and Pi Durable** and **Reason Network lets your agents message your teammates' agents**.

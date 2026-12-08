@@ -1,10 +1,10 @@
 ---
 title: Claude Code
 created: 2026-07-08
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, product, coding-agents, agent-infrastructure, security]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Claude Code
@@ -13,6 +13,7 @@ Claude Code is Anthropic's coding-agent product, recurring in the wiki as a prac
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, and **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
 - [[Sovereign AI Club - November 25, 2026]]: **Fireworks breach cascades into a fake Claude Code inside Cursor**, **Claude writes every weight of a tiny looped maze solver**, **T3 Code's telemetry backlash sparks a 25-tool privacy audit**, and **Treasury's CIO vibecodes a Civ clone during a FinCEN breach**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**.
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**, **Same model, different harness: 8090's DeepSWE run**, **Hugging Face trains open models inside Claude Code and Codex**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.

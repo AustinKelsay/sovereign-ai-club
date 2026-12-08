@@ -15,7 +15,7 @@ In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Weight Space Labs ships Theta to read and write model weights**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Weight Space Labs ships Theta to read and write model weights**.
 - [[Sovereign AI Club - November 25, 2026]]: **Baseten and Magnitude push open-model speed from opposite ends**, **Ramp Labs translates hidden states across models to skip re-prefill**, and **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**.
 - [[Sovereign AI Club - November 11, 2026]]: **FlashState more than doubles vLLM throughput on hybrid models** and **Latent Sparse Attention: cheaper attention at 10 million tokens**.
 
