@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Add Dario Amodei's Dec 8 post endorsing California ASSURE Act (AB 1) and Keeping Human Control of AI Act (SB 27) to Dec 9 SAFE AI Act slide
+
+- Joined Dario Amodei's Dec 8 post (`x.com/DarioAmodei/status/2130409054237298715`, 429K views) together with California AG Rob Bonta's official press release and Assemblymember Rebecca Bauer-Kahan's ASSURE Act page to **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
+
 ## [2026-12-08] update | Polish Dec 9 board copy, add Delving Bitcoin / MSRC / CISA KEV primaries, and sync retitled ECC topic
 
 - Tightened `Closed model releases` and `Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures` to cue-card length, softened the `Heretic` tribute copy, replaced relative date wording (`today's`, `tonight`) with absolute December 8 / archival phrasing, and updated MisalignmentBench to first-person wording across `2026-12-09.md` and `src/data.js`.

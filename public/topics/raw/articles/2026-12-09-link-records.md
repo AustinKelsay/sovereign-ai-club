@@ -446,9 +446,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
 - Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act_section_by_section.docx
 - Source: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319
+- Source: https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+- Source: https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
 - Article: https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress
 - Article: https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/
 - Blog: https://cellcog.ai/blog/safe-ai-act-open-weight-models/
+- Post: https://x.com/DarioAmodei/status/2130409054237298715
 - Post: https://x.com/RepSaraJacobs/status/2128290349311529241
 - Post: https://x.com/RepSaraJacobs/status/2128578405256081694
 - Post: https://x.com/Scott_Wiener/status/2128573084143853615
