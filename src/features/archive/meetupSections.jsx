@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { buildWikiPath } from "../../app/routes.js";
 import {
   COMMUNITY_SLOT_LABEL,
@@ -107,7 +108,11 @@ export function MeetupEventBar({ meetup }) {
   );
 }
 
+const DEFAULT_VISIBLE_WIKI_CHIPS = 6;
+const OVERFLOW_COLLAPSE_THRESHOLD = 8;
+
 function TopicWikiEntryPoints({ topic, pagesById, onOpenRoute }) {
+  const [expanded, setExpanded] = useState(false);
   const pages = getTopicWikiPages(topic, pagesById);
 
   if (pages.length === 0) {
@@ -115,20 +120,36 @@ function TopicWikiEntryPoints({ topic, pagesById, onOpenRoute }) {
   }
 
   const relatedSearch = buildTopicExplorerSearch(topic, pagesById);
+  const canCollapse = pages.length >= OVERFLOW_COLLAPSE_THRESHOLD;
+  const visiblePages = canCollapse && !expanded ? pages.slice(0, DEFAULT_VISIBLE_WIKI_CHIPS) : pages;
+  const hiddenCount = pages.length - visiblePages.length;
 
   return (
     <div className="topic-wiki-entry-points" aria-label={`${topic.title} wiki entry points`}>
       <div className="topic-wiki-chip-row">
-        {pages.map((page) => (
+        {visiblePages.map((page) => (
           <RouteLink
             key={page.id}
             to={buildWikiPath(page.id)}
             onOpenRoute={onOpenRoute}
-            className="topic-wiki-chip"
+            className={`topic-wiki-chip topic-wiki-chip--${page.type || "entity"}`}
           >
             {page.title}
           </RouteLink>
         ))}
+        {canCollapse ? (
+          <button
+            type="button"
+            className="topic-wiki-more-btn"
+            aria-expanded={expanded}
+            onClick={(event) => {
+              event.stopPropagation();
+              setExpanded((prev) => !prev);
+            }}
+          >
+            {expanded ? "less" : `+${hiddenCount}`}
+          </button>
+        ) : null}
       </div>
       {relatedSearch ? (
         <RouteLink

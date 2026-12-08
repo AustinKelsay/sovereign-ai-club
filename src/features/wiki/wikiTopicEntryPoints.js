@@ -26,8 +26,30 @@ export function buildMeetupTopicLookup(manifest) {
   return lookup;
 }
 
+const TRACK_WIKI_IDS = new Set([
+  "local-builds-projects",
+  "agent-infrastructure",
+  "models-research",
+  "security",
+  "big-tech-moves",
+]);
+
+function compareTopicWikiPages(a, b) {
+  const rank = (page) => (page.type === "entity" ? 0 : page.type === "concept" ? 1 : 2);
+  const rankDiff = rank(a) - rank(b);
+  if (rankDiff !== 0) {
+    return rankDiff;
+  }
+
+  return 0;
+}
+
 export function getTopicWikiPages(topic, pagesById) {
-  return (topic?.wikiIds ?? []).map((id) => pagesById?.[id]).filter(Boolean);
+  const resolved = (topic?.wikiIds ?? []).map((id) => pagesById?.[id]).filter(Boolean);
+  const specific = resolved.filter((page) => !TRACK_WIKI_IDS.has(page.id));
+  const pages = specific.length > 0 ? specific : resolved;
+
+  return [...pages].sort(compareTopicWikiPages);
 }
 
 export function buildTopicExplorerSearch(topic, pagesById) {

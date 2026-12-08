@@ -59,6 +59,48 @@ describe("StaticTrackSection", () => {
     expect(html).not.toMatch(/<li[^>]*role="button"/);
     expect(html).toMatch(/<div class="topic-main topic-main--interactive" role="button" tabindex="0">/);
   });
+
+  it("collapses dense wiki tag rows behind an inline +N overflow button", () => {
+    const ids = ["a", "b", "c", "d", "e", "f", "g", "h", "i"];
+    const topic = {
+      id: "topic-dense",
+      title: "Dense topic",
+      meetupSlug: "2026-12-09",
+      wikiIds: ["agent-infrastructure", ...ids],
+    };
+    const pagesById = {
+      "agent-infrastructure": { id: "agent-infrastructure", title: "Agent Infrastructure", type: "concept" },
+      ...Object.fromEntries(
+        ids.map((id, idx) => [
+          id,
+          { id, title: `Tag ${id.toUpperCase()}`, type: idx < 6 ? "entity" : "concept" },
+        ]),
+      ),
+    };
+    const topicLookup = new Map([[getMeetupTopicLookupKey("2026-12-09", "Dense topic"), topic]]);
+
+    const html = renderToStaticMarkup(
+      <StaticTrackSection
+        track={{
+          id: "dec9-agents",
+          title: "Agent Infrastructure",
+          items: [{ title: "Dense topic", description: "Lots of tags." }],
+        }}
+        index={0}
+        meetupSlug="2026-12-09"
+        wikiTopicLookup={topicLookup}
+        wikiPagesById={pagesById}
+        onOpenRoute={() => {}}
+        onOpenTopic={() => {}}
+      />,
+    );
+
+    expect(html).not.toContain(">Agent Infrastructure<");
+    expect(html).toContain("topic-wiki-chip--entity");
+    expect(html).toContain(">+3<");
+    expect(html).toContain("Tag F");
+    expect(html).not.toContain("Tag G");
+  });
 });
 
 describe("StaticShowcaseSection", () => {

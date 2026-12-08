@@ -42,4 +42,22 @@ describe("wikiTopicEntryPoints", () => {
       "?concepts=coding-agents&entities=cursor%2Cspacex",
     );
   });
+
+  it("strips redundant track pages when specific tags exist and sorts entities before concepts", () => {
+    const topic = {
+      wikiIds: ["agent-infrastructure", "coding-agents", "freehand", "microsoft"],
+    };
+    const pagesById = {
+      "agent-infrastructure": { id: "agent-infrastructure", title: "Agent Infrastructure", type: "concept" },
+      "coding-agents": { id: "coding-agents", title: "Coding Agents", type: "concept" },
+      freehand: { id: "freehand", title: "FreeHand", type: "entity" },
+      microsoft: { id: "microsoft", title: "Microsoft", type: "entity" },
+    };
+
+    expect(getTopicWikiPages(topic, pagesById).map((page) => page.id)).toEqual([
+      "freehand",
+      "microsoft",
+      "coding-agents",
+    ]);
+  });
 });
