@@ -216,6 +216,7 @@ export const meetups = [
               "https://subq.ai",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/NanoBanana/status/2130347878157889653" },
               { type: "tweet", href: "https://x.com/GoogleDeepMind/status/2130347348953845824" },
               { type: "tweet", href: "https://x.com/MiniMax_AI/status/2128508504067436763" },
               { type: "tweet", href: "https://x.com/StepFun_ai/status/2127593712020799889" },

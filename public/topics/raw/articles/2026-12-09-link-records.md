@@ -81,6 +81,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Closed model releases
 
 - Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+- Post: https://x.com/NanoBanana/status/2130347878157889653
 - Post: https://x.com/GoogleDeepMind/status/2130347348953845824
 - Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
 - Source: https://openrouter.ai/meta/muse-ember-1.1:free
