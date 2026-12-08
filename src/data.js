@@ -364,13 +364,20 @@ export const meetups = [
           },
           {
             title: "Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on",
-            description: "Follow-up to November 25's anti-distillation push: Hugging Face CEO Clément Delangue praised a Google Cloud doc offering managed distillation fine-tuning, calling distillation one of the few checks on extreme AI concentration. Look at the fine print, though: Gemini isn't even listed as a teacher—Google's only supported distillation teacher is Z.ai's open-weight GLM 5.2 MaaS into Qwen 3 and Gemma 3.",
+            description: "Follow-up to November 25's anti-distillation push: Hugging Face CEO Clément Delangue, Sebastian Raschka, and Martin Casado jumped on a Google Cloud doc offering managed distillation, calling it a check on AI monopolies. The punchline cuts both ways: the public doc only lets you distill Z.ai's open-weight GLM 5.2 into Qwen 3 and Gemma 3—while The Information reports DeepMind is actively banning enterprise accounts suspected of distilling Gemini 4, and Claude even blocked Epic CEO Tim Sweeney's set-theory math work as \"distillation.\"",
             href: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning",
-            linkPair: [],
+            linkPair: [
+              "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+            ],
             embeds: [
               { type: "tweet", href: "https://x.com/ClementDelangue/status/2126322165364719677" },
+              { type: "tweet", href: "https://x.com/martin_casado/status/2126120505904418998" },
+              { type: "tweet", href: "https://x.com/rasbt/status/2126816593988731070" },
+              { type: "tweet", href: "https://x.com/MartinSzerment/status/2126655386069430382" },
+              { type: "tweet", href: "https://x.com/TimSweeneyEpic/status/2125513144353411115" },
+              { type: "tweet", href: "https://x.com/TimSweeneyEpic/status/2125661964617871830" },
             ],
-            notes: "Great contrast to OpenAI's Nov 25 anti-distillation push: Google Cloud is literally selling managed distillation of an open Chinese model (zai-org/glm-5.2-maas) into Qwen 3 (4B–32B) and Gemma 3 (1B–27B) while keeping its own closed Gemini frontier off the teacher list.",
+            notes: "@MartinSzerment's line nails it: \"Google is happy to run the distillery, just not from its own barrel\" (Google's separate allowlisted Gemini 3.1 Pro → 2.5 Flash service dates to May 2026 and its English doc currently 404s). Meanwhile Reuters (Nov 26) reported anti-distillation crackdowns + compute curbs helped delay Z.ai's 3T GLM-5.5 into Q1 2027+, and Tim Sweeney's false positive shows who pays the collateral damage.",
           },
         ],
       },

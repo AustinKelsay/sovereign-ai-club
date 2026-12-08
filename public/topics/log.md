@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Expand Google distillation slide with DeepMind Gemini 4 bans and Tim Sweeney false positive
+
+- Updated **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, adding *The Decoder*'s Dec 5 recap of *The Information* (DeepMind banning enterprise accounts suspected of distilling Gemini 4), Martin Casado (`@martin_casado`), Sebastian Raschka (`@rasbt`), `@MartinSzerment`'s "not from its own barrel" reply, and Tim Sweeney's Nov 25 Claude anti-distillation false positive (`@TimSweeneyEpic`).
+
 ## [2026-12-08] update | Ground Heretic (p-e-w) slide in primary #601 farewell, heise/c't obituary, and builder tributes
 
 - Updated **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, anchoring on his Nov 28 GitHub farewell (`p-e-w/heretic#601`), the Dec 3 `heise/c't` obituary, `Vinay-Umrethe/heretic`, his DRY/XTC sampler legacy, and `@msuiche`/`@LLMSherpa` builder tributes while replacing `@Mayhem4Markets` and adding an explicit rumor-check note.

@@ -201,7 +201,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on
 
 - Docs: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning
+- Article: https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/
 - Post: https://x.com/ClementDelangue/status/2126322165364719677
+- Post: https://x.com/martin_casado/status/2126120505904418998
+- Post: https://x.com/rasbt/status/2126816593988731070
+- Post: https://x.com/MartinSzerment/status/2126655386069430382
+- Post: https://x.com/TimSweeneyEpic/status/2125513144353411115
+- Post: https://x.com/TimSweeneyEpic/status/2125661964617871830
 
 ## Security
 
