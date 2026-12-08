@@ -22,7 +22,9 @@ Run the **board loop** in order, taking the steps the request needs:
 
 **Complete when:** `public/topics/YYYY-MM-DD.md` exists and is listed in `public/topics/README.md` and `public/topics/index.md`; every candidate subject was checked against the latest 2–3 Meetups; every revisit names a **delta**.
 
-## 2. Shape Topics and find the turn
+## 2. Shape Topics, verify sources, and find the turn
+
+Read [references/source-verification-and-gardening.md](references/source-verification-and-gardening.md) before verifying URLs, querying live freshness feeds, or grouping contested links.
 
 Treat each URL as a **Link** and assign it one **disposition**: join an existing Topic, form a new Topic, become a Showcase, or drop as noise.
 
@@ -33,23 +35,23 @@ For every Topic, identify the **turn** before drafting copy: what actually chang
 Shape and order Topics for a live discussion:
 
 - Search the target Meetup for the company, product, model, concept, and destination URL before creating a Topic.
-- Group launch posts, docs, repos, reactions, and reporting that serve the same **room angle**; split when the room would debate two different angles.
+- Group launch posts, docs, repos, reactions, and reporting that serve the same **room angle**; split when adjacent stories carry different turns.
 - Combine parallel company or product moves when the pattern is the story.
 - Order Topics by discussion flow: artifact before reaction, attack before defense, examples before pattern. Keep explicit user ordering.
 - Follow `GLOSSARY.md` Track order unless the board's story demands otherwise; keep the Community Slot last.
 
-Build a **source chain** for each Topic, in this preference order:
+Build a verified **source chain** for each Topic, in this preference order:
 
-1. High-signal X posts from builders, researchers, creators, or companies.
-2. GitHub repos and exact folders, files, or releases.
+1. High-signal X posts from builders, researchers, creators, or companies (live-checked via FxTwitter for exact author, timestamp, and primary statement vs. reply).
+2. GitHub repos and exact folders, files, commits, issues, or releases.
 3. Hugging Face model, dataset, or paper pages.
-4. Official creator, product, company, paper, benchmark, or documentation pages.
+4. Official creator, product, company, paper, docket, FEC, bill PDF, benchmark, or documentation pages.
 5. High-signal aggregators such as Digg.
 6. General tech reporting for original reporting, missing context, corroboration, or useful mainstream framing.
 
-Pair the durable artifact or official source with X posts that carry builder reaction or skepticism. Prefer the exact artifact over a repo root or generic homepage, and strip tracking-parameter duplicates down to one destination URL.
+Pair the durable artifact or official source with X posts that carry builder reaction, rebuttals, or skepticism. Prefer the exact artifact over a repo root or generic homepage, check live ground-truth feeds (OpenRouter model catalog for Release Roundups; CISA KEV JSON for Patch lists), and strip tracking-parameter duplicates down to one canonical URL.
 
-**Complete when:** every candidate has one **disposition**; every retained Link supports one **room angle**; every Topic has a named **turn** (and a **delta** if revisiting); every Topic pairs a primary or durable source with a high-signal social Link when one exists.
+**Complete when:** every candidate has one **disposition**; every retained URL passed live verification (status, author, and currency); every retained Link supports one **room angle**; every Topic has a named **turn** (and a **delta** if revisiting); every Topic pairs a primary or durable source with a high-signal social Link and relevant rebuttal when available.
 
 ## 3. Author the Markdown board
 
@@ -74,16 +76,16 @@ Omit empty standard Tracks; show an empty Community Slot only on the next upcomi
 
 ## 4. Garden the wiki
 
-Read `public/topics/SCHEMA.md` when creating or updating wiki pages. The wiki is durable context; the dated Meetup stays the source of record.
+Read `public/topics/SCHEMA.md` and [references/source-verification-and-gardening.md](references/source-verification-and-gardening.md) when creating or updating wiki pages. The wiki supplies durable context and powers Presentation Mode's top-right "Previously On…" related-topic spine via `public/wiki-manifest.json`; the dated Meetup stays the source of record.
 
 1. Add public-safe source records under `public/topics/raw/articles/`, grouped by Track and exact Topic Title (or Showcase Title) per `SCHEMA.md`.
-2. Add `[[wikilinks]]` for central or recurring entities and concepts.
-3. Search `entities/`, `concepts/`, and `index.md` before creating a page. Update an existing page for the same subject; create one when the subject is central or likely to recur.
-4. Add reciprocal `Mentioned In` entries with bold exact Topic Titles on relevant entity, concept, and Track pages.
-5. Register new pages in `index.md` and append one concise dated entry to `log.md` for the pass.
+2. Add `[[wikilinks]]` for specific central or recurring entities and concepts inside each Topic bullet and the board's `Related wiki pages:` line so related-history ranking connects prior Meetups cleanly.
+3. Search `entities/`, `concepts/`, and `index.md` before creating a page. Update existing pages—including concise dated factual prose for core recurring subjects, not only backlink lines—and create new pages (with historical `Mentioned In` backfills and `## Related` links) when a subject is central or recurs across Meetups.
+4. Keep exact Topic Titles synchronized across `YYYY-MM-DD.md`, `src/data.js`, `raw/articles/YYYY-MM-DD-link-records.md`, and reciprocal `Mentioned In` entries on every linked entity, concept, and Track page.
+5. Register new pages in `index.md` (keeping `Total pages:` synced) and prepend one concise dated entry to `log.md` for the pass.
 6. Keep wiki prose factual and reusable; reserve **cue card** voice for Meetup boards.
 
-**Complete when:** every durable source has a record under `raw/articles/`; every central recurring subject resolves to one page in `index.md`; reciprocal `Mentioned In` entries use bold exact Topic Titles; `log.md` has one new dated entry for this pass.
+**Complete when:** every durable source has a record under `raw/articles/`; every central recurring subject resolves to one page in `index.md` with up-to-date durable prose; every Topic title matches across board, Meetup Data, link records, and reciprocal `Mentioned In` bullets; zero broken wikilinks, missing reciprocals, or orphan pages remain; `log.md` has one new dated entry for this pass.
 
 ## 5. Mirror the rendered board
 
