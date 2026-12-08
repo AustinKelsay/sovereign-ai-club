@@ -1,9 +1,9 @@
 ---
 title: Nemotron Puzzle
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, inference-optimization]
+tags: [entity, model, open-source, inference-optimization, open-models]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 

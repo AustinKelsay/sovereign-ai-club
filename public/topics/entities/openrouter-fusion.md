@@ -1,9 +1,9 @@
 ---
 title: OpenRouter Fusion
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure, models-research]
+tags: [entity, product, agent-infrastructure, models-research, supply-chain]
 sources: [raw/articles/2026-06-24-link-records.md]
 ---
 

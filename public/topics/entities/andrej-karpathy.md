@@ -1,9 +1,9 @@
 ---
 title: Andrej Karpathy
 created: 2026-05-27
-updated: 2026-08-04
+updated: 2026-12-08
 type: entity
-tags: [entity, person, models-research, big-tech-moves]
+tags: [entity, person, models-research, big-tech-moves, agent-memory]
 sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: AlphaEvolve
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure, models-research]
+tags: [entity, product, agent-infrastructure, models-research, formal-math]
 sources: [raw/articles/2026-07-22-link-records.md]
 ---
 

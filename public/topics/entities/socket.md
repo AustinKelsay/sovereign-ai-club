@@ -3,7 +3,7 @@ title: Socket
 created: 2026-09-09
 updated: 2026-12-08
 type: entity
-tags: [entity, security]
+tags: [entity, security, agent-security, supply-chain]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

@@ -3,7 +3,7 @@ title: MiniMax
 created: 2026-06-23
 updated: 2026-12-08
 type: entity
-tags: [entity, company, model, coding-agents, open-source, multimodal]
+tags: [entity, company, model, coding-agents, open-source, multimodal, open-models]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 

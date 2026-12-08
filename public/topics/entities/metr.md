@@ -3,7 +3,7 @@ title: METR
 created: 2026-12-08
 updated: 2026-12-08
 type: entity
-tags: [entity, company, security, big-tech-moves]
+tags: [entity, company, security, big-tech-moves, ai-governance, ai-benchmarks-evals]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md]
 ---
 

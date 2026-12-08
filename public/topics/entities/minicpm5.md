@@ -3,7 +3,7 @@ title: MiniCPM5
 created: 2026-09-09
 updated: 2026-12-08
 type: entity
-tags: [entity, model, local-ai, open-source]
+tags: [entity, model, local-ai, open-source, open-models]
 sources: [raw/articles/2026-09-09-link-records.md]
 ---
 

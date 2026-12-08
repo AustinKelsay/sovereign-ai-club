@@ -1,9 +1,9 @@
 ---
 title: Fish Audio
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-12-08
 type: entity
-tags: [entity, company, voice, models-research]
+tags: [entity, company, voice-speech, models-research]
 sources: [raw/articles/2026-08-05-link-records.md]
 ---
 

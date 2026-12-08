@@ -1,9 +1,9 @@
 ---
 title: Jev
 created: 2026-09-30
-updated: 2026-10-19
+updated: 2026-12-08
 type: entity
-tags: [entity, model, agent-infrastructure]
+tags: [entity, model, agent-infrastructure, person]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md]
 ---
 

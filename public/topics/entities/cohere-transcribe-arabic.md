@@ -1,9 +1,9 @@
 ---
 title: Cohere Transcribe Arabic
 created: 2026-07-08
-updated: 2026-08-04
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, models-research]
+tags: [entity, model, open-source, models-research, voice-speech]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 

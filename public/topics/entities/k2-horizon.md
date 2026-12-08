@@ -1,9 +1,9 @@
 ---
 title: K2 Horizon
 created: 2026-09-08
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
-tags: [entity, models-research]
+tags: [entity, models-research, open-models]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

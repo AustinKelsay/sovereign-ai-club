@@ -1,9 +1,9 @@
 ---
 title: Whiteboard Defense
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-08
 type: concept
-tags: [concept, agent-infrastructure]
+tags: [concept, agent-infrastructure, agent-security]
 sources: [raw/articles/2026-09-30-link-records.md]
 ---
 

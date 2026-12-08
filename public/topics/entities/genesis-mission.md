@@ -1,9 +1,9 @@
 ---
 title: Genesis Mission
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-08
 type: entity
-tags: [entity, big-tech-moves, models-research]
+tags: [entity, big-tech-moves, models-research, ai-governance]
 sources: [raw/articles/2026-07-22-link-records.md]
 ---
 

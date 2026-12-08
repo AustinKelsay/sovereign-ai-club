@@ -3,7 +3,7 @@ title: OpenRouter
 created: 2026-06-24
 updated: 2026-12-08
 type: entity
-tags: [entity, company, agent-infrastructure, models-research]
+tags: [entity, company, agent-infrastructure, models-research, supply-chain]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-06-24-link-records.md]
 ---
 

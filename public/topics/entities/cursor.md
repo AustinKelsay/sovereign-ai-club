@@ -3,7 +3,7 @@ title: Cursor
 created: 2026-05-27
 updated: 2026-12-08
 type: entity
-tags: [entity, company, coding-agents, agent-infrastructure]
+tags: [entity, company, coding-agents, agent-infrastructure, mcp]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md]
 ---
 

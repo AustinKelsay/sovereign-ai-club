@@ -1,9 +1,9 @@
 ---
 title: Midjourney
 created: 2026-06-24
-updated: 2026-06-24
+updated: 2026-12-08
 type: entity
-tags: [entity, company, product, compute-strategy]
+tags: [entity, company, product, compute-strategy, multimodal]
 sources: [raw/articles/2026-06-24-link-records.md]
 ---
 

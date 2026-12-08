@@ -3,7 +3,7 @@ title: Supply Chain Security
 created: 2026-05-05
 updated: 2026-12-08
 type: concept
-tags: [concept, security, agent-infrastructure]
+tags: [concept, security, agent-infrastructure, agent-security, supply-chain]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
@@ -13,12 +13,11 @@ Supply Chain Security covers dependency compromise, leaked build artifacts, mali
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **HashiCorp pauses software releases after CI bots exfiltrate build and signing keys**.
 - [[Sovereign AI Club - November 25, 2026]]: **Fireworks breach cascades into a fake Claude Code inside Cursor**, **1Password discloses a CI/CD backend breach—vaults stayed encrypted**, **Optimizely signup flaw injects malware across 178 major websites**, and **Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI**.
 - [[Sovereign AI Club - November 11, 2026]]: **Lazarus and encrypted lockers hide backdoors in model weights**.
-
-- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**, **Eight eMudhra intermediate CA keys were recoverable**, and **ProjectDiscovery's $50 LoRA backdoor**.
-
+- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**, **Eight eMudhra intermediate CA keys were recoverable**, and **ProjectDiscovery's $50 LoRA backdoor**; **Node.js patches a Brotli RCE and three other High-severity bugs**.
 - [[Sovereign AI Club - September 30, 2026]]: **Hacktron used Claude to break into OpenAI through an image library**.
 - [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing** and **Shai-Hulud hits keyv and 2B monthly npm installs**.
 - [[Sovereign AI Club - May 27, 2026]]: **TrapDoor supply chain attack hijacks AI coding assistants**.

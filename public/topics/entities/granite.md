@@ -3,7 +3,7 @@ title: Granite
 created: 2026-09-08
 updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research]
+tags: [entity, model, models-research, open-models]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

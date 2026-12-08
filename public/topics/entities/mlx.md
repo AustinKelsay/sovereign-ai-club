@@ -1,0 +1,31 @@
+---
+title: MLX
+created: 2026-12-08
+updated: 2026-12-08
+type: entity
+tags: [entity, tool, open-source, local-ai, inference-optimization, hardware, open-models]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
+---
+
+# MLX
+
+MLX is [[Apple]]'s open-source array and machine-learning framework optimized for Apple Silicon unified memory, widely used for fast quantized local LLM serving and fine-tuning on Macs.
+
+In Sovereign AI Club meetups, MLX recurred as the main local-inference counterpart to [[llama.cpp]] on Macs—spanning Osaurus (April), offline mobile/edge loops (July), head-to-head serving benchmarks between Splash and `mlx-serve` (September 30), and [[Ben Carman]]'s 4-bit MLX builds of uncensored [[Qwen|Qwen4-35B-A3B]] via [[Spellbreaker]] (December 9).
+
+## Mentioned In
+
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
+- [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.
+- [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop**.
+- [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**.
+
+## Related
+
+- [[Apple]]
+- [[Local AI]]
+- [[Local Hardware]]
+- [[Inference Optimization]]
+- [[llama.cpp]]
+- [[TurboFieldfare]]
+- [[Spellbreaker]]

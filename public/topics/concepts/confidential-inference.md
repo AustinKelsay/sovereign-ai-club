@@ -3,7 +3,7 @@ title: Confidential Inference
 created: 2026-12-08
 updated: 2026-12-08
 type: concept
-tags: [concept, privacy, security]
+tags: [concept, privacy, security, cryptography]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-08-26-link-records.md]
 ---
 

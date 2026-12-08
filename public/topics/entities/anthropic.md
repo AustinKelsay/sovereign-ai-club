@@ -3,7 +3,7 @@ title: Anthropic
 created: 2026-05-05
 updated: 2026-12-08
 type: entity
-tags: [entity, company, big-tech-moves, compute]
+tags: [entity, company, big-tech-moves, compute-strategy, ai-governance, licensing]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
@@ -17,17 +17,16 @@ In December 2026, Anthropic published four AI-assisted quantum lattice papers wi
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**, and **OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof**.
 - [[Sovereign AI Club - November 25, 2026]]: **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **Anthropic moves 30-day safety logs to your cloud as "ZDR"**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**.
-- [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**.
-- [[Sovereign AI Club - October 21, 2026]]: **Closed model releases** and **Anthropic's IoT self-replication eval**.
-
-- [[Sovereign AI Club - September 30, 2026]]: **Closed model releases**, **Anthropic says DeepSeek and Kimi quietly served Claude**, **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **OP or not**.
+- [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**; **Revolut makes self-hosted GLM the default for 2,000 engineers**, **An agent drove a gene-therapy injection into a mouse's brain**.
+- [[Sovereign AI Club - October 21, 2026]]: **Closed model releases** and **Anthropic's IoT self-replication eval**; **Agents decompile games and mash them together**.
+- [[Sovereign AI Club - September 30, 2026]]: **Closed model releases**, **Anthropic says DeepSeek and Kimi quietly served Claude**, **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **OP or not**; **NVIDIA puts the agent kill switch in the DPU**.
 - [[Sovereign AI Club - September 9, 2026]]: **Jacob Coxon quits Anthropic: AI risk and IPO incentives**, **Closed model releases**, **Anthropic deliberately trains a reward-hacking Opus**.
-
 - [[Sovereign AI Club - August 26, 2026]]: **Encrypted reasoning blobs decrypt via weaker sibling models**, **Claude will watermark text globally for the EU AI Act**, and **Claudeforce puts Claude on Salesforce**.
 - [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing** and **Karpathy replaces pelican-SVG with a $10 Middle-earth world**.
-- [[Sovereign AI Club - July 22, 2026]]: **White House says Kimi K3 distilled Fable**, **AMD buys a place in Anthropic's frontier stack**, and **The AI safety leaderboard tops out at C+**.
+- [[Sovereign AI Club - July 22, 2026]]: **White House says Kimi K3 distilled Fable**, **AMD buys a place in Anthropic's frontier stack**, and **The AI safety leaderboard tops out at C+**; **Anthropic's $1.5B copyright settlement gets final approval**.
 - [[Sovereign AI Club - July 8, 2026]]: **Closed model releases**, **Fable 5 becomes the advisor, not the worker**, **Claude gets a consciousness-adjacent workspace**, **Fable 5 comes back with government in the loop**, and **Claude Code quietly fingerprinted its own users**.
 - [[Sovereign AI Club - June 24, 2026]]: **AI Twitter's model-release calendar slips** and **Who reported the Fable jailbreak?**
 - [[Sovereign AI Club - June 10, 2026]]: **Closed model releases** with Claude Fable 5, Claude Mythos 5, and Claude Opus 4.8, **Claude gets its cloud-bill moment**, **Fable's refusals go too far**, and **Anthropic enters IPO mode at $965B**.

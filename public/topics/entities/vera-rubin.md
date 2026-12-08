@@ -1,9 +1,9 @@
 ---
 title: Vera Rubin
 created: 2026-07-22
-updated: 2026-09-08
+updated: 2026-12-08
 type: entity
-tags: [entity, product, compute-strategy, big-tech-moves]
+tags: [entity, product, compute-strategy, big-tech-moves, hardware]
 sources: [raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

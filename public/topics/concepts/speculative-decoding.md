@@ -1,9 +1,9 @@
 ---
 title: Speculative Decoding
 created: 2026-05-27
-updated: 2026-09-29
+updated: 2026-12-08
 type: concept
-tags: [concept, models-research, performance]
+tags: [concept, models-research, inference-optimization]
 sources: [raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 

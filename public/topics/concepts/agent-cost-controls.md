@@ -1,10 +1,10 @@
 ---
 title: Agent Cost Controls
 created: 2026-06-09
-updated: 2026-08-05
+updated: 2026-12-08
 type: concept
-tags: [concept, agent-infrastructure, coding-agents, cost-control]
-sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md]
+tags: [concept, agent-infrastructure, coding-agents, agent-cost-controls]
+sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Agent Cost Controls
@@ -13,6 +13,8 @@ Agent Cost Controls covers budgets, rate limits, per-user caps, model routing, u
 
 ## Mentioned In
 
+
+- [[Sovereign AI Club - October 21, 2026]]: **flow-1, a model for checking agent traces**.
 - [[Sovereign AI Club - August 5, 2026]]: **DeepSeek V4 Flash 0731 is absurd for 13B active**, **Fish Audio raises $52M and ships S2.1 Pro voice**, **Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents**, and **OpenAI cuts GPT-5.6 Luna 80% and Terra 20%**.
 - [[Sovereign AI Club - July 22, 2026]]: **Bun's Rust rewrite makes agent cost impossible to ignore** and **GPT-5.6 ships the multi-agent runtime, not just the model**.
 - [[Sovereign AI Club - July 8, 2026]]: **Fable 5 becomes the advisor, not the worker**.

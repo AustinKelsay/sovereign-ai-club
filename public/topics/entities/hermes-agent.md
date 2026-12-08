@@ -3,7 +3,7 @@ title: Hermes Agent
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure]
+tags: [entity, product, agent-infrastructure, mcp]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 

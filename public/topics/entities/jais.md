@@ -1,9 +1,9 @@
 ---
 title: Jais
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, models-research]
+tags: [entity, model, open-source, models-research, open-models]
 sources: [raw/articles/2026-10-21-link-records.md]
 ---
 

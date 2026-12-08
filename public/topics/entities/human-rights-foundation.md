@@ -1,9 +1,9 @@
 ---
 title: Human Rights Foundation
 created: 2026-06-24
-updated: 2026-09-29
+updated: 2026-12-08
 type: entity
-tags: [entity, privacy, agent-infrastructure]
+tags: [entity, privacy, agent-infrastructure, ai-governance, decentralized]
 sources: [raw/articles/2026-09-30-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md]
 ---
 

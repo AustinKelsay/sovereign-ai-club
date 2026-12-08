@@ -1,9 +1,9 @@
 ---
 title: OpenAgents
 created: 2026-06-24
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, company, agent-infrastructure, compute-strategy]
+tags: [entity, company, agent-infrastructure, compute-strategy, decentralized, local-builds]
 sources: [raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 

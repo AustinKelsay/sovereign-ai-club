@@ -1,9 +1,9 @@
 ---
 title: Phonon-2
 created: 2026-09-30
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
-tags: [entity, model, speech, local-ai, open-models]
+tags: [entity, model, voice-speech, local-ai, open-models]
 sources: [raw/articles/2026-09-30-link-records.md]
 ---
 

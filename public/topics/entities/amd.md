@@ -1,9 +1,9 @@
 ---
 title: AMD
 created: 2026-07-22
-updated: 2026-08-05
+updated: 2026-12-08
 type: entity
-tags: [entity, company, compute-strategy, big-tech-moves, open-source]
+tags: [entity, company, compute-strategy, big-tech-moves, open-source, hardware]
 sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: Cloudflare OS
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-12-08
 type: entity
-tags: [entity, agent-infrastructure, security, open-source]
+tags: [entity, agent-infrastructure, security, open-source, agent-security, sandboxing]
 sources: [raw/articles/2026-08-05-link-records.md]
 ---
 

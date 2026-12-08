@@ -3,7 +3,7 @@ title: GLM
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, coding-agents]
+tags: [entity, model, open-source, coding-agents, open-models]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
@@ -15,16 +15,14 @@ GLM-5.3 full weights became available after the August API announcement. The ful
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen** and **Closed model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, and **Latent Sparse Attention: cheaper attention at 10 million tokens**.
-
 - [[Sovereign AI Club - October 21, 2026]]: **Same model, different harness: 8090's DeepSWE run**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, and **Cantina's apex-flash-1**.
-
-- [[Sovereign AI Club - September 30, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - September 30, 2026]]: **Open model releases**; **NVIDIA's Hugging Face deal revives the torrent exit**.
 - [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**.
-
 - [[Sovereign AI Club - August 26, 2026]]: **Closed model releases**, **Open model releases**, and **Chinese frontier models converged on linear and sparse attention**.
 - [[Sovereign AI Club - August 5, 2026]]: **Hugging Face turns the July agent intrusion into a playable timeline**.
 - [[Sovereign AI Club - July 22, 2026]]: **Frontier local inference becomes an expert-cache problem** and **OpenAI's cyber eval breached Hugging Face**.

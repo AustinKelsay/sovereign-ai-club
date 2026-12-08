@@ -1,9 +1,9 @@
 ---
 title: HARC
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, model, security, open-source]
+tags: [entity, model, security, open-source, formal-math]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 

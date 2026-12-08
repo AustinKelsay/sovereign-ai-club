@@ -1,9 +1,9 @@
 ---
 title: TurboFieldfare
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-12-08
 type: entity
-tags: [entity, tool, local-ai, inference, apple-silicon]
+tags: [entity, tool, local-ai, inference-optimization, hardware]
 sources: [raw/articles/2026-08-05-link-records.md]
 ---
 

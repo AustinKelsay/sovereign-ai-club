@@ -3,8 +3,8 @@ title: OpenCode
 created: 2026-10-19
 updated: 2026-12-08
 type: entity
-tags: [entity, product, coding-agents, security]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md]
+tags: [entity, product, coding-agents, security, mcp]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # OpenCode
@@ -13,10 +13,12 @@ OpenCode is the coding-agent harness from the Anomaly team. On October 17, 2026 
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, and **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen** and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
-
 - [[Sovereign AI Club - October 21, 2026]]: **OpenCode distillation attack**.
+- [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**.
+- [[Sovereign AI Club - April 1, 2026]]: **DISTILL**.
 
 ## Related
 

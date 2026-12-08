@@ -3,8 +3,8 @@ title: Hugging Face
 created: 2026-09-08
 updated: 2026-12-08
 type: entity
-tags: [entity, big-tech-moves]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md]
+tags: [entity, big-tech-moves, supply-chain, licensing, open-models]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 
 # Hugging Face
@@ -15,12 +15,15 @@ In December 2026, Hugging Face's `harness-hub` open-sourced RL LoRA adapters for
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Pirate Face ships a CLI to torrent open models**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, and **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**.
 - [[Sovereign AI Club - October 21, 2026]]: **Hugging Face trains open models inside Claude Code and Codex**.
-
 - [[Sovereign AI Club - September 30, 2026]]: **Lab agents hit real systems, and not just in cyber evals**, **NVIDIA's Hugging Face deal revives the torrent exit**.
-- [[Sovereign AI Club - September 9, 2026]]: **NVIDIA agrees to acquire Hugging Face**.
+- [[Sovereign AI Club - September 9, 2026]]: **NVIDIA agrees to acquire Hugging Face**; **OpenAI’s wiki incident forces a disclosure question**.
+- [[Sovereign AI Club - August 26, 2026]]: **Open-model hype and adoption barely overlap**, **OpenAI writes up the Hugging Face eval as a warning shot**.
+- [[Sovereign AI Club - August 5, 2026]]: **Hugging Face turns the July agent intrusion into a playable timeline**.
+- [[Sovereign AI Club - July 22, 2026]]: **Gigatoken pushes tokenization into GB/s**, **llama.garden makes model distribution a protocol**, **OpenAI's cyber eval breached Hugging Face**.
 
 ## Related
 

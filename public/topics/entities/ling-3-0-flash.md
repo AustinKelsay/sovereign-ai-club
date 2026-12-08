@@ -1,9 +1,9 @@
 ---
 title: Ling-3.0-flash
 created: 2026-08-04
-updated: 2026-09-08
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, models-research, agent-infrastructure]
+tags: [entity, model, open-source, models-research, agent-infrastructure, open-models]
 sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

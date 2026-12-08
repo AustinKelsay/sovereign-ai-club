@@ -3,7 +3,7 @@ title: AI Mathematics
 created: 2026-07-22
 updated: 2026-12-08
 type: concept
-tags: [concept, models-research, ai-benchmarks-evals]
+tags: [concept, models-research, ai-benchmarks-evals, formal-math]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

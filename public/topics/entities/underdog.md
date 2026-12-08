@@ -1,9 +1,9 @@
 ---
 title: Underdog
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-08
 type: entity
-tags: [entity, company, speech, local-ai, open-models]
+tags: [entity, company, voice-speech, local-ai, open-models]
 sources: [raw/articles/2026-10-21-link-records.md]
 ---
 

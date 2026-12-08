@@ -1,9 +1,9 @@
 ---
 title: Palantir
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, company, big-tech-moves, privacy]
+tags: [entity, company, big-tech-moves, privacy, ai-governance]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 

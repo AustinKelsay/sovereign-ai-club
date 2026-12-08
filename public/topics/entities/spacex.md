@@ -1,9 +1,9 @@
 ---
 title: SpaceX
 created: 2026-05-27
-updated: 2026-06-24
+updated: 2026-12-08
 type: entity
-tags: [entity, company, big-tech-moves, compute]
+tags: [entity, company, big-tech-moves, compute-strategy]
 sources: [raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md]
 ---
 

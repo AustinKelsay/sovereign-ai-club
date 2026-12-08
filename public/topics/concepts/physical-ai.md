@@ -1,10 +1,10 @@
 ---
 title: Physical AI
 created: 2026-06-24
-updated: 2026-08-04
+updated: 2026-12-08
 type: concept
 tags: [concept, models-research, big-tech-moves]
-sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Physical AI
@@ -13,6 +13,8 @@ Physical AI covers AI systems that model, simulate, navigate, scan, or act in th
 
 ## Mentioned In
 
+
+- [[Sovereign AI Club - November 11, 2026]]: **An agent drove a gene-therapy injection into a mouse's brain**.
 - [[Sovereign AI Club - August 5, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - July 22, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - June 24, 2026]]: **Midjourney turns image-gen into body hardware**.

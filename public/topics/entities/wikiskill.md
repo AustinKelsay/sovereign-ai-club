@@ -1,9 +1,9 @@
 ---
 title: WikiSkill
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-12-08
 type: entity
-tags: [entity, models-research]
+tags: [entity, models-research, agent-memory]
 sources: [raw/articles/2026-09-09-link-records.md]
 ---
 

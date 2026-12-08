@@ -1,9 +1,9 @@
 ---
 title: Liquid AI
 created: 2026-08-05
-updated: 2026-11-10
+updated: 2026-12-08
 type: entity
-tags: [entity, company, model, open-source, models-research]
+tags: [entity, company, model, open-source, models-research, open-models]
 sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 

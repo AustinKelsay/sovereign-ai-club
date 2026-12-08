@@ -1,9 +1,9 @@
 ---
 title: Tailcat
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-12-08
 type: entity
-tags: [entity, agent-infrastructure]
+tags: [entity, agent-infrastructure, agent-security, sandboxing]
 sources: [raw/articles/2026-09-09-link-records.md]
 ---
 

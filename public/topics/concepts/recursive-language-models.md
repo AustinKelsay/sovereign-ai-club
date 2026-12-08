@@ -1,9 +1,9 @@
 ---
 title: Recursive Language Models
 created: 2026-08-05
-updated: 2026-08-05
+updated: 2026-12-08
 type: concept
-tags: [concept, agent-infrastructure, coding-agents, inference]
+tags: [concept, agent-infrastructure, coding-agents, inference-optimization]
 sources: [raw/articles/2026-08-05-link-records.md]
 ---
 

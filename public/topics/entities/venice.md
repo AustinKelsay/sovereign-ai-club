@@ -3,7 +3,7 @@ title: Venice
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, company, privacy, local-ai, big-tech-moves]
+tags: [entity, company, privacy, local-ai, big-tech-moves, cryptography, supply-chain]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-07-08-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: World Models
 created: 2026-06-09
-updated: 2026-11-10
+updated: 2026-12-08
 type: concept
-tags: [concept, models-research, robotics, simulation]
+tags: [concept, models-research, physical-ai, multimodal]
 sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 

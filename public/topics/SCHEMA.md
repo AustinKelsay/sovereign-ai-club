@@ -70,21 +70,16 @@ Short quotations are allowed only when needed and should be kept minimal.
 
 ## Tag Taxonomy
 
-- `meetup`
-- `topic-board`
-- `track`
-- `entity`
-- `concept`
-- `company`
-- `model`
-- `product`
-- `agent-infrastructure`
-- `models-research`
-- `security`
-- `big-tech-moves`
-- `privacy`
-- `open-source`
-- `source-record`
+Structural & page-kind tags:
+- `meetup`, `topic-board`, `track`, `entity`, `concept`, `query`, `source-record`
+- `company`, `model`, `product`, `tool`, `protocol`, `person`, `project`, `dataset`
+
+Track & recurring domain tags:
+- `local-builds`, `agent-infrastructure`, `models-research`, `security`, `big-tech-moves`
+- `local-ai`, `open-models`, `open-source`, `coding-agents`, `privacy`, `inference-optimization`, `compute-strategy`, `hardware`
+- `agent-security`, `supply-chain`, `sandboxing`, `agent-memory`, `agent-cost-controls`, `mcp`
+- `ai-governance`, `ai-benchmarks-evals`, `licensing`, `uncensoring`, `interpretability`, `formal-math`, `cryptography`, `decentralized`
+- `voice-speech`, `multimodal`, `physical-ai`
 
 ## Page Thresholds
 

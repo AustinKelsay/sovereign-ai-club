@@ -1,9 +1,9 @@
 ---
 title: Cisco
 created: 2026-07-22
-updated: 2026-11-23
+updated: 2026-12-08
 type: entity
-tags: [entity, company, security, open-source]
+tags: [entity, company, security, open-source, agent-security]
 sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

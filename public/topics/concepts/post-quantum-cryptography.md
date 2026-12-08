@@ -3,7 +3,7 @@ title: Post-Quantum Cryptography
 created: 2026-12-08
 updated: 2026-12-08
 type: concept
-tags: [concept, security, models-research]
+tags: [concept, security, models-research, cryptography]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 

@@ -4,7 +4,7 @@ created: 2026-06-16
 updated: 2026-12-08
 type: entity
 tags: [entity, company, big-tech-moves, security]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-06-24-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Amazon
@@ -17,11 +17,15 @@ In December 2026 at AWS re:Invent, Amazon launched open-weight 1.1T/55B-active E
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**.
-- [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.
-- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.
 
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**; **HashiCorp pauses software releases after CI bots exfiltrate build and signing keys**.
+- [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Canary prompts expose broken Zero Data Retention across AI routers**.
+- [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.
+- [[Sovereign AI Club - October 21, 2026]]: **dax's OpenTunnel keeps TLS on your machine**.
+- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.
 - [[Sovereign AI Club - June 24, 2026]]: **Who reported the Fable jailbreak?**
+- [[Sovereign AI Club - May 13, 2026]]: **Pentagon picks a classified AI stack**.
+- [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.
 
 ## Related
 

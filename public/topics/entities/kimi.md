@@ -1,9 +1,9 @@
 ---
 title: Kimi
 created: 2026-07-08
-updated: 2026-11-24
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, coding-agents]
+tags: [entity, model, open-source, coding-agents, open-models]
 sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 

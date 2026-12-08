@@ -3,8 +3,8 @@ title: Google
 created: 2026-05-05
 updated: 2026-12-08
 type: entity
-tags: [entity, company, model, big-tech-moves]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+tags: [entity, company, model, big-tech-moves, ai-governance]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Google
@@ -17,22 +17,20 @@ December 2026 coverage spans [[Gemini|Gemini 4 Live / Live Translate]], GA Nano 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Closed model releases**, **Open model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**.
+
+- [[Sovereign AI Club - December 9, 2026]]: **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Closed model releases**, **Open model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**; **HashiCorp pauses software releases after CI bots exfiltrate build and signing keys**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **Closed model releases**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Google open-sources gBench to test local open models**, and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Closed model releases**, **DeepMind proves Signal's encryption holds down to the machine code**, and **Patch list: the CVEs attackers used in the last three weeks**.
-
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases**.
-
 - [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**.
-
 - [[Sovereign AI Club - September 9, 2026]]: **Closed model releases**.
-
 - [[Sovereign AI Club - August 26, 2026]]: **Closed model releases**, **Encrypted reasoning blobs decrypt via weaker sibling models**, **Google ships a runnable zero-trust agent failure lab**, and **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**.
 - [[Sovereign AI Club - August 5, 2026]]: **Hassabis becomes Alphabet Chief Scientist as Koray takes GDM**.
 - [[Sovereign AI Club - July 22, 2026]]: **AlphaEvolve turns algorithm discovery into a cloud product**, **Closed model releases**, **Vera Rubin racks move into production**, **The AI safety leaderboard tops out at C+**, and **Europe makes Android's AI layer contestable**.
 - [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Closed model releases**.
 - [[Sovereign AI Club - June 24, 2026]]: **AI Twitter's model-release calendar slips**.
-- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, and **Google rents SpaceX's GPU bridge**.
+- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, and **Google rents SpaceX's GPU bridge**; **Vector compression hits 10x without the quality tax**.
+- [[Sovereign AI Club - May 27, 2026]]: **Anthropic hits first profit at $10.9B quarterly revenue**.
 - [[Sovereign AI Club - May 13, 2026]]: **Open model releases**, **Vercel's Context.ai breach**, **Frontier model testing gets a federal lane**, and **Pentagon picks a classified AI stack**.
 - [[Sovereign AI Club - April 15, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - April 1, 2026]]: **Google TurboQuant**.

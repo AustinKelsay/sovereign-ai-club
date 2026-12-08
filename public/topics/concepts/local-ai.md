@@ -13,19 +13,17 @@ Local AI covers models, tools, laptops, desktop apps, and privacy-preserving wor
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.
-
-- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**.
-
+- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**; **Self-hosted GitLab's critical bug reaches back to 2014**.
 - [[Sovereign AI Club - September 30, 2026]]: **Open model releases** (Phonon-2).
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **Splash vs mlx-serve: rival benchmarks, real fixes**.
 - [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**, **NVIDIA PAIR routes inference across your local PCs**.
-
 - [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**, **Berd sits above goose, Claude Code, and Codex**, **Open model releases**, **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**, **Flash-Next 125B does 250k context on a 24GB 4090**, and **Archiving open-source models**.
 - [[Sovereign AI Club - August 5, 2026]]: **Open model releases**, **AirLLM streams giant MoEs onto hobbyist VRAM**, and **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.
-- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**.
+- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**; **Realtime Voice Model Demo**.
 - [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Should chat route local by default?**.
 - [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus** and **vLLM turns weird open models into runnable systems**.
 - [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.

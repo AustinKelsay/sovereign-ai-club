@@ -3,7 +3,7 @@ title: Pi
 created: 2026-10-19
 updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure, coding-agents, open-source]
+tags: [entity, product, agent-infrastructure, coding-agents, open-source, mcp]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 

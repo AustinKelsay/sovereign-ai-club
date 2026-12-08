@@ -3,7 +3,7 @@ title: NVIDIA
 created: 2026-05-05
 updated: 2026-12-08
 type: entity
-tags: [entity, company, compute, model, agent-infrastructure]
+tags: [entity, company, compute-strategy, model, agent-infrastructure, hardware]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
@@ -13,15 +13,15 @@ NVIDIA is a recurring Sovereign AI Club entity for compute strategy, AI factory 
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**.
-- [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**.
+- [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**; **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations**.
 - [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.
 - [[Sovereign AI Club - September 30, 2026]]: **Models hand off KV cache instead of text**, **NVIDIA puts the agent kill switch in the DPU**, **NVIDIA's Hugging Face deal revives the torrent exit**.
 - [[Sovereign AI Club - September 9, 2026]]: **NVIDIA PAIR routes inference across your local PCs**, **NVIDIA agrees to acquire Hugging Face**, **Rubin and Groq LPUs split the inference workload**.
-
 - [[Sovereign AI Club - August 26, 2026]]: **Open model releases**, **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**, and **NVIDIA prints $96.2B and guides $108B**.
-- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **Vera Rubin racks move into production**.
+- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **Vera Rubin racks move into production**; **AMD buys a place in Anthropic's frontier stack**.
 - [[Sovereign AI Club - July 8, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - June 24, 2026]]: **vLLM turns weird open models into runnable systems**.
 - [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, and **Google rents SpaceX's GPU bridge**.

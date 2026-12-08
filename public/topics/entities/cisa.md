@@ -3,7 +3,7 @@ title: CISA
 created: 2026-12-08
 updated: 2026-12-08
 type: entity
-tags: [entity, security]
+tags: [entity, security, ai-governance, agent-security]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md]
 ---
 

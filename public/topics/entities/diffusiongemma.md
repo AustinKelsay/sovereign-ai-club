@@ -1,9 +1,9 @@
 ---
 title: DiffusionGemma
 created: 2026-07-08
-updated: 2026-09-29
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, inference-optimization]
+tags: [entity, model, open-source, inference-optimization, open-models, multimodal]
 sources: [raw/articles/2026-09-30-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 

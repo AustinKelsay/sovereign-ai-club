@@ -1,9 +1,9 @@
 ---
 title: Etched
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, company, compute, inference-optimization, big-tech-moves]
+tags: [entity, company, compute-strategy, inference-optimization, big-tech-moves, hardware]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 

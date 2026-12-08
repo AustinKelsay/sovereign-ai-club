@@ -1,9 +1,9 @@
 ---
 title: Jacob Coxon
 created: 2026-09-09
-updated: 2026-09-29
+updated: 2026-12-08
 type: entity
-tags: [entity, big-tech-moves]
+tags: [entity, big-tech-moves, person, local-builds]
 sources: [raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

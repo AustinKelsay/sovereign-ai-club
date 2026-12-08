@@ -3,7 +3,7 @@ title: Abliterlitics
 created: 2026-08-26
 updated: 2026-12-08
 type: entity
-tags: [entity, tool, security, open-source]
+tags: [entity, tool, security, open-source, uncensoring, ai-benchmarks-evals, interpretability]
 sources: [raw/articles/2026-08-26-link-records.md]
 ---
 

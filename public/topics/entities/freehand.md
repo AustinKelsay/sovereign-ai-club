@@ -3,7 +3,7 @@ title: FreeHand
 created: 2026-12-08
 updated: 2026-12-08
 type: entity
-tags: [entity, product, open-source, agent-infrastructure]
+tags: [entity, product, open-source, agent-infrastructure, mcp]
 sources: [raw/articles/2026-12-09-link-records.md]
 ---
 

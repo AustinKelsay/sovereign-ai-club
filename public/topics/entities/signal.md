@@ -1,9 +1,9 @@
 ---
 title: Signal
 created: 2026-08-26
-updated: 2026-11-10
+updated: 2026-12-08
 type: entity
-tags: [entity, company, privacy, security]
+tags: [entity, company, privacy, security, cryptography]
 sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-08-26-link-records.md]
 ---
 

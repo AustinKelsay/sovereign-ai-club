@@ -3,7 +3,7 @@ title: Maple AI
 created: 2026-12-08
 updated: 2026-12-08
 type: entity
-tags: [entity, company, privacy, security, local-ai]
+tags: [entity, company, privacy, security, local-ai, cryptography]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md]
 ---
 

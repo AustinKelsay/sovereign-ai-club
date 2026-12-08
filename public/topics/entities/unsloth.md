@@ -3,8 +3,8 @@ title: Unsloth
 created: 2026-10-21
 updated: 2026-12-08
 type: entity
-tags: [entity, company, local-ai, open-source, inference-optimization]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md]
+tags: [entity, company, local-ai, open-source, inference-optimization, open-models]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 
 # Unsloth
@@ -13,9 +13,13 @@ Unsloth publishes Dynamic GGUF quantizations and a desktop app for running open 
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
+- [[Sovereign AI Club - August 26, 2026]]: **Flash-Next 125B does 250k context on a 24GB 4090**.
+- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - May 27, 2026]]: **Multi-token prediction goes mainstream**.
 
 ## Related
 

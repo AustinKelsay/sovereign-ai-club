@@ -3,7 +3,7 @@ title: Levent Alpöge
 created: 2026-09-09
 updated: 2026-12-08
 type: entity
-tags: [entity, models-research, big-tech-moves]
+tags: [entity, models-research, big-tech-moves, person, formal-math]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 

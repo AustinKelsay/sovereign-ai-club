@@ -1,9 +1,9 @@
 ---
 title: Railway
 created: 2026-10-21
-updated: 2026-11-10
+updated: 2026-12-08
 type: entity
-tags: [entity, company, agent-infrastructure, security]
+tags: [entity, company, agent-infrastructure, security, agent-security]
 sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 

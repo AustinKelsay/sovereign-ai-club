@@ -1,9 +1,9 @@
 ---
 title: OpenAI Presence
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure]
+tags: [entity, product, agent-infrastructure, voice-speech]
 sources: [raw/articles/2026-07-22-link-records.md]
 ---
 

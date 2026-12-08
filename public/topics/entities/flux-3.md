@@ -3,7 +3,7 @@ title: FLUX 3
 created: 2026-08-04
 updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research, physical-ai]
+tags: [entity, model, models-research, physical-ai, open-models, multimodal]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md]
 ---
 
