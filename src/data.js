@@ -461,11 +461,12 @@ export const meetups = [
           },
           {
             title: "NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws",
-            description: "Separate from the lattice papers, the NSA urged immediate PQC migration and reportedly asked Anthropic and OpenAI to pause cryptographic research; both labs confirmed unreleased models found pre-existing math flaws (The New York Times reports a non-quantum ECC weakness), though neither lab has named a specific curve. The deadlines moved immediately: Google Chrome will stop trusting ECDSA P-256 CA keys on March 15, 2027 and Cloudflare pulled PQC from 2029 to 2027, while Filippo Valsorda warns 256-bit curves look weakened and critics blasted overnight panic messaging after $580M in crypto liquidations.",
+            description: "Separate from the lattice papers, the NSA urged immediate PQC migration and reportedly asked Anthropic and OpenAI to pause cryptographic research; both labs confirmed unreleased models found pre-existing math flaws (The New York Times reports a non-quantum ECC weakness), though neither lab has named a specific curve. Today Anthropic updated its Usage Policy to ban using Claude to develop cryptographic attacks or solve the math behind widely used encryption, Google Chrome set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC from 2029 to 2027, and critics blasted overnight panic messaging after $580M in crypto liquidations.",
             href: "https://www.anthropic.com/news/joint-statement-cryptography",
             linkPair: [
               "https://openai.com/index/joint-statement-recent-advances-cryptography/",
               "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "https://www.anthropic.com/legal/aup",
               "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
               "https://blog.cloudflare.com/project-quantum-leap/",
               "https://words.filippo.io/nsa-advisory/",
@@ -473,6 +474,7 @@ export const meetups = [
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/AnthropicAI/status/2129264898932899987" },
+              { type: "tweet", href: "https://x.com/MTSlive/status/2130350970072940782" },
               { type: "tweet", href: "https://x.com/dnvolz/status/2128549602718884346" },
               { type: "tweet", href: "https://x.com/dnvolz/status/2130083151565537504" },
               { type: "tweet", href: "https://x.com/AnthropicAI/status/2128328091781226844" },
@@ -483,7 +485,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/paulmillr/status/2128904662678208592" },
               { type: "tweet", href: "https://x.com/BitcoinNewsCom/status/2126401925302088161" },
             ],
-            notes: "Key distinctions for the room: (1) ONCD/NSA/CISA said there is \"not an immediate and widespread threat,\" yet Chrome is still distrusting ECDSA P-256 CA keys on Mar 15, 2027 (leaf keys unaffected). (2) Neither Anthropic nor OpenAI has confirmed P-256, X25519, or secp256k1—Valsorda inferred 256-bit curves from the NSA advisory. (3) Zhejiang ePrint 2026/3020 fails at 256 bits, and Paul Miller notes even a 2^(n/3) break leaves 256-bit curves near ~85 bits.",
+            notes: "Key distinctions: (1) Dec 8 Anthropic AUP adds \"Do Not Develop Cryptographic Attacks\" (allowing learning/teaching/implementing published work, banning novel breaks or math solvers). (2) ONCD/NSA/CISA said there is \"not an immediate and widespread threat,\" yet Chrome distrusts ECDSA P-256 CA keys Mar 15, 2027 (leaf keys unaffected). (3) Neither lab has confirmed P-256, X25519, or secp256k1—Valsorda inferred 256-bit curves from the NSA advisory; Zhejiang ePrint 2026/3020 fails at 256 bits, and Paul Miller notes even a 2^(n/3) break leaves 256-bit curves near ~85 bits.",
             topStory: true,
           },
           {

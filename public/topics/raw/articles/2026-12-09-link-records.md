@@ -265,11 +265,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://www.anthropic.com/news/joint-statement-cryptography
 - Source: https://openai.com/index/joint-statement-recent-advances-cryptography/
 - Source: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- Source: https://www.anthropic.com/legal/aup
 - Blog: https://blog.google/security/keeping-https-connections-safe-in-chrome/
 - Blog: https://blog.cloudflare.com/project-quantum-leap/
 - Blog: https://words.filippo.io/nsa-advisory/
 - Paper: https://eprint.iacr.org/2026/3020
 - Post: https://x.com/AnthropicAI/status/2129264898932899987
+- Post: https://x.com/MTSlive/status/2130350970072940782
 - Post: https://x.com/dnvolz/status/2128549602718884346
 - Post: https://x.com/dnvolz/status/2130083151565537504
 - Post: https://x.com/AnthropicAI/status/2128328091781226844

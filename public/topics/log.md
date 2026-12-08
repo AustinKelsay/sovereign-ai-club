@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Add Anthropic's Dec 8 cryptography Usage Policy ban to NSA/ECC slide
+
+- Added Anthropic's Dec 8 Usage Policy section ("Do Not Develop Cryptographic Attacks", `anthropic.com/legal/aup`) and `@MTSlive`'s breaking post (`x.com/MTSlive/status/2130350970072940782`) to **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
+
 ## [2026-12-08] update | Expand Google distillation slide with DeepMind Gemini 4 bans and Tim Sweeney false positive
 
 - Updated **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, adding *The Decoder*'s Dec 5 recap of *The Information* (DeepMind banning enterprise accounts suspected of distilling Gemini 4), Martin Casado (`@martin_casado`), Sebastian Raschka (`@rasbt`), `@MartinSzerment`'s "not from its own barrel" reply, and Tim Sweeney's Nov 25 Claude anti-distillation false positive (`@TimSweeneyEpic`).
