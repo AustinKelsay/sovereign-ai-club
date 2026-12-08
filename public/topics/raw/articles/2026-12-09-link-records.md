@@ -368,23 +368,45 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt
 
 - Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act_section_by_section.docx
 - Source: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319
+- Article: https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress
+- Article: https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/
 - Blog: https://cellcog.ai/blog/safe-ai-act-open-weight-models/
 - Post: https://x.com/RepSaraJacobs/status/2128290349311529241
 - Post: https://x.com/RepSaraJacobs/status/2128578405256081694
+- Post: https://x.com/Scott_Wiener/status/2128573084143853615
+- Post: https://x.com/ShakeelHashim/status/2128202544363008123
 - Post: https://x.com/StephenLCasper/status/2128958778762805560
 - Post: https://x.com/JacobRobinsonJD/status/2129760529937846775
 - Post: https://x.com/JacobRobinsonJD/status/2127792612601917899
 - Post: https://x.com/esrtweet/status/2130038837699309655
+- Post: https://x.com/maxniederhofer/status/2130321224169627941
+- Post: https://x.com/drmtown/status/2130328323322462284
 - Post: https://x.com/DavidSacks/status/2127475954708557835
 - Post: https://x.com/ajscalia/status/2128218886428393905
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
 
 ### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
 
+- Source: https://www.anthropic.com/news/donate-public-first-action
+- Source: https://www.anthropic.com/news/donation-public-first-action
+- Source: https://www.fec.gov/data/committee/C00930503/
+- Source: https://www.fec.gov/data/committee/C00928374/
+- Source: https://www.fec.gov/data/committee/C00928390/
+- Source: https://www.fec.gov/data/committee/C00946111/
+- Source: https://elections.transformernews.ai/pacs/C00930503
+- Source: https://metr.org/blog/2026-08-14-funding-update/
+- Repo: https://github.com/kevinnbass/metr-money-figure
+- Source: https://omidyar.com/update/omidyar-network-announces-2026-class-of-reporters-in-residence/
+- Source: https://omidyar.com/update/omidyar-network-purchases-shares-of-anthropic/
+- Source: https://jasmi.news/about
+- Article: https://www.wired.com/story/the-biggest-pro-ai-super-pac-network-didnt-really-impact-the-midterms/
 - Post: https://x.com/KimChiSpicey/status/2125775831276679216
+- Post: https://x.com/KimChiSpicey/status/2125859626067619924
 - Post: https://x.com/KimChiSpicey/status/2126205708157014132
 - Post: https://x.com/FreyaResearch07/status/2126385802695561716
+- Post: https://x.com/CillianCrosson/status/2126380483563184355
 - Post: https://x.com/kevinnbass/status/2099621874279817638
 - Post: https://x.com/KimChiSpicey/status/2130241528522326252
 
