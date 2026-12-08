@@ -301,7 +301,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell
 
 - Source: https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats
-- Source: https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/
+- Source: https://cases.stretto.com/chartech/
+- Source: https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912042680000000225.pdf
+- Article: https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/
+- Article: https://www.wired.com/story/disney-asked-characterai-to-go-bankrupt-for-a-get-out-of-lawsuits-card/
+- Post: https://x.com/AGRobBonta/status/2125378521195524135
+- Post: https://x.com/MEGAprivacy/status/2127667587236675702
 - Post: https://x.com/IntCyberDigest/status/2125986689231335721
 
 ### MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal

@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Update Character.AI slide with Dec 14–15 hearing docket, Google/Disney backstory, and AG Bonta post
+
+- Updated **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md` with the Stretto docket (`cases.stretto.com/chartech/`), Dec 4 continuance order (Docket 322 moving the Delaware sale hearing to Dec 14–15), WIRED's Disney/bankruptcy report, the $2.7B → $24.7M backstory, and `@AGRobBonta` + `@MEGAprivacy` posts.
+
 ## [2026-12-08] update | Reframe ECC/PQC slide around zero public proof, Bitcoin Core statement, and Claude cryptanalysis ban
 
 - Retitled **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws** to **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and reciprocal `Mentioned In` entries (`Security`, `AI Mathematics`, `Anthropic`, `Google`, `OpenAI`), adding the 9-developer Bitcoin Core statement (`@TheBlueMatt`), Nadim Kobeissi (`@kaepora`, `symbolic.software`), Adam Back (`@adam3us`), Jonas Nick (`@n1ckler`), Justin Drake (`@drakefjustin`), Nick Sullivan (`ecdlp.live`), Let's Encrypt, OpenAI's Dec 5 post, and Sam McCandlish / Claude's Dec 8 cryptanalysis-classifier changelog (`claude.com/changelog/cyber-safeguards-cryptanalysis`).

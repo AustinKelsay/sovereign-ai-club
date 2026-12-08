@@ -506,15 +506,20 @@ export const meetups = [
           },
           {
             title: "Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell",
-            description: "Forty-two state attorneys general challenged bankrupt Character.AI's plan to sell 21 million US accounts to \"Smirks and Pangs Acquisition LLC\"—a newly formed Delaware shell—despite a privacy policy promising never to sell personal data. Smirks and Pangs still won the December 2 bankruptcy auction at $24.7M cash with under-18 accounts carved out, leaving adult chats awaiting Delaware court approval and proving hosted privacy policies don't survive Chapter 11.",
+            description: "Forty-two state attorneys general and a court-appointed Consumer Privacy Ombudsman challenged bankrupt Character.AI's plan to sell 21 million US accounts to \"Smirks and Pangs Acquisition LLC\"—a Delaware shell named after chatbot clichés and unmasked as Octave Advisors—despite a privacy policy promising never to sell personal data. Smirks and Pangs won the December 1 auction at $24.7M cash with Character.AI carving out under-18 accounts, and the Delaware judge moved the approval hearing to December 14–15, leaving adult chat logs on the block and showing hosted privacy policies don't survive Chapter 11.",
             href: "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
             linkPair: [
+              "https://cases.stretto.com/chartech/",
+              "https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912042680000000225.pdf",
               "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+              "https://www.wired.com/story/disney-asked-characterai-to-go-bankrupt-for-a-get-out-of-lawsuits-card/",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/AGRobBonta/status/2125378521195524135" },
+              { type: "tweet", href: "https://x.com/MEGAprivacy/status/2127667587236675702" },
               { type: "tweet", href: "https://x.com/IntCyberDigest/status/2125986689231335721" },
             ],
-            notes: "Chapter 11 Section 363 auction outcome (Reuters Dec 2): Smirks and Pangs (backed by Octave Advisors) won the app/business at $24.7M cash (~$32M total) while Disney won a $20M IP license; Delaware judge approval is still required. Textbook case for running personal chat locally.",
+            notes: "The $2.7B → $24.7M arc: Google paid ~$2.7B in 2024 to rehire founders & license tech; Disney hired 66 staff (~$180M over 3 yrs) plus a $20M IP license (<1% of Google's deal) as WIRED reported Disney pushed Chapter 11 as a lawsuit shield. Judge Shannon moved approval to Dec 14–15 (Docket 322; Character.AI warned Disney can walk Dec 23). Under-18 carve-out is a company term, not a court order—textbook reason to keep personal chat local.",
           },
           {
             title: "MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal",
