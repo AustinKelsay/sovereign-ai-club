@@ -264,26 +264,38 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/jackhcable/status/2127400925505474972
 - Post: https://x.com/Rob1Ham/status/2127545265510842513
 
-### NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws
+### Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof
 
 - Source: https://www.anthropic.com/news/joint-statement-cryptography
 - Source: https://openai.com/index/joint-statement-recent-advances-cryptography/
 - Source: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 - Source: https://www.anthropic.com/legal/aup
+- Source: https://claude.com/changelog/cyber-safeguards-cryptanalysis
 - Blog: https://blog.google/security/keeping-https-connections-safe-in-chrome/
 - Blog: https://blog.cloudflare.com/project-quantum-leap/
+- Blog: https://letsencrypt.org/2026/12/03/crypto-algorithms
+- Blog: https://symbolic.software/blog/2026-12-02-post-quantum-transition/
 - Blog: https://words.filippo.io/nsa-advisory/
+- Source: https://ecdlp.live
 - Paper: https://eprint.iacr.org/2026/3020
+- Post: https://x.com/TheBlueMatt/status/2128598941738709310
+- Post: https://x.com/kaepora/status/2128257041261043889
+- Post: https://x.com/kaepora/status/2128367657065828561
+- Post: https://x.com/adam3us/status/2128236601989824588
+- Post: https://x.com/n1ckler/status/2128251420768166204
+- Post: https://x.com/Sam_McCandlish/status/2130348692603597277
 - Post: https://x.com/AnthropicAI/status/2129264898932899987
-- Post: https://x.com/MTSlive/status/2130350970072940782
+- Post: https://x.com/OpenAI/status/2129265016436334731
 - Post: https://x.com/dnvolz/status/2128549602718884346
 - Post: https://x.com/dnvolz/status/2130083151565537504
-- Post: https://x.com/AnthropicAI/status/2128328091781226844
+- Post: https://x.com/drakefjustin/status/2128545577956782355
 - Post: https://x.com/eastdakota/status/2128329678633287903
 - Post: https://x.com/MyDaebakCafe/status/2128469478488834333
-- Post: https://x.com/balajis/status/2128168902454919501
-- Post: https://x.com/kimmonismus/status/2130203726392516671
 - Post: https://x.com/paulmillr/status/2128904662678208592
+- Post: https://x.com/balajis/status/2128168902454919501
+- Post: https://x.com/MTSlive/status/2130350970072940782
+- Post: https://x.com/AnthropicAI/status/2128328091781226844
+- Post: https://x.com/kimmonismus/status/2130203726392516671
 - Post: https://x.com/BitcoinNewsCom/status/2126401925302088161
 
 ### Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell

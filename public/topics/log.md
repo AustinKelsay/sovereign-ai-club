@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Reframe ECC/PQC slide around zero public proof, Bitcoin Core statement, and Claude cryptanalysis ban
+
+- Retitled **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws** to **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and reciprocal `Mentioned In` entries (`Security`, `AI Mathematics`, `Anthropic`, `Google`, `OpenAI`), adding the 9-developer Bitcoin Core statement (`@TheBlueMatt`), Nadim Kobeissi (`@kaepora`, `symbolic.software`), Adam Back (`@adam3us`), Jonas Nick (`@n1ckler`), Justin Drake (`@drakefjustin`), Nick Sullivan (`ecdlp.live`), Let's Encrypt, OpenAI's Dec 5 post, and Sam McCandlish / Claude's Dec 8 cryptanalysis-classifier changelog (`claude.com/changelog/cyber-safeguards-cryptanalysis`).
+
 ## [2026-12-08] update | Add Venice api-docs PR #938/#939 commits and Zoan technical audit to Venice slide
 
 - Updated **Venice AI caught routing "self-hosted" private traffic through third parties** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, adding Venice's Nov 26 `api-docs` commits (`b0585a6` / PR #939 admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS; `bce66cc` / PR #938 dropping "Venice's GPU fleet") and Zoan's technical audit (`zoan.space/llm-verification/venice.html`, `zoan37/llm-verification`: 24/32 matched routes, 84–99.4% cross-provider KV-cache hits, quant downgrades, and fail-open web E2EE verifier).

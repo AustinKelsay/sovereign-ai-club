@@ -15,7 +15,7 @@ November 2026 coverage includes donating Agent Substrate 1.0 (<500 ms suspend/re
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Closed model releases**, **Open model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws**.
+- [[Sovereign AI Club - December 9, 2026]]: **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Closed model releases**, **Open model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **Closed model releases**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Google open-sources gBench to test local open models**, and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Closed model releases**, **DeepMind proves Signal's encryption holds down to the machine code**, and **Patch list: the CVEs attackers used in the last three weeks**.
 
