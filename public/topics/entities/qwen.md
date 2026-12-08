@@ -15,7 +15,7 @@ Qwen-Drive-1.0-4B supplies Apache-2.0 research artifacts for driving perception 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Closed model releases**, and **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Latent Sparse Attention: cheaper attention at 10 million tokens**, **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**, **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**, and **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.
 

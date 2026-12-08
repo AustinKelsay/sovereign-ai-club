@@ -13,7 +13,7 @@ Hugging Face hosts models, datasets, and applications and supports model discove
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi**, **Weight Space Labs ships Theta to read and write model weights**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
+- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Weight Space Labs ships Theta to read and write model weights**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Pirate Face ships a CLI to torrent open models**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, and **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**.
 - [[Sovereign AI Club - October 21, 2026]]: **Hugging Face trains open models inside Claude Code and Codex**.
 

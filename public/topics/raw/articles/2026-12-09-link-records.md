@@ -50,13 +50,23 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/OskarLebuda/status/2130324023472959963
 - Post: https://x.com/rauchg/status/2126416223592473046
 
-### Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi
+### Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses
 
 - Blog: https://huggingface.co/blog/harness-adapters-for-all
+- Source: https://huggingface.co/harness-hub
+- Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 - Source: https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
-- Source: https://huggingface.co/datasets/harness-hub/UltraTerminals
+- Source: https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-GGUF
+- Source: https://huggingface.co/harness-hub/Inkling-2-Mini-hermes-adapted
+- Source: https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted-xhigh-preview
+- Source: https://huggingface.co/datasets/harness-hub/UltraTerminal
+- Source: https://huggingface.co/datasets/harness-hub/UltraCyber
+- Post: https://x.com/ben_burtenshaw/status/2129964790738981033
+- Post: https://x.com/yb2698/status/2128821591211679769
 - Post: https://x.com/yb2698/status/2129969457330344412
 - Post: https://x.com/ClementDelangue/status/2127438618348146891
+- Post: https://x.com/joelniklaus/status/2129027800955072976
+- Post: https://x.com/atomic_chat_hq/status/2130356205969182752
 
 ### Google's Stitch Loop pitches a hosted background agent to clean up AI slop
 

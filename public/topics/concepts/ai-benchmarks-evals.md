@@ -13,7 +13,7 @@ AI Benchmarks & Evals covers recurring Sovereign AI Club references to leaderboa
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
 - [[Sovereign AI Club - November 25, 2026]]: **Open model releases**, **Vals launches a public ledger of models caught cheating**, and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - October 21, 2026]]: **Same model, different harness: 8090's DeepSWE run** and **Hugging Face trains open models inside Claude Code and Codex**.
 

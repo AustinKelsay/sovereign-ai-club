@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Expand HF Harness Adapters slide with Qwen4 xhigh, Hermes Agent, and UltraCyber
+
+- Retitled and expanded **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** in `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and reciprocal `Mentioned In` entries (`Agent Infrastructure`, `AI Benchmarks & Evals`, `Coding Agents`, `Hugging Face`, `Inkling`, `Pi`, `Qwen`), adding `huggingface.co/harness-hub`, `harness-leaderboard` (0.05 Qwen4 rank correlation via `@joelniklaus`), `@ben_burtenshaw`'s Dec 7 post, `@yb2698`'s Dec 4 Qwen4 post, `@atomic_chat_hq`'s Dec 8 Qwen4 Pi LoRA, Qwen4 `xhigh` degradation-at-lower-effort & `safeagents` reward-hacking caveats, `UltraTerminal` (~5k tasks), and `UltraCyber` (~6.5k defensive code-repair tasks).
+
 ## [2026-12-08] update | Expand Unkernel slide with hardware/Tailscale, Android 17, Docker Hub, and benchmark reality check
 
 - Updated **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md` with Pooya Parsa's Nov 30 USB/Bluetooth/camera/Tailscale video (`@_pi0_`), Aditya's Android 17 demo (`wasmdroid.dev`), Oskar Lebuda's Dec 8 Docker Hub `node:24-alpine` demo, *The Register*'s hands-on coverage, `SXZ.io`'s ~35× Python slowdown reality check, and Dec 8's OpenCode web AI folder commit (`#268`).
