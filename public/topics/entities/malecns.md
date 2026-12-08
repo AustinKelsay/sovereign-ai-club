@@ -1,7 +1,7 @@
 ---
 title: MaleCNS
 created: 2026-09-09
-updated: 2026-09-09
+updated: 2026-12-08
 type: entity
 tags: [entity, dataset, neuroscience]
 sources: [raw/articles/2026-09-09-link-records.md]
@@ -16,3 +16,9 @@ A connectome records neural connections. Simulating behavior also requires choic
 ## Mentioned In
 
 - [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**.
+
+## Related
+
+- [[Google]]
+- [[Models & Research]]
+- [[World Models]]

@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] garden | Whole-wiki health pass: backfill historical wikilinks, add missing Related sections, and normalize index.md
+
+- Backfilled `[[wikilinks]]` to newly created durable pages across August–November 2026 meetups (`[[Maple AI]]`, `[[Magnitude]]`, `[[Confidential Inference]]` in `2026-11-25.md`; `[[CISA]]` in `2026-11-11.md`; `[[METR]]` and `[[Post-Quantum Cryptography]]` in `2026-10-21.md`; `[[METR]]` in `2026-09-30.md`; `[[Heretic]]` in `2026-08-26.md`) so the Wiki Graph and Presentation Mode's "Previously On…" spine connect across meetups cleanly.
+- Added `[[Compute Strategy]]` and `[[Local AI]]` links for **AITX announces the Texas AI Summit for local builders** (bringing December 9's Presentation spine coverage to 25/25 topics) plus inline `[[Confidential Inference]]` and `[[Post-Quantum Cryptography]]` links on `2026-12-09.md`.
+- Added missing `## Related` sections to five historical entity pages (`[[Desert Ant Labs]]`, `[[MaleCNS]]`, `[[MiniCPM5]]`, `[[Socket]]`, and `[[Spark-X2.5]]`) and alphabetized `## Entities` and `## Concepts` in `index.md` without stray blank lines.
+
 ## [2026-12-08] garden | Garden LLM Wiki for December 9 board: 10 new durable pages, reciprocal links, and Dec 2026 compiled prose
 
 - Created 8 new entity pages (`[[Spellbreaker]]`, `[[Heretic]]`, `[[Unkernel]]`, `[[Magnitude]]`, `[[METR]]`, `[[Maple AI]]`, `[[Character.AI]]`, `[[CISA]]`) and 2 new concept pages (`[[Confidential Inference]]`, `[[Post-Quantum Cryptography]]`) with full historical `Mentioned In` backlinks across August–December 2026 meetups and registered all 10 in `index.md` (`Total pages: 229`).

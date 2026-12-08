@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:40:52.325Z",
+  "generatedAt": "2026-12-08T21:03:29.567Z",
   "pages": [
     {
       "id": "abliterlitics",
@@ -4024,6 +4024,7 @@
         "rea",
         "reason-network",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -27166,6 +27167,7 @@
         "recursive-language-models",
         "sakana-ai",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -32921,6 +32923,7 @@
         "models-research"
       ],
       "sources": [
+        "raw/articles/2026-12-09-link-records.md",
         "raw/articles/2026-11-25-link-records.md",
         "raw/articles/2026-11-11-link-records.md",
         "raw/articles/2026-09-09-link-records.md",
@@ -32933,11 +32936,11 @@
         "raw/articles/2026-04-15-link-records.md",
         "raw/articles/2026-04-01-link-records.md"
       ],
-      "sourceCount": 11,
+      "sourceCount": 12,
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-05-05",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "excerpt": "Compute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.",
       "rawHref": "/topics/concepts/compute-strategy.md",
       "relativePath": "concepts/compute-strategy.md",
@@ -32962,6 +32965,7 @@
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-10-2026",
         "sovereign-ai-club-june-24-2026",
@@ -33009,6 +33013,7 @@
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-10-2026",
         "sovereign-ai-club-june-24-2026",
@@ -33063,6 +33068,20 @@
           "section": "Big Tech Moves",
           "sourcePageId": "sovereign-ai-club-april-15-2026",
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
+        },
+        {
+          "href": "https://www.aitxcommunity.com/",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://www.etched.com/",
@@ -34808,7 +34827,7 @@
           "sourcePageTitle": "Sovereign AI Club - April 1, 2026"
         }
       ],
-      "bodyMarkdown": "# Compute Strategy\n\nCompute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.\n\n## Mentioned In\n\n- [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, and **Washington squeezes Chinese open weights and overseas GPU rentals**.\n- [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.\n\n- [[Sovereign AI Club - September 9, 2026]]: **Rubin and Groq LPUs split the inference workload**, **Intel Crescent Island: 160GB card, up to 480GB for partners**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Jalapeño posts its first silicon results**, **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**, and **NVIDIA prints $96.2B and guides $108B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Etched turns inference chips into rack-scale product**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **vLLM turns weird open models into runnable systems**, **Closed model releases**, **Open model releases**, **OpenAI gets its own inference chip**, and **Midjourney turns image-gen into body hardware**.\n- [[Sovereign AI Club - June 10, 2026]]: **Closed model releases**, **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, **Anthropic enters IPO mode at $965B**, and **Google rents SpaceX's GPU bridge**.\n- [[Sovereign AI Club - May 27, 2026]]: **SpaceX options Cursor for $60B**.\n- [[Sovereign AI Club - May 13, 2026]]: **Open model releases**, **Anthropic buys the AWS compute runway**, and **Pentagon picks a classified AI stack**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models** and **OpenAI pauses Stargate UK**.\n- [[Sovereign AI Club - April 1, 2026]]: **GTC 2026 was an AI factory pitch**, **Google TurboQuant**, **Local models getting glazed**, and **Meta and Intel chip push**.\n\n## Related\n\n- [[Intel]]\n\n- [[Anthropic]]\n- [[Apple]]\n- [[Broadcom]]\n- [[Jalapeno]]\n- [[Cursor]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Google]]\n- [[Midjourney]]\n- [[NVIDIA]]\n- [[Vera Rubin]]\n- [[Gemma]]\n- [[OpenAI]]\n- [[OpenAgents]]\n- [[Qwen]]\n- [[SpaceX]]\n- [[vLLM]]\n- [[Etched]]\n- [[MiniMax M3]]"
+      "bodyMarkdown": "# Compute Strategy\n\nCompute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **AITX announces the Texas AI Summit for local builders**.\n- [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, and **Washington squeezes Chinese open weights and overseas GPU rentals**.\n- [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.\n\n- [[Sovereign AI Club - September 9, 2026]]: **Rubin and Groq LPUs split the inference workload**, **Intel Crescent Island: 160GB card, up to 480GB for partners**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Jalapeño posts its first silicon results**, **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**, and **NVIDIA prints $96.2B and guides $108B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Etched turns inference chips into rack-scale product**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **vLLM turns weird open models into runnable systems**, **Closed model releases**, **Open model releases**, **OpenAI gets its own inference chip**, and **Midjourney turns image-gen into body hardware**.\n- [[Sovereign AI Club - June 10, 2026]]: **Closed model releases**, **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, **Anthropic enters IPO mode at $965B**, and **Google rents SpaceX's GPU bridge**.\n- [[Sovereign AI Club - May 27, 2026]]: **SpaceX options Cursor for $60B**.\n- [[Sovereign AI Club - May 13, 2026]]: **Open model releases**, **Anthropic buys the AWS compute runway**, and **Pentagon picks a classified AI stack**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models** and **OpenAI pauses Stargate UK**.\n- [[Sovereign AI Club - April 1, 2026]]: **GTC 2026 was an AI factory pitch**, **Google TurboQuant**, **Local models getting glazed**, and **Meta and Intel chip push**.\n\n## Related\n\n- [[Intel]]\n\n- [[Anthropic]]\n- [[Apple]]\n- [[Broadcom]]\n- [[Jalapeno]]\n- [[Cursor]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Google]]\n- [[Midjourney]]\n- [[NVIDIA]]\n- [[Vera Rubin]]\n- [[Gemma]]\n- [[OpenAI]]\n- [[OpenAgents]]\n- [[Qwen]]\n- [[SpaceX]]\n- [[vLLM]]\n- [[Etched]]\n- [[MiniMax M3]]"
     },
     {
       "id": "confidential-inference",
@@ -34865,6 +34884,62 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://bel.belfortlabs.com",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://belfortlabs.com",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://www.arcium.com/blackthorn",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/laurensdp/status/2127403163921899857",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/0xkydo/status/2127434271694659919",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/laurensdp/status/2127853674848559466",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/Arcium/status/2126684366218891619",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://ddkang.substack.com/p/how-ai-providers-can-cheat-while",
           "title": "UIUC breaks six TEE attestation stacks—then ships formally verified ZDR",
           "section": "Security",
@@ -34912,6 +34987,20 @@
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-november-25-2026",
+          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
+        },
+        {
+          "href": "https://x.com/TryMapleAI/status/2125377545709248916",
+          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-november-25-2026",
+          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         },
         {
           "href": "https://kendell.dev/blog/venicewrapper/",
@@ -35014,62 +35103,6 @@
         {
           "href": "https://x.com/socrates1024/status/2127456199830589839",
           "title": "Venice AI caught routing \"self-hosted\" private traffic through third parties",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://bel.belfortlabs.com",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://belfortlabs.com",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://www.arcium.com/blackthorn",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/laurensdp/status/2127403163921899857",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/0xkydo/status/2127434271694659919",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/laurensdp/status/2127853674848559466",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/Arcium/status/2126684366218891619",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
@@ -35203,20 +35236,6 @@
         {
           "href": "https://x.com/ohayou792/status/2124151555452719456",
           "title": "Anthropic moves 30-day safety logs to your cloud as \"ZDR\"",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-november-25-2026",
-          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
-        },
-        {
-          "href": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-november-25-2026",
-          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
-        },
-        {
-          "href": "https://x.com/TryMapleAI/status/2125377545709248916",
-          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-november-25-2026",
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
@@ -39190,7 +39209,8 @@
       "title": "Desert Ant Labs",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "local-ai"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -39199,11 +39219,14 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "Desert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.",
       "rawHref": "/topics/entities/desert-ant-labs.md",
       "relativePath": "entities/desert-ant-labs.md",
       "outgoingIds": [
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -39233,7 +39256,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Desert Ant Labs\n\nDesert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Desert Ant builds small models for on-device tasks**."
+      "bodyMarkdown": "# Desert Ant Labs\n\nDesert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Desert Ant builds small models for on-device tasks**.\n\n## Related\n\n- [[Local AI]]\n- [[Open Models]]\n- [[Models & Research]]"
     },
     {
       "id": "diffusiongemma",
@@ -48309,6 +48332,7 @@
         "gemini-omni-flash",
         "gemma",
         "hugging-face",
+        "malecns",
         "model-distillation",
         "nvidia",
         "oui-1",
@@ -54403,6 +54427,34 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://abliterlitics.dev/",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://github.com/dreamfast/abliterlitics",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://abliterlitics.dev/models/gemma4-e4b/",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://huggingface.co/DreamFast/Gemma4-e4b-abliterlitics",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
           "href": "https://github.com/p-e-w/heretic/issues/601",
           "title": "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",
           "section": "Models & Research",
@@ -54457,34 +54509,6 @@
           "section": "Models & Research",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://abliterlitics.dev/",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://github.com/dreamfast/abliterlitics",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://abliterlitics.dev/models/gemma4-e4b/",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://huggingface.co/DreamFast/Gemma4-e4b-abliterlitics",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
         }
       ],
       "bodyMarkdown": "# Heretic\n\nHeretic is the widely used open-source LLM abliteration tool created by German software engineer Philipp Weidmann (`p-e-w`), who also developed the DRY and XTC sampling methods used across local inference engines.\n\nOn November 28, 2026, Weidmann archived `p-e-w/heretic` with a public farewell issue (`#601`) citing a fatal cancer diagnosis; German tech outlet *heise/c't* reported his death on December 3, 2026. Community maintenance continued through forks such as `Vinay-Umrethe/heretic`, while builders contrasted Heretic's classical abliteration approach with newer surgical uncensoring tools such as [[Spellbreaker]] and evaluation suites like [[Abliterlitics]].\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - August 26, 2026]]: **Abliterlitics measures what abliteration actually changed**.\n\n## Related\n\n- [[Spellbreaker]]\n- [[Abliterlitics]]\n- [[Ben Carman]]\n- [[Open Models]]\n- [[Local AI]]\n- [[Models & Research]]"
@@ -56461,6 +56485,7 @@
         "k2-horizon",
         "local-ai",
         "magnitude",
+        "minicpm5",
         "minimax",
         "minimax-m3",
         "models-research",
@@ -56487,6 +56512,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "strata",
         "turbofieldfare",
@@ -69039,6 +69065,7 @@
         "cohere",
         "cohere-transcribe-arabic",
         "confidential-inference",
+        "desert-ant-labs",
         "dwarfstar",
         "gemma",
         "glm",
@@ -69055,6 +69082,7 @@
         "local-builds-projects",
         "magnitude",
         "microsoft",
+        "minicpm5",
         "models-research",
         "ninfer",
         "nvidia-pair",
@@ -69086,6 +69114,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "spellbreaker",
         "strata",
@@ -69250,6 +69279,20 @@
           "section": "Models & Research",
           "sourcePageId": "sovereign-ai-club-august-5-2026",
           "sourcePageTitle": "Sovereign AI Club - August 5, 2026"
+        },
+        {
+          "href": "https://www.aitxcommunity.com/",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://github.com/p-e-w/heretic/issues/601",
@@ -73781,7 +73824,7 @@
           "sourcePageTitle": "Sovereign AI Club - March 18, 2026"
         }
       ],
-      "bodyMarkdown": "# Local AI\n\nLocal AI covers models, tools, laptops, desktop apps, and privacy-preserving workflows that run close to the user instead of depending entirely on hosted inference.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Open model releases** (Phonon-2).\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **Splash vs mlx-serve: rival benchmarks, real fixes**.\n- [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**, **Berd sits above goose, Claude Code, and Codex**, **Open model releases**, **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**, **Flash-Next 125B does 250k context on a 24GB 4090**, and **Archiving open-source models**.\n- [[Sovereign AI Club - August 5, 2026]]: **Open model releases**, **AirLLM streams giant MoEs onto hobbyist VRAM**, and **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.\n- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**.\n- [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Should chat route local by default?**.\n- [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus** and **vLLM turns weird open models into runnable systems**.\n- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 27, 2026]]: **Multi-token prediction goes mainstream** and **Open model releases**.\n- [[Sovereign AI Club - May 13, 2026]]: **Amnesic personal OS** and **Open model releases**.\n- [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**, **Ollama launches Pi**, **Local models getting glazed**, and **DISTILL**.\n- [[Sovereign AI Club - March 18, 2026]]: **MacBook Pro M5 Max as a local inference laptop**, **LMfit**, **plebdev-bench**, **sage**, and **visibible**.\n\n## Related\n\n- [[AirLLM]]\n- [[Ornith]]\n- [[TurboFieldfare]]\n- [[Liquid AI]]\n- [[Privacy Tooling]]\n- [[Open Models]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Compute Strategy]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Ben Carman]]\n- [[Cohere]]\n- [[Cohere Transcribe Arabic]]\n- [[vLLM]]\n- [[Gemma]]\n- [[DiffusionGemma]]\n- [[Ollama]]\n- [[MiniMax M3]]\n- [[React Native ExecuTorch]]\n- [[Qwenstradamus]]\n- [[Unsloth]]\n- [[Strata]]\n- [[NInfer]]\n- [[Infernix]]\n- [[Gufo]]"
+      "bodyMarkdown": "# Local AI\n\nLocal AI covers models, tools, laptops, desktop apps, and privacy-preserving workflows that run close to the user instead of depending entirely on hosted inference.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Open model releases** (Phonon-2).\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **Splash vs mlx-serve: rival benchmarks, real fixes**.\n- [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**, **Berd sits above goose, Claude Code, and Codex**, **Open model releases**, **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**, **Flash-Next 125B does 250k context on a 24GB 4090**, and **Archiving open-source models**.\n- [[Sovereign AI Club - August 5, 2026]]: **Open model releases**, **AirLLM streams giant MoEs onto hobbyist VRAM**, and **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.\n- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**.\n- [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Should chat route local by default?**.\n- [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus** and **vLLM turns weird open models into runnable systems**.\n- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 27, 2026]]: **Multi-token prediction goes mainstream** and **Open model releases**.\n- [[Sovereign AI Club - May 13, 2026]]: **Amnesic personal OS** and **Open model releases**.\n- [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**, **Ollama launches Pi**, **Local models getting glazed**, and **DISTILL**.\n- [[Sovereign AI Club - March 18, 2026]]: **MacBook Pro M5 Max as a local inference laptop**, **LMfit**, **plebdev-bench**, **sage**, and **visibible**.\n\n## Related\n\n- [[AirLLM]]\n- [[Ornith]]\n- [[TurboFieldfare]]\n- [[Liquid AI]]\n- [[Privacy Tooling]]\n- [[Open Models]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Compute Strategy]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Ben Carman]]\n- [[Cohere]]\n- [[Cohere Transcribe Arabic]]\n- [[vLLM]]\n- [[Gemma]]\n- [[DiffusionGemma]]\n- [[Ollama]]\n- [[MiniMax M3]]\n- [[React Native ExecuTorch]]\n- [[Qwenstradamus]]\n- [[Unsloth]]\n- [[Strata]]\n- [[NInfer]]\n- [[Infernix]]\n- [[Gufo]]"
     },
     {
       "id": "local-builds-projects",
@@ -74413,12 +74456,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "MaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.",
       "rawHref": "/topics/entities/malecns.md",
       "relativePath": "entities/malecns.md",
       "outgoingIds": [
-        "sovereign-ai-club-september-9-2026"
+        "google",
+        "models-research",
+        "sovereign-ai-club-september-9-2026",
+        "world-models"
       ],
       "unresolvedLinks": [],
       "backlinkIds": [
@@ -74503,7 +74549,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# MaleCNS\n\nMaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.\n\nA connectome records neural connections. Simulating behavior also requires choices about neural dynamics, sensory inputs and motor outputs. Game demonstrations should be assessed separately from the validity of the anatomical map.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**."
+      "bodyMarkdown": "# MaleCNS\n\nMaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.\n\nA connectome records neural connections. Simulating behavior also requires choices about neural dynamics, sensory inputs and motor outputs. Game demonstrations should be assessed separately from the validity of the anatomical map.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**.\n\n## Related\n\n- [[Google]]\n- [[Models & Research]]\n- [[World Models]]"
     },
     {
       "id": "maple-ai",
@@ -82727,7 +82773,10 @@
       "title": "MiniCPM5",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "model",
+        "local-ai",
+        "open-source"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -82736,11 +82785,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "OpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.",
       "rawHref": "/topics/entities/minicpm5.md",
       "relativePath": "entities/minicpm5.md",
       "outgoingIds": [
+        "inference-optimization",
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -83148,7 +83201,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# MiniCPM5\n\nOpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**."
+      "bodyMarkdown": "# MiniCPM5\n\nOpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.\n\n## Related\n\n- [[Open Models]]\n- [[Local AI]]\n- [[Inference Optimization]]\n- [[Models & Research]]"
     },
     {
       "id": "minimax",
@@ -87620,6 +87673,7 @@
         "cognition",
         "cohere-transcribe-arabic",
         "cwip",
+        "desert-ant-labs",
         "fish-audio",
         "flux-3",
         "gemini",
@@ -87641,8 +87695,10 @@
         "ling-31-flash",
         "liquid-ai",
         "llada",
+        "malecns",
         "mellum",
         "meta-muse",
+        "minicpm5",
         "mistral",
         "open-models",
         "ornith",
@@ -87666,6 +87722,7 @@
         "sovereign-ai-club-november-25-2026",
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "swe-17",
         "tencent",
         "tmax",
@@ -106375,6 +106432,7 @@
         "cursor",
         "deepseek",
         "deepspec",
+        "desert-ant-labs",
         "diffusiongemma",
         "flux-3",
         "gemma",
@@ -106406,6 +106464,7 @@
         "meta",
         "meta-muse",
         "microsoft",
+        "minicpm5",
         "minimax",
         "minimax-m3",
         "mistral",
@@ -106445,6 +106504,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "spellbreaker",
         "strata",
@@ -121879,6 +121939,83 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://cirg.org/statements/1/",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://scottaaronson.blog/?p=10405",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/ChrisPeikert/status/2127543051232907656",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/choblin29/status/2127014306990723527",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/moxie/status/2127124315019903338",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/jackhcable/status/2127400925505474972",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/Rob1Ham/status/2127545265510842513",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://www.anthropic.com/news/joint-statement-cryptography",
           "title": "Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof",
           "section": "Security",
@@ -122091,83 +122228,6 @@
         {
           "href": "https://x.com/BitcoinNewsCom/status/2126401925302088161",
           "title": "Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://cirg.org/statements/1/",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://github.com/anthropics/formal-math/tree/main/lattices",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://scottaaronson.blog/?p=10405",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/AnthropicAI/status/2127538548119339339",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/ChrisPeikert/status/2127543051232907656",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/choblin29/status/2127014306990723527",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/moxie/status/2127124315019903338",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/jackhcable/status/2127400925505474972",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/Rob1Ham/status/2127545265510842513",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
@@ -131195,6 +131255,7 @@
         "prem",
         "railway",
         "signal",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -137400,7 +137461,8 @@
       "title": "Socket",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "security"
       ],
       "sources": [
         "raw/articles/2026-10-21-link-records.md",
@@ -137410,13 +137472,17 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-10-21",
+      "updated": "2026-12-08",
       "excerpt": "Socket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.",
       "rawHref": "/topics/entities/socket.md",
       "relativePath": "entities/socket.md",
       "outgoingIds": [
+        "agent-security",
+        "coding-agents",
+        "security",
         "sovereign-ai-club-october-21-2026",
-        "sovereign-ai-club-september-9-2026"
+        "sovereign-ai-club-september-9-2026",
+        "supply-chain-security"
       ],
       "unresolvedLinks": [],
       "backlinkIds": [
@@ -137453,7 +137519,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Socket\n\nSocket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.\n\n## Mentioned In\n\n- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**.\n- [[Sovereign AI Club - September 9, 2026]]: **Mini Shai-Hulud targets coding-agent settings**."
+      "bodyMarkdown": "# Socket\n\nSocket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.\n\n## Mentioned In\n\n- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**.\n- [[Sovereign AI Club - September 9, 2026]]: **Mini Shai-Hulud targets coding-agent settings**.\n\n## Related\n\n- [[Supply Chain Security]]\n- [[Agent Security]]\n- [[Security]]\n- [[Coding Agents]]"
     },
     {
       "id": "sovereign-ai-club-april-1-2026",
@@ -139416,7 +139482,7 @@
       ],
       "created": "2026-08-25",
       "updated": "2026-08-26",
-      "excerpt": "Related wiki pages: Agent Infrastructure, Coding Agents, Codex, Claude Code, Omarchy, Block, Buzz, Berd, Model Distillation, Models & Research, Open Models, Local AI, Agent Security, Security, AI Governance, AI Benchmarks & Evals, Big Tech Moves, Compute Strategy, Inference Optimization, Speculative Decoding, Privacy Tooling, Google, Gemini, Gemma, OpenAI, GPT-5.6, xAI, Grok, GLM, Meta Muse, NVIDIA, Groq, Vera Rubin, Nemotron, Qwen, DeepSeek, Kimi, Ornith, Astra, Microsoft, Anthropic, Salesforce, Jalapeno, Abliterlitics, Signal, MiniMax.",
+      "excerpt": "Related wiki pages: Agent Infrastructure, Coding Agents, Codex, Claude Code, Omarchy, Block, Buzz, Berd, Model Distillation, Models & Research, Open Models, Local AI, Agent Security, Security, AI Governance, AI Benchmarks & Evals, Big Tech Moves, Compute Strategy, Inference Optimization, Speculative Decoding, Privacy Tooling, Google, Gemini, Gemma, OpenAI, GPT-5.6, xAI, Grok, GLM, Meta Muse, NVIDIA, Groq, Vera Rubin, Nemotron, Qwen, DeepSeek, Kimi, Ornith, Astra, Microsoft, Anthropic, Salesforce, Jalapeno, Abliterlitics, Heretic, Signal, MiniMax.",
       "rawHref": "/topics/2026-08-26.md",
       "relativePath": "2026-08-26.md",
       "outgoingIds": [
@@ -143582,6 +143648,7 @@
         "codex",
         "coding-agents",
         "cohere",
+        "compute-strategy",
         "confidential-inference",
         "deepseek",
         "flux-3",
@@ -143641,6 +143708,7 @@
         "codex",
         "coding-agents",
         "cohere",
+        "compute-strategy",
         "confidential-inference",
         "deepseek",
         "flux-3",
@@ -164265,7 +164333,9 @@
       "title": "Spark-X2.5",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "model",
+        "open-source"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -164274,11 +164344,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "Spark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.",
       "rawHref": "/topics/entities/spark-x2-5.md",
       "relativePath": "entities/spark-x2-5.md",
       "outgoingIds": [
+        "inference-optimization",
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -164686,7 +164760,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Spark-X2.5\n\nSpark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**."
+      "bodyMarkdown": "# Spark-X2.5\n\nSpark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.\n\n## Related\n\n- [[Open Models]]\n- [[Local AI]]\n- [[Inference Optimization]]\n- [[Models & Research]]"
     },
     {
       "id": "speculative-decoding",
@@ -165560,6 +165634,7 @@
         "model-distillation",
         "openrouter",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-august-5-2026",
         "sovereign-ai-club-may-13-2026",
@@ -173943,6 +174018,7 @@
       "unresolvedLinks": [],
       "backlinkIds": [
         "cwip",
+        "malecns",
         "models-research",
         "open-models",
         "physical-ai",
@@ -180367,6 +180443,7 @@
         "rea",
         "reason-network",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -203509,6 +203586,7 @@
         "recursive-language-models",
         "sakana-ai",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -209264,6 +209342,7 @@
         "models-research"
       ],
       "sources": [
+        "raw/articles/2026-12-09-link-records.md",
         "raw/articles/2026-11-25-link-records.md",
         "raw/articles/2026-11-11-link-records.md",
         "raw/articles/2026-09-09-link-records.md",
@@ -209276,11 +209355,11 @@
         "raw/articles/2026-04-15-link-records.md",
         "raw/articles/2026-04-01-link-records.md"
       ],
-      "sourceCount": 11,
+      "sourceCount": 12,
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-05-05",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "excerpt": "Compute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.",
       "rawHref": "/topics/concepts/compute-strategy.md",
       "relativePath": "concepts/compute-strategy.md",
@@ -209305,6 +209384,7 @@
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-10-2026",
         "sovereign-ai-club-june-24-2026",
@@ -209352,6 +209432,7 @@
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-10-2026",
         "sovereign-ai-club-june-24-2026",
@@ -209406,6 +209487,20 @@
           "section": "Big Tech Moves",
           "sourcePageId": "sovereign-ai-club-april-15-2026",
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
+        },
+        {
+          "href": "https://www.aitxcommunity.com/",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://www.etched.com/",
@@ -211151,7 +211246,7 @@
           "sourcePageTitle": "Sovereign AI Club - April 1, 2026"
         }
       ],
-      "bodyMarkdown": "# Compute Strategy\n\nCompute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.\n\n## Mentioned In\n\n- [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, and **Washington squeezes Chinese open weights and overseas GPU rentals**.\n- [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.\n\n- [[Sovereign AI Club - September 9, 2026]]: **Rubin and Groq LPUs split the inference workload**, **Intel Crescent Island: 160GB card, up to 480GB for partners**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Jalapeño posts its first silicon results**, **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**, and **NVIDIA prints $96.2B and guides $108B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Etched turns inference chips into rack-scale product**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **vLLM turns weird open models into runnable systems**, **Closed model releases**, **Open model releases**, **OpenAI gets its own inference chip**, and **Midjourney turns image-gen into body hardware**.\n- [[Sovereign AI Club - June 10, 2026]]: **Closed model releases**, **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, **Anthropic enters IPO mode at $965B**, and **Google rents SpaceX's GPU bridge**.\n- [[Sovereign AI Club - May 27, 2026]]: **SpaceX options Cursor for $60B**.\n- [[Sovereign AI Club - May 13, 2026]]: **Open model releases**, **Anthropic buys the AWS compute runway**, and **Pentagon picks a classified AI stack**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models** and **OpenAI pauses Stargate UK**.\n- [[Sovereign AI Club - April 1, 2026]]: **GTC 2026 was an AI factory pitch**, **Google TurboQuant**, **Local models getting glazed**, and **Meta and Intel chip push**.\n\n## Related\n\n- [[Intel]]\n\n- [[Anthropic]]\n- [[Apple]]\n- [[Broadcom]]\n- [[Jalapeno]]\n- [[Cursor]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Google]]\n- [[Midjourney]]\n- [[NVIDIA]]\n- [[Vera Rubin]]\n- [[Gemma]]\n- [[OpenAI]]\n- [[OpenAgents]]\n- [[Qwen]]\n- [[SpaceX]]\n- [[vLLM]]\n- [[Etched]]\n- [[MiniMax M3]]"
+      "bodyMarkdown": "# Compute Strategy\n\nCompute Strategy covers how labs, cloud providers, and model teams secure the hardware, energy, inference efficiency, and deployment pathways needed to make AI systems viable.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **AITX announces the Texas AI Summit for local builders**.\n- [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, and **Washington squeezes Chinese open weights and overseas GPU rentals**.\n- [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.\n\n- [[Sovereign AI Club - September 9, 2026]]: **Rubin and Groq LPUs split the inference workload**, **Intel Crescent Island: 160GB card, up to 480GB for partners**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Jalapeño posts its first silicon results**, **Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX**, and **NVIDIA prints $96.2B and guides $108B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Etched turns inference chips into rack-scale product**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **vLLM turns weird open models into runnable systems**, **Closed model releases**, **Open model releases**, **OpenAI gets its own inference chip**, and **Midjourney turns image-gen into body hardware**.\n- [[Sovereign AI Club - June 10, 2026]]: **Closed model releases**, **Open model releases**, **Apple stretches PCC onto Google/NVIDIA**, **Anthropic enters IPO mode at $965B**, and **Google rents SpaceX's GPU bridge**.\n- [[Sovereign AI Club - May 27, 2026]]: **SpaceX options Cursor for $60B**.\n- [[Sovereign AI Club - May 13, 2026]]: **Open model releases**, **Anthropic buys the AWS compute runway**, and **Pentagon picks a classified AI stack**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models** and **OpenAI pauses Stargate UK**.\n- [[Sovereign AI Club - April 1, 2026]]: **GTC 2026 was an AI factory pitch**, **Google TurboQuant**, **Local models getting glazed**, and **Meta and Intel chip push**.\n\n## Related\n\n- [[Intel]]\n\n- [[Anthropic]]\n- [[Apple]]\n- [[Broadcom]]\n- [[Jalapeno]]\n- [[Cursor]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Google]]\n- [[Midjourney]]\n- [[NVIDIA]]\n- [[Vera Rubin]]\n- [[Gemma]]\n- [[OpenAI]]\n- [[OpenAgents]]\n- [[Qwen]]\n- [[SpaceX]]\n- [[vLLM]]\n- [[Etched]]\n- [[MiniMax M3]]"
     },
     "confidential-inference": {
       "id": "confidential-inference",
@@ -211208,6 +211303,62 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://bel.belfortlabs.com",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://belfortlabs.com",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://www.arcium.com/blackthorn",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/laurensdp/status/2127403163921899857",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/0xkydo/status/2127434271694659919",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/laurensdp/status/2127853674848559466",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/Arcium/status/2126684366218891619",
+          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://ddkang.substack.com/p/how-ai-providers-can-cheat-while",
           "title": "UIUC breaks six TEE attestation stacks—then ships formally verified ZDR",
           "section": "Security",
@@ -211255,6 +211406,20 @@
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-november-25-2026",
+          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
+        },
+        {
+          "href": "https://x.com/TryMapleAI/status/2125377545709248916",
+          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-november-25-2026",
+          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         },
         {
           "href": "https://kendell.dev/blog/venicewrapper/",
@@ -211357,62 +211522,6 @@
         {
           "href": "https://x.com/socrates1024/status/2127456199830589839",
           "title": "Venice AI caught routing \"self-hosted\" private traffic through third parties",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://bel.belfortlabs.com",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://belfortlabs.com",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://www.arcium.com/blackthorn",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/laurensdp/status/2127403163921899857",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/0xkydo/status/2127434271694659919",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/laurensdp/status/2127853674848559466",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/Arcium/status/2126684366218891619",
-          "title": "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
@@ -211546,20 +211655,6 @@
         {
           "href": "https://x.com/ohayou792/status/2124151555452719456",
           "title": "Anthropic moves 30-day safety logs to your cloud as \"ZDR\"",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-november-25-2026",
-          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
-        },
-        {
-          "href": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-november-25-2026",
-          "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
-        },
-        {
-          "href": "https://x.com/TryMapleAI/status/2125377545709248916",
-          "title": "Maple AI raises $5.3M for verifiable, encrypted private AI",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-november-25-2026",
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
@@ -215533,7 +215628,8 @@
       "title": "Desert Ant Labs",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "local-ai"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -215542,11 +215638,14 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "Desert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.",
       "rawHref": "/topics/entities/desert-ant-labs.md",
       "relativePath": "entities/desert-ant-labs.md",
       "outgoingIds": [
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -215576,7 +215675,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Desert Ant Labs\n\nDesert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Desert Ant builds small models for on-device tasks**."
+      "bodyMarkdown": "# Desert Ant Labs\n\nDesert Ant Labs develops small audio, vision and text models for on-device inference. Its SDK and model availability and usage-based licensing must be checked per artifact.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Desert Ant builds small models for on-device tasks**.\n\n## Related\n\n- [[Local AI]]\n- [[Open Models]]\n- [[Models & Research]]"
     },
     "diffusiongemma": {
       "id": "diffusiongemma",
@@ -224652,6 +224751,7 @@
         "gemini-omni-flash",
         "gemma",
         "hugging-face",
+        "malecns",
         "model-distillation",
         "nvidia",
         "oui-1",
@@ -230746,6 +230846,34 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://abliterlitics.dev/",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://github.com/dreamfast/abliterlitics",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://abliterlitics.dev/models/gemma4-e4b/",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
+          "href": "https://huggingface.co/DreamFast/Gemma4-e4b-abliterlitics",
+          "title": "Abliterlitics measures what abliteration actually changed",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-august-26-2026",
+          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
+        },
+        {
           "href": "https://github.com/p-e-w/heretic/issues/601",
           "title": "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",
           "section": "Models & Research",
@@ -230800,34 +230928,6 @@
           "section": "Models & Research",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://abliterlitics.dev/",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://github.com/dreamfast/abliterlitics",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://abliterlitics.dev/models/gemma4-e4b/",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
-        },
-        {
-          "href": "https://huggingface.co/DreamFast/Gemma4-e4b-abliterlitics",
-          "title": "Abliterlitics measures what abliteration actually changed",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-august-26-2026",
-          "sourcePageTitle": "Sovereign AI Club - August 26, 2026"
         }
       ],
       "bodyMarkdown": "# Heretic\n\nHeretic is the widely used open-source LLM abliteration tool created by German software engineer Philipp Weidmann (`p-e-w`), who also developed the DRY and XTC sampling methods used across local inference engines.\n\nOn November 28, 2026, Weidmann archived `p-e-w/heretic` with a public farewell issue (`#601`) citing a fatal cancer diagnosis; German tech outlet *heise/c't* reported his death on December 3, 2026. Community maintenance continued through forks such as `Vinay-Umrethe/heretic`, while builders contrasted Heretic's classical abliteration approach with newer surgical uncensoring tools such as [[Spellbreaker]] and evaluation suites like [[Abliterlitics]].\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - August 26, 2026]]: **Abliterlitics measures what abliteration actually changed**.\n\n## Related\n\n- [[Spellbreaker]]\n- [[Abliterlitics]]\n- [[Ben Carman]]\n- [[Open Models]]\n- [[Local AI]]\n- [[Models & Research]]"
@@ -232804,6 +232904,7 @@
         "k2-horizon",
         "local-ai",
         "magnitude",
+        "minicpm5",
         "minimax",
         "minimax-m3",
         "models-research",
@@ -232830,6 +232931,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "strata",
         "turbofieldfare",
@@ -245382,6 +245484,7 @@
         "cohere",
         "cohere-transcribe-arabic",
         "confidential-inference",
+        "desert-ant-labs",
         "dwarfstar",
         "gemma",
         "glm",
@@ -245398,6 +245501,7 @@
         "local-builds-projects",
         "magnitude",
         "microsoft",
+        "minicpm5",
         "models-research",
         "ninfer",
         "nvidia-pair",
@@ -245429,6 +245533,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "spellbreaker",
         "strata",
@@ -245593,6 +245698,20 @@
           "section": "Models & Research",
           "sourcePageId": "sovereign-ai-club-august-5-2026",
           "sourcePageTitle": "Sovereign AI Club - August 5, 2026"
+        },
+        {
+          "href": "https://www.aitxcommunity.com/",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
+          "title": "AITX announces the Texas AI Summit for local builders",
+          "section": "Local Builds & Projects",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://github.com/p-e-w/heretic/issues/601",
@@ -250124,7 +250243,7 @@
           "sourcePageTitle": "Sovereign AI Club - March 18, 2026"
         }
       ],
-      "bodyMarkdown": "# Local AI\n\nLocal AI covers models, tools, laptops, desktop apps, and privacy-preserving workflows that run close to the user instead of depending entirely on hosted inference.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Open model releases** (Phonon-2).\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **Splash vs mlx-serve: rival benchmarks, real fixes**.\n- [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**, **Berd sits above goose, Claude Code, and Codex**, **Open model releases**, **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**, **Flash-Next 125B does 250k context on a 24GB 4090**, and **Archiving open-source models**.\n- [[Sovereign AI Club - August 5, 2026]]: **Open model releases**, **AirLLM streams giant MoEs onto hobbyist VRAM**, and **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.\n- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**.\n- [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Should chat route local by default?**.\n- [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus** and **vLLM turns weird open models into runnable systems**.\n- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 27, 2026]]: **Multi-token prediction goes mainstream** and **Open model releases**.\n- [[Sovereign AI Club - May 13, 2026]]: **Amnesic personal OS** and **Open model releases**.\n- [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**, **Ollama launches Pi**, **Local models getting glazed**, and **DISTILL**.\n- [[Sovereign AI Club - March 18, 2026]]: **MacBook Pro M5 Max as a local inference laptop**, **LMfit**, **plebdev-bench**, **sage**, and **visibible**.\n\n## Related\n\n- [[AirLLM]]\n- [[Ornith]]\n- [[TurboFieldfare]]\n- [[Liquid AI]]\n- [[Privacy Tooling]]\n- [[Open Models]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Compute Strategy]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Ben Carman]]\n- [[Cohere]]\n- [[Cohere Transcribe Arabic]]\n- [[vLLM]]\n- [[Gemma]]\n- [[DiffusionGemma]]\n- [[Ollama]]\n- [[MiniMax M3]]\n- [[React Native ExecuTorch]]\n- [[Qwenstradamus]]\n- [[Unsloth]]\n- [[Strata]]\n- [[NInfer]]\n- [[Infernix]]\n- [[Gufo]]"
+      "bodyMarkdown": "# Local AI\n\nLocal AI covers models, tools, laptops, desktop apps, and privacy-preserving workflows that run close to the user instead of depending entirely on hosted inference.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.\n- [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers** and **Open model releases**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **Perplexity Computer goes fully local on Mac**, **dax's OpenTunnel keeps TLS on your machine**, and **Open model releases**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Open model releases** (Phonon-2).\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **Splash vs mlx-serve: rival benchmarks, real fixes**.\n- [[Sovereign AI Club - September 9, 2026]]: **GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **Omarchy Quattro makes coding agents an OS default**, **Berd sits above goose, Claude Code, and Codex**, **Open model releases**, **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**, **Flash-Next 125B does 250k context on a 24GB 4090**, and **Archiving open-source models**.\n- [[Sovereign AI Club - August 5, 2026]]: **Open model releases**, **AirLLM streams giant MoEs onto hobbyist VRAM**, and **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.\n- [[Sovereign AI Club - July 22, 2026]]: **Open model releases** and **llama.garden makes model distribution a protocol**.\n- [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop** and **Should chat route local by default?**.\n- [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus** and **vLLM turns weird open models into runnable systems**.\n- [[Sovereign AI Club - June 10, 2026]]: **Open model releases**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 27, 2026]]: **Multi-token prediction goes mainstream** and **Open model releases**.\n- [[Sovereign AI Club - May 13, 2026]]: **Amnesic personal OS** and **Open model releases**.\n- [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**, **Ollama launches Pi**, **Local models getting glazed**, and **DISTILL**.\n- [[Sovereign AI Club - March 18, 2026]]: **MacBook Pro M5 Max as a local inference laptop**, **LMfit**, **plebdev-bench**, **sage**, and **visibible**.\n\n## Related\n\n- [[AirLLM]]\n- [[Ornith]]\n- [[TurboFieldfare]]\n- [[Liquid AI]]\n- [[Privacy Tooling]]\n- [[Open Models]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Compute Strategy]]\n- [[Inference Optimization]]\n- [[Physical AI]]\n- [[Ben Carman]]\n- [[Cohere]]\n- [[Cohere Transcribe Arabic]]\n- [[vLLM]]\n- [[Gemma]]\n- [[DiffusionGemma]]\n- [[Ollama]]\n- [[MiniMax M3]]\n- [[React Native ExecuTorch]]\n- [[Qwenstradamus]]\n- [[Unsloth]]\n- [[Strata]]\n- [[NInfer]]\n- [[Infernix]]\n- [[Gufo]]"
     },
     "local-builds-projects": {
       "id": "local-builds-projects",
@@ -250756,12 +250875,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "MaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.",
       "rawHref": "/topics/entities/malecns.md",
       "relativePath": "entities/malecns.md",
       "outgoingIds": [
-        "sovereign-ai-club-september-9-2026"
+        "google",
+        "models-research",
+        "sovereign-ai-club-september-9-2026",
+        "world-models"
       ],
       "unresolvedLinks": [],
       "backlinkIds": [
@@ -250846,7 +250968,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# MaleCNS\n\nMaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.\n\nA connectome records neural connections. Simulating behavior also requires choices about neural dynamics, sensory inputs and motor outputs. Game demonstrations should be assessed separately from the validity of the anatomical map.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**."
+      "bodyMarkdown": "# MaleCNS\n\nMaleCNS is a wiring map of the adult male fruit fly’s brain and ventral nerve cord. HHMI Janelia, Cambridge, MRC LMB and Google Research collaborated on the project. Version 1.0 was released June 8, 2026; the Cell paper appeared September 3. The dataset is available under CC-BY.\n\nA connectome records neural connections. Simulating behavior also requires choices about neural dynamics, sensory inputs and motor outputs. Game demonstrations should be assessed separately from the validity of the anatomical map.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Google's fly-brain map meets Beat Saber and Doom**.\n\n## Related\n\n- [[Google]]\n- [[Models & Research]]\n- [[World Models]]"
     },
     "maple-ai": {
       "id": "maple-ai",
@@ -259070,7 +259192,10 @@
       "title": "MiniCPM5",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "model",
+        "local-ai",
+        "open-source"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -259079,11 +259204,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "OpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.",
       "rawHref": "/topics/entities/minicpm5.md",
       "relativePath": "entities/minicpm5.md",
       "outgoingIds": [
+        "inference-optimization",
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -259491,7 +259620,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# MiniCPM5\n\nOpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**."
+      "bodyMarkdown": "# MiniCPM5\n\nOpenBMB’s MiniCPM5 family targets local and resource-constrained inference. The September 2026 2B release includes intermediate checkpoints, training datasets and local deployment formats.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.\n\n## Related\n\n- [[Open Models]]\n- [[Local AI]]\n- [[Inference Optimization]]\n- [[Models & Research]]"
     },
     "minimax": {
       "id": "minimax",
@@ -263963,6 +264092,7 @@
         "cognition",
         "cohere-transcribe-arabic",
         "cwip",
+        "desert-ant-labs",
         "fish-audio",
         "flux-3",
         "gemini",
@@ -263984,8 +264114,10 @@
         "ling-31-flash",
         "liquid-ai",
         "llada",
+        "malecns",
         "mellum",
         "meta-muse",
+        "minicpm5",
         "mistral",
         "open-models",
         "ornith",
@@ -264009,6 +264141,7 @@
         "sovereign-ai-club-november-25-2026",
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "swe-17",
         "tencent",
         "tmax",
@@ -282718,6 +282851,7 @@
         "cursor",
         "deepseek",
         "deepspec",
+        "desert-ant-labs",
         "diffusiongemma",
         "flux-3",
         "gemma",
@@ -282749,6 +282883,7 @@
         "meta",
         "meta-muse",
         "microsoft",
+        "minicpm5",
         "minimax",
         "minimax-m3",
         "mistral",
@@ -282788,6 +282923,7 @@
         "sovereign-ai-club-october-21-2026",
         "sovereign-ai-club-september-30-2026",
         "sovereign-ai-club-september-9-2026",
+        "spark-x25",
         "speculative-decoding",
         "spellbreaker",
         "strata",
@@ -298222,6 +298358,83 @@
       ],
       "referencedTopicSources": [
         {
+          "href": "https://cirg.org/statements/1/",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://scottaaronson.blog/?p=10405",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/ChrisPeikert/status/2127543051232907656",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/choblin29/status/2127014306990723527",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/moxie/status/2127124315019903338",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/jackhcable/status/2127400925505474972",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://x.com/Rob1Ham/status/2127545265510842513",
+          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
+          "section": "Security",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://www.anthropic.com/news/joint-statement-cryptography",
           "title": "Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof",
           "section": "Security",
@@ -298434,83 +298647,6 @@
         {
           "href": "https://x.com/BitcoinNewsCom/status/2126401925302088161",
           "title": "Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://cirg.org/statements/1/",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://github.com/anthropics/formal-math/tree/main/lattices",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://scottaaronson.blog/?p=10405",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/AnthropicAI/status/2127538548119339339",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/ChrisPeikert/status/2127543051232907656",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/AndrewCurran_/status/2127127873802911864",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/choblin29/status/2127014306990723527",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/moxie/status/2127124315019903338",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/jackhcable/status/2127400925505474972",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-          "section": "Security",
-          "sourcePageId": "sovereign-ai-club-december-9-2026",
-          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
-        },
-        {
-          "href": "https://x.com/Rob1Ham/status/2127545265510842513",
-          "title": "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-december-9-2026",
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
@@ -307538,6 +307674,7 @@
         "prem",
         "railway",
         "signal",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-april-15-2026",
         "sovereign-ai-club-august-26-2026",
@@ -313743,7 +313880,8 @@
       "title": "Socket",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "security"
       ],
       "sources": [
         "raw/articles/2026-10-21-link-records.md",
@@ -313753,13 +313891,17 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-10-21",
+      "updated": "2026-12-08",
       "excerpt": "Socket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.",
       "rawHref": "/topics/entities/socket.md",
       "relativePath": "entities/socket.md",
       "outgoingIds": [
+        "agent-security",
+        "coding-agents",
+        "security",
         "sovereign-ai-club-october-21-2026",
-        "sovereign-ai-club-september-9-2026"
+        "sovereign-ai-club-september-9-2026",
+        "supply-chain-security"
       ],
       "unresolvedLinks": [],
       "backlinkIds": [
@@ -313796,7 +313938,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Socket\n\nSocket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.\n\n## Mentioned In\n\n- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**.\n- [[Sovereign AI Club - September 9, 2026]]: **Mini Shai-Hulud targets coding-agent settings**."
+      "bodyMarkdown": "# Socket\n\nSocket publishes software supply-chain security research, including analysis of malicious packages that target coding-agent configuration. On October 21, 2026 it reported that LiteLLM 1.107.0 wheels and Docker images carried a credential stealer.\n\n## Mentioned In\n\n- [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**.\n- [[Sovereign AI Club - September 9, 2026]]: **Mini Shai-Hulud targets coding-agent settings**.\n\n## Related\n\n- [[Supply Chain Security]]\n- [[Agent Security]]\n- [[Security]]\n- [[Coding Agents]]"
     },
     "sovereign-ai-club-april-1-2026": {
       "id": "sovereign-ai-club-april-1-2026",
@@ -315759,7 +315901,7 @@
       ],
       "created": "2026-08-25",
       "updated": "2026-08-26",
-      "excerpt": "Related wiki pages: Agent Infrastructure, Coding Agents, Codex, Claude Code, Omarchy, Block, Buzz, Berd, Model Distillation, Models & Research, Open Models, Local AI, Agent Security, Security, AI Governance, AI Benchmarks & Evals, Big Tech Moves, Compute Strategy, Inference Optimization, Speculative Decoding, Privacy Tooling, Google, Gemini, Gemma, OpenAI, GPT-5.6, xAI, Grok, GLM, Meta Muse, NVIDIA, Groq, Vera Rubin, Nemotron, Qwen, DeepSeek, Kimi, Ornith, Astra, Microsoft, Anthropic, Salesforce, Jalapeno, Abliterlitics, Signal, MiniMax.",
+      "excerpt": "Related wiki pages: Agent Infrastructure, Coding Agents, Codex, Claude Code, Omarchy, Block, Buzz, Berd, Model Distillation, Models & Research, Open Models, Local AI, Agent Security, Security, AI Governance, AI Benchmarks & Evals, Big Tech Moves, Compute Strategy, Inference Optimization, Speculative Decoding, Privacy Tooling, Google, Gemini, Gemma, OpenAI, GPT-5.6, xAI, Grok, GLM, Meta Muse, NVIDIA, Groq, Vera Rubin, Nemotron, Qwen, DeepSeek, Kimi, Ornith, Astra, Microsoft, Anthropic, Salesforce, Jalapeno, Abliterlitics, Heretic, Signal, MiniMax.",
       "rawHref": "/topics/2026-08-26.md",
       "relativePath": "2026-08-26.md",
       "outgoingIds": [
@@ -319925,6 +320067,7 @@
         "codex",
         "coding-agents",
         "cohere",
+        "compute-strategy",
         "confidential-inference",
         "deepseek",
         "flux-3",
@@ -319984,6 +320127,7 @@
         "codex",
         "coding-agents",
         "cohere",
+        "compute-strategy",
         "confidential-inference",
         "deepseek",
         "flux-3",
@@ -340608,7 +340752,9 @@
       "title": "Spark-X2.5",
       "type": "entity",
       "tags": [
-        "entity"
+        "entity",
+        "model",
+        "open-source"
       ],
       "sources": [
         "raw/articles/2026-09-09-link-records.md"
@@ -340617,11 +340763,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-09-09",
-      "updated": "2026-09-09",
+      "updated": "2026-12-08",
       "excerpt": "Spark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.",
       "rawHref": "/topics/entities/spark-x2-5.md",
       "relativePath": "entities/spark-x2-5.md",
       "outgoingIds": [
+        "inference-optimization",
+        "local-ai",
+        "models-research",
+        "open-models",
         "sovereign-ai-club-september-9-2026"
       ],
       "unresolvedLinks": [],
@@ -341029,7 +341179,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Spark-X2.5\n\nSpark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**."
+      "bodyMarkdown": "# Spark-X2.5\n\nSpark-X2.5 includes Apache-2.0 4B and 1.7B language models with hybrid attention and native context up to one million tokens. Practical context capacity depends on the runtime and hardware.\n\n## Mentioned In\n\n- [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.\n\n## Related\n\n- [[Open Models]]\n- [[Local AI]]\n- [[Inference Optimization]]\n- [[Models & Research]]"
     },
     "speculative-decoding": {
       "id": "speculative-decoding",
@@ -341903,6 +342053,7 @@
         "model-distillation",
         "openrouter",
         "security",
+        "socket",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-august-5-2026",
         "sovereign-ai-club-may-13-2026",
@@ -350286,6 +350437,7 @@
       "unresolvedLinks": [],
       "backlinkIds": [
         "cwip",
+        "malecns",
         "models-research",
         "open-models",
         "physical-ai",
@@ -353519,13 +353671,17 @@
         }
       ],
       "wikiIds": [
+        "compute-strategy",
+        "local-ai",
         "local-builds-projects"
       ],
       "wikiTitles": [
+        "Compute Strategy",
+        "Local AI",
         "Local Builds & Projects"
       ],
       "unresolvedWikiLinks": [],
-      "searchText": "AITX announces the Texas AI Summit for local builders Local Builds & Projects Sovereign AI Club - December 9, 2026 2026-12-09 https://www.aitxcommunity.com/ https://x.com/michaeldaigler_/status/2129955450888004023 Local Builds & Projects"
+      "searchText": "AITX announces the Texas AI Summit for local builders Local Builds & Projects Sovereign AI Club - December 9, 2026 2026-12-09 https://www.aitxcommunity.com/ https://x.com/michaeldaigler_/status/2129955450888004023 Compute Strategy Local AI Local Builds & Projects"
     },
     {
       "id": "sovereign-ai-club-december-9-2026-local-builds-projects-ben-carman-releases-spellbreaker-and-uncensors-qwen4-35b-a3b-down-to-06-refusals",
@@ -381107,13 +381263,17 @@
         }
       ],
       "wikiIds": [
+        "compute-strategy",
+        "local-ai",
         "local-builds-projects"
       ],
       "wikiTitles": [
+        "Compute Strategy",
+        "Local AI",
         "Local Builds & Projects"
       ],
       "unresolvedWikiLinks": [],
-      "searchText": "AITX announces the Texas AI Summit for local builders Local Builds & Projects Sovereign AI Club - December 9, 2026 2026-12-09 https://www.aitxcommunity.com/ https://x.com/michaeldaigler_/status/2129955450888004023 Local Builds & Projects"
+      "searchText": "AITX announces the Texas AI Summit for local builders Local Builds & Projects Sovereign AI Club - December 9, 2026 2026-12-09 https://www.aitxcommunity.com/ https://x.com/michaeldaigler_/status/2129955450888004023 Compute Strategy Local AI Local Builds & Projects"
     },
     "sovereign-ai-club-december-9-2026-local-builds-projects-ben-carman-releases-spellbreaker-and-uncensors-qwen4-35b-a3b-down-to-06-refusals": {
       "id": "sovereign-ai-club-december-9-2026-local-builds-projects-ben-carman-releases-spellbreaker-and-uncensors-qwen4-35b-a3b-down-to-06-refusals",
@@ -410226,6 +410386,10 @@
     },
     {
       "source": "compute-strategy",
+      "target": "sovereign-ai-club-december-9-2026"
+    },
+    {
+      "source": "compute-strategy",
       "target": "sovereign-ai-club-november-25-2026"
     },
     {
@@ -410707,6 +410871,18 @@
     {
       "source": "desert-ant-labs",
       "target": "sovereign-ai-club-september-9-2026"
+    },
+    {
+      "source": "desert-ant-labs",
+      "target": "local-ai"
+    },
+    {
+      "source": "desert-ant-labs",
+      "target": "open-models"
+    },
+    {
+      "source": "desert-ant-labs",
+      "target": "models-research"
     },
     {
       "source": "diffusiongemma",
@@ -412657,6 +412833,18 @@
       "target": "sovereign-ai-club-september-9-2026"
     },
     {
+      "source": "malecns",
+      "target": "google"
+    },
+    {
+      "source": "malecns",
+      "target": "models-research"
+    },
+    {
+      "source": "malecns",
+      "target": "world-models"
+    },
+    {
       "source": "maple-ai",
       "target": "confidential-inference"
     },
@@ -412991,6 +413179,22 @@
     {
       "source": "minicpm5",
       "target": "sovereign-ai-club-september-9-2026"
+    },
+    {
+      "source": "minicpm5",
+      "target": "open-models"
+    },
+    {
+      "source": "minicpm5",
+      "target": "local-ai"
+    },
+    {
+      "source": "minicpm5",
+      "target": "inference-optimization"
+    },
+    {
+      "source": "minicpm5",
+      "target": "models-research"
     },
     {
       "source": "minimax",
@@ -415581,6 +415785,22 @@
       "target": "sovereign-ai-club-september-9-2026"
     },
     {
+      "source": "socket",
+      "target": "supply-chain-security"
+    },
+    {
+      "source": "socket",
+      "target": "agent-security"
+    },
+    {
+      "source": "socket",
+      "target": "security"
+    },
+    {
+      "source": "socket",
+      "target": "coding-agents"
+    },
+    {
       "source": "sovereign-ai-club-april-1-2026",
       "target": "agent-infrastructure"
     },
@@ -416050,6 +416270,10 @@
     },
     {
       "source": "sovereign-ai-club-august-26-2026",
+      "target": "heretic"
+    },
+    {
+      "source": "sovereign-ai-club-august-26-2026",
       "target": "signal"
     },
     {
@@ -416303,6 +416527,10 @@
     {
       "source": "sovereign-ai-club-december-9-2026",
       "target": "cohere"
+    },
+    {
+      "source": "sovereign-ai-club-december-9-2026",
+      "target": "compute-strategy"
     },
     {
       "source": "sovereign-ai-club-december-9-2026",
@@ -417666,6 +417894,10 @@
     },
     {
       "source": "sovereign-ai-club-november-11-2026",
+      "target": "cisa"
+    },
+    {
+      "source": "sovereign-ai-club-november-11-2026",
       "target": "claude-code"
     },
     {
@@ -417894,6 +418126,10 @@
     },
     {
       "source": "sovereign-ai-club-november-25-2026",
+      "target": "confidential-inference"
+    },
+    {
+      "source": "sovereign-ai-club-november-25-2026",
       "target": "cursor"
     },
     {
@@ -417947,6 +418183,14 @@
     {
       "source": "sovereign-ai-club-november-25-2026",
       "target": "local-ai"
+    },
+    {
+      "source": "sovereign-ai-club-november-25-2026",
+      "target": "magnitude"
+    },
+    {
+      "source": "sovereign-ai-club-november-25-2026",
+      "target": "maple-ai"
     },
     {
       "source": "sovereign-ai-club-november-25-2026",
@@ -418278,6 +418522,14 @@
     },
     {
       "source": "sovereign-ai-club-october-21-2026",
+      "target": "metr"
+    },
+    {
+      "source": "sovereign-ai-club-october-21-2026",
+      "target": "post-quantum-cryptography"
+    },
+    {
+      "source": "sovereign-ai-club-october-21-2026",
       "target": "cisco"
     },
     {
@@ -418463,6 +418715,10 @@
     {
       "source": "sovereign-ai-club-september-30-2026",
       "target": "meta-muse"
+    },
+    {
+      "source": "sovereign-ai-club-september-30-2026",
+      "target": "metr"
     },
     {
       "source": "sovereign-ai-club-september-30-2026",
@@ -418739,6 +418995,22 @@
     {
       "source": "spark-x25",
       "target": "sovereign-ai-club-september-9-2026"
+    },
+    {
+      "source": "spark-x25",
+      "target": "open-models"
+    },
+    {
+      "source": "spark-x25",
+      "target": "local-ai"
+    },
+    {
+      "source": "spark-x25",
+      "target": "inference-optimization"
+    },
+    {
+      "source": "spark-x25",
+      "target": "models-research"
     },
     {
       "source": "speculative-decoding",
@@ -419514,14 +419786,6 @@
     },
     {
       "source": "sovereign-ai-club-november-11-2026",
-      "target": "cisa"
-    },
-    {
-      "source": "sovereign-ai-club-november-25-2026",
-      "target": "confidential-inference"
-    },
-    {
-      "source": "sovereign-ai-club-november-11-2026",
       "target": "confidential-inference"
     },
     {
@@ -419533,36 +419797,12 @@
       "target": "cua"
     },
     {
-      "source": "sovereign-ai-club-august-26-2026",
-      "target": "heretic"
-    },
-    {
-      "source": "sovereign-ai-club-november-25-2026",
-      "target": "magnitude"
-    },
-    {
-      "source": "sovereign-ai-club-november-25-2026",
-      "target": "maple-ai"
-    },
-    {
       "source": "sovereign-ai-club-june-10-2026",
       "target": "mellum"
     },
     {
-      "source": "sovereign-ai-club-october-21-2026",
-      "target": "metr"
-    },
-    {
-      "source": "sovereign-ai-club-september-30-2026",
-      "target": "metr"
-    },
-    {
       "source": "sovereign-ai-club-july-22-2026",
       "target": "ornith"
-    },
-    {
-      "source": "sovereign-ai-club-october-21-2026",
-      "target": "post-quantum-cryptography"
     },
     {
       "source": "sovereign-ai-club-october-21-2026",
@@ -419639,7 +419879,7 @@
           "security",
           "agent-infrastructure"
         ],
-        "degree": 53,
+        "degree": 54,
         "updated": "2026-12-08"
       },
       {
@@ -420143,7 +420383,7 @@
           "agent-infrastructure",
           "local-builds"
         ],
-        "degree": 115,
+        "degree": 116,
         "updated": "2026-12-08"
       },
       {
@@ -420206,8 +420446,8 @@
           "big-tech-moves",
           "models-research"
         ],
-        "degree": 75,
-        "updated": "2026-11-23"
+        "degree": 77,
+        "updated": "2026-12-08"
       },
       {
         "id": "confidential-inference",
@@ -420318,10 +420558,11 @@
         "label": "Desert Ant Labs",
         "type": "entity",
         "tags": [
-          "entity"
+          "entity",
+          "local-ai"
         ],
-        "degree": 2,
-        "updated": "2026-09-09"
+        "degree": 5,
+        "updated": "2026-12-08"
       },
       {
         "id": "diffusiongemma",
@@ -420499,7 +420740,7 @@
           "model",
           "big-tech-moves"
         ],
-        "degree": 70,
+        "degree": 71,
         "updated": "2026-12-08"
       },
       {
@@ -420687,7 +420928,7 @@
           "agent-infrastructure",
           "local-ai"
         ],
-        "degree": 91,
+        "degree": 93,
         "updated": "2026-12-08"
       },
       {
@@ -420917,7 +421158,7 @@
           "open-source",
           "privacy"
         ],
-        "degree": 111,
+        "degree": 114,
         "updated": "2026-12-08"
       },
       {
@@ -420955,8 +421196,8 @@
           "dataset",
           "neuroscience"
         ],
-        "degree": 2,
-        "updated": "2026-09-09"
+        "degree": 5,
+        "updated": "2026-12-08"
       },
       {
         "id": "maple-ai",
@@ -421077,10 +421318,13 @@
         "label": "MiniCPM5",
         "type": "entity",
         "tags": [
-          "entity"
+          "entity",
+          "model",
+          "local-ai",
+          "open-source"
         ],
-        "degree": 2,
-        "updated": "2026-09-09"
+        "degree": 6,
+        "updated": "2026-12-08"
       },
       {
         "id": "minimax",
@@ -421147,7 +421391,7 @@
           "models-research",
           "model"
         ],
-        "degree": 129,
+        "degree": 133,
         "updated": "2026-12-08"
       },
       {
@@ -421290,7 +421534,7 @@
           "models-research",
           "open-source"
         ],
-        "degree": 174,
+        "degree": 177,
         "updated": "2026-12-08"
       },
       {
@@ -421737,7 +421981,7 @@
           "track",
           "security"
         ],
-        "degree": 72,
+        "degree": 73,
         "updated": "2026-12-08"
       },
       {
@@ -421792,10 +422036,11 @@
         "label": "Socket",
         "type": "entity",
         "tags": [
-          "entity"
+          "entity",
+          "security"
         ],
-        "degree": 4,
-        "updated": "2026-10-21"
+        "degree": 8,
+        "updated": "2026-12-08"
       },
       {
         "id": "sovereign-ai-club-april-1-2026",
@@ -421881,7 +422126,7 @@
           "meetup",
           "topic-board"
         ],
-        "degree": 113,
+        "degree": 115,
         "updated": "2026-12-08"
       },
       {
@@ -422128,10 +422373,12 @@
         "label": "Spark-X2.5",
         "type": "entity",
         "tags": [
-          "entity"
+          "entity",
+          "model",
+          "open-source"
         ],
-        "degree": 2,
-        "updated": "2026-09-09"
+        "degree": 6,
+        "updated": "2026-12-08"
       },
       {
         "id": "speculative-decoding",
@@ -422182,7 +422429,7 @@
           "security",
           "agent-infrastructure"
         ],
-        "degree": 29,
+        "degree": 30,
         "updated": "2026-11-25"
       },
       {
@@ -422437,7 +422684,7 @@
           "robotics",
           "simulation"
         ],
-        "degree": 19,
+        "degree": 20,
         "updated": "2026-11-10"
       },
       {
@@ -425420,6 +425667,11 @@
       },
       {
         "source": "compute-strategy",
+        "target": "sovereign-ai-club-december-9-2026",
+        "kind": "topic"
+      },
+      {
+        "source": "compute-strategy",
         "target": "sovereign-ai-club-november-25-2026",
         "kind": "topic"
       },
@@ -426022,6 +426274,21 @@
         "source": "desert-ant-labs",
         "target": "sovereign-ai-club-september-9-2026",
         "kind": "topic"
+      },
+      {
+        "source": "desert-ant-labs",
+        "target": "local-ai",
+        "kind": "wiki"
+      },
+      {
+        "source": "desert-ant-labs",
+        "target": "open-models",
+        "kind": "wiki"
+      },
+      {
+        "source": "desert-ant-labs",
+        "target": "models-research",
+        "kind": "wiki"
       },
       {
         "source": "diffusiongemma",
@@ -428459,6 +428726,21 @@
         "kind": "topic"
       },
       {
+        "source": "malecns",
+        "target": "google",
+        "kind": "wiki"
+      },
+      {
+        "source": "malecns",
+        "target": "models-research",
+        "kind": "wiki"
+      },
+      {
+        "source": "malecns",
+        "target": "world-models",
+        "kind": "wiki"
+      },
+      {
         "source": "maple-ai",
         "target": "confidential-inference",
         "kind": "wiki"
@@ -428877,6 +429159,26 @@
         "source": "minicpm5",
         "target": "sovereign-ai-club-september-9-2026",
         "kind": "topic"
+      },
+      {
+        "source": "minicpm5",
+        "target": "open-models",
+        "kind": "wiki"
+      },
+      {
+        "source": "minicpm5",
+        "target": "local-ai",
+        "kind": "wiki"
+      },
+      {
+        "source": "minicpm5",
+        "target": "inference-optimization",
+        "kind": "wiki"
+      },
+      {
+        "source": "minicpm5",
+        "target": "models-research",
+        "kind": "wiki"
       },
       {
         "source": "minimax",
@@ -432114,6 +432416,26 @@
         "kind": "topic"
       },
       {
+        "source": "socket",
+        "target": "supply-chain-security",
+        "kind": "wiki"
+      },
+      {
+        "source": "socket",
+        "target": "agent-security",
+        "kind": "wiki"
+      },
+      {
+        "source": "socket",
+        "target": "security",
+        "kind": "wiki"
+      },
+      {
+        "source": "socket",
+        "target": "coding-agents",
+        "kind": "wiki"
+      },
+      {
         "source": "sovereign-ai-club-april-1-2026",
         "target": "agent-infrastructure",
         "kind": "topic"
@@ -432700,6 +433022,11 @@
       },
       {
         "source": "sovereign-ai-club-august-26-2026",
+        "target": "heretic",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-august-26-2026",
         "target": "signal",
         "kind": "topic"
       },
@@ -433016,6 +433343,11 @@
       {
         "source": "sovereign-ai-club-december-9-2026",
         "target": "cohere",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-december-9-2026",
+        "target": "compute-strategy",
         "kind": "topic"
       },
       {
@@ -434720,6 +435052,11 @@
       },
       {
         "source": "sovereign-ai-club-november-11-2026",
+        "target": "cisa",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-november-11-2026",
         "target": "claude-code",
         "kind": "topic"
       },
@@ -435005,6 +435342,11 @@
       },
       {
         "source": "sovereign-ai-club-november-25-2026",
+        "target": "confidential-inference",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-november-25-2026",
         "target": "cursor",
         "kind": "topic"
       },
@@ -435071,6 +435413,16 @@
       {
         "source": "sovereign-ai-club-november-25-2026",
         "target": "local-ai",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-november-25-2026",
+        "target": "magnitude",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-november-25-2026",
+        "target": "maple-ai",
         "kind": "topic"
       },
       {
@@ -435485,6 +435837,16 @@
       },
       {
         "source": "sovereign-ai-club-october-21-2026",
+        "target": "metr",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-october-21-2026",
+        "target": "post-quantum-cryptography",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-october-21-2026",
         "target": "cisco",
         "kind": "topic"
       },
@@ -435716,6 +436078,11 @@
       {
         "source": "sovereign-ai-club-september-30-2026",
         "target": "meta-muse",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-september-30-2026",
+        "target": "metr",
         "kind": "topic"
       },
       {
@@ -436062,6 +436429,26 @@
         "source": "spark-x25",
         "target": "sovereign-ai-club-september-9-2026",
         "kind": "topic"
+      },
+      {
+        "source": "spark-x25",
+        "target": "open-models",
+        "kind": "wiki"
+      },
+      {
+        "source": "spark-x25",
+        "target": "local-ai",
+        "kind": "wiki"
+      },
+      {
+        "source": "spark-x25",
+        "target": "inference-optimization",
+        "kind": "wiki"
+      },
+      {
+        "source": "spark-x25",
+        "target": "models-research",
+        "kind": "wiki"
       },
       {
         "source": "speculative-decoding",
@@ -437030,16 +437417,6 @@
       },
       {
         "source": "sovereign-ai-club-november-11-2026",
-        "target": "cisa",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-november-25-2026",
-        "target": "confidential-inference",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-november-11-2026",
         "target": "confidential-inference",
         "kind": "topic"
       },
@@ -437054,43 +437431,13 @@
         "kind": "topic"
       },
       {
-        "source": "sovereign-ai-club-august-26-2026",
-        "target": "heretic",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-november-25-2026",
-        "target": "magnitude",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-november-25-2026",
-        "target": "maple-ai",
-        "kind": "topic"
-      },
-      {
         "source": "sovereign-ai-club-june-10-2026",
         "target": "mellum",
         "kind": "topic"
       },
       {
-        "source": "sovereign-ai-club-october-21-2026",
-        "target": "metr",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-september-30-2026",
-        "target": "metr",
-        "kind": "topic"
-      },
-      {
         "source": "sovereign-ai-club-july-22-2026",
         "target": "ornith",
-        "kind": "topic"
-      },
-      {
-        "source": "sovereign-ai-club-october-21-2026",
-        "target": "post-quantum-cryptography",
         "kind": "topic"
       },
       {
@@ -437114,7 +437461,7 @@
     "pageCount": 229,
     "topicCount": 420,
     "rawPageCount": 0,
-    "linkCount": 2928,
+    "linkCount": 2948,
     "sourceRecordCount": 17,
     "sourceLinkCount": 2507,
     "unresolvedLinkCount": 0,
