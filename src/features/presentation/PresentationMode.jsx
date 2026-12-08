@@ -1,9 +1,11 @@
-import { useEffect, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { COMMUNITY_SLOT_LABEL, TRACK_CATEGORY } from "../../app/constants.js";
 import { useModalFocus } from "../../lib/useModalFocus.js";
 import SovereignWallpaper from "../brand/SovereignWallpaper.jsx";
 import { buildSlides } from "./slides.js";
 import { TopicMedia } from "./content.jsx";
+import RelatedWikiSpine from "./RelatedWikiSpine.jsx";
+import { findRelatedPastTopics } from "./relatedWikiTopics.js";
 
 function PresentationSlide({ slide, isFinale }) {
   const trackSlug = slide.type === "meetup-intro"
@@ -119,6 +121,7 @@ export default function PresentationMode({
   meetup,
   currentIndex,
   includeOpenCommunitySlot = false,
+  wikiManifest = null,
   onNavigate,
   onExit,
 }) {
@@ -129,9 +132,28 @@ export default function PresentationMode({
   const visitedRef = useRef(new Set());
   const touchStartRef = useRef(null);
   const overlayRef = useRef(null);
+  const [isRelatedOpen, setIsRelatedOpen] = useState(false);
   const slide = slides[currentIndex];
 
-  useModalFocus(overlayRef, Boolean(slide), onExit);
+  const relatedPast = useMemo(
+    () => findRelatedPastTopics(wikiManifest, meetup, slide, { limit: 5 }),
+    [meetup, slide, wikiManifest],
+  );
+
+  useEffect(() => {
+    setIsRelatedOpen(false);
+  }, [currentIndex, meetup?.id]);
+
+  const handleModalEscape = () => {
+    if (isRelatedOpen) {
+      setIsRelatedOpen(false);
+      return;
+    }
+
+    onExit();
+  };
+
+  useModalFocus(overlayRef, Boolean(slide), handleModalEscape);
 
   const isFirstVisit = !visitedRef.current.has(currentIndex);
   visitedRef.current.add(currentIndex);
@@ -196,12 +218,15 @@ export default function PresentationMode({
       } else if (event.key === "ArrowLeft") {
         event.preventDefault();
         goPrev();
+      } else if ((event.key === "r" || event.key === "R") && relatedPast.items.length > 0) {
+        event.preventDefault();
+        setIsRelatedOpen((open) => !open);
       }
     };
 
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [currentIndex, isFirst, isLast, onExit, onNavigate]);
+  }, [currentIndex, isFirst, isLast, onExit, onNavigate, relatedPast.items.length]);
 
   useEffect(() => {
     if (window.twttr?.widgets?.load) {
@@ -272,6 +297,14 @@ export default function PresentationMode({
             isFinale={isFinale}
           />
         </div>
+
+        <RelatedWikiSpine
+          items={relatedPast.items}
+          meetupCount={relatedPast.meetupCount}
+          isOpen={isRelatedOpen}
+          onToggle={() => setIsRelatedOpen((open) => !open)}
+          onClose={() => setIsRelatedOpen(false)}
+        />
 
         <button
           className="pres-nav pres-nav--next"

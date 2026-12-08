@@ -362,6 +362,7 @@ export default function App() {
             meetup={presentationState.meetup}
             currentIndex={presentationState.slideIndex}
             includeOpenCommunitySlot={presentationState.meetup.id === nextMeetup?.id}
+            wikiManifest={wikiManifest}
             onNavigate={(slideIndex) => openPresentation(presentationState.meetup, slideIndex)}
             onExit={() => closePresentation(presentationState.meetup)}
           />
@@ -382,6 +383,7 @@ export default function App() {
           meetup={presentationState.meetup}
           currentIndex={presentationState.slideIndex}
           includeOpenCommunitySlot={presentationState.meetup.id === nextMeetup?.id}
+          wikiManifest={wikiManifest}
           onNavigate={(slideIndex) => openPresentation(presentationState.meetup, slideIndex)}
           onExit={() => closePresentation(presentationState.meetup)}
         />
