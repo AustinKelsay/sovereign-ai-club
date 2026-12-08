@@ -14,6 +14,7 @@ Coding Agents covers CLI agents, IDE-adjacent agents, local agent runtimes, agen
 ## Mentioned In
 
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Open model releases**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **UC pays OpenAI $1.2M a year over faculty objections**, **Claude writes every weight of a tiny looped maze solver**, and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**.
@@ -29,7 +30,7 @@ Coding Agents covers CLI agents, IDE-adjacent agents, local agent runtimes, agen
 - [[Sovereign AI Club - May 13, 2026]]: **Claude as bitcoin wallet forensics**, **Matt Pocock, prompts better than me.**, **Sandcastle**, **The agent harness belongs outside the sandbox**, **Attune patches the open-model tool-call boundary**, **ProgramBench says agents still cannot rebuild software**, **Closed model releases**, and **Cursor + Claude deletes PocketOS production data**; **Agents as fields**.
 - [[Sovereign AI Club - April 15, 2026]]: **Open model releases**, **Anthropic vs OpenClaw keeps escalating**, and **Everybody wants an agent story now**.
 - [[Sovereign AI Club - April 1, 2026]]: **Free coding agent with ad model**, **Chrome DevTools MCP**, **Zai launches AutoClaw**, **Ollama launches Pi**, **Claude Code gets computer use**, **Claude Code source leaked via npm sourcemap**, and **Open model releases**.
-- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **Claude Code + Codex updates roundup**, and **OpenClaw pairing bench**.
+- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **Claude Code + Codex updates roundup**, and **OpenClaw pairing bench**; **Meta's "Moltbook"**.
 
 ## Related
 

@@ -78,8 +78,8 @@ Track & recurring domain tags:
 - `local-builds`, `agent-infrastructure`, `models-research`, `security`, `big-tech-moves`
 - `local-ai`, `open-models`, `open-source`, `coding-agents`, `privacy`, `inference-optimization`, `compute-strategy`, `hardware`
 - `agent-security`, `supply-chain`, `sandboxing`, `agent-memory`, `agent-cost-controls`, `mcp`
-- `ai-governance`, `ai-benchmarks-evals`, `licensing`, `uncensoring`, `interpretability`, `formal-math`, `cryptography`, `decentralized`
-- `voice-speech`, `multimodal`, `physical-ai`
+- `ai-governance`, `ai-benchmarks-evals`, `licensing`, `uncensoring`, `fine-tuning`, `interpretability`, `formal-math`, `cryptography`, `decentralized`
+- `voice-speech`, `image-video`, `multimodal`, `physical-ai`
 
 ## Page Thresholds
 

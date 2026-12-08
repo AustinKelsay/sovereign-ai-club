@@ -3,7 +3,7 @@ title: Claude Code
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, product, coding-agents, agent-infrastructure, security, mcp]
+tags: [entity, product, coding-agents, agent-infrastructure, security, mcp, agent-security]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: Inception
 created: 2026-09-08
-updated: 2026-10-21
+updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research]
+tags: [entity, company, model, models-research, inference-optimization]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
@@ -19,3 +19,6 @@ Inception develops Mercury diffusion language models. Its September 8, 2026 Merc
 ## Related
 
 - [[Models & Research]]
+- [[Inference Optimization]]
+- [[AI Benchmarks & Evals]]
+- [[Agent Infrastructure]]

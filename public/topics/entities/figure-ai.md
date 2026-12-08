@@ -1,9 +1,9 @@
 ---
 title: Figure AI
 created: 2026-05-27
-updated: 2026-05-27
+updated: 2026-12-08
 type: entity
-tags: [entity, company, agent-infrastructure, models-research]
+tags: [entity, company, agent-infrastructure, models-research, physical-ai]
 sources: [raw/articles/2026-05-27-link-records.md]
 ---
 

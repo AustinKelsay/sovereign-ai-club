@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Agent Infrastructure
 
-Agent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing.
+Agent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing. Across late 2026, discussions centered on [[Agent Sandboxing]] standards (Google Agent Substrate and [[NVIDIA]] OpenShell donated to CNCF; [[Unkernel]] v0.3 booting [[Linux]] in a browser tab), desktop streaming (`screen-relay`), minimal vs. full harnesses ([[FreeHand]] and [[Hugging Face]]'s `harness-hub`), and hosted background loops ([[Google]]'s Stitch Loop).
 
 ## Mentioned In
 

@@ -3,7 +3,7 @@ title: Spellbreaker
 created: 2026-12-08
 updated: 2026-12-08
 type: entity
-tags: [entity, product, open-source, local-ai, models-research, uncensoring, ai-benchmarks-evals, interpretability, local-builds]
+tags: [entity, product, open-source, local-ai, models-research, uncensoring, ai-benchmarks-evals, interpretability, local-builds, fine-tuning]
 sources: [raw/articles/2026-12-09-link-records.md]
 ---
 

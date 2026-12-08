@@ -9,7 +9,7 @@ sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-
 
 # Moonshot AI
 
-Moonshot AI is a recurring Sovereign AI Club entity for Kimi model releases, coding-agent workflows, and open-weight frontier competition.
+Moonshot AI is a recurring Sovereign AI Club entity for [[Kimi]] model releases, coding-agent workflows, and open-weight frontier competition. Across late 2026, Moonshot shipped Kimi K3 (used in Bitcoin red-team exercises and hobbyist VRAM streaming) and November's Kimi K3.1 Pro release while navigating US distillation accusations and [[Anthropic]]'s claims regarding quiet Claude serving.
 
 ## Mentioned In
 

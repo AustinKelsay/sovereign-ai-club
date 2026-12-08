@@ -3,7 +3,7 @@ title: Model Uncensoring
 created: 2026-12-08
 updated: 2026-12-08
 type: concept
-tags: [concept, models-research, local-ai, open-models, uncensoring, security]
+tags: [concept, models-research, local-ai, open-models, uncensoring, security, fine-tuning]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 

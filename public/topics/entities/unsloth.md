@@ -3,7 +3,7 @@ title: Unsloth
 created: 2026-10-21
 updated: 2026-12-08
 type: entity
-tags: [entity, company, local-ai, open-source, inference-optimization, open-models]
+tags: [entity, company, local-ai, open-source, inference-optimization, open-models, fine-tuning]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 

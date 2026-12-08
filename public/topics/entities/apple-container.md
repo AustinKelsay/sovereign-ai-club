@@ -3,7 +3,7 @@ title: Apple Container
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, product, agent-infrastructure, security, hardware, agent-security, sandboxing]
+tags: [entity, product, agent-infrastructure, security, hardware, agent-security, sandboxing, coding-agents]
 sources: [raw/articles/2026-06-24-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: Ornith
 created: 2026-08-26
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, coding-agents, local-ai]
+tags: [entity, model, open-source, coding-agents, local-ai, open-models]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: Laguna S 2.1
 created: 2026-08-04
-updated: 2026-08-04
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, coding-agents, models-research]
+tags: [entity, model, open-source, coding-agents, models-research, open-models]
 sources: [raw/articles/2026-08-05-link-records.md]
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: Antares
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-08
 type: entity
-tags: [entity, model, security, open-source]
+tags: [entity, model, security, open-source, open-models, coding-agents]
 sources: [raw/articles/2026-07-22-link-records.md]
 ---
 

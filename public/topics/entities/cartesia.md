@@ -18,3 +18,7 @@ Cartesia develops speech models including Sonic. Sonic-3.6 became generally avai
 ## Related
 
 - [[Models & Research]]
+- [[Voice & Speech AI]]
+- [[Fish Audio]]
+- [[Gradium]]
+- [[Cohere Transcribe Arabic]]

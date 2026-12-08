@@ -3,7 +3,7 @@ title: Cua
 created: 2026-10-20
 updated: 2026-12-08
 type: entity
-tags: [entity, company, product, agent-infrastructure, open-source, multimodal]
+tags: [entity, company, product, agent-infrastructure, open-source, multimodal, mcp]
 sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md]
 ---
 

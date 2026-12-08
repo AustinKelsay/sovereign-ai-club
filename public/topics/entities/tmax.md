@@ -1,9 +1,9 @@
 ---
 title: TMax
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research, open-source, coding-agents]
+tags: [entity, model, models-research, open-source, coding-agents, open-models]
 sources: [raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 

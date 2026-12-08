@@ -4,7 +4,7 @@ created: 2026-12-08
 updated: 2026-12-08
 type: entity
 tags: [entity, tool, open-source, local-ai, inference-optimization, hardware, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # MLX
@@ -15,7 +15,9 @@ In Sovereign AI Club meetups, MLX recurred as the main local-inference counterpa
 
 ## Mentioned In
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
+- [[Sovereign AI Club - October 21, 2026]]: **TensorFold vs. oMLX on an M5 Ultra Studio**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.
 - [[Sovereign AI Club - July 8, 2026]]: **Gemma 4 gives React Native an offline agent loop**.
 - [[Sovereign AI Club - April 1, 2026]]: **Osaurus local AI suite**.

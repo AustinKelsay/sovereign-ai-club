@@ -3,7 +3,7 @@ title: OpenCode
 created: 2026-10-19
 updated: 2026-12-08
 type: entity
-tags: [entity, product, coding-agents, security, mcp]
+tags: [entity, product, coding-agents, security, mcp, agent-security]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 

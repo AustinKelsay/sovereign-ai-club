@@ -3,7 +3,7 @@ title: Inkling
 created: 2026-07-22
 updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research, open-source, uncensoring, open-models]
+tags: [entity, model, models-research, open-source, uncensoring, open-models, fine-tuning]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 

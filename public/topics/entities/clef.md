@@ -1,9 +1,9 @@
 ---
 title: Clef
 created: 2026-10-19
-updated: 2026-10-21
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, agent-infrastructure]
+tags: [entity, model, open-source, agent-infrastructure, open-models, multimodal, voice-speech]
 sources: [raw/articles/2026-10-21-link-records.md]
 ---
 

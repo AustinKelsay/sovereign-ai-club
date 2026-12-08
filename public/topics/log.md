@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] garden | Second-pass Luna Codex swarm audit: 11 new pages, Dec 9 spine sharpening, stale-prose refreshes, and tag cleanup
+
+- Created 5 new entity pages (`[[Alibaba]]`, `[[ByteDance]]`, `[[1Password]]`, `[[TurboQuant]]`, `[[Ethereum]]`), 5 new concept pages (`[[Browser & Computer Use]]`, `[[Model Weight Editing]]`, `[[Reward Hacking & Eval Gaming]]`, `[[Image & Video Generation]]`, `[[Model Quantization]]`), and the wiki's first comparison page (`[[Agent Sandbox Stacks]]`), registered in `index.md` (`Total pages: 262`).
+- Fixed 2 false-positive links (`[[OpenAI]]` on `mesh-llm` compatibility in `2026-04-15.md` and `[[Bitcoin]]` on "Bitcoin Park" in `2026-09-30.md`) and added targeted cross-meetup links across `2026-03-18.md`–`2026-12-09.md` to sharpen December 9 Presentation Mode "Previously On…" threads (connecting `BN254` ↔ Oct 21 Justin Drake `ECDSA`, `Plato's Key`/`Theta` ↔ Nov 11/25 weight editing, `Unkernel`/`Lumine 2` ↔ `screen-relay`/`Chrome DevTools MCP`, `Malicious GGUFs` ↔ LoRA/Lazarus weight backdoors, `Pipedream`/`OpenHands` ↔ `1Password`/`Railway`/`Optimizely`, and `MisalignmentBench` ↔ `Vals`/reward-hacking threads).
+- Expanded sparse `## Related` sections (`[[Cartesia]]`, `[[Inception]]`, `[[Midjourney]]`), closed 3 missing companion cross-links (`[[Cloudflare OS]]` → `[[Cloudflare]]`, `[[NVIDIA]]` → `[[DGX Spark]]`, `[[OpenAI]]` → `[[OpenAI Presence]]`), refreshed stale overviews on 7 high-frequency pages (`[[Moonshot AI]]`, `[[Apple]]`, `[[Ollama]]`, `[[Z.ai]]`, `[[Agent Payments]]`, `[[Agent Infrastructure]]`, `[[Agent Security]]`), and refined frontmatter tags across 39 pages (folding `neuroscience` and `reverse-engineering` and adding canonical `image-video` and `fine-tuning` categories).
+
 ## [2026-12-08] garden | Full-wiki gardening pass: 20 new core pages, cross-meetup wikilink backfill, and normalized tag taxonomy
 
 - Created 12 new durable entity pages (`[[llama.cpp]]`, `[[Model Context Protocol]]`, `[[GitHub]]`, `[[Lean]]`, `[[Bitcoin]]`, `[[Nostr]]`, `[[Linux]]`, `[[MLX]]`, `[[DGX Spark]]`, `[[GGUF]]`, `[[Cloudflare]]`, `[[Rust]]`) and 8 new concept pages (`[[Model Uncensoring]]`, `[[Agent Memory]]`, `[[Agent Sandboxing]]`, `[[Voice & Speech AI]]`, `[[Mechanistic Interpretability]]`, `[[Vulnerability Patching]]`, `[[Open-Weight Licensing]]`, `[[Local Hardware]]`) and registered all 20 in `index.md` (`Total pages: 251`).

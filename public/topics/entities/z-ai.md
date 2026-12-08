@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Z.ai
 
-Z.ai is a recurring Sovereign AI Club entity for GLM model releases, coding-agent workflows, and local agent deployment tooling.
+Z.ai is a recurring Sovereign AI Club entity for [[GLM]] model releases, coding-agent workflows, and local agent deployment tooling. In late 2026, Z.ai open-sourced its ZCode client under Apache 2.0 after a workspace-upload controversy (September 30), teased GLM-5.4 in November, and drew December 9 attention when [[Google|Google Cloud]] began selling GLM 5.2 [[Model Distillation|distillation]]—earning praise from [[Hugging Face]]'s Clem Delangue.
 
 ## Mentioned In
 

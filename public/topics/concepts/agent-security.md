@@ -9,12 +9,13 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Agent Security
 
-Agent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems.
+Agent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.
 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**.
+
+- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.
 - [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.
 - [[Sovereign AI Club - October 21, 2026]]: **ProjectDiscovery's $50 LoRA backdoor**, **Cantina's apex-flash-1**, **Anthropic's IoT self-replication eval**, **OpenCode distillation attack**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.

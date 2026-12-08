@@ -3,7 +3,7 @@ title: Midjourney
 created: 2026-06-24
 updated: 2026-12-08
 type: entity
-tags: [entity, company, product, compute-strategy, multimodal]
+tags: [entity, company, product, compute-strategy, multimodal, image-video]
 sources: [raw/articles/2026-06-24-link-records.md]
 ---
 
@@ -18,3 +18,7 @@ Midjourney is an AI research lab and image-generation product company that becam
 ## Related
 
 - [[Compute Strategy]]
+- [[Image & Video Generation]]
+- [[Physical AI]]
+- [[World Models]]
+- [[FLUX 3]]

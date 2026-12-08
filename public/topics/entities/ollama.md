@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Ollama
 
-Ollama is a local-model runtime and distribution surface that keeps showing up when open weights become one-command desktop or CLI workflows.
+Ollama is a local-model runtime and distribution surface that keeps showing up when open weights become one-command desktop or CLI workflows. In late 2026, Ollama appeared as a target backend in [[Google]]'s open-source `gBench` local-model evaluation suite (November 25) and surfaced in December 9's malicious [[GGUF]] audit after an Ollama mirror of a flagged [[Hugging Face]] repo remained reachable days after takedown.
 
 ## Mentioned In
 

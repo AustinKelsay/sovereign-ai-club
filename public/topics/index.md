@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-08 | Total pages: 251
+> Last updated: 2026-12-08 | Total pages: 262
 
 ## Meetups
 
@@ -25,8 +25,10 @@
 
 ## Entities
 
+- [[1Password]]
 - [[Abliterlitics]]
 - [[AirLLM]]
+- [[Alibaba]]
 - [[AlphaEvolve]]
 - [[Amazon]]
 - [[AMD]]
@@ -47,6 +49,7 @@
 - [[Broadcom]]
 - [[BTL-3]]
 - [[Buzz]]
+- [[ByteDance]]
 - [[Cartesia]]
 - [[Character.AI]]
 - [[Christopher David]]
@@ -74,6 +77,7 @@
 - [[Dots]]
 - [[DwarfStar]]
 - [[Etched]]
+- [[Ethereum]]
 - [[Figure AI]]
 - [[Fish Audio]]
 - [[FLUX 3]]
@@ -189,6 +193,7 @@
 - [[TMax]]
 - [[Tristan Buckmaster]]
 - [[TurboFieldfare]]
+- [[TurboQuant]]
 - [[Unbroker]]
 - [[Underdog]]
 - [[Unkernel]]
@@ -218,18 +223,22 @@
 - [[AI SaaS Supply Chain]]
 - [[AI Signal Discovery]]
 - [[Big Tech Moves]]
+- [[Browser & Computer Use]]
 - [[Coding Agents]]
 - [[Company Brain]]
 - [[Compute Strategy]]
 - [[Confidential Inference]]
 - [[Humanoid Robotics]]
+- [[Image & Video Generation]]
 - [[Inference Optimization]]
 - [[Local AI]]
 - [[Local Builds & Projects]]
 - [[Local Hardware]]
 - [[Mechanistic Interpretability]]
 - [[Model Distillation]]
+- [[Model Quantization]]
 - [[Model Uncensoring]]
+- [[Model Weight Editing]]
 - [[Models & Research]]
 - [[Open Models]]
 - [[Open-Weight Licensing]]
@@ -237,6 +246,7 @@
 - [[Post-Quantum Cryptography]]
 - [[Privacy Tooling]]
 - [[Recursive Language Models]]
+- [[Reward Hacking & Eval Gaming]]
 - [[Security]]
 - [[Speculative Decoding]]
 - [[Supply Chain Security]]
@@ -267,7 +277,7 @@
 
 ## Comparisons
 
-No durable comparison pages yet.
+- [[Agent Sandbox Stacks]]
 
 ## Queries
 

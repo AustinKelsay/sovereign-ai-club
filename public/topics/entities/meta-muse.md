@@ -3,7 +3,7 @@ title: Meta Muse
 created: 2026-07-08
 updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research, coding-agents, licensing]
+tags: [entity, model, models-research, coding-agents, licensing, image-video]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 

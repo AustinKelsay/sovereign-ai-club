@@ -1,9 +1,9 @@
 ---
 title: BTL-3
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-08
 type: entity
-tags: [entity, model, models-research, open-source]
+tags: [entity, model, models-research, open-source, local-ai]
 sources: [raw/articles/2026-07-22-link-records.md]
 ---
 

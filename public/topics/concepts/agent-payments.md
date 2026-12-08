@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-06-24-link-
 
 # Agent Payments
 
-Agent Payments covers payment rails, spend limits, API purchasing, subscription bridges, Bitcoin settlement, and checkout flows that let agents buy tools, pay providers, or consume paid services without giving them unlimited authority.
+Agent Payments covers payment rails, spend limits, API purchasing, subscription bridges, [[Bitcoin]] settlement, and checkout flows that let agents buy tools, pay providers, or consume paid services without giving them unlimited authority. By December 2026, this thread expanded from `402 Index`, [[OpenAgents]] paying training runs in sats, and [[Hermes Agent]]'s Stripe wallet to [[Routstr]] (`routstrd`), enabling pay-per-request AI inference in sats over [[Nostr]] and Cashu e-cash tokens as a counterweight to cloud-KYC proposals.
 
 ## Mentioned In
 

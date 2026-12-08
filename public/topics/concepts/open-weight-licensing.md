@@ -16,11 +16,12 @@ Sovereign AI Club evaluates every major "open" launch through this lens—from [
 ## Mentioned In
 
 
+
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.
-- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**.
+- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.
 - [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.
-- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**.
-- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**.
+- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**; **DHS orders DeepSeek out of federal civilian IT**.
+- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.
 - [[Sovereign AI Club - July 22, 2026]]: **Anthropic's $1.5B copyright settlement gets final approval**; **Gigatoken pushes tokenization into GB/s**.
 - [[Sovereign AI Club - May 27, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.

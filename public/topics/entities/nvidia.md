@@ -44,3 +44,6 @@ NVIDIA is a recurring Sovereign AI Club entity for compute strategy, AI factory 
 - [[CWIP]]
 - [[Gemma]]
 - [[Vera Rubin]]
+- [[DGX Spark]]
+- [[Local Hardware]]
+- [[Agent Sandboxing]]

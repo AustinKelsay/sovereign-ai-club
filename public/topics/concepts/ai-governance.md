@@ -16,7 +16,8 @@ In December 2026, federal AI oversight crystallized around three competing pushe
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**.
+
+- [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**; **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell**.
 - [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, and **UC pays OpenAI $1.2M a year over faculty objections**; **Hackers breach an unclassified CIA and ODNI intelligence network**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.
 - [[Sovereign AI Club - October 21, 2026]]: **PHP's two critical bugs: update now, and Brockman floats remote patching**, **China's draft AI export catalog, Announcement No. 48**, **DHS orders DeepSeek out of federal civilian IT**, and **Jasmine Wang's account of her OpenAI firing**.

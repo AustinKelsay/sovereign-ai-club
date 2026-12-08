@@ -1,9 +1,9 @@
 ---
 title: Kolibri
 created: 2026-10-19
-updated: 2026-11-24
+updated: 2026-12-08
 type: entity
-tags: [entity, model, open-source, models-research]
+tags: [entity, model, open-source, models-research, open-models]
 sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 

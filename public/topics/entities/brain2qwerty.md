@@ -1,9 +1,9 @@
 ---
 title: Brain2Qwerty
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
-tags: [entity, project, models-research]
+tags: [entity, project, models-research, multimodal]
 sources: [raw/articles/2026-07-08-link-records.md]
 ---
 
