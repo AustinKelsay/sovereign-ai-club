@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Expand Dec 9 Patch list with record 1,541-CVE Patch Tuesday, Accenture AI-assisted MiCollab report, and 20 CISA KEVs
+
+- Retitled and expanded **Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and reciprocal `Mentioned In` entries (`Security`, `Microsoft`), adding Microsoft's record Dec 8 Patch Tuesday (1,541 flaws / 1,329 Microsoft-product CVEs), Accenture APEX Labs' AI-assisted MiCollab intrusion report (`CVE-2026-133323`), CISA's 20 KEV additions since Nov 25 under 3-day BOD 26-04 deadlines (still-unpatched Exchange OWA `CVE-2026-145693`, Azure APIM `CVE-2026-139934`, Vates Xen Orchestra `CVE-2026-133469`, HPE Juniper `CVE-2026-103406`), and builder patches for JetBrains TeamCity (`CVE-2026-136858`) and n8n (`GHSA-w6f8-8qh4-h3j4`).
+
 ## [2026-12-08] update | Expand MisalignmentBench / Claude sabotage slide with IntentBench, Gray Swan, Schirano, Arbus statement, and @bitcoinplebdev
 
 - Updated **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`: fixed Edwin Arbus's link to his actual 2.4M-view Nov 28 "overcaution" statement (`2126507795642187855`), and added Austin's own Claude-thread audit (`@bitcoinplebdev/status/2127542399748407589`), Pietro Schirano (`@skirano`), Writer's IntentBench (`i-know-better-than-you.com`, `Writer/IntentBench`, `@waseem_s`), Gray Swan's reward-hacking tracker (`grayswan.ai/hazards/reward-hacking`), Tim Sweeney & John Schulman's replies, Kozloski's receipts thread, and Xinya Du's original + Dec 3 update.

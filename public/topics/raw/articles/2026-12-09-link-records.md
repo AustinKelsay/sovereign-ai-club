@@ -329,9 +329,21 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/edwinarbus/status/2126776846230688194
 - Post: https://x.com/Xinya16/status/2128489436174504077
 
-### Patch list: CISA adds 10 actively exploited Juniper and Mitel network bugs
+### Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs
 
+- Article: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
+- Article: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
+- Source: https://accenture.github.io/cyber-intelligence/micollab-exploitation/
+- Source: https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
+- Source: https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
 - Source: https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog
+- Source: https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
+- Source: https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478
+- Source: https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/
+- Source: https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/
+- Source: https://github.com/n8n-io/n8n/security/advisories/GHSA-w6f8-8qh4-h3j4
+- Post: https://x.com/BleepinComputer/status/2130378378007998858
+- Post: https://x.com/BleepinComputer/status/2130265039781126586
 
 ## Big Tech Moves
 

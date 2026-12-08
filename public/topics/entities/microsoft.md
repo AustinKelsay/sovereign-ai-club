@@ -17,7 +17,7 @@ In November 2026, Microsoft Research and the Microsoft AI Red Team published Laz
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs**, and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
 - [[Sovereign AI Club - November 25, 2026]]: **Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI**, **Mid-November outages spark a fight over AI-driven patching**, **Closed model releases**, and **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **Patch list: the CVEs attackers used in the last three weeks**.
 - [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.
