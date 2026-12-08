@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Expand Unkernel slide with hardware/Tailscale, Android 17, Docker Hub, and benchmark reality check
+
+- Updated **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md` with Pooya Parsa's Nov 30 USB/Bluetooth/camera/Tailscale video (`@_pi0_`), Aditya's Android 17 demo (`wasmdroid.dev`), Oskar Lebuda's Dec 8 Docker Hub `node:24-alpine` demo, *The Register*'s hands-on coverage, `SXZ.io`'s ~35× Python slowdown reality check, and Dec 8's OpenCode web AI folder commit (`#268`).
+
 ## [2026-12-08] curate | Curate December 9, 2026 meetup board and mirror into Meetup Data
 
 - Created `2026-12-09.md` (24 Topics across all 5 standard Tracks plus Ben Carman's live Spellbreaker presentation in Community Slot) and `raw/articles/2026-12-09-link-records.md` from 58 initial user X links (56 retained, 2 unsourced rumor posts dropped), Ben Carman's Dec 8 Spellbreaker launch (`spellbreak.ai`, MIT `benthecarman/spellbreaker`, `parity-bench`), and two parallel Grok 4.7 origin/rebuttal/release sweeps covering Nov 25 – Dec 8.

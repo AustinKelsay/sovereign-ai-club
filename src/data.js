@@ -135,18 +135,24 @@ export const meetups = [
         items: [
           {
             title: "Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab",
-            description: "Pooya Parsa's Unkernel hit v0.3.0 with Linux 7.3.8, 2x faster 4-CPU boot, zram, Landlock, and full Wayland/X11 desktops running unmodified arm64 Alpine or Debian binaries inside a browser tab with no server. The catch is software emulation overhead for user-space and split licensing—GPL-2.0 for the kernel and emulator, MIT for the TypeScript SDK.",
+            description: "Pooya Parsa's Unkernel hit v0.3.0 with Linux 7.3.8, browser USB/Bluetooth/camera/Tailscale passthrough, zram, Landlock, and full Wayland/X11 desktops—spawning demos from Android 17 (wasmdroid.dev) and OpenCode to unmodified Docker Hub containers inside a tab with no server. The catch is user-space emulation speed: independent benchmarks clock real sub-second boot and 58 ns syscalls, but roughly 35x slower Python loops than native, alongside split GPL-2.0 kernel / MIT SDK licensing.",
             href: "https://unkernel.dev",
             linkPair: [
               "https://docs.unkernel.dev/",
               "https://github.com/pithings/unkernel",
+              "https://wasmdroid.dev",
+              "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+              "https://sxz.io/unkernel-trynix-register-2035-wasm-kernel-emulated-aarch64-programs-python-35x-slower/",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/_pi0_/status/2127204359809221104" },
               { type: "tweet", href: "https://x.com/_pi0_/status/2130086372052459996" },
               { type: "tweet", href: "https://x.com/_pi0_/status/2130290916409946366" },
+              { type: "tweet", href: "https://x.com/AdiTechSavvy/status/2129507631241028027" },
+              { type: "tweet", href: "https://x.com/OskarLebuda/status/2130324023472959963" },
               { type: "tweet", href: "https://x.com/rauchg/status/2126416223592473046" },
             ],
-            notes: "~6.9k GitHub stars; Pooya Parsa (@_pi0_, credited alongside Vercel in docs) pairs Linux 7.3.8 Wasm with the kwemu arm64 emulator plus Wasm SIMD, fs-verity, and HTTP-cache boot. Sharp client-side contrast to cloud agent sandboxes—watch emulation overhead and GPL-2.0 obligations.",
+            notes: "~6.9k GitHub stars; Dec 8 added OpenCode to the web AI folder (#268) alongside zram/zswap and Oskar Lebuda's Docker Hub node:24-alpine demo. SXZ.io's correction of The Register shows 0.24s shell boot and 58 ns syscalls, but 4.3x SHA-256, 23x double math, and ~35x Python slowdowns (competitor TabBench measured 10–48x on shell/Node/ESLint). Great client-side sandbox story—just don't mistake it for native speed.",
           },
           {
             title: "Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi",

@@ -40,8 +40,14 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://unkernel.dev
 - Docs: https://docs.unkernel.dev/
 - Repo: https://github.com/pithings/unkernel
+- Source: https://wasmdroid.dev
+- Article: https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200
+- Blog: https://sxz.io/unkernel-trynix-register-2035-wasm-kernel-emulated-aarch64-programs-python-35x-slower/
+- Post: https://x.com/_pi0_/status/2127204359809221104
 - Post: https://x.com/_pi0_/status/2130086372052459996
 - Post: https://x.com/_pi0_/status/2130290916409946366
+- Post: https://x.com/AdiTechSavvy/status/2129507631241028027
+- Post: https://x.com/OskarLebuda/status/2130324023472959963
 - Post: https://x.com/rauchg/status/2126416223592473046
 
 ### Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi
