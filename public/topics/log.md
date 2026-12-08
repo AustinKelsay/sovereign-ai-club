@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] curate | Curate December 9, 2026 meetup board and mirror into Meetup Data
+
+- Created `2026-12-09.md` (24 Topics across all 5 standard Tracks plus Ben Carman's live Spellbreaker presentation in Community Slot) and `raw/articles/2026-12-09-link-records.md` from 58 initial user X links (56 retained, 2 unsourced rumor posts dropped), Ben Carman's Dec 8 Spellbreaker launch (`spellbreak.ai`, MIT `benthecarman/spellbreaker`, `parity-bench`), and two parallel Grok 4.7 origin/rebuttal/release sweeps covering Nov 25 – Dec 8.
+- Major Grok-verified additions and reframings: Gemini 4 Live/Translate, Ai2's Beyond the Model suite (Olmicro, DR Tulu 2, MolmoWeb 2, Molmo 3), CISA's Nov 25 KEV Juniper/Mitel patch list, Chrome's March 15, 2027 ECDSA P-256 CA distrust and NSA's lab crypto-research pause ask, Filippo Valsorda's NSA reading, Anthropic's official Nov 30 lattice release + GitHub Lean proofs, Erik Voorhees's Venice reply, Daniel Kang's Dec 1 TEE-audit origin thread, Satya Nadella's exact cloud-KYC post, the 108-page SAFE AI Act PDF (`10^26` FLOPs + `$100M` spend vs. Anthropic's `10^25` Hill draft), `harness-adapters-for-all` (`@yb2698`), Pooya Parsa's Unkernel v0.3.0, Lumine 2's open-release arXiv paper (`2612.02332`), and Google Cloud's open-model distillation doc (showing Z.ai GLM 5.2 as its sole distillation teacher).
+- Registered the board in `README.md` and `index.md`, updated reciprocal `Mentioned In` entries and `sources` across all 38 linked concept and entity pages, and mirrored the curated board into `src/data.js`.
+
 ## [2026-11-25] update | Add Ted's free cloud credits & local Qwen slide to Local Builds & Projects
 
 - Added **Ted replaces Claude with free cloud credits and local Qwen** from GitHub issue #64 (`tedthizzy`) to Local Builds & Projects in `2026-11-25.md`, `src/data.js`, `raw/articles/2026-11-25-link-records.md`, and `concepts/local-builds-projects.md`, hosting the interactive HTML slide at `public/slides/2026-11-25/ai-coding-capacity.html` and embedding a 1600×900@2x preview image at `public/images/ted-ai-coding-capacity.png`.

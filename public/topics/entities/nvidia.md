@@ -1,10 +1,10 @@
 ---
 title: NVIDIA
 created: 2026-05-05
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, company, compute, model, agent-infrastructure]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # NVIDIA
@@ -13,6 +13,7 @@ NVIDIA is a recurring Sovereign AI Club entity for compute strategy, AI factory 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, and **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations**.
 - [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.

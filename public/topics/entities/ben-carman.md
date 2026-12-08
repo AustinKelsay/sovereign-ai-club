@@ -1,10 +1,10 @@
 ---
 title: Ben Carman
 created: 2026-06-23
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, local-builds, local-ai]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 
 # Ben Carman
@@ -13,6 +13,7 @@ Ben Carman is a recurring Sovereign AI Club local-builder source for tweet-archi
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**, and **Ben Carman live demo: Spellbreaker & surgical uncensoring**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.
 - [[Sovereign AI Club - June 24, 2026]]: **Ben turns Bwen into Qwenstradamus**.

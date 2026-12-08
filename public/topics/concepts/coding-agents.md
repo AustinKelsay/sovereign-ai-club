@@ -1,10 +1,10 @@
 ---
 title: Coding Agents
 created: 2026-05-05
-updated: 2026-11-25
+updated: 2026-12-08
 type: concept
 tags: [concept, agent-infrastructure, local-builds]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Coding Agents
@@ -13,6 +13,7 @@ Coding Agents covers CLI agents, IDE-adjacent agents, local agent runtimes, agen
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, and **Open model releases**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **UC pays OpenAI $1.2M a year over faculty objections**, **Claude writes every weight of a tiny looped maze solver**, and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**.
 

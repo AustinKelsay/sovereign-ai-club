@@ -1,10 +1,10 @@
 ---
 title: Pi
 created: 2026-10-19
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, product, agent-infrastructure, coding-agents, open-source]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 
 # Pi
@@ -13,6 +13,7 @@ Pi is Earendil's minimal, MIT-licensed agent harness. Pi 1.0, shipped October 1,
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 
 - [[Sovereign AI Club - October 21, 2026]]: **Earendil's Pi 1.0 and Pi Durable** and **Reason Network lets your agents message your teammates' agents**.

@@ -1,10 +1,10 @@
 ---
 title: OpenAI
 created: 2026-05-05
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, company, model, privacy]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # OpenAI
@@ -15,6 +15,7 @@ In November 2026, OpenAI shipped GPT-6.2 Astra and Sol (both Critical cyber; Ast
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws** and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases**, **OpenAI claims 0.2% chain-of-thought leakage in its anti-distillation push**, **UC pays OpenAI $1.2M a year over faculty objections**, **OpenAI pays local AI builders to onboard small businesses**, **OpenAI and Cisco launch Shirudo for agent-written Linux shields**, and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases** and **OpenAI claims three discoveries, including a refutation of ETH**.
 

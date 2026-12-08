@@ -1,10 +1,10 @@
 ---
 title: Models & Research
 created: 2026-06-24
-updated: 2026-11-25
+updated: 2026-12-08
 type: concept
 tags: [concept, track, models-research, model]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Models & Research
@@ -15,6 +15,7 @@ Biweekly model launches live under two official Release Roundup Topics titled ex
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Plato's Key and Ridge grafting bridge models without gradients**, **Weight Space Labs ships Theta to read and write model weights**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof**, **Praxis brings general witness encryption down to 8 GB**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Vals launches a public ledger of models caught cheating**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, **Viral agent-swarm demos: 1:1 Minecraft Earth and P=NP live**, **Google open-sources gBench to test local open models**, **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**, **Claude writes every weight of a tiny looped maze solver**, and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**, **Open model releases**, **Latent Sparse Attention: cheaper attention at 10 million tokens**, **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**, **OpenAI claims three discoveries, including a refutation of ETH**, **An agent drove a gene-therapy injection into a mouse's brain**, and **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.
 

@@ -1,10 +1,10 @@
 ---
 title: Granite
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-12-08
 type: entity
 tags: [entity, model, models-research]
-sources: [raw/articles/2026-09-09-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
 # Granite
@@ -13,6 +13,7 @@ Granite is IBM’s model family. Official September 2026 MLX packages for Granit
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 9, 2026]]: **Open model releases**.
 
 ## Related

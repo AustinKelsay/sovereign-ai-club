@@ -1,10 +1,10 @@
 ---
 title: OpenRouter
 created: 2026-06-24
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, company, agent-infrastructure, models-research]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-06-24-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-06-24-link-records.md]
 ---
 
 # OpenRouter
@@ -15,6 +15,7 @@ In November 2026, after Dragos seeded two million canary prompts and caught infe
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen** and **Canary prompts expose broken Zero Data Retention across AI routers**.
 - [[Sovereign AI Club - June 24, 2026]]: **One API, many models becomes the frontier wrapper**.
 

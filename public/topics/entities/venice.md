@@ -1,10 +1,10 @@
 ---
 title: Venice
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-08
 type: entity
 tags: [entity, company, privacy, local-ai, big-tech-moves]
-sources: [raw/articles/2026-07-08-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-07-08-link-records.md]
 ---
 
 # Venice
@@ -13,6 +13,7 @@ Venice is a privacy-positioned AI platform that matters to the wiki when private
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**.
 - [[Sovereign AI Club - July 8, 2026]]: **Venice raises VC on the privacy pitch**.
 
 ## Related

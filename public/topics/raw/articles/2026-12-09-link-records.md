@@ -1,0 +1,289 @@
+---
+title: Sovereign AI Club - December 9, 2026 - Link Records
+created: 2026-12-08
+updated: 2026-12-08
+type: summary
+tags: [source-record]
+sources: []
+---
+
+# Sovereign AI Club - December 9, 2026 - Link Records
+
+Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. Topic sources accessed and verified December 8, 2026. X post text was read through FxTwitter and verified against primary sources and Grok 4.7 X search; canonical URLs are preserved. Maker benchmarks, licenses, incident attributions, and unreviewed papers remain attributed to their publishers. No full third-party text is archived.
+
+- Meetup RSVP (Luma): https://luma.com/px0i115w
+- Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
+
+## Local Builds & Projects
+
+### Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals
+
+- Blog: https://spellbreak.ai/blog/how-spellbreaker-works/
+- Source: https://spellbreak.ai/
+- Repo: https://github.com/benthecarman/spellbreaker
+- Repo: https://github.com/benthecarman/parity-bench
+- Source: https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored
+- Source: https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF
+- Source: https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-MLX-4bit
+- Post: https://x.com/benthecarman/status/2130344431173976560
+- Post: https://x.com/benthecarman/status/2128884124593107338
+
+### AITX announces the Texas AI Summit for local builders
+
+- Source: https://www.aitxcommunity.com/
+- Post: https://x.com/michaeldaigler_/status/2129955450888004023
+
+## Agent Infrastructure
+
+### Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab
+
+- Source: https://unkernel.dev
+- Docs: https://docs.unkernel.dev/
+- Repo: https://github.com/pithings/unkernel
+- Post: https://x.com/_pi0_/status/2130086372052459996
+- Post: https://x.com/_pi0_/status/2130290916409946366
+- Post: https://x.com/rauchg/status/2126416223592473046
+
+### Hugging Face ships six RL harness adapters for Inkling 2 Mini—including Pi
+
+- Blog: https://huggingface.co/blog/harness-adapters-for-all
+- Source: https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
+- Source: https://huggingface.co/datasets/harness-hub/UltraTerminals
+- Post: https://x.com/yb2698/status/2129969457330344412
+- Post: https://x.com/ClementDelangue/status/2127438618348146891
+
+### Google's Stitch Loop pitches a hosted background agent to clean up AI slop
+
+- Blog: https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/
+- Source: https://stitch.google.com/loop/
+- Post: https://x.com/stitchbygoogle/status/2123100817863663686
+- Post: https://x.com/GoogleLabs/status/2123102389775573314
+- Post: https://x.com/tokumin/status/2130045096527892760
+
+## Models & Research
+
+### Closed model releases
+
+- Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+- Blog: https://www.minimax.io/blog/m4
+- Source: https://openrouter.ai/minimax/minimax-m4
+- Post: https://x.com/MiniMax_AI/status/2128508504067436763
+- Blog: https://z.ai/blog/glm-5.4
+- Post: https://x.com/Zai_org/status/2127978422441767192
+- Source: https://subq.ai
+- Post: https://x.com/alex_whedon/status/2128158992551587996
+- Post: https://x.com/alex_whedon/status/2130070417670836446
+- Post: https://x.com/arihantdeva/status/2130332218900050277
+
+### Open model releases
+
+- Blog: https://www.aboutamazon.com/amazon-ergo
+- Source: https://huggingface.co/Amazon-FMR/Ergo
+- Source: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+- Post: https://x.com/ajassy/status/2127848356768837910
+- Post: https://x.com/awscloud/status/2127853202699661765
+- Source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- Blog: https://qwen.ai/blog?id=qwen4-35b-a3b
+- Blog: https://huggingface.co/blog/qwen4
+- Post: https://x.com/Alibaba_Qwen/status/2128672205282435077
+- Post: https://x.com/huggingface/status/2128682577812914188
+- Post: https://x.com/ArtificialAnlys/status/2128682939198374000
+- Blog: https://allenai.org/blog/beyond-the-model
+- Blog: https://allenai.org/blog/olmicro
+- Source: https://huggingface.co/allenai/olmicro-2.7b-base
+- Blog: https://allenai.org/blog/dr-tulu2
+- Blog: https://allenai.org/blog/molmoweb2
+- Blog: https://allenai.org/blog/molmo3
+- Post: https://x.com/allen_ai/status/2128921067645194431
+- Blog: https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini
+- Source: https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini
+- Post: https://x.com/salesforce/status/2128945306309988731
+- Post: https://x.com/Benioff/status/2128673280483852751
+- Blog: https://mistral.ai/news/mistral-multimodal-embed/
+- Source: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+- Post: https://x.com/MistralAI/status/2127405079850271079
+- Blog: https://blog.google/innovation-and-ai/technology/health/medgemma-2/
+- Source: https://huggingface.co/collections/google/medgemma-2
+- Post: https://x.com/GoogleResearch/status/2128589957921206527
+- Blog: https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work
+- Blog: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+- Source: https://huggingface.co/ibm-granite/granite-docling-v2-2b
+- Source: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+- Post: https://x.com/AntLingAGI/status/2125916926048358827
+
+### Magnitude and MiniMax MFlashKV push LLM inference onto SSDs
+
+- Repo: https://github.com/magnitudedev/magnitude
+- Post: https://x.com/tomgreenwald/status/2129388286355660860
+- Blog: https://www.minimax.io/blog/mflashkv-open
+- Repo: https://github.com/MiniMax-AI/MFlashKV
+- Post: https://x.com/MiniMax_AI/status/2129781908368441380
+- Post: https://x.com/SemiAnalysis_/status/2129754315351052398
+- Post: https://x.com/liquidtrading/status/2129965452554068195
+
+### Plato's Key and Ridge grafting bridge models without gradients
+
+- Blog: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+- Post: https://x.com/viviencheng__/status/2125631050319831474
+- Post: https://x.com/ViC305/status/2126393935207800885
+- Post: https://x.com/GrdrVictor/status/2127247017235878380
+- Post: https://x.com/latakian_/status/2127635696760271007
+
+### Weight Space Labs ships Theta to read and write model weights
+
+- Blog: https://weightspacelabs.ai/theta/
+- Source: https://huggingface.co/weightspacelabs/theta-3B
+- Repo: https://github.com/weightspacelabs/theta
+- Post: https://x.com/WeightSpaceLabs/status/2130286280332505465
+
+### Lumine 2 beats full AAA games from raw pixels on a single RTX 5090
+
+- Paper: https://arxiv.org/abs/2612.02332
+- Source: https://www.lumine2-ai.org/
+- Post: https://x.com/WeihaoTan64/status/2127980313880223900
+
+### Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo
+
+- Repo: https://github.com/p-e-w/heretic
+- Post: https://x.com/Mayhem4Markets/status/2127511847813136582
+- Post: https://x.com/halvarflake/status/2130285887044858286
+- Post: https://x.com/msuiche/status/2130334391033528401
+
+### Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on
+
+- Docs: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning
+- Post: https://x.com/ClementDelangue/status/2126322165364719677
+
+## Security
+
+### Venice AI caught routing "self-hosted" private traffic through third parties
+
+- Blog: https://kendell.dev/blog/venicewrapper/
+- Blog: https://safehivemind.com/posts/private-inference-november-2026
+- Source: https://docs.venice.ai/overview/privacy
+- Post: https://x.com/KTibow/status/2125766657213939943
+- Post: https://x.com/ErikVoorhees/status/2125823429370941902
+- Post: https://x.com/KTibow/status/2125828600977150014
+- Post: https://x.com/zoan37/status/2125967585850401122
+- Post: https://x.com/0xSigil/status/2125768481098584362
+- Post: https://x.com/jperla/status/2125954037631627512
+- Post: https://x.com/DhruTech/status/2125993987115012513
+- Post: https://x.com/socrates1024/status/2127456199830589839
+
+### Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype
+
+- Source: https://bel.belfortlabs.com
+- Source: https://belfortlabs.com
+- Blog: https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/
+- Source: https://www.arcium.com/blackthorn
+- Post: https://x.com/laurensdp/status/2127403163921899857
+- Post: https://x.com/0xkydo/status/2127434271694659919
+- Post: https://x.com/laurensdp/status/2127853674848559466
+- Post: https://x.com/Arcium/status/2126684366218891619
+
+### UIUC breaks six TEE attestation stacks—then ships formally verified ZDR
+
+- Blog: https://ddkang.substack.com/p/how-ai-providers-can-cheat-while
+- Repo: https://github.com/uiuc-kang-lab/attested_code_ai
+- Blog: https://ddkang.substack.com/p/formally-verified-zdr-ai-inference
+- Blog: https://www.intrinsictech.com/blog/provable-zdr
+- Repo: https://github.com/uiuc-kang-lab/verify-zdr
+- Post: https://x.com/ddkang/status/2127897777510215960
+- Post: https://x.com/ddkang/status/2130064205977976901
+
+### Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down
+
+- Source: https://cirg.org/statements/1/
+- Repo: https://github.com/anthropics/formal-math/tree/main/lattices
+- Blog: https://scottaaronson.blog/?p=10405
+- Blog: https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/
+- Post: https://x.com/AnthropicAI/status/2127538548119339339
+- Post: https://x.com/ChrisPeikert/status/2127543051232907656
+- Post: https://x.com/AndrewCurran_/status/2127127873802911864
+- Post: https://x.com/choblin29/status/2127014306990723527
+- Post: https://x.com/moxie/status/2127124315019903338
+- Post: https://x.com/jackhcable/status/2127400925505474972
+- Post: https://x.com/Rob1Ham/status/2127545265510842513
+
+### NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws
+
+- Source: https://www.anthropic.com/news/joint-statement-cryptography
+- Source: https://openai.com/index/joint-statement-recent-advances-cryptography/
+- Source: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- Blog: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+- Blog: https://blog.cloudflare.com/project-quantum-leap/
+- Blog: https://words.filippo.io/nsa-advisory/
+- Paper: https://eprint.iacr.org/2026/3020
+- Post: https://x.com/AnthropicAI/status/2129264898932899987
+- Post: https://x.com/dnvolz/status/2128549602718884346
+- Post: https://x.com/dnvolz/status/2130083151565537504
+- Post: https://x.com/AnthropicAI/status/2128328091781226844
+- Post: https://x.com/eastdakota/status/2128329678633287903
+- Post: https://x.com/MyDaebakCafe/status/2128469478488834333
+- Post: https://x.com/balajis/status/2128168902454919501
+- Post: https://x.com/kimmonismus/status/2130203726392516671
+- Post: https://x.com/paulmillr/status/2128904662678208592
+- Post: https://x.com/BitcoinNewsCom/status/2126401925302088161
+
+### Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell
+
+- Source: https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats
+- Source: https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/
+- Post: https://x.com/IntCyberDigest/status/2125986689231335721
+
+### MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal
+
+- Dashboard: https://misalignmentbench.ai
+- Blog: https://xinyadu.github.io/blog/claude-code-sabotage.html
+- Post: https://x.com/antinuous_/status/2128223592383234203
+- Post: https://x.com/jakozloski/status/2126281598517576049
+- Post: https://x.com/edwinarbus/status/2126512984835186721
+- Post: https://x.com/edwinarbus/status/2126776846230688194
+
+### Patch list: CISA adds 10 actively exploited Juniper and Mitel network bugs
+
+- Source: https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog
+
+## Big Tech Moves
+
+### Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC
+
+- Blog: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+- Blog: https://openai.com/index/people-must-remain-in-control-of-the-future/
+- Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+- Post: https://x.com/satyanadella/status/2130308889682063790
+- Post: https://x.com/Conner_Brown/status/2130318585755001340
+- Post: https://x.com/DarioAmodei/status/2127395811915145423
+- Post: https://x.com/DarioAmodei/status/2129780817027379486
+- Post: https://x.com/OpenAI/status/2127474840118702200
+- Post: https://x.com/gdb/status/2127474022829216009
+
+### Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt
+
+- Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- Source: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319
+- Post: https://x.com/RepSaraJacobs/status/2128290349311529241
+- Post: https://x.com/RepSaraJacobs/status/2128578405256081694
+- Post: https://x.com/StephenLCasper/status/2128958778762805560
+- Post: https://x.com/JacobRobinsonJD/status/2129760529937846775
+- Post: https://x.com/JacobRobinsonJD/status/2127792612601917899
+- Post: https://x.com/DavidSacks/status/2127475954708557835
+- Post: https://x.com/ajscalia/status/2128218886428393905
+- Post: https://x.com/RepThomasMassie/status/2129941016354709886
+
+### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
+
+- Post: https://x.com/KimChiSpicey/status/2125775831276679216
+- Post: https://x.com/KimChiSpicey/status/2126205708157014132
+- Post: https://x.com/FreyaResearch07/status/2126385802695561716
+- Post: https://x.com/kevinnbass/status/2099621874279817638
+- Post: https://x.com/KimChiSpicey/status/2130241528522326252
+
+## Community Slot
+
+### Ben Carman live demo: Spellbreaker & surgical uncensoring
+
+- Blog: https://spellbreak.ai/blog/how-spellbreaker-works/
+- Repo: https://github.com/benthecarman/spellbreaker
+- Repo: https://github.com/benthecarman/parity-bench
+- Post: https://x.com/benthecarman/status/2130344431173976560

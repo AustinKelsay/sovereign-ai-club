@@ -69,12 +69,12 @@ describe("buildCalendarEntries", () => {
   it("keeps upcoming authored dates and continues their cadence across daylight saving", () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-09-07T12:00:00-05:00"));
-    const entries = buildCalendarEntries(meetups, 6);
+    const entries = buildCalendarEntries(meetups, 7);
     expect(entries.map((entry) => entry.slug)).toEqual([
-      "2026-09-09", "2026-09-30", "2026-10-21", "2026-11-11", "2026-11-25", "2026-12-09",
+      "2026-09-09", "2026-09-30", "2026-10-21", "2026-11-11", "2026-11-25", "2026-12-09", "2026-12-23",
     ]);
     expect(entries[0].kind).toBe("authored");
-    expect(entries[5].event.startAt).toBe("2026-12-09T23:30:00.000Z");
+    expect(entries[6].event.startAt).toBe("2026-12-23T23:30:00.000Z");
   });
 
 });
@@ -175,17 +175,18 @@ describe("authored Sovereign AI Club event metadata", () => {
   it("uses the next public meetup and keeps its registration links off tentative slots", () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-10-13T12:00:00-05:00"));
-    const entries = buildCalendarEntries(meetups, 4);
+    const entries = buildCalendarEntries(meetups, 5);
     expect(entries[0]).toMatchObject({ kind: "authored", slug: "2026-10-21" });
     expect(entries[0].event.listings).toHaveLength(4);
     expect(getNextSubmissionTarget(meetups).slug).toBe("2026-10-21");
     expect(entries[1]).toMatchObject({ kind: "authored", slug: "2026-11-11" });
     expect(entries[2]).toMatchObject({ kind: "authored", slug: "2026-11-25" });
-    expect(entries[3]).toMatchObject({
-      kind: "generated", slug: "2026-12-09",
-      event: { locationName: "Bitcoin Park Austin", startAt: "2026-12-09T23:30:00.000Z" },
+    expect(entries[3]).toMatchObject({ kind: "authored", slug: "2026-12-09" });
+    expect(entries[4]).toMatchObject({
+      kind: "generated", slug: "2026-12-23",
+      event: { locationName: "Bitcoin Park Austin", startAt: "2026-12-23T23:30:00.000Z" },
     });
-    expect(entries[3].event.listings).toBeUndefined();
-    expect(entries[3].event.summary).toContain("not confirmed");
+    expect(entries[4].event.listings).toBeUndefined();
+    expect(entries[4].event.summary).toContain("not confirmed");
   });
 });

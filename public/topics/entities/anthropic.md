@@ -1,10 +1,10 @@
 ---
 title: Anthropic
 created: 2026-05-05
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, company, big-tech-moves, compute]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Anthropic
@@ -15,6 +15,7 @@ In November 2026, Anthropic priced an $81.3B IPO (`ANT` at $83) the same day ~90
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**.
 - [[Sovereign AI Club - November 25, 2026]]: **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **Anthropic moves 30-day safety logs to your cloud as "ZDR"**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases** and **Anthropic's IoT self-replication eval**.

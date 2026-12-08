@@ -1,10 +1,10 @@
 ---
 title: Gemini
 created: 2026-07-08
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, model, big-tech-moves]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Gemini
@@ -17,6 +17,7 @@ In November 2026, Google expanded the Gemini 4 lineup with Carbon (GA Nov 10 at 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases** and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases** and **DeepMind proves Signal's encryption holds down to the machine code**.
 - [[Sovereign AI Club - September 30, 2026]]: **Closed model releases**.
