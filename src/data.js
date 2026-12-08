@@ -387,9 +387,13 @@ export const meetups = [
         items: [
           {
             title: "Venice AI caught routing \"self-hosted\" private traffic through third parties",
-            description: "Follow-up to November 25's ZDR canary fallout: researchers caught Venice forwarding most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail, and a second tester flagged lower quantizations than advertised. Founder Erik Voorhees replied that \"private\" means contractual zero logging on partner GPUs and agreed the \"self-hosted\" wording needed updating—while Venice's own TEE docs confirm prompts still reach its API in plaintext.",
+            description: "Follow-up to November 25's ZDR canary fallout: researchers caught Venice forwarding most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail—with Zoan's audit matching 24 of 32 endpoints, flagging lower quantizations, cross-provider KV-cache hits, and a fail-open web E2EE verifier. Founder Erik Voorhees defended \"private\" as contractual zero logging on partner GPUs while Venice quietly committed two docs wording fixes (PR #938 and PR #939, admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS) without a protocol fix.",
             href: "https://kendell.dev/blog/venicewrapper/",
             linkPair: [
+              "https://zoan.space/llm-verification/venice.html",
+              "https://github.com/zoan37/llm-verification",
+              "https://github.com/veniceai/api-docs/commit/b0585a6539f54c34bace39d5d6d2e957573723ff",
+              "https://github.com/veniceai/api-docs/commit/bce66cc2a02dc4ddc9b697b5de49a98f79d71de0",
               "https://safehivemind.com/posts/private-inference-november-2026",
               "https://docs.venice.ai/overview/privacy",
             ],
@@ -403,7 +407,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/DhruTech/status/2125993987115012513" },
               { type: "tweet", href: "https://x.com/socrates1024/status/2127456199830589839" },
             ],
-            notes: "Venice rewrote its \"private\" tier to \"Venice-controlled GPUs or partner infrastructure\" and VVV dropped >15%; Andrew Miller noted TEE hosts were overrepresented in OpenRouter's canary bans despite <0.5% traffic share. Without client-side attestation, \"private\" is just a proxy contract.",
+            notes: "Zoan matched 24/32 OpenRouter Venice ZDR routes (18 DeepInfra, 3 Baseten, 3 Parasail), logged 84–99.4% cross-provider KV-cache hits, bf16→fp8 / fp8→fp4 downgrades, and a web verifier returning verified: true on hash mismatch. Venice PR #938/#939 changed \"on the GPU\" → \"inside a verified TEE\" and dropped \"Venice's GPU fleet\" (VVV fell >15%; zero formal blog postmortem or OpenRouter badge change through Dec 8).",
             topStory: true,
           },
           {

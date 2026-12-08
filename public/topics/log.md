@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Add Venice api-docs PR #938/#939 commits and Zoan technical audit to Venice slide
+
+- Updated **Venice AI caught routing "self-hosted" private traffic through third parties** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, adding Venice's Nov 26 `api-docs` commits (`b0585a6` / PR #939 admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS; `bce66cc` / PR #938 dropping "Venice's GPU fleet") and Zoan's technical audit (`zoan.space/llm-verification/venice.html`, `zoan37/llm-verification`: 24/32 matched routes, 84–99.4% cross-provider KV-cache hits, quant downgrades, and fail-open web E2EE verifier).
+
 ## [2026-12-08] update | Add Anthropic's Dec 8 cryptography Usage Policy ban to NSA/ECC slide
 
 - Added Anthropic's Dec 8 Usage Policy section ("Do Not Develop Cryptographic Attacks", `anthropic.com/legal/aup`) and `@MTSlive`'s breaking post (`x.com/MTSlive/status/2130350970072940782`) to **NSA pauses lab crypto research and Chrome cuts P-256 CAs after AI finds ECC flaws** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.

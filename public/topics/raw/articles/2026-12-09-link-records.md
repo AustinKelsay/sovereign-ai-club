@@ -214,6 +214,10 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Venice AI caught routing "self-hosted" private traffic through third parties
 
 - Blog: https://kendell.dev/blog/venicewrapper/
+- Source: https://zoan.space/llm-verification/venice.html
+- Repo: https://github.com/zoan37/llm-verification
+- Source: https://github.com/veniceai/api-docs/commit/b0585a6539f54c34bace39d5d6d2e957573723ff
+- Source: https://github.com/veniceai/api-docs/commit/bce66cc2a02dc4ddc9b697b5de49a98f79d71de0
 - Blog: https://safehivemind.com/posts/private-inference-november-2026
 - Source: https://docs.venice.ai/overview/privacy
 - Post: https://x.com/KTibow/status/2125766657213939943
