@@ -15,7 +15,7 @@ After Justin Drake warned on ECDSA readiness in October 2026, December 2026 spli
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, and **Ethereum Foundation warns BN254 is "insecure"—with no public attack**.
+- [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**, and **Ethereum Foundation warns BN254 is "insecure"—with no public attack**.
 - [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.
 
 ## Related

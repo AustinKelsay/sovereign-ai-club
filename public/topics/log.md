@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Polish Dec 9 board copy, add Delving Bitcoin / MSRC / CISA KEV primaries, and sync retitled ECC topic
+
+- Tightened `Closed model releases` and `Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures` to cue-card length, softened the `Heretic` tribute copy, replaced relative date wording (`today's`, `tonight`) with absolute December 8 / archival phrasing, and updated MisalignmentBench to first-person wording across `2026-12-09.md` and `src/data.js`.
+- Retitled **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof** to **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and 8 reciprocal `Mentioned In` pages, adding the Delving Bitcoin joint statement (`delvingbitcoin.org/.../3166`) and Bitcoin Magazine consortium coverage.
+- Added Microsoft MSRC December 2026 release notes and the CISA KEV catalog as primary links on the December 9 Patch list item.
+
 ## [2026-12-08] garden | Second-pass Luna Codex swarm audit: 11 new pages, Dec 9 spine sharpening, stale-prose refreshes, and tag cleanup
 
 - Created 5 new entity pages (`[[Alibaba]]`, `[[ByteDance]]`, `[[1Password]]`, `[[TurboQuant]]`, `[[Ethereum]]`), 5 new concept pages (`[[Browser & Computer Use]]`, `[[Model Weight Editing]]`, `[[Reward Hacking & Eval Gaming]]`, `[[Image & Video Generation]]`, `[[Model Quantization]]`), and the wiki's first comparison page (`[[Agent Sandbox Stacks]]`), registered in `index.md` (`Total pages: 262`).

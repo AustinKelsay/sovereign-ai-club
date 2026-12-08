@@ -15,7 +15,7 @@ Club coverage tracked Loupe scanning Bitcoin open-source repositories (May), [[O
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof** and **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
+- [[Sovereign AI Club - December 9, 2026]]: **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans** and **Routstr: pay-per-request AI inference in sats over Nostr and Cashu**.
 - [[Sovereign AI Club - November 25, 2026]]: **Praxis brings general witness encryption down to 8 GB**.
 - [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.
 - [[Sovereign AI Club - August 5, 2026]]: **Bitcoin red team runs on Kimi K3 while OpenAI sits out**.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:09:06.077Z",
+  "generatedAt": "2026-12-08T23:39:08.517Z",
   "siteUrl": "https://sovereignai.club",
   "events": [
     {
@@ -9,7 +9,7 @@
       "dateLabel": "December 9, 2026",
       "markdownHref": "./topics/2026-12-09.md",
       "title": "Sovereign AI Club Austin: Local AI & Open Models",
-      "summary": "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. Tonight includes a live presentation from Ben Carman on his new Spellbreaker uncensoring framework. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
+      "summary": "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. This meetup includes a live presentation from Ben Carman on his new Spellbreaker uncensoring framework. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
       "startAt": "2026-12-09T17:30:00-06:00",
       "endAt": "2026-12-09T19:30:00-06:00",
       "timezone": "America/Chicago",
@@ -35,7 +35,7 @@
         }
       ],
       "detailsUrl": "https://sovereignai.club/meetups/2026-12-09",
-      "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sovereign+AI+Club+Austin%3A+Local+AI+%26+Open+Models&dates=20261209T233000Z%2F20261210T013000Z&details=A+Socratic+discussion+of+recent+AI+news+and+research%2C+with+a+focus+on+local+AI%2C+open+models%2C+and+control+over+the+tools+we+use.+Tonight+includes+a+live+presentation+from+Ben+Carman+on+his+new+Spellbreaker+uncensoring+framework.+Free+admission.+Someone+will+greet+you+at+the+main+door%3B+take+the+elevator+to+the+second+floor.&location=Bitcoin+Park+Austin%2C+601+Congress+Avenue%2C+Suite+250%2C+Austin%2C+TX+78701&ctz=America%2FChicago",
+      "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sovereign+AI+Club+Austin%3A+Local+AI+%26+Open+Models&dates=20261209T233000Z%2F20261210T013000Z&details=A+Socratic+discussion+of+recent+AI+news+and+research%2C+with+a+focus+on+local+AI%2C+open+models%2C+and+control+over+the+tools+we+use.+This+meetup+includes+a+live+presentation+from+Ben+Carman+on+his+new+Spellbreaker+uncensoring+framework.+Free+admission.+Someone+will+greet+you+at+the+main+door%3B+take+the+elevator+to+the+second+floor.&location=Bitcoin+Park+Austin%2C+601+Congress+Avenue%2C+Suite+250%2C+Austin%2C+TX+78701&ctz=America%2FChicago",
       "icsUrl": "https://sovereignai.club/calendar/2026-12-09.ics"
     },
     {

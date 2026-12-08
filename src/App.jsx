@@ -174,6 +174,26 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    let nextTitle = "Sovereign AI Club";
+
+    if (route.name === APP_ROUTE.MEETUP) {
+      const meetup = meetups.find((candidate) => candidate.slug === route.meetupSlug);
+      nextTitle = meetup ? `Sovereign AI Club — ${meetup.date}` : "Meetup Not Found — Sovereign AI Club";
+    } else if (route.name === APP_ROUTE.CALENDAR) {
+      nextTitle = "Calendar — Sovereign AI Club";
+    } else if (route.name === APP_ROUTE.WIKI) {
+      const wikiPage = route.wikiId ? wikiManifest?.pagesById?.[route.wikiId] : null;
+      nextTitle = wikiPage ? `${wikiPage.title} — Sovereign AI Club Wiki` : "Wiki — Sovereign AI Club";
+    } else if (route.name === APP_ROUTE.SUBMIT_LINK) {
+      nextTitle = "Submit a Link — Sovereign AI Club";
+    } else if (route.name === APP_ROUTE.SUBMIT_SHOWCASE) {
+      nextTitle = "Submit a Showcase — Sovereign AI Club";
+    }
+
+    document.title = nextTitle;
+  }, [route, wikiManifest]);
+
+  useEffect(() => {
     if (route.name === APP_ROUTE.HOME || route.name === APP_ROUTE.MEETUP) {
       return undefined;
     }

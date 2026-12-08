@@ -9,7 +9,7 @@
     "sync:events": "node scripts/sync-events.mjs",
     "lint:wiki": "node scripts/lint-wiki.mjs",
     "dev": "npm run sync:events && npm run generate:wiki && vite",
-    "build": "npm run sync:events && npm run generate:wiki && vite build",
+    "build": "npm run sync:events && npm run generate:wiki && vite build && node scripts/prerender-seo.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

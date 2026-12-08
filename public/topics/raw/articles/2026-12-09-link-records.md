@@ -284,13 +284,15 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/jackhcable/status/2127400925505474972
 - Post: https://x.com/Rob1Ham/status/2127545265510842513
 
-### Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof
+### Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans
 
 - Source: https://www.anthropic.com/news/joint-statement-cryptography
 - Source: https://openai.com/index/joint-statement-recent-advances-cryptography/
 - Source: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 - Source: https://www.anthropic.com/legal/aup
 - Source: https://claude.com/changelog/cyber-safeguards-cryptanalysis
+- Source: https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166
+- Article: https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda
 - Blog: https://blog.google/security/keeping-https-connections-safe-in-chrome/
 - Blog: https://blog.cloudflare.com/project-quantum-leap/
 - Blog: https://letsencrypt.org/2026/12/03/crypto-algorithms
@@ -403,6 +405,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 ### Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs
 
+- Source: https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec
+- Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 - Article: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
 - Article: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
 - Source: https://accenture.github.io/cyber-intelligence/micollab-exploitation/

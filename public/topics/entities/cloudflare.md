@@ -15,7 +15,7 @@ Club coverage tracked [[Cloudflare OS]] adapting Sandstorm's grain isolation mod
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**.
+- [[Sovereign AI Club - December 9, 2026]]: **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**.
 - [[Sovereign AI Club - August 5, 2026]]: **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**.
 

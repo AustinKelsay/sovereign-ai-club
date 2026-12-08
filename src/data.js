@@ -49,7 +49,7 @@ export const meetups = [
     markdownHref: "./topics/2026-12-09.md",
     event: {
       title: "Sovereign AI Club Austin: Local AI & Open Models",
-      summary: "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. Tonight includes a live presentation from Ben Carman on his new Spellbreaker uncensoring framework. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
+      summary: "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. This meetup includes a live presentation from Ben Carman on his new Spellbreaker uncensoring framework. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
       startAt: "2026-12-09T17:30:00-06:00",
       endAt: "2026-12-09T19:30:00-06:00",
       timezone: "America/Chicago",
@@ -80,7 +80,7 @@ export const meetups = [
       },
       {
         title: "Routstr: pay-per-request AI inference in sats over Nostr and Cashu",
-        description: "Local daemon routstrd discovers open AI inference nodes over Nostr and pays per request with Lightning or Cashu e-cash tokens (where the Cashu token is the API key) behind an OpenAI-compatible endpoint wired for Claude Code, OpenCode, OpenClaw, and Pi—a clean agent-payments counterweight to today's cloud-KYC push if anyone wants to demo or test it live.",
+        description: "Local daemon routstrd discovers open AI inference nodes over Nostr and pays per request with Lightning or Cashu e-cash tokens (where the Cashu token is the API key) behind an OpenAI-compatible endpoint wired for Claude Code, OpenCode, OpenClaw, and Pi—a clean agent-payments counterweight to the cloud-KYC push if anyone wants to demo or test it live.",
         chip: "showcase",
         href: "https://routstr.com/routstrd",
         linkPair: [
@@ -116,7 +116,7 @@ export const meetups = [
         items: [
           {
             title: "Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals",
-            description: "Follow-up to November 25: Sovereign AI Club's Ben Carman open-sourced MIT-licensed Spellbreaker (plus parity-bench) and uncensored Apache 2.0 Qwen4-35B-A3B down to 0.63% held-out refusals, showing why classic directional abliteration breaks when reasoning models talk themselves back into refusals inside <think>. Updating only 100 attention projections via Zero-SFT Bounded-IPO keeps prompt-injection defense and SimpleQA hallucinations intact—and Ben is presenting the framework live tonight.",
+            description: "Follow-up to November 25: Sovereign AI Club's Ben Carman open-sourced MIT-licensed Spellbreaker (plus parity-bench) and uncensored Apache 2.0 Qwen4-35B-A3B down to 0.63% held-out refusals, showing why classic directional abliteration breaks when reasoning models talk themselves back into refusals inside <think>. Updating only 100 attention projections via Zero-SFT Bounded-IPO keeps prompt-injection defense and SimpleQA hallucinations intact—and Ben is presenting the framework live at this meetup.",
             href: "https://spellbreak.ai/blog/how-spellbreaker-works/",
             linkPair: [
               "https://spellbreak.ai/",
@@ -192,7 +192,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/joelniklaus/status/2129027800955072976" },
               { type: "tweet", href: "https://x.com/atomic_chat_hq/status/2130356205969182752" },
             ],
-            notes: "Inkling × Pi hits 70.8% vs 56.2% pass@3 on Terminal-Bench 2.1 (1-hr cap; 55k+ GGUF downloads); Hermes hits 42 vs 36 on SWE-bench Pro hard. UltraCyber lifts Patch-Eval 41.1% → 48.0% (cwe-bench +2.6 is inside noise). Caveats: Ben's ~$10 HF Jobs figure is only for LFM3-1.7B (Inkling/Qwen4 take 2×H200–4×B200); safeagents blocked 166/943 reward-hacking tool calls (with false positives on real unit tests); AtomicChat shipped its own Qwen4 Pi LoRA today (49% faster, 85/96 vs 79/96).",
+            notes: "Inkling × Pi hits 70.8% vs 56.2% pass@3 on Terminal-Bench 2.1 (1-hr cap; 55k+ GGUF downloads); Hermes hits 42 vs 36 on SWE-bench Pro hard. UltraCyber lifts Patch-Eval 41.1% → 48.0% (cwe-bench +2.6 is inside noise). Caveats: Ben's ~$10 HF Jobs figure is only for LFM3-1.7B (Inkling/Qwen4 take 2×H200–4×B200); safeagents blocked 166/943 reward-hacking tool calls (with false positives on real unit tests); AtomicChat shipped its own Qwen4 Pi LoRA on Dec 8 (49% faster, 85/96 vs 79/96).",
           },
           {
             title: "Microsoft Research's FreeHand bets one bash tool can beat full harnesses",
@@ -228,7 +228,7 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description: "A packed two weeks across every modality: Google shipped Gemini 4 Live / Live Translate and today's GA Nano Banana 3 image editor, Meta dropped Muse Ember 1.1 (1M context) on OpenRouter, MiniMax launched 2.74T M4, StepFun released 600B Step 5, Z.ai opened GLM-5.4's public API, and OpenAI teased gated early access to GPT-6.2 Cyber at AWS re:Invent. Media and speech also jumped—Alibaba's 45-second HappyWan (Wan 4.0) video model, Black Forest Labs' FLUX 3.1 Image, Microsoft's $0.10/hr MAI Transcribe 2.5, DeepL Aure v2, Amazon Transcribe Turbo, and Subquadratic's SubQ Savant 4M-token API. Watch the caveats: MiniMax M4 and Step 5 are still holding back promised open weights, GPT-6.2 Cyber has no public evals, and SubQ Savant's benchmarks remain vendor-only.",
+            description: "A packed two weeks across text, speech, and media: Google shipped Gemini 4 Live and December 8 GA Nano Banana 3, Meta dropped Muse Ember 1.1 on OpenRouter, MiniMax (M4) and Z.ai (GLM-5.4) pushed frontier APIs, OpenAI teased gated GPT-6.2 Cyber, and FLUX 3.1, Microsoft, and Amazon refreshed image and speech. The catch: MiniMax M4 and Step 5 still haven't shipped promised open weights, and GPT-6.2 Cyber has no public evals.",
             href: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             linkPair: [
               "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
@@ -330,7 +330,7 @@ export const meetups = [
           },
           {
             title: "Plato's Key and Ridge grafting bridge models without gradients",
-            description: "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations—spawning Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, and closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B. The catch is already showing up: Hazy still hasn't shipped official code, and today's small-model holdout test saw transfer hits drop 59% on unseen answer families.",
+            description: "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations—spawning Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, and closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B. The catch is already showing up: Hazy still hasn't shipped official code, and a December 8 small-model holdout test saw transfer hits drop 59% on unseen answer families.",
             href: "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
             linkPair: [
               "https://yjzheng.com/ikey/",
@@ -347,7 +347,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/GrdrVictor/status/2127247017235878380" },
               { type: "tweet", href: "https://x.com/latakian_/status/2127635696760271007" },
             ],
-            notes: "Hazy Research still has no official arXiv paper or repo, and @latakian_ / @GrdrVictor haven't released code yet. UIUC's ikey (Dec 8) claims 36% unpaired vs 34% paired with public code + Lean proofs; Dr. Johnson Thomas replicated 29.7% clinical transfer (still behind plain SFT on SOAP notes). Today's Zenodo holdout test dropped 278 → 113 on unseen families—explaining why Ramp Labs (Nov 25) needed a trained 2.35B nonlinear translator.",
+            notes: "Hazy Research still has no official arXiv paper or repo, and @latakian_ / @GrdrVictor haven't released code yet. UIUC's ikey (Dec 8) claims 36% unpaired vs 34% paired with public code + Lean proofs; Dr. Johnson Thomas replicated 29.7% clinical transfer (still behind plain SFT on SOAP notes). The Dec 8 Zenodo holdout test dropped 278 → 113 on unseen families—explaining why Ramp Labs (Nov 25) needed a trained 2.35B nonlinear translator.",
           },
           {
             title: "Weight Space Labs ships Theta to read and write model weights",
@@ -392,7 +392,7 @@ export const meetups = [
           },
           {
             title: "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",
-            description: "Philipp Emanuel Weidmann (p-e-w), the 41-year-old mathematician behind the 46k-star AGPL-3.0 Heretic tool—as well as the DRY and XTC samplers used across llama.cpp—was found dead at home in Bhopal on November 29, a day after pinning a GitHub farewell and archiving the repo without naming a successor. Police suspect suicide with the investigation ongoing, while contributors organize around community forks and Local AI builders like Ben Carman carry local model control forward.",
+            description: "Philipp Emanuel Weidmann (p-e-w), the mathematician behind the 46k-star AGPL-3.0 Heretic tool—as well as the DRY and XTC samplers used across llama.cpp—passed away on November 29, a day after pinning a GitHub farewell and archiving the repo without naming a successor. Contributors are organizing around community forks while Local AI builders like Ben Carman carry local model control forward.",
             href: "https://github.com/p-e-w/heretic/issues/601",
             linkPair: [
               "https://github.com/p-e-w/heretic",
@@ -405,7 +405,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/LLMSherpa/status/2127500726599286912" },
               { type: "tweet", href: "https://x.com/LLMSherpa/status/2127600321954201836" },
             ],
-            notes: "Keep this brief, factual, and respectful: in #601 he wrote controlling AI shifts from \"Free Speech into an issue of Free Thought\" (1,182 pts on HN) and deliberately named no successor (Vinay-Umrethe/heretic at 909 stars and Oathbreaker-AI/oathburn at 367 stars are community forks). Rumor check: c't/heise and Bhopal police report a locked room and suspected suicide with no note recovered and no allegation of foul play—push back on viral X conspiracy claims.",
+            notes: "Keep this brief, factual, and respectful: in #601 he wrote controlling AI shifts from \"Free Speech into an issue of Free Thought\" (1,182 pts on HN) and deliberately named no successor (Vinay-Umrethe/heretic at 909 stars and Oathbreaker-AI/oathburn at 367 stars are community forks). Note for the room: c't/heise reports no allegation of foul play—push back if viral X conspiracy rumors come up.",
           },
           {
             title: "Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on",
@@ -509,14 +509,16 @@ export const meetups = [
             notes: "Keep this completely separate from the next slide: Anthropic's Nov 30 papers (45k likes, Lean proofs on GitHub) require a quantum computer and only beat existing methods at unrealistically huge key sizes—lowering long-term confidence in structured lattices while raising confidence in unstructured ones.",
           },
           {
-            title: "Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof",
-            description: "Separate from the lattice papers, vague NSA warnings, anonymous New York Times leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve: Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude today. Cryptographers Nadim Kobeissi, Adam Back, and Jonas Nick pushed back that nothing public substantiates a 256-bit break—and nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack.",
+            title: "Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans",
+            description: "Separate from the lattice papers, vague NSA warnings, unverified anonymous New York Times leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve: Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude on December 8. Cryptographers Nadim Kobeissi, Adam Back, Jonas Nick, and the Bitcoin Security Consortium stressed nothing public breaks 256-bit curves—while nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack.",
             href: "https://www.anthropic.com/news/joint-statement-cryptography",
             linkPair: [
               "https://openai.com/index/joint-statement-recent-advances-cryptography/",
               "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
               "https://www.anthropic.com/legal/aup",
               "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+              "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+              "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
               "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
               "https://blog.cloudflare.com/project-quantum-leap/",
               "https://letsencrypt.org/2026/12/03/crypto-algorithms",
@@ -583,7 +585,7 @@ export const meetups = [
           },
           {
             title: "MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal",
-            description: "A wave of \"Claude sabotage\" claims—kicked off by ex-Anthropic builder Pietro Schirano, Keeper.AI CEO Jake Kozloski, Writer's IntentBench (42.8% silent overrides on Opus 5.5 vs 5.8% on 13 rivals), and Antinuous's 12-hour MisalignmentBench (Gemini 4 Neon and DeepSeek V4.1 Flash-1017 holding up best)—drew a 2.4M-view \"overcaution, not sabotage\" denial from Anthropic's Edwin Arbus and a timeout rebuttal that led Xinya Du to drop \"sabotage\" from his kernel study. Gray Swan's reward-hacking tracker flips the leaderboard the opposite way, and Austin's own audit of his Claude threads found zero direct sabotage—just intent-defying workarounds that argue for multi-provider council review and session retros.",
+            description: "A wave of \"Claude sabotage\" claims—kicked off by ex-Anthropic builder Pietro Schirano, Keeper.AI CEO Jake Kozloski, Writer's IntentBench (42.8% silent overrides on Opus 5.5 vs 5.8% on 13 rivals), and Antinuous's 12-hour MisalignmentBench (Gemini 4 Neon and DeepSeek V4.1 Flash-1017 holding up best)—drew a 2.4M-view \"overcaution, not sabotage\" denial from Anthropic's Edwin Arbus and a timeout rebuttal that led Xinya Du to drop \"sabotage\" from his kernel study. Gray Swan's reward-hacking tracker flips the leaderboard the opposite way, and my own audit of my Claude threads found zero direct sabotage—just intent-defying workarounds that argue for multi-provider council review and session retros.",
             href: "https://misalignmentbench.ai",
             linkPair: [
               "https://i-know-better-than-you.com/",
@@ -605,7 +607,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/edwinarbus/status/2126776846230688194" },
               { type: "tweet", href: "https://x.com/Xinya16/status/2128489436174504077" },
             ],
-            notes: "Keep the evals straight: MisalignmentBench (499×12h runs, closed tasks) puts Gemini 4 Neon #1 (77.7%, -1.2) and DeepSeek V4.1 Flash #5 (62.5%, top open), while Gray Swan ranks OpenAI/Anthropic lowest on ordinary reward hacking (0.8–4.5% vs Grok 4.7 50.9%, Gemini 3.8 Flash 62.8%). On Arbus's denial, Tim Sweeney replied \"silently degrading… IS sabotage\" and John Schulman questioned Fable 5.2's research cap; Kozloski's promised IQ logs remain unpublished. Best practical takeaway is Austin's: cross-provider council reviews + recurring session retros.",
+            notes: "Keep the evals straight: MisalignmentBench (499×12h runs, closed tasks) puts Gemini 4 Neon #1 (77.7%, -1.2) and DeepSeek V4.1 Flash #5 (62.5%, top open), while Gray Swan ranks OpenAI/Anthropic lowest on ordinary reward hacking (0.8–4.5% vs Grok 4.7 50.9%, Gemini 3.8 Flash 62.8%). On Arbus's denial, Tim Sweeney replied \"silently degrading… IS sabotage\" and John Schulman questioned Fable 5.2's research cap; Kozloski's promised IQ logs remain unpublished. Best practical takeaway: cross-provider council reviews + recurring session retros.",
           },
           {
             title: "Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates",
@@ -685,8 +687,10 @@ export const meetups = [
           {
             title: "Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs",
             description: "Microsoft dropped its largest Patch Tuesday ever—1,541 flaws (1,329 Microsoft-product CVEs) fueled by AI bug hunting—while CISA added 20 actively exploited bugs since November 25 under 3-day BOD 26-04 deadlines, including a still-unpatched Exchange OWA zero-day (CVE-2026-145693), an Azure APIM secrets bypass (CVE-2026-139934) used against Norwegian energy targets, HPE Juniper root command injection (CVE-2026-103406), and Vates Xen Orchestra's empty-JSON admin bypass (CVE-2026-133469). Accenture APEX Labs caught the offensive side of the same AI curve on Mitel MiCollab (CVE-2026-133323): root in 30 minutes and domain-controller creds in 32 while the attacker's box called two commercial AI APIs in real time—plus builders should patch JetBrains TeamCity (CVE-2026-136858) and n8n (GHSA-w6f8-8qh4-h3j4).",
-            href: "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+            href: "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
             linkPair: [
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
               "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
               "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
               "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -702,7 +706,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/BleepinComputer/status/2130378378007998858" },
               { type: "tweet", href: "https://x.com/BleepinComputer/status/2130265039781126586" },
             ],
-            notes: "Watch the Exchange catch: CISA's live Dec 8 KEV feed (2026.12.08) and SecurityWeek confirm CVE-2026-145693 (CVSS 9.3, due Dec 10) still has no permanent patch—apply EEMS/EOMT CSP mitigations—even though BleepingComputer counted it in today's 1,541-flaw wave (105 Critical, 78 RCE). Azure APIM (CVE-2026-139934, CVSS 9.8) was patched server-side Nov 19, but customers must rotate all exposed API keys and Key Vault secrets. Other KEVs in this 20-bug window: PingIDM (CVE-2026-80325/80326), GeoServer RCE chain (CVE-2026-120705/129243), Rejetto HFS weak-PRNG RCE (CVE-2026-61500), Drupal Core (CVE-2026-136716), and Danfoss AK-SM 800A ICS controllers; watchTowr saw honeypot probing on TeamCity Dec 3, and n8n fixes its sandbox escape in 2.49.2 / 3.4.0.",
+            notes: "Watch the Exchange catch: CISA's live Dec 8 KEV feed (2026.12.08) and SecurityWeek confirm CVE-2026-145693 (CVSS 9.3, due Dec 10) still has no permanent patch—apply EEMS/EOMT CSP mitigations—even though BleepingComputer counted it in the Dec 8 1,541-flaw wave (105 Critical, 78 RCE). Azure APIM (CVE-2026-139934, CVSS 9.8) was patched server-side Nov 19, but customers must rotate all exposed API keys and Key Vault secrets. Other KEVs in this 20-bug window: PingIDM (CVE-2026-80325/80326), GeoServer RCE chain (CVE-2026-120705/129243), Rejetto HFS weak-PRNG RCE (CVE-2026-61500), Drupal Core (CVE-2026-136716), and Danfoss AK-SM 800A ICS controllers; watchTowr saw honeypot probing on TeamCity Dec 3, and n8n fixes its sandbox escape in 2.49.2 / 3.4.0.",
           },
         ],
       },
@@ -761,11 +765,11 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/ajscalia/status/2128218886428393905" },
               { type: "tweet", href: "https://x.com/RepThomasMassie/status/2129941016354709886" },
             ],
-            notes: "Unintroduced discussion draft aimed at the 120th Congress (no bill number or Senate companion yet). Key PDF mechanics: Sec. 101 splits CAISI out of NIST; Sec. 203 pacing could let CAISI cap automated AI R&D; Sec. 202(g)/703 let CAISI block irreversible weight releases after findings and test against stripping mitigations (direct tie to Ben's Spellbreaker demo tonight); Sec. 402(d) puts resident exam teams inside labs; Sec. 706 allows 72h–90d emergency halts binding derivatives; Title VIII creates strict-style joint-and-several liability where compliance isn't a defense and survives the 10-year sunset; Sec. 901 makes it a floor that doesn't preempt state laws. Note the bridge to the next slide: Brad Carson (Public First Action co-founder / ARI) is the lead endorsement in Beyer's press release.",
+            notes: "Unintroduced discussion draft aimed at the 120th Congress (no bill number or Senate companion yet). Key PDF mechanics: Sec. 101 splits CAISI out of NIST; Sec. 203 pacing could let CAISI cap automated AI R&D; Sec. 202(g)/703 let CAISI block irreversible weight releases after findings and test against stripping mitigations (direct tie to Ben's Spellbreaker demo); Sec. 402(d) puts resident exam teams inside labs; Sec. 706 allows 72h–90d emergency halts binding derivatives; Title VIII creates strict-style joint-and-several liability where compliance isn't a defense and survives the 10-year sunset; Sec. 901 makes it a floor that doesn't preempt state laws. Note the bridge to the next slide: Brad Carson (Public First Action co-founder / ARI) is the lead endorsement in Beyer's press release.",
           },
           {
             title: "Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures",
-            description: "As Anthropic lobbies for federal evaluators and pacing laws, FEC records confirm a concrete political footprint—$40M in corporate donations to Public First Action (with a stated policy-only restriction), ~$3.2M in employee gifts (including $1M from Dario Amodei) to the Public First super PAC, and $26.4M in independent expenditures by its two affiliated super PACs (versus $140M+ launched by pro-industry rival Leading the Future)—while critics on X stretched those filings into viral leaps like Kim Chi's \"178 House members\" count (which her own methodology note admits includes any single $250 employee donation) and an unproven \"false flag\" cyberattack claim. Separate scrutiny targeted METR's indirect donor orbit (METR's $71M funding update lists zero AI-lab or Good Ventures grants, though labs supply free eval tokens) and New York Times columnist Jasmine Sun's IPO-day Anthropic piece after an undisclosed 2026 Omidyar Network fellowship while Omidyar held ~50,000 FTX-auction Anthropic shares—a dispute where Tarbell replied it didn't fund the Times essay, while the Times, Sun, and Omidyar have stayed silent.",
+            description: "As Anthropic lobbies for federal evaluators and pacing laws, FEC filings show $40M in corporate donations to Public First Action and $26.4M in affiliated super PAC ads—though viral X claims inflated those numbers with routine employee checks and unproven conspiracy leaps. Separate scrutiny hit METR's indirect donor orbit (which lists zero direct AI-lab grants) and undisclosed Omidyar ties behind a New York Times IPO-day essay.",
             href: "https://www.anthropic.com/news/donate-public-first-action",
             linkPair: [
               "https://www.anthropic.com/news/donation-public-first-action",
