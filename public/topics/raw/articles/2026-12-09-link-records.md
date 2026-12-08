@@ -189,10 +189,14 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 ### Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo
 
+- Source: https://github.com/p-e-w/heretic/issues/601
 - Repo: https://github.com/p-e-w/heretic
-- Post: https://x.com/Mayhem4Markets/status/2127511847813136582
-- Post: https://x.com/halvarflake/status/2130285887044858286
-- Post: https://x.com/msuiche/status/2130334391033528401
+- Article: https://www.heise.de/en/news/Heretic-developer-Philipp-Emanuel-Weidmann-has-died-11547929.html
+- Repo: https://github.com/Vinay-Umrethe/heretic
+- Post: https://x.com/msuiche/status/2127112549724492165
+- Post: https://x.com/msuiche/status/2127516323848888682
+- Post: https://x.com/LLMSherpa/status/2127500726599286912
+- Post: https://x.com/LLMSherpa/status/2127600321954201836
 
 ### Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on
 

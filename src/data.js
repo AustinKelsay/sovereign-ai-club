@@ -347,15 +347,20 @@ export const meetups = [
           },
           {
             title: "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",
-            description: "Philipp Emanuel Weidmann (p-e-w), the mathematician behind Heretic—the 46k-star AGPL-3.0 tool that made directional ablation accessible to Local AI builders—was found dead in Bhopal on November 29, a day after posting a farewell and archiving the repo. Police are investigating his death, and the frozen repository remains a milestone in open-model tooling as builders like Ben Carman carry local uncensoring forward.",
-            href: "https://github.com/p-e-w/heretic",
-            linkPair: [],
-            embeds: [
-              { type: "tweet", href: "https://x.com/Mayhem4Markets/status/2127511847813136582" },
-              { type: "tweet", href: "https://x.com/halvarflake/status/2130285887044858286" },
-              { type: "tweet", href: "https://x.com/msuiche/status/2130334391033528401" },
+            description: "Philipp Emanuel Weidmann (p-e-w), the 41-year-old mathematician behind the 46k-star AGPL-3.0 Heretic tool—as well as the DRY and XTC samplers used across llama.cpp—was found dead at home in Bhopal on November 29, a day after pinning a GitHub farewell and archiving the repo without naming a successor. Police suspect suicide with the investigation ongoing, while contributors organize around community forks and Local AI builders like Ben Carman carry local model control forward.",
+            href: "https://github.com/p-e-w/heretic/issues/601",
+            linkPair: [
+              "https://github.com/p-e-w/heretic",
+              "https://www.heise.de/en/news/Heretic-developer-Philipp-Emanuel-Weidmann-has-died-11547929.html",
+              "https://github.com/Vinay-Umrethe/heretic",
             ],
-            notes: "Keep this brief and respectful in the room: Heretic lowered the barrier to inspecting and editing refusal directions on consumer hardware, directly shaping the open-model control work Ben Carman is demoing tonight.",
+            embeds: [
+              { type: "tweet", href: "https://x.com/msuiche/status/2127112549724492165" },
+              { type: "tweet", href: "https://x.com/msuiche/status/2127516323848888682" },
+              { type: "tweet", href: "https://x.com/LLMSherpa/status/2127500726599286912" },
+              { type: "tweet", href: "https://x.com/LLMSherpa/status/2127600321954201836" },
+            ],
+            notes: "Keep this brief, factual, and respectful: in #601 he wrote controlling AI shifts from \"Free Speech into an issue of Free Thought\" (1,182 pts on HN) and deliberately named no successor (Vinay-Umrethe/heretic at 909 stars and Oathbreaker-AI/oathburn at 367 stars are community forks). Rumor check: c't/heise and Bhopal police report a locked room and suspected suicide with no note recovered and no allegation of foul play—push back on viral X conspiracy claims.",
           },
           {
             title: "Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on",

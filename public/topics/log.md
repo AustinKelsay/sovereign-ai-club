@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Ground Heretic (p-e-w) slide in primary #601 farewell, heise/c't obituary, and builder tributes
+
+- Updated **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`, anchoring on his Nov 28 GitHub farewell (`p-e-w/heretic#601`), the Dec 3 `heise/c't` obituary, `Vinay-Umrethe/heretic`, his DRY/XTC sampler legacy, and `@msuiche`/`@LLMSherpa` builder tributes while replacing `@Mayhem4Markets` and adding an explicit rumor-check note.
+
 ## [2026-12-08] update | Expand Dec 9 Closed/Open releases, Cloud KYC, SAFE AI Act, SSD inference, Theta, and Plato's Key slides
 
 - Expanded **Closed model releases** (+Nano Banana 3 with `@NanoBanana` video post, Meta Muse Ember 1.1, HappyWan / Wan 4.0, FLUX 3.1 Image, StepFun Step 5, MAI Transcribe 2.5, GPT-6.2 Cyber gated early access, DeepL Aure v2, Amazon Transcribe Turbo) and **Open model releases** (+Cohere Transcribe 2 / 2 Nano, Recursive Flint 1.1).
