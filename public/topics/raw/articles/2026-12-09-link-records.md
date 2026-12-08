@@ -12,6 +12,8 @@ sources: []
 Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. Topic sources accessed and verified December 8, 2026. X post text was read through FxTwitter and verified against primary sources and Grok 4.7 X search; canonical URLs are preserved. Maker benchmarks, licenses, incident attributions, and unreviewed papers remain attributed to their publishers. No full third-party text is archived.
 
 - Meetup RSVP (Luma): https://luma.com/px0i115w
+- Bitcoin Park Meetup: https://www.meetup.com/bitcoin-park-austin/events/317605817/
+- Austin Computer Club Meetup: https://www.meetup.com/austin-computer-club/events/317754448/
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
 ## Local Builds & Projects

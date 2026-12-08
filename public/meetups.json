@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:30:19.344Z",
+  "generatedAt": "2026-12-08T23:09:06.077Z",
   "siteUrl": "https://sovereignai.club",
   "events": [
     {
@@ -20,6 +20,14 @@
         {
           "label": "Register on Luma",
           "href": "https://luma.com/px0i115w"
+        },
+        {
+          "label": "Bitcoin Park Meetup",
+          "href": "https://www.meetup.com/bitcoin-park-austin/events/317605817/"
+        },
+        {
+          "label": "Austin Computer Club Meetup",
+          "href": "https://www.meetup.com/austin-computer-club/events/317754448/"
         },
         {
           "label": "Official public Signal group",

@@ -58,6 +58,8 @@ export const meetups = [
       reminderSendHour: 10,
       listings: [
         { label: "Register on Luma", href: "https://luma.com/px0i115w" },
+        { label: "Bitcoin Park Meetup", href: "https://www.meetup.com/bitcoin-park-austin/events/317605817/" },
+        { label: "Austin Computer Club Meetup", href: "https://www.meetup.com/austin-computer-club/events/317754448/" },
         { label: "Official public Signal group", href: OFFICIAL_SIGNAL_GROUP_URL },
       ],
     },
