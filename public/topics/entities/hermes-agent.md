@@ -1,10 +1,10 @@
 ---
 title: Hermes Agent
 created: 2026-07-08
-updated: 2026-11-25
+updated: 2026-12-08
 type: entity
 tags: [entity, product, agent-infrastructure]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Hermes Agent
@@ -13,6 +13,7 @@ Hermes Agent is Nous Research's agent product surface for skills, model provider
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.

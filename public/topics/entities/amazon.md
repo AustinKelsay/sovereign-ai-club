@@ -13,6 +13,8 @@ Amazon is a recurring Sovereign AI Club entity through AWS, Bedrock, and now as 
 
 On November 9, 2026 AWS made Nitro Sandboxes generally available: hardware-isolated Nitro VMs for individual EKS pods, ECS tasks, or lightweight VMs, including agents running LLM-generated code, with attestation-gated secrets and no additional charge.
 
+In December 2026 at AWS re:Invent, Amazon launched open-weight 1.1T/55B-active Ergo-1.0 for coding agents (with a non-OSI license requiring a separate deal above $20M in hosted MaaS revenue) and Transcribe Turbo preview, while UIUC and Intrinsic unveiled Confine to formally verify zero data retention inside AWS Nitro enclaves.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**.
@@ -26,3 +28,5 @@ On November 9, 2026 AWS made Nitro Sandboxes generally available: hardware-isola
 - [[Anthropic]]
 - [[AI Governance]]
 - [[Compute Strategy]]
+- [[Confidential Inference]]
+- [[Open Models]]

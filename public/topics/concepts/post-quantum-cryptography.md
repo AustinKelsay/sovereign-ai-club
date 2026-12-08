@@ -1,0 +1,28 @@
+---
+title: Post-Quantum Cryptography
+created: 2026-12-08
+updated: 2026-12-08
+type: concept
+tags: [concept, security, models-research]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md]
+---
+
+# Post-Quantum Cryptography
+
+Post-Quantum Cryptography covers both lattice- and hash-based cryptographic migrations (such as NIST's ML-KEM and ML-DSA) and the accelerating intersection between AI-assisted mathematical discovery and public-key security timelines.
+
+After Justin Drake warned on ECDSA readiness in October 2026, December 2026 split into two distinct episodes: first, [[Anthropic]] published four AI-assisted quantum lattice papers with Lean proofs that the 21-member CIRG, Chris Peikert, Scott Aaronson, and PQShield clarified were strictly asymptotic ("galactic") and left ML-KEM/ML-DSA safe today; second, separate vague NSA warnings, anonymous *New York Times* leaks about "a weaker version" of ECC, and an [[Anthropic]]/[[OpenAI]] joint statement prompted [[Google]] Chrome and Edge to set a March 15, 2027 ECDSA P-256 CA cutoff, Cloudflare to pull PQC to 2027, Anthropic to deploy live Claude cryptanalysis bans/classifiers on December 8, and nine Bitcoin Core developers to prioritize PQC signatures while explicitly noting they possessed zero non-public evidence of a concrete attack.
+
+## Mentioned In
+
+- [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down** and **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**.
+- [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.
+
+## Related
+
+- [[Security]]
+- [[AI Mathematics]]
+- [[Anthropic]]
+- [[OpenAI]]
+- [[Google]]
+- [[Signal]]

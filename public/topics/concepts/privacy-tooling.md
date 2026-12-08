@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Privacy Tooling
 
-Privacy Tooling covers systems that help detect, remove, protect, or reason about sensitive user data in AI workflows.
+Privacy Tooling covers systems that help detect, remove, protect, or reason about sensitive user data in AI workflows. By December 2026, Sovereign AI Club coverage highlighted how contractual privacy policies fail under both third-party routing ([[Venice]]) and Chapter 11 insolvency ([[Character.AI]]), pushing builders toward local inference and verifiable [[Confidential Inference]] stacks such as [[Maple AI]] and UIUC's Confine.
 
 ## Mentioned In
 
@@ -40,6 +40,9 @@ Privacy Tooling covers systems that help detect, remove, protect, or reason abou
 - [[NVIDIA]]
 - [[AI SaaS Supply Chain]]
 - [[Venice]]
+- [[Maple AI]]
+- [[Character.AI]]
+- [[Confidential Inference]]
 - [[Palantir]]
 - [[Hermes Agent]]
 - [[OpenCode]]

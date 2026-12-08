@@ -9,7 +9,9 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Ben Carman
 
-Ben Carman is a recurring Sovereign AI Club local-builder source for tweet-archive tooling, personal-model experiments, local quantization, and open-model post-training. In November 2026 he released Apache 2.0 `benthecarman/Inkling-2-Mini-uncensored` (plus GGUF and W4A16 builds) with Maple AI-sponsored compute, editing only the 120 BF16 attention layers so all 1,124 other tensors stay byte-identical to upstream [[Inkling|Inkling 2 Mini]].
+Ben Carman is a recurring Sovereign AI Club local-builder source for tweet-archive tooling, personal-model experiments, local quantization, and open-model post-training. In November 2026 he released Apache 2.0 `benthecarman/Inkling-2-Mini-uncensored` (plus GGUF and W4A16 builds) with [[Maple AI]]-sponsored compute, editing only the 120 BF16 attention layers so all 1,124 other tensors stay byte-identical to upstream [[Inkling|Inkling 2 Mini]].
+
+In December 2026 he open-sourced MIT-licensed [[Spellbreaker]] (paired with `parity-bench`) using Zero-SFT Bounded-IPO to uncensor [[Qwen|Qwen4-35B-A3B]] down to 0.63% held-out refusals across 100 attention projections without breaking prompt-injection defense or SimpleQA hallucinations, and presented the framework live at the December 9 meetup.
 
 ## Mentioned In
 
@@ -26,3 +28,7 @@ Ben Carman is a recurring Sovereign AI Club local-builder source for tweet-archi
 - [[Coding Agents]]
 - [[Inkling]]
 - [[Qwenstradamus]]
+- [[Spellbreaker]]
+- [[Heretic]]
+- [[Maple AI]]
+- [[Qwen]]

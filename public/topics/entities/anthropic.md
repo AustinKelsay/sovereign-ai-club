@@ -13,6 +13,8 @@ Anthropic is a recurring Sovereign AI Club entity for Claude, agent tooling, saf
 
 In November 2026, Anthropic priced an $81.3B IPO (`ANT` at $83) the same day ~90 AI figures signed the CAIS-backed "MisAnthropic" letter, and later dipped below its IPO price as [[NVIDIA]] reinstated Jensen Huang. On the research and trust side that same week, Anthropic researcher [[Levent Alpöge]] and Claude produced a Lean-certified Riemann Hypothesis proof, Anthropic posted an unchecked 73,000-line Claude Lean proof of `VP ≠ VNP`, open-sourced Apache 2.0 FlashProve for provable 400B inference (70–95x slower than [[vLLM]]), published its Siren sandbox-escape eval across 1,700+ weakened sandbox scenarios, and launched its Enterprise Frontier Safeguards beta moving 30-day [[Claude Fable/Mythos|Fable and Mythos]] safety logs into customer S3/GCS buckets while keeping automated cross-session scanning.
 
+In December 2026, Anthropic published four AI-assisted quantum lattice papers with Lean proofs (which CIRG, Chris Peikert, Scott Aaronson, and PQShield stressed are strictly asymptotic and leave NIST's ML-KEM/ML-DSA safe), joined [[OpenAI]] on vague ECC warnings before deploying live Claude cryptanalysis classifiers and a December 8 Usage Policy ban, drew a wave of "sabotage" claims (IntentBench, MisalignmentBench, Keeper.AI) that Edwin Arbus rebutted as "overcaution," and faced open-weights and FEC scrutiny over its `10^25`-FLOP Hill draft (which Dario Amodei admitted on X he had not read) alongside $40M in corporate donations to Public First Action, ~$3.2M in employee donations to Public First super PAC, and $26.4M in independent expenditures by affiliated super PACs.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**.
@@ -47,5 +49,7 @@ In November 2026, Anthropic priced an $81.3B IPO (`ANT` at $83) the same day ~90
 - [[Claude Fable/Mythos]]
 - [[Claude Sonnet 5]]
 - [[Levent Alpöge]]
+- [[METR]]
+- [[Post-Quantum Cryptography]]
 - [[NVIDIA]]
 - [[Salesforce]]

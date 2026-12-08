@@ -13,6 +13,8 @@ Qwen is a recurring model-family entity for open and API-accessible model releas
 
 Qwen-Drive-1.0-4B supplies Apache-2.0 research artifacts for driving perception and planning. It is a specialized driving release, not a new general-chat Qwen generation.
 
+In December 2026, Alibaba released Apache 2.0 `Qwen4-35B-A3B` with 1M context, which immediately became the main local testbed of the meetup: [[Ben Carman]] uncensored it down to 0.63% refusals with [[Spellbreaker]], [[Magnitude]], [[Unsloth]], and Paolo Rosson's phone engine streamed its experts and Engram table off SSD/flash, and [[Hugging Face]]'s `harness-hub` shipped RL adapters for it across six coding harnesses.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
@@ -43,3 +45,6 @@ Qwen-Drive-1.0-4B supplies Apache-2.0 research artifacts for driving perception 
 - [[HARC]]
 - [[Strata]]
 - [[Unsloth]]
+- [[Spellbreaker]]
+- [[Magnitude]]
+- [[Ben Carman]]

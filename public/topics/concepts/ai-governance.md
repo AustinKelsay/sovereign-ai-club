@@ -11,6 +11,8 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 AI Governance covers policy, evaluation, regulatory, and institutional control points that shape how frontier AI systems are tested, deployed, and accessed.
 
+In December 2026, federal AI oversight crystallized around three competing pushes: [[Anthropic]], [[OpenAI]], and [[Microsoft]] pitching statutory pacing limits and post-9/11 bank-style cloud KYC; Reps. Don Beyer, Sara Jacobs, and Celeste Maloy releasing the 108-page bipartisan SAFE AI Act discussion draft (splitting CAISI out of NIST, stationing resident exam teams in frontier labs, setting up to $10M/day civil fines and strict third-party liability, and testing open weights against "foreseeable modification" as a non-preemptive floor); and FEC scrutiny over $26.4M in independent expenditures by Public First's affiliated super PACs alongside $140M+ launched by pro-industry counter-network Leading the Future.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**.
@@ -41,6 +43,9 @@ AI Governance covers policy, evaluation, regulatory, and institutional control p
 - [[Big Tech Moves]]
 - [[Open Models]]
 - [[OpenAI]]
+- [[Anthropic]]
+- [[Microsoft]]
+- [[METR]]
 - [[Palantir]]
 - [[Claude Fable/Mythos]]
 - [[HARC]]

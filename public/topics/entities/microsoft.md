@@ -15,6 +15,8 @@ September 2026 downloadable releases include [[VibeVoice]] streaming ASR and SQu
 
 In November 2026, Microsoft Research and the Microsoft AI Red Team published Lazarus, which backdoors an agent by rewriting fewer than ten dormant neurons without training, alongside an agent-built weight scan as the defense. Its November 10 Patch Tuesday fixed CVE-2026-124194, an exploited Outlook bug that leaks NTLM hashes when a crafted message file is opened, credited to a researcher using Claude. Later that month, Microsoft's Ignite suite introduced MAI Code 2 / Flash, MAI Cyber 2 Flash, MAI Image 2.7, MAI Realtime 1, and Decision 1.1; Microsoft also open-sourced MIT **Aion 1.0 Instruct 2.3B** to replace Phi-4-mini in Edge and Windows, while poisoned `agent-framework` wheels briefly hit PyPI.
 
+In December 2026, Microsoft launched MAI Transcribe 2.5 ($0.10/hr across 65 languages), released a 65-page federal AI-safety white paper urging post-9/11 bank-style cloud KYC as a control layer around open weights, and shipped the largest Patch Tuesday in its history—1,541 vulnerabilities (1,329 Microsoft-product CVEs) fueled by AI bug discovery—while an actively exploited Exchange OWA zero-day (`CVE-2026-145693`) remained mitigation-only on [[CISA]]'s KEV catalog alongside an Azure API Management Classic secrets-bypass zero-day (`CVE-2026-139934`) exploited against Norwegian energy targets.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs**, and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
@@ -37,5 +39,7 @@ In November 2026, Microsoft Research and the Microsoft AI Red Team published Laz
 - [[Local AI]]
 - [[Open Models]]
 - [[Security]]
+- [[CISA]]
+- [[AI Governance]]
 - [[OpenAI]]
 - [[HARC]]

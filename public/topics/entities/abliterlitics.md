@@ -1,7 +1,7 @@
 ---
 title: Abliterlitics
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-08
 type: entity
 tags: [entity, tool, security, open-source]
 sources: [raw/articles/2026-08-26-link-records.md]
@@ -21,4 +21,6 @@ Abliterlitics is Nathan Sapwell's open-source forensics toolkit for comparing ab
 - [[Gemma]]
 - [[AI Benchmarks & Evals]]
 - [[Open Models]]
+- [[Heretic]]
+- [[Spellbreaker]]
 - [[HARC]]

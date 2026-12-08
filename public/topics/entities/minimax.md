@@ -11,6 +11,8 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 MiniMax is a recurring Sovereign AI Club entity for open-weight coding and agent models, long-context sparse-attention work, multimodal video generation, and frontier-model distillation debates. August 26 coverage is fal's post-trained H3 Max on Artificial Analysis's with-audio video boards; the August 5 H3 weights remain the open-weight baseline until Max ships files. November 11 coverage is the MiniMax-H3-Image open release, a 33.1B image generation and editing model whose community license, like H3's, excludes the US, EU, UK, and South Korea.
 
+In December 2026, MiniMax launched its 2.74T/66B-active MiniMax M4 API (holding back promised open weights) and open-sourced MIT-licensed MFlashKV (`arXiv:2612.09588`) to stream KV caches from datacenter NVMe SSDs—though Benchmarque's audit flagged hard-whitelisted NVMe controllers and a RULER-32K collapse without MiniMax's ~420B-token retraining.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**.
@@ -34,4 +36,6 @@ MiniMax is a recurring Sovereign AI Club entity for open-weight coding and agent
 - [[Model Distillation]]
 - [[vLLM]]
 - [[AI Benchmarks & Evals]]
+- [[Inference Optimization]]
+- [[Magnitude]]
 - [[MiniMax M3]]

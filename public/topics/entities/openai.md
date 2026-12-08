@@ -13,6 +13,8 @@ OpenAI is a recurring Sovereign AI Club entity because its model releases, platf
 
 In November 2026, OpenAI shipped GPT-6.2 Astra and Sol (both Critical cyber; Astra its first external model rated High for AI self-improvement) and the GPT-Live-1.1 API, open-sourced Shirudo with [[Cisco]] for agent-written eBPF Linux shields, posted an unchecked November 6 `VP ≠ VNP` proof attempt after [[Anthropic]]'s release, claimed 0.2% protected CoT extraction in an anti-distillation push backing three chip-export bills, signed a $1.2M/year UC systemwide deal over Academic Senate objections, and launched OpenWorks across 20 pilot cities (including Austin) paying local builders up to $8,000/month to onboard small businesses.
 
+In December 2026, OpenAI announced gated early access to GPT-6.2 Cyber at AWS re:Invent (without public evals), joined [[Anthropic]] in a joint statement warning on AI advances in cryptography without public proof, and published its federal framework proposing limits on superintelligence relative to human capabilities.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Vague AI crypto warnings trigger P-256 cutoffs and a Claude ban—with zero public proof**, and **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
@@ -54,3 +56,5 @@ In November 2026, OpenAI shipped GPT-6.2 Astra and Sol (both Critical cyber; Ast
 - [[GPT-5.6]]
 - [[Astra]]
 - [[Jalapeno]]
+- [[Post-Quantum Cryptography]]
+- [[METR]]

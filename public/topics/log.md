@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] garden | Garden LLM Wiki for December 9 board: 10 new durable pages, reciprocal links, and Dec 2026 compiled prose
+
+- Created 8 new entity pages (`[[Spellbreaker]]`, `[[Heretic]]`, `[[Unkernel]]`, `[[Magnitude]]`, `[[METR]]`, `[[Maple AI]]`, `[[Character.AI]]`, `[[CISA]]`) and 2 new concept pages (`[[Confidential Inference]]`, `[[Post-Quantum Cryptography]]`) with full historical `Mentioned In` backlinks across August–December 2026 meetups and registered all 10 in `index.md` (`Total pages: 229`).
+- Added missing `[[wikilinks]]` on `2026-12-09.md` (including `[[Codex]]`, `[[DeepSeek]]`, `[[Gemini]]`, `[[Gemma]]`, `[[Hermes Agent]]`, `[[OpenCode]]`, `[[OpenRouter]]`, `[[Unsloth]]`, and all 10 new pages) and synced reciprocal `Mentioned In` entries and `sources` across all linked pages.
+- Compiled December 2026 durable context into existing core entity and concept pages (`[[Ben Carman]]`, `[[Venice]]`, `[[Anthropic]]`, `[[OpenAI]]`, `[[Google]]`, `[[Microsoft]]`, `[[Amazon]]`, `[[Hugging Face]]`, `[[MiniMax]]`, `[[Qwen]]`, `[[Gemini]]`, `[[Gemma]]`, `[[Abliterlitics]]`, `[[Privacy Tooling]]`, `[[AI Governance]]`, `[[Inference Optimization]]`, `[[Model Distillation]]`, and `[[AI Mathematics]]`).
+
 ## [2026-12-08] update | Ground Dec 9 SAFE AI Act and Anthropic PAC/METR/NYT slides in primary PDF sections, FEC filings, and Tarbell/METR disclosures
 
 - Expanded **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md` with primary PDF mechanics (CAISI split out of NIST, resident federal exam teams inside labs, up to $10M/day civil fines, strict third-party liability surviving the 10-year sunset, floor-not-ceiling state preemption, and Sec. 703 weight-release holds), official section-by-section `.docx`, *Transformer* and *Nextgov/FCW*, Rep.-elect Scott Wiener's co-sponsor pledge (`@Scott_Wiener`), `@ShakeelHashim`, `@maxniederhofer`, and `@drmtown`.

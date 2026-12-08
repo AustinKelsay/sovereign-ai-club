@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # AI Mathematics
 
-AI Mathematics covers systems that solve, verify, or help discover mathematical results, from competition problems and formal theorem proving to unpublished research questions and open conjectures.
+AI Mathematics covers systems that solve, verify, or help discover mathematical results, from competition problems and formal theorem proving to unpublished research questions and open conjectures. In December 2026, AI math collided directly with [[Post-Quantum Cryptography]]: [[Anthropic]] published four AI-assisted quantum lattice papers with Lean proofs that CIRG stressed are strictly asymptotic, while separate zero-proof NSA/NYT ECC warnings drove Chrome's March 15, 2027 P-256 CA cutoff and Anthropic's December 8 cryptanalysis ban.
 
 ## Mentioned In
 
@@ -27,6 +27,7 @@ AI Mathematics covers systems that solve, verify, or help discover mathematical 
 ## Related
 
 - [[AI Benchmarks & Evals]]
+- [[Post-Quantum Cryptography]]
 - [[Models & Research]]
 - [[Anthropic]]
 - [[Google]]

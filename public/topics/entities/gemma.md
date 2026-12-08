@@ -9,11 +9,11 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Gemma
 
-Gemma is Google's open model family for local, edge, multimodal, and agentic workflows, recurring in Sovereign AI Club when open weights turn into runnable products.
+Gemma is Google's open model family for local, edge, multimodal, and agentic workflows, recurring in Sovereign AI Club when open weights turn into runnable products. In December 2026, Google released open-weight MedGemma 2 (26B MoE and E4B), while researchers replicated Plato's Key closed-form representation transfer from MedGemma to Gemma-3 and Google Cloud listed Gemma 3 as a student target for managed [[GLM|GLM 5.2]] distillation.
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
+- [[Sovereign AI Club - December 9, 2026]]: **Open model releases**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.
 

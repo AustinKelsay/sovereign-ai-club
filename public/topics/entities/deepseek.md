@@ -13,7 +13,7 @@ DeepSeek is a recurring Sovereign AI Club entity for Chinese open-model competit
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
+- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Closed model releases**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Baseten and Magnitude push open-model speed from opposite ends**, **Vals launches a public ledger of models caught cheating**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**, **Specialized engines and recipes run Qwen and DeepSeek at home**, and **DHS orders DeepSeek out of federal civilian IT**.
 

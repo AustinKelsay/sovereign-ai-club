@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-08 | Total pages: 218
+> Last updated: 2026-12-08 | Total pages: 229
 
 ## Meetups
 
@@ -102,6 +102,8 @@
 - [[BTL-3]]
 - [[Broadcom]]
 - [[Buzz]]
+- [[Character.AI]]
+- [[CISA]]
 - [[Cisco]]
 - [[Christopher David]]
 - [[Claude Code]]
@@ -133,6 +135,7 @@
 - [[Grok]]
 - [[Gufo]]
 - [[HARC]]
+- [[Heretic]]
 - [[Hermes Agent]]
 - [[Human Rights Foundation]]
 - [[Hy3]]
@@ -143,8 +146,11 @@
 - [[Leanstral]]
 - [[Ling-3.0-flash]]
 - [[Liquid AI]]
+- [[Magnitude]]
+- [[Maple AI]]
 - [[Meta]]
 - [[Meta Muse]]
+- [[METR]]
 - [[Midjourney]]
 - [[MiniMax]]
 - [[MiniMax M3]]
@@ -182,12 +188,14 @@
 - [[Salesforce]]
 - [[Signal]]
 - [[SpaceX]]
+- [[Spellbreaker]]
 - [[Strata]]
 - [[SWE-1.7]]
 - [[TMax]]
 - [[Tencent]]
 - [[TurboFieldfare]]
 - [[Unbroker]]
+- [[Unkernel]]
 - [[Unsloth]]
 - [[Vera Rubin]]
 - [[Venice]]
@@ -214,6 +222,7 @@
 - [[Company Brain]]
 - [[Coding Agents]]
 - [[Compute Strategy]]
+- [[Confidential Inference]]
 - [[Humanoid Robotics]]
 - [[Inference Optimization]]
 - [[Local AI]]
@@ -222,6 +231,7 @@
 - [[Models & Research]]
 - [[Open Models]]
 - [[Physical AI]]
+- [[Post-Quantum Cryptography]]
 - [[Privacy Tooling]]
 - [[Recursive Language Models]]
 - [[Security]]

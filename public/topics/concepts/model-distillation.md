@@ -9,7 +9,7 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Model Distillation
 
-Model Distillation is the recurring theme of using one model's outputs, traces, or behavior to train or improve another model. In this archive it shows up as both a capability-transfer story and a security/platform-control problem. Encrypted chain-of-thought blobs were one anti-distillation control; in August 2026 researchers showed those blobs could still be transcribed by weaker sibling models.
+Model Distillation is the recurring theme of using one model's outputs, traces, or behavior to train or improve another model. In this archive it shows up as both a capability-transfer story and a security/platform-control problem. Encrypted chain-of-thought blobs were one anti-distillation control; in August 2026 researchers showed those blobs could still be transcribed by weaker sibling models. In December 2026, the double standard sharpened as [[Google]] Cloud marketed managed distillation of [[Z.ai]]'s open-weight [[GLM|GLM 5.2]] into [[Qwen]] and [[Gemma]] while DeepMind reportedly banned enterprise accounts suspected of distilling [[Gemini|Gemini 4]] and Claude's anti-distillation filters triggered false positives on Tim Sweeney's set-theory work.
 
 ## Mentioned In
 
@@ -34,5 +34,9 @@ Model Distillation is the recurring theme of using one model's outputs, traces, 
 - [[Agent Security]]
 - [[DeepSeek]]
 - [[Qwen]]
+- [[Gemma]]
+- [[GLM]]
+- [[Z.ai]]
+- [[Hugging Face]]
 - [[Open Models]]
 - [[Supply Chain Security]]

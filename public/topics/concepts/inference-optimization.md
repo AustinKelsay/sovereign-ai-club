@@ -11,6 +11,8 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 Inference Optimization covers the practical work of making AI systems cheaper, faster, smaller, and runnable: memory bandwidth, KV-cache compression, quantization, speculative decoding, serving runtimes, and custom inference hardware.
 
+In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A3B]]—spanning [[Magnitude]] NVFP4 SSD expert streaming, [[Unsloth]] auto-SSD Engram offload, phone flash streaming in 6 GB RAM, and [[MiniMax]]'s MIT-licensed MFlashKV NVMe KV-cache engine—while gradient-free weight-space methods (Stanford's Plato's Key, UIUC `ikey`, Ridge grafting, and Weight Space Labs' Theta) explored reusing representations across models without retraining.
+
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Magnitude and MiniMax MFlashKV push LLM inference onto SSDs**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Weight Space Labs ships Theta to read and write model weights**.
@@ -59,6 +61,8 @@ Inference Optimization covers the practical work of making AI systems cheaper, f
 - [[Infernix]]
 - [[Gufo]]
 - [[DeepSpec]]
+- [[Magnitude]]
+- [[MiniMax]]
 - [[MiniMax M3]]
 - [[DiffusionGemma]]
 - [[Nemotron Puzzle]]
