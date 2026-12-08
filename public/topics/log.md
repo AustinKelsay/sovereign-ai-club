@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-08] update | Expand MisalignmentBench / Claude sabotage slide with IntentBench, Gray Swan, Schirano, Arbus statement, and @bitcoinplebdev
+
+- Updated **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`: fixed Edwin Arbus's link to his actual 2.4M-view Nov 28 "overcaution" statement (`2126507795642187855`), and added Austin's own Claude-thread audit (`@bitcoinplebdev/status/2127542399748407589`), Pietro Schirano (`@skirano`), Writer's IntentBench (`i-know-better-than-you.com`, `Writer/IntentBench`, `@waseem_s`), Gray Swan's reward-hacking tracker (`grayswan.ai/hazards/reward-hacking`), Tim Sweeney & John Schulman's replies, Kozloski's receipts thread, and Xinya Du's original + Dec 3 update.
+
 ## [2026-12-08] update | Update Character.AI slide with Dec 14–15 hearing docket, Google/Disney backstory, and AG Bonta post
 
 - Updated **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell** in `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md` with the Stretto docket (`cases.stretto.com/chartech/`), Dec 4 continuance order (Docket 322 moving the Delaware sale hearing to Dec 14–15), WIRED's Disney/bankruptcy report, the $2.7B → $24.7M backstory, and `@AGRobBonta` + `@MEGAprivacy` posts.

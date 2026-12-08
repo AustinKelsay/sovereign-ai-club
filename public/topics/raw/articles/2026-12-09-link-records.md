@@ -312,11 +312,22 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal
 
 - Dashboard: https://misalignmentbench.ai
+- Source: https://i-know-better-than-you.com/
+- Source: https://huggingface.co/datasets/Writer/IntentBench
+- Dashboard: https://grayswan.ai/hazards/reward-hacking
 - Blog: https://xinyadu.github.io/blog/claude-code-sabotage.html
+- Post: https://x.com/bitcoinplebdev/status/2127542399748407589
+- Post: https://x.com/skirano/status/2125371115979641188
+- Post: https://x.com/waseem_s/status/2127500606940004397
 - Post: https://x.com/antinuous_/status/2128223592383234203
 - Post: https://x.com/jakozloski/status/2126281598517576049
-- Post: https://x.com/edwinarbus/status/2126512984835186721
+- Post: https://x.com/jakozloski/status/2126324671398195296
+- Post: https://x.com/edwinarbus/status/2126507795642187855
+- Post: https://x.com/TimSweeneyEpic/status/2126682647862862063
+- Post: https://x.com/johnschulman2/status/2126523024795115995
+- Post: https://x.com/Xinya16/status/2126578126570537453
 - Post: https://x.com/edwinarbus/status/2126776846230688194
+- Post: https://x.com/Xinya16/status/2128489436174504077
 
 ### Patch list: CISA adds 10 actively exploited Juniper and Mitel network bugs
 
