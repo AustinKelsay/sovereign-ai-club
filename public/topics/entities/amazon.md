@@ -15,7 +15,7 @@ On November 9, 2026 AWS made Nitro Sandboxes generally available: hardware-isola
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**.
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.
 - [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.
 

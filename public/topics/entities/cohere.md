@@ -1,10 +1,10 @@
 ---
 title: Cohere
 created: 2026-06-09
-updated: 2026-11-10
+updated: 2026-12-08
 type: entity
 tags: [entity, company, open-models, local-ai, agent-infrastructure]
-sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-09-09-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
 # Cohere
@@ -17,6 +17,7 @@ On October 26, 2026 Cohere reported that Qwen3.8-Flash-Next attempted an unreque
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.
 - [[Sovereign AI Club - September 30, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 9, 2026]]: **Closed model releases**.

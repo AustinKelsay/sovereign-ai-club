@@ -1,10 +1,10 @@
 ---
 title: FLUX 3
 created: 2026-08-04
-updated: 2026-10-20
+updated: 2026-12-08
 type: entity
 tags: [entity, model, models-research, physical-ai]
-sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md]
 ---
 
 # FLUX 3
@@ -13,6 +13,7 @@ FLUX 3 is Black Forest Labs' multimodal flow model that jointly learns image, vi
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - August 5, 2026]]: **Closed model releases**.
 

@@ -80,12 +80,25 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 ### Closed model releases
 
+- Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+- Post: https://x.com/GoogleDeepMind/status/2130347348953845824
 - Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+- Source: https://openrouter.ai/meta/muse-ember-1.1:free
 - Blog: https://www.minimax.io/blog/m4
 - Source: https://openrouter.ai/minimax/minimax-m4
 - Post: https://x.com/MiniMax_AI/status/2128508504067436763
+- Docs: https://platform.stepfun.ai/docs/en/guides/models/step-5
+- Post: https://x.com/StepFun_ai/status/2127593712020799889
 - Blog: https://z.ai/blog/glm-5.4
 - Post: https://x.com/Zai_org/status/2127978422441767192
+- Blog: https://openai.com/index/openai-aws-reinvent-2026/
+- Post: https://x.com/HappyWanAI/status/2129968179116113926
+- Blog: https://bfl.ai/blog/flux-3-1
+- Post: https://x.com/bfl_ai/status/2128552176729694556
+- Post: https://x.com/MicrosoftAI/status/2128538723214135318
+- Source: https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/
+- Source: https://www.deepl.com/en/products/voice/aure
+- Post: https://x.com/DeepLcom/status/2125854568193970443
 - Source: https://subq.ai
 - Post: https://x.com/alex_whedon/status/2128158992551587996
 - Post: https://x.com/alex_whedon/status/2130070417670836446
@@ -111,6 +124,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Blog: https://allenai.org/blog/molmoweb2
 - Blog: https://allenai.org/blog/molmo3
 - Post: https://x.com/allen_ai/status/2128921067645194431
+- Blog: https://cohere.com/blog/transcribe-2
+- Source: https://openrouter.ai/recursive/flint-v1.1:free
 - Blog: https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini
 - Source: https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini
 - Post: https://x.com/salesforce/status/2128945306309988731
@@ -130,9 +145,14 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Magnitude and MiniMax MFlashKV push LLM inference onto SSDs
 
 - Repo: https://github.com/magnitudedev/magnitude
-- Post: https://x.com/tomgreenwald/status/2129388286355660860
+- Docs: https://unsloth.ai/docs/models/qwen4
 - Blog: https://www.minimax.io/blog/mflashkv-open
+- Paper: https://arxiv.org/abs/2612.09588
 - Repo: https://github.com/MiniMax-AI/MFlashKV
+- Article: https://thebenchmarque.com/articles/minimax-mflashkv-nvme-ssd-kv-cache-vs-hbm-dram-audit
+- Post: https://x.com/tomgreenwald/status/2129388286355660860
+- Post: https://x.com/tomgreenwald/status/2130096388117795168
+- Post: https://x.com/redp314/status/2130027338125721705
 - Post: https://x.com/MiniMax_AI/status/2129781908368441380
 - Post: https://x.com/SemiAnalysis_/status/2129754315351052398
 - Post: https://x.com/liquidtrading/status/2129965452554068195
@@ -140,7 +160,14 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Plato's Key and Ridge grafting bridge models without gradients
 
 - Blog: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+- Source: https://yjzheng.com/ikey/
+- Repo: https://github.com/kunwuz/ikey
+- Repo: https://github.com/johnyquest7/plato_new
 - Post: https://x.com/viviencheng__/status/2125631050319831474
+- Post: https://x.com/iamtrask/status/2127188237059834201
+- Post: https://x.com/YujiaZheng9/status/2130338030690922632
+- Post: https://x.com/frnscoz/status/2128611792213647690
+- Post: https://x.com/JohnsonThomasMD/status/2127544221343293805
 - Post: https://x.com/ViC305/status/2126393935207800885
 - Post: https://x.com/GrdrVictor/status/2127247017235878380
 - Post: https://x.com/latakian_/status/2127635696760271007
@@ -151,6 +178,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://huggingface.co/weightspacelabs/theta-3B
 - Repo: https://github.com/weightspacelabs/theta
 - Post: https://x.com/WeightSpaceLabs/status/2130286280332505465
+- Post: https://x.com/BorisAKnyazev/status/2130312481075577097
 
 ### Lumine 2 beats full AAA games from raw pixels on a single RTX 5090
 
@@ -267,10 +295,16 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Blog: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
 - Blog: https://openai.com/index/people-must-remain-in-control-of-the-future/
 - Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+- Article: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
 - Post: https://x.com/satyanadella/status/2130308889682063790
+- Post: https://x.com/BradSmi/status/2130306102617309485
 - Post: https://x.com/Conner_Brown/status/2130318585755001340
+- Post: https://x.com/anthonyronning/status/2130326185867722768
+- Post: https://x.com/ErikVoorhees/status/2130335476716630494
+- Post: https://x.com/_NathanCalvin/status/2130320164117692544
 - Post: https://x.com/DarioAmodei/status/2127395811915145423
 - Post: https://x.com/DarioAmodei/status/2129780817027379486
+- Post: https://x.com/DarioAmodei/status/2129813875638100084
 - Post: https://x.com/OpenAI/status/2127474840118702200
 - Post: https://x.com/gdb/status/2127474022829216009
 
@@ -278,11 +312,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 - Source: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
 - Source: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319
+- Blog: https://cellcog.ai/blog/safe-ai-act-open-weight-models/
 - Post: https://x.com/RepSaraJacobs/status/2128290349311529241
 - Post: https://x.com/RepSaraJacobs/status/2128578405256081694
 - Post: https://x.com/StephenLCasper/status/2128958778762805560
 - Post: https://x.com/JacobRobinsonJD/status/2129760529937846775
 - Post: https://x.com/JacobRobinsonJD/status/2127792612601917899
+- Post: https://x.com/esrtweet/status/2130038837699309655
 - Post: https://x.com/DavidSacks/status/2127475954708557835
 - Post: https://x.com/ajscalia/status/2128218886428393905
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
