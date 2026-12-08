@@ -1,5 +1,6 @@
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { getPresentationItemMedia, parseLinkMeta } from "./content.jsx";
+import { VideoEmbed, getPresentationItemMedia, parseLinkMeta } from "./content.jsx";
 
 const xArticleHref = "https://x.com/i/article/2068794888406376448";
 
@@ -97,5 +98,27 @@ describe("presentation-specific media curation", () => {
       },
     ]);
     expect(media.embeds).toHaveLength(1);
+  });
+
+  it("renders self-hosted videos with autoplay and preloading when enabled", () => {
+    const html = renderToStaticMarkup(
+      <VideoEmbed
+        video={{
+          src: "/videos/screen-relay-plebdev-ultra.mp4",
+          poster: "/videos/screen-relay-plebdev-ultra-poster.jpg",
+          autoPlay: true,
+          muted: true,
+          loop: true,
+          title: "Live screen-relay capture",
+        }}
+      />,
+    );
+
+    expect(html).toContain('src="/videos/screen-relay-plebdev-ultra.mp4"');
+    expect(html).toContain("autoPlay");
+    expect(html).toContain("controls");
+    expect(html).toContain("loop");
+    expect(html).toContain("playsInline");
+    expect(html).toContain('preload="auto"');
   });
 });

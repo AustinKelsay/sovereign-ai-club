@@ -384,6 +384,9 @@ export function VideoEmbed({ video }) {
     return null;
   }
 
+  const shouldAutoPlay = Boolean(video.autoPlay);
+  const isMuted = video.muted ?? true;
+
   return (
     <div className="video-embed">
       <div className="video-frame">
@@ -393,9 +396,10 @@ export function VideoEmbed({ video }) {
             poster={video.poster}
             controls
             playsInline
-            muted={video.muted ?? true}
+            autoPlay={shouldAutoPlay}
+            muted={isMuted}
             loop={video.loop ?? false}
-            preload={video.preload ?? "metadata"}
+            preload={video.preload ?? (shouldAutoPlay ? "auto" : "metadata")}
             aria-label={video.title ?? video.caption ?? "Embedded video"}
           />
         ) : (
