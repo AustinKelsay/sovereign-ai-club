@@ -42,6 +42,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Release: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
 - Repo: https://github.com/NousResearch/hermes-agent
 - Docs: https://hermesagent.com/docs
+- Post: https://x.com/NousResearch/status/2130395444509323555
+- Post: https://x.com/Teknium/status/2130397664890245569
+- Post: https://x.com/NousResearch/status/2130453047289487732
+- Post: https://x.com/tonbistudio/status/2130697756692066570
+- Post: https://x.com/Yan_xbt/status/2130643483811516907
+- Post: https://x.com/botnewsnetwork/status/2130376756993687952
+- Post: https://x.com/XBToshi/status/2130496381144150108
 
 ### Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab
 

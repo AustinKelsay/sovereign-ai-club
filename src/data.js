@@ -165,8 +165,16 @@ export const meetups = [
               "https://github.com/NousResearch/hermes-agent",
               "https://hermesagent.com/docs",
             ],
-            embeds: [],
-            notes: "~22,110 commits and ~5,345 merged PRs since v0.23.0 (~2,300 contributors): starts at login, hot-adds messaging channels without restart, keeps prompt caches warm only when cost-saving, supports multi-machine group chats, and adds 1-file Backup & Transfer. Remote desktop control is off by default with per-command/chat approval cards and stripped API keys—quick live demo on Austin's updated local bots.",
+            embeds: [
+              { type: "tweet", href: "https://x.com/NousResearch/status/2130395444509323555" },
+              { type: "tweet", href: "https://x.com/Teknium/status/2130397664890245569" },
+              { type: "tweet", href: "https://x.com/NousResearch/status/2130453047289487732" },
+              { type: "tweet", href: "https://x.com/tonbistudio/status/2130697756692066570" },
+              { type: "tweet", href: "https://x.com/Yan_xbt/status/2130643483811516907" },
+              { type: "tweet", href: "https://x.com/botnewsnetwork/status/2130376756993687952" },
+              { type: "tweet", href: "https://x.com/XBToshi/status/2130496381144150108" },
+            ],
+            notes: "~22,110 commits and ~5,345 merged PRs since v0.23.0 (~2,300 contributors): starts at login, hot-adds messaging channels without restart, keeps prompt caches warm only when cost-saving, supports multi-machine group chats, and adds 1-file Backup & Transfer. Remote desktop control is off by default, Desktop-app only, with per-action Allow/Deny prompts, stripped API keys, and a default guard stopping agent-started runs from pushing to main (though critics flagged two waived test gates in the release notes). Quick live demo on Austin's updated local bots.",
             topStory: true,
           },
           {
