@@ -124,6 +124,7 @@ export function WikiHoverPreview({ manifest }) {
 
     const onKeyDown = (event) => {
       if (event.key === "Escape" && (anchorRef.current || pendingAnchor)) {
+        event.preventDefault();
         hide();
       }
     };

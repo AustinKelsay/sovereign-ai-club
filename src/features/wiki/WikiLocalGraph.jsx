@@ -163,7 +163,10 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
       if (menuRef.current && !menuRef.current.contains(event.target)) setMenuOpen(false);
     };
     const onKeyDown = (event) => {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key === "Escape") {
+        event.preventDefault();
+        setMenuOpen(false);
+      }
     };
     document.addEventListener("pointerdown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
@@ -462,7 +465,8 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
       event.preventDefault();
       if (pinned.has(node.id)) setPin(node.id, null);
       else setPin(node.id, { x: positions.get(node.id).x, y: positions.get(node.id).y });
-    } else if (event.key === "Escape") {
+    } else if (event.key === "Escape" && hoveredId) {
+      event.preventDefault();
       setHoveredId(null);
     } else if (event.key === "Home") {
       event.preventDefault();

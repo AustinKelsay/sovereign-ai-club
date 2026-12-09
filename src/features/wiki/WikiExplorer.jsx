@@ -520,11 +520,10 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
 
       const hasFilters = Boolean(query) || typeFilter !== ALL || tagFilter !== ALL || activeTopicFilterIds.length > 0;
       if (event.key === "Escape" && hasFilters) {
-        // Only while focus is in the catalog; Escape elsewhere belongs to the thing it closes.
-        if (catalogRef.current?.contains(document.activeElement)) {
-          event.preventDefault();
-          clearFilters();
-        }
+        // Popovers and menus claim Escape with preventDefault first (checked above),
+        // so reaching here means nothing else wanted it: clear the filters.
+        event.preventDefault();
+        clearFilters();
         return;
       }
 
@@ -554,6 +553,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
     if (!isPlainKey(event) || isTypingTarget(event.target)) return;
     const stops = getCatalogStops();
     const current = stops.indexOf(event.target.closest("[data-catalog-stop]"));
+    if (current < 0) return;
     let target = -1;
 
     if (event.key === "ArrowDown" || event.key === "j") {

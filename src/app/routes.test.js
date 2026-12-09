@@ -102,9 +102,13 @@ describe("wiki explorer URL state", () => {
   });
 
   it("encodes a non-default sort key", () => {
-    const search = buildWikiExplorerSearch({ sort: "updated" });
+    const search = buildWikiExplorerSearch({ sort: "connections" });
 
-    expect(search).toBe("?sort=updated");
+    expect(search).toBe("?sort=connections");
+  });
+
+  it("falls back to the default sort for the retired ?sort=updated", () => {
+    expect(parseWikiExplorerSearch("?sort=updated").sort).toBe(WIKI_EXPLORER_SORT_DEFAULT);
   });
 
   it("encodes hidden graph types as a leading-minus list", () => {
@@ -125,7 +129,7 @@ describe("wiki explorer URL state", () => {
 
   it("parses a complete explorer state from a search string", () => {
     const parsed = parseWikiExplorerSearch(
-      "?q=claude&type=entity&tag=open-source&sort=updated&types=-query&entities=cursor,spacex&concepts=coding-agents",
+      "?q=claude&type=entity&tag=open-source&sort=connections&types=-query&entities=cursor,spacex&concepts=coding-agents",
     );
 
     expect(parsed).toEqual({
@@ -134,7 +138,7 @@ describe("wiki explorer URL state", () => {
       tagFilter: "open-source",
       entityFilters: ["cursor", "spacex"],
       conceptFilters: ["coding-agents"],
-      sort: "updated",
+      sort: "connections",
       visibleTypes: new Set(["meetup", "entity", "concept", "comparison"]),
     });
   });
@@ -174,8 +178,9 @@ describe("wiki explorer URL state", () => {
 
   it("exposes the supported sort keys for downstream validation", () => {
     expect([...WIKI_EXPLORER_SORT_KEYS]).toEqual(
-      expect.arrayContaining(["title", "updated", "connections", "sources"]),
+      expect.arrayContaining(["title", "az", "connections", "sources"]),
     );
+    expect(WIKI_EXPLORER_SORT_KEYS.has("updated")).toBe(false);
   });
 });
 
