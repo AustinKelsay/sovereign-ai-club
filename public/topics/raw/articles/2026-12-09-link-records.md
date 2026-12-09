@@ -193,10 +193,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Plato's Key and Ridge grafting bridge models without gradients
 
 - Blog: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+- Blog: https://kohsukeide.github.io/blog/posts/weight-edit-files/
 - Source: https://yjzheng.com/ikey/
 - Repo: https://github.com/kunwuz/ikey
 - Repo: https://github.com/johnyquest7/plato_new
 - Post: https://x.com/viviencheng__/status/2125631050319831474
+- Post: https://x.com/wildmindai/status/2130611973750432250
 - Post: https://x.com/iamtrask/status/2127188237059834201
 - Post: https://x.com/YujiaZheng9/status/2130338030690922632
 - Post: https://x.com/SethBurkart/status/2130560866575847567

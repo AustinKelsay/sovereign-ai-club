@@ -5,7 +5,7 @@
 ## [2026-12-09] update | Add breaking Dec 9 bipartisan TRACE Act (open-weight KYC on Hugging Face & GitHub) to Dec 9 Big Tech Moves lead slide
 
 - Added Reps. Josh Gottheimer and John Moolenaar's December 9 **TRACE Act** (`gottheimer.house.gov` press release, Semafor exclusive, and Conner Brown's `@Conner_Brown` post `2130777672460505514`) to **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
-- Joined Seth Burkart's December 9 cross-architecture weight-borrowing thread (`x.com/SethBurkart/status/2130560866575847567`) to **Plato's Key and Ridge grafting bridge models without gradients** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
+- Joined Seth Burkart's December 9 cross-architecture weight-borrowing thread (`x.com/SethBurkart/status/2130560866575847567`) and Kohsuke Ide & Rikiya Takehi's December 9 "Weight Edit Files" (`kohsukeide.github.io/blog/posts/weight-edit-files/`, `@wildmindai` `2130611973750432250`) to **Plato's Key and Ridge grafting bridge models without gradients** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
 
 ## [2026-12-09] update | Retitle and fact-check Lumine 2 (H100 eval vs 5090 D v2 test, shipped Apache 2.0 release, community issues & 12 GB fork)
 

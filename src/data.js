@@ -353,15 +353,17 @@ export const meetups = [
           },
           {
             title: "Plato's Key and Ridge grafting bridge models without gradients",
-            description: "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations—spawning Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B, and Seth Burkart's December 9 cross-architecture weight-borrowing demo folding a pool of open-source models into a fresh Transformer at zero extra inference cost. The catch is already showing up: Hazy still hasn't shipped official code, and a December 8 small-model holdout test saw transfer hits drop 59% on unseen answer families.",
+            description: "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations—spawning Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B, Kohsuke Ide & Rikiya Takehi's December 9 \"Weight Edit Files\" porting a 0.8B weight edit up to 64× bigger models (27B, lifting Qwen3.5-2B from 67.7% to 86.9% on MATH-500 with zero gradient steps), and Seth Burkart's cross-architecture weight-borrowing demo. The catch is already showing up: Hazy still hasn't shipped official code, and a December 8 small-model holdout test saw transfer hits drop 59% on unseen answer families.",
             href: "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
             linkPair: [
+              "https://kohsukeide.github.io/blog/posts/weight-edit-files/",
               "https://yjzheng.com/ikey/",
               "https://github.com/kunwuz/ikey",
               "https://github.com/johnyquest7/plato_new",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/viviencheng__/status/2125631050319831474" },
+              { type: "tweet", href: "https://x.com/wildmindai/status/2130611973750432250" },
               { type: "tweet", href: "https://x.com/iamtrask/status/2127188237059834201" },
               { type: "tweet", href: "https://x.com/YujiaZheng9/status/2130338030690922632" },
               { type: "tweet", href: "https://x.com/SethBurkart/status/2130560866575847567" },
@@ -371,7 +373,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/GrdrVictor/status/2127247017235878380" },
               { type: "tweet", href: "https://x.com/latakian_/status/2127635696760271007" },
             ],
-            notes: "Hazy Research still has no official arXiv paper or repo, and @latakian_ / @GrdrVictor haven't released code yet. UIUC's ikey (Dec 8) claims 36% unpaired vs 34% paired with public code + Lean proofs; Dr. Johnson Thomas replicated 29.7% clinical transfer (still behind plain SFT on SOAP notes); Seth Burkart's Dec 9 thread trains a brand-new Transformer that borrows weights across open-source models of different architectures, sizes, and tokenizers and folds down to zero inference overhead. The Dec 8 Zenodo holdout test dropped 278 → 113 on unseen families—explaining why Ramp Labs (Nov 25) needed a trained 2.35B nonlinear translator.",
+            notes: "Direct follow-up to Nov 11's Weight Space Programming: co-author Rikiya Takehi (with Kohsuke Ide) published \"You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger\" on Dec 9—using Plato's Key rotations to move a 0.8B bug fix into models up to 27B with zero gradient steps (or cross-family via a short next-token diff run). Hazy Research still has no official arXiv paper or repo, and @latakian_ / @GrdrVictor haven't released code yet. UIUC's ikey (Dec 8) claims 36% unpaired vs 34% paired with public code + Lean proofs; Dr. Johnson Thomas replicated 29.7% clinical transfer (still behind plain SFT on SOAP notes); Seth Burkart's Dec 9 thread trains a Transformer borrowing weights across architectures/sizes/tokenizers at zero inference overhead. The Dec 8 Zenodo holdout test dropped 278 → 113 on unseen families—explaining why Ramp Labs (Nov 25) needed a trained 2.35B nonlinear translator.",
           },
           {
             title: "Weight Space Labs ships Theta to read and write model weights",
