@@ -1,7 +1,7 @@
 ---
 title: Hermes Agent
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-09
 type: entity
 tags: [entity, product, agent-infrastructure, mcp]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-03-18-link-records.md]
@@ -9,11 +9,13 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 # Hermes Agent
 
-Hermes Agent is Nous Research's agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.
+Hermes Agent is [[Nous Research]]'s MIT-licensed agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.
+
+On December 8, 2026, Hermes Agent shipped `v1.0.0` ("The Olympus Release"), graduating to an always-on local daemon with a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen [[Model Context Protocol|MCP]] steering, crash-recovering subagents, auto-discovered Hermes Cloud machines, and an opt-in cloud-to-local remote execution bridge.
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
+- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons** and **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.

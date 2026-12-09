@@ -37,6 +37,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 ## Agent Infrastructure
 
+### Hermes Agent 1.0.0 turns local bots into always-on daemons
+
+- Release: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
+- Repo: https://github.com/NousResearch/hermes-agent
+- Docs: https://hermesagent.com/docs
+
 ### Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab
 
 - Source: https://unkernel.dev
@@ -113,6 +119,9 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/alex_whedon/status/2128158992551587996
 - Post: https://x.com/alex_whedon/status/2130070417670836446
 - Post: https://x.com/arihantdeva/status/2130332218900050277
+- Paper: https://arxiv.org/abs/2612.08728
+- Repo: https://github.com/UpstageAI/FlashSDA
+- Post: https://x.com/TeksEdge/status/2130475014277509624
 
 ### Open model releases
 
@@ -477,6 +486,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/DavidSacks/status/2127475954708557835
 - Post: https://x.com/ajscalia/status/2128218886428393905
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
+- Post: https://x.com/AndrewCurran_/status/2130728704242491826
 
 ### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
 
