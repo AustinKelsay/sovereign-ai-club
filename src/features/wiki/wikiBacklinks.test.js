@@ -108,7 +108,7 @@ describe("buildLinkedMentions / buildUnlinkedMentions", () => {
     expect(pages[0].page.id).toBe("gemma");
     expect(pages[0].snippets).toEqual(["Gemma leans on Open Models for reach."]);
     expect(meetups[0].topics).toEqual([
-      { title: "Qwen ships weights", section: "Models & Research" },
+      { id: "t1", title: "Qwen ships weights", section: "Models & Research" },
     ]);
   });
 
@@ -120,5 +120,38 @@ describe("buildLinkedMentions / buildUnlinkedMentions", () => {
 
   it("ignores titles shorter than four characters", () => {
     expect(buildUnlinkedMentions(manifest, { id: "ai", title: "AI", backlinkIds: [] })).toEqual([]);
+  });
+});
+
+describe("backlink ordering and snippets", () => {
+  it("sorts linked Meetups newest first by date, not by title", () => {
+    const m = {
+      pagesById: {
+        target: { id: "target", title: "Target", type: "concept" },
+        a: { id: "a", title: "Sovereign AI Club - April 1, 2026", type: "meetup" },
+        b: { id: "b", title: "Sovereign AI Club - December 9, 2026", type: "meetup" },
+        c: { id: "c", title: "Sovereign AI Club - May 13, 2026", type: "meetup" },
+      },
+      topics: [],
+    };
+    const { meetups } = buildLinkedMentions(m, { id: "target", backlinkIds: ["a", "b", "c"] });
+    expect(meetups.map((entry) => entry.page.id)).toEqual(["b", "c", "a"]);
+  });
+
+  it("does not split a snippet inside a complete wikilink", () => {
+    const body = "Intro here. We met [[Dr. Smith|Dr. Smith]] and [[Open Models]] today. Next sentence.";
+    const { snippets } = extractLinkSentences(body, "open-models", pagesById);
+    expect(snippets).toEqual(["We met Dr. Smith and Open Models today."]);
+
+    const spaced = "Before [[Dr. Smith Lab|the lab]] studies [[Open Models]]. After.";
+    expect(extractLinkSentences(spaced, "open-models", pagesById).snippets).toEqual([
+      "Before the lab studies Open Models.",
+    ]);
+  });
+
+  it("keeps a sentence boundary out of wikilink text", () => {
+    const text = "One. See [[Dr. Smith]] now. Two.";
+    const [start, end] = findSentenceSpan(text, text.indexOf("[[Dr"));
+    expect(text.slice(start, end)).toBe("See [[Dr. Smith]] now.");
   });
 });

@@ -55,4 +55,33 @@ describe("WikiMarkdownBody", () => {
     expect(html).not.toContain("old list");
     expect(html).toContain('id="related"');
   });
+
+  it("starts a sibling ordered list when the nested marker type changes", () => {
+    const html = render("- Parent\n  - Bullet\n  1. Number\n  2. Number two");
+    expect(html).toContain(
+      "<ul><li>Parent<ul><li>Bullet</li></ul><ol><li>Number</li><li>Number two</li></ol></li></ul>",
+    );
+  });
+
+  it("stops a list continuation before a table", () => {
+    const html = render("- Item\n  | A | B |\n  | --- | --- |\n  | 1 | 2 |");
+    expect(html).toContain("<table");
+    expect(html).toContain("<li>Item</li>");
+  });
+
+  it("treats inherited property names as ordinary headings with section overrides", () => {
+    const html = render("## Constructor\n\nBody text.\n\n## toString\n\nMore.", {
+      sectionOverrides: { "mentioned in": <span>OVERRIDE</span> },
+    });
+    expect(html).toContain("Body text.");
+    expect(html).toContain("More.");
+    expect(html).not.toContain("OVERRIDE");
+  });
+
+  it("keeps heading ids unique even when a slug collides with a suffixed repeat", () => {
+    const html = render("## Foo\n\n## Foo\n\n## Foo 2\n\n## Foo");
+    const ids = [...html.matchAll(/<h2 id="([^"]+)"/g)].map((match) => match[1]);
+    expect(ids).toHaveLength(4);
+    expect(new Set(ids).size).toBe(4);
+  });
 });

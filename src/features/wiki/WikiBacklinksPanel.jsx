@@ -132,7 +132,7 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
 
       {listedOnly.length > 0 ? (
         <div className="wiki-backlinks-listed">
-          <span className="wiki-backlink-listed">Also listed under Related on</span>
+          <span className="wiki-backlink-listed">Also linked from lists on</span>
           <div className="wiki-rail-chips">
             {listedOnly.map(({ page: source }) => (
               <RouteLink
@@ -161,7 +161,7 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
               <li key={meetup.id} className="wiki-backlink">
                 <SourcePageLink page={meetup} onOpenRoute={onOpenRoute} />
                 {topics.map((topic) => (
-                  <p key={topic.title} className="wiki-backlink-snippet">
+                  <p key={topic.id ?? topic.title} className="wiki-backlink-snippet">
                     {topic.title}
                     {topic.section ? <span className="wiki-timeline-track">{topic.section}</span> : null}
                   </p>

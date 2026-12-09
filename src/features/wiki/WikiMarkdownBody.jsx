@@ -160,7 +160,7 @@ function indentWidth(whitespace) {
 function parseList(lines, start) {
   const first = lines[start].match(LIST_LINE);
   const root = { ordered: /^\d/.test(first[2]), items: [] };
-  const stack = [{ indent: indentWidth(first[1]), list: root }];
+  const stack = [{ indent: indentWidth(first[1]), list: root, parentItem: null }];
   let lastItem = null;
   let index = start;
 
@@ -169,7 +169,12 @@ function parseList(lines, start) {
     const match = raw.match(LIST_LINE);
 
     if (!match) {
-      if (lastItem && /^\s+\S/.test(raw) && !/^\s*(#{1,6}\s|\|)/.test(raw)) {
+      if (
+        lastItem &&
+        /^\s+\S/.test(raw) &&
+        !/^\s*(#{1,6}\s|\|)/.test(raw) &&
+        !isTableStart(lines, index)
+      ) {
         lastItem.text += ` ${raw.trim()}`;
         index += 1;
         continue;
@@ -187,8 +192,14 @@ function parseList(lines, start) {
     const top = stack[stack.length - 1];
     if (indent > top.indent && top.list.items.length > 0) {
       const nested = { ordered, items: [] };
-      top.list.items[top.list.items.length - 1].children.push(nested);
-      stack.push({ indent, list: nested });
+      const parentItem = top.list.items[top.list.items.length - 1];
+      parentItem.children.push(nested);
+      stack.push({ indent, list: nested, parentItem });
+    } else if (stack.length > 1 && indent === top.indent && ordered !== top.list.ordered) {
+      // A different marker type at the same nested indent starts a sibling list.
+      const sibling = { ordered, items: [] };
+      top.parentItem.children.push(sibling);
+      stack[stack.length - 1] = { indent, list: sibling, parentItem: top.parentItem };
     } else if (stack.length === 1 && ordered !== root.ordered) {
       break;
     }
@@ -229,13 +240,20 @@ function slugifyHeading(text) {
 
 /** Heading ids for a block list: slugified text, `-2`, `-3` for repeats. */
 function assignHeadingIds(blocks) {
-  const used = new Map();
+  const emitted = new Set();
+  const counts = new Map();
   return blocks.map((block) => {
     if (block.type !== "heading") return block;
     const base = slugifyHeading(block.text);
-    const count = (used.get(base) ?? 0) + 1;
-    used.set(base, count);
-    return { ...block, id: count === 1 ? base : `${base}-${count}` };
+    let count = counts.get(base) ?? 0;
+    let id;
+    do {
+      count += 1;
+      id = count === 1 ? base : `${base}-${count}`;
+    } while (emitted.has(id));
+    counts.set(base, count);
+    emitted.add(id);
+    return { ...block, id };
   });
 }
 
@@ -341,15 +359,18 @@ export function getWikiLeadParagraph(markdown, pageTitle) {
  * sidebars can skip sections the authored Markdown already covers.
  * @param {string | undefined} markdown
  * @param {string} headingText
+ * @param {number | null} [level] Match only this heading level (section overrides use 2).
  */
-export function hasWikiHeading(markdown, headingText) {
+export function hasWikiHeading(markdown, headingText, level = null) {
   if (!markdown) {
     return false;
   }
 
   const wanted = headingText.toLowerCase();
   return parseMarkdownBlocks(markdown, "").some(
-    (block) => block.type === "heading" && block.text.toLowerCase() === wanted,
+    (block) => block.type === "heading" &&
+      block.text.toLowerCase() === wanted &&
+      (level === null || block.level === level),
   );
 }
 
@@ -411,7 +432,13 @@ export function WikiMarkdownBody({
         ),
       );
 
-      const override = block.level === 2 ? sectionOverrides?.[block.text.toLowerCase()] : null;
+      const overrideKey = block.text.toLowerCase();
+      const override =
+        block.level === 2 &&
+        sectionOverrides &&
+        Object.prototype.hasOwnProperty.call(sectionOverrides, overrideKey)
+          ? sectionOverrides[overrideKey]
+          : null;
       index += 1;
       if (override) {
         rendered.push(<div key={`override-${index}`}>{override}</div>);

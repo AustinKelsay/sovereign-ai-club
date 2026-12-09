@@ -1,5 +1,5 @@
 import { normalizeWikiId, stabilizeWikiPageId } from "./wikiIds.js";
-import { getTopicIndex } from "./wikiTimeline.js";
+import { getMeetupSlug, getTopicIndex } from "./wikiTimeline.js";
 
 const SNIPPET_LIMIT = 260;
 const LIST_MARKER = /^\s*(?:[-*+]|\d+\.)\s+/;
@@ -44,10 +44,18 @@ function clip(text) {
  */
 export function findSentenceSpan(text, index) {
   const boundary = /[.!?]["')\]]?\s+(?=[A-Z0-9[*"'(`])/g;
+  const links = [];
+  const linkPattern = /\[\[[^\]\n]+\]\]/g;
+  let linkMatch;
+  while ((linkMatch = linkPattern.exec(text)) !== null) {
+    links.push([linkMatch.index, linkMatch.index + linkMatch[0].length]);
+  }
   let start = 0;
   let match;
 
   while ((match = boundary.exec(text)) !== null) {
+    // A boundary inside a complete [[wikilink]] (e.g. "[[Dr. Smith]]") is not a sentence end.
+    if (links.some(([from, to]) => match.index >= from && match.index < to)) continue;
     if (index < match.index + match[0].length) {
       return [start, match.index + match[0].trimEnd().length];
     }
@@ -175,8 +183,8 @@ export function buildLinkedMentions(manifest, page) {
     if (source.type === "meetup") {
       const topics = topicsForPage
         .filter((topic) => topic.meetupId === id)
-        .map((topic) => ({ title: topic.title, section: topic.section || "" }));
-      meetups.push({ page: source, topics });
+        .map((topic) => ({ id: topic.id, title: topic.title, section: topic.section || "" }));
+      meetups.push({ page: source, topics, slug: getMeetupSlug(manifest, source) ?? "" });
     } else {
       const { snippets, listedOnly } = source.bodyMarkdown
         ? extractLinkSentences(source.bodyMarkdown, page.id, manifest.pagesById)
@@ -186,7 +194,9 @@ export function buildLinkedMentions(manifest, page) {
   }
 
   pages.sort((a, b) => a.page.title.localeCompare(b.page.title));
-  meetups.sort((a, b) => b.page.title.localeCompare(a.page.title));
+  meetups.sort(
+    (a, b) => b.slug.localeCompare(a.slug) || b.page.title.localeCompare(a.page.title),
+  );
 
   const result = { pages, meetups };
   memo.set(page.id, result);

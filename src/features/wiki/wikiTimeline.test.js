@@ -76,6 +76,25 @@ describe("buildMeetupTimeline", () => {
   it("returns an empty timeline without manifest topics", () => {
     expect(buildMeetupTimeline({ pagesById: {} }, "a")).toEqual([]);
   });
+
+  it("adds link-only entries for linked Meetups without a Topic", () => {
+    const withExtra = {
+      ...manifest,
+      pagesById: {
+        ...manifest.pagesById,
+        m9: { id: "m9", title: "Sovereign AI Club - June 3, 2026", type: "meetup" },
+      },
+    };
+    const base = buildMeetupTimeline(withExtra, "a");
+    const timeline = buildMeetupTimeline(withExtra, "a", ["m9", base[0].meetupId]);
+    expect(timeline).toHaveLength(base.length + 1);
+    const entry = timeline.find((group) => group.meetupId === "m9");
+    expect(entry.topics).toEqual([]);
+    expect(entry.slug).toBe("2026-06-03");
+    expect(timeline.map((group) => group.slug)).toEqual(
+      [...timeline.map((group) => group.slug)].sort().reverse(),
+    );
+  });
 });
 
 describe("buildRelatedPages", () => {
