@@ -189,6 +189,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/rauchg/status/2126416223592473046" },
             ],
             notes: "~6.9k GitHub stars; Dec 8 added OpenCode to the web AI folder (#268) alongside zram/zswap and Oskar Lebuda's Docker Hub node:24-alpine demo. SXZ.io's correction of The Register shows 0.24s shell boot and 58 ns syscalls, but 4.3x SHA-256, 23x double math, and ~35x Python slowdowns (competitor TabBench measured 10–48x on shell/Node/ESLint). Great client-side sandbox story—just don't mistake it for native speed.",
+            topStory: true,
           },
           {
             title: "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
@@ -278,6 +279,7 @@ export const meetups = [
             ],
             notes: "Nano Banana 3 (Dec 8, $0.034/1K) adds layers, masks, hex/font control, SVG, and 8K upscale; Meta Muse Ember 1.1 (Dec 8) is a lightweight 1M-ctx coding model; Upstage Solar Mini 4.5 (34B/3B active, 512K ctx, MIT FlashSDA attention kernel) scores 24.45 on AA Intelligence Index right next to Qwen4-35B's 24.70—only the tokenizer is on HF so far, no public weights yet; HappyWan does 45s video + 70 refs; FLUX 3.1 runs ~3s at 1MP ($0.015/$0.030); Step 5 is 600B/27B active ($1/$2.70); MAI Transcribe 2.5 hits 65 langs at $0.10/hr. MiniMax M4 (2.74T/66B) and Step 5 promise open weights later; @arihantdeva's SubQ/DeepSeek tokenizer claim is unverified.",
             releaseRoundup: true,
+            topStory: true,
           },
           {
             title: "Open model releases",
@@ -327,6 +329,7 @@ export const meetups = [
             ],
             notes: "Amazon Ergo (1.1T/55B active, 256+1 experts, 1M context) ships MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) plus Bedrock Trainium3 ($1/$3, >400 tok/s; Turbo 2,200 tok/s), with an AUP and $20M MaaS cap. Qwen4-35B-A3B (Apache 2.0, Dec 4 + Dec 7 MTP speedup) leads AA's <150B index by 5 points over Inkling 2 Mini and is Ben's base in Track 1. Nanbeige4.3-3B (Apache 2.0, Dec 8, 4.17B total / 3B non-embedding looped Transformer) scores 15 on AA Intelligence Index (beating OpenBMB's Apache 2.0 MiniCPM5-15B-A2.5B at 11, whose 9.19 GB Q4_K_M-LCO GGUF dropped Nov 26) and -3 on AA-Omniscience, with a verbosity catch: 121k output tokens per task. Also out: Cohere Transcribe 2 / 2 Nano (Apache 2.0, Dec 7), Recursive Flint 1.1 (39.8B/2.5B), Shengshu Vidu S3 real-time video, Mistral Crashtral preview (Jan 2027 weights), and NVIDIA Nemotron 4 Super teased for early 2027.",
             releaseRoundup: true,
+            topStory: true,
           },
           {
             title: "llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs",
@@ -350,6 +353,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/liquidtrading/status/2129965452554068195" },
             ],
             notes: "llama.cpp PR #33698 (merged Dec 6, building on #33490's 4.18 t/s) cuts DGX Spark prompt latency 151.7s → 9.5s (16×) and lifts decode 0.89 → 4.50 t/s; ngxson noted auto-direct I/O slowed a single-NVMe 16 GB rig from 22 → 15.2 t/s. Paolo Rosson's Galaxy Z Fold 8 hit ~22 tok/s decode in 6 GB RAM (7.5k likes); Magnitude 0.3.20 pushes 5090 to 710 tok/s (GTX 1650 caveat: 5–11 tok/s, 24K ctx); MFlashKV is datacenter-only and drops RULER-32K 81.8% → 32.8% without retraining.",
+            topStory: true,
           },
           {
             title: "Plato's Key and Ridge grafting bridge models without gradients",
@@ -374,6 +378,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/latakian_/status/2127635696760271007" },
             ],
             notes: "Direct follow-up to Nov 11's Weight Space Programming: co-author Rikiya Takehi (with Kohsuke Ide) published \"You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger\" on Dec 9—using Plato's Key rotations to move a 0.8B bug fix into models up to 27B with zero gradient steps (or cross-family via a short next-token diff run). Hazy Research still has no official arXiv paper or repo, and @latakian_ / @GrdrVictor haven't released code yet. UIUC's ikey (Dec 8) claims 36% unpaired vs 34% paired with public code + Lean proofs; Dr. Johnson Thomas replicated 29.7% clinical transfer (still behind plain SFT on SOAP notes); Seth Burkart's Dec 9 thread trains a Transformer borrowing weights across architectures/sizes/tokenizers at zero inference overhead. The Dec 8 Zenodo holdout test dropped 278 → 113 on unseen families—explaining why Ramp Labs (Nov 25) needed a trained 2.35B nonlinear translator.",
+            topStory: true,
           },
           {
             title: "Weight Space Labs ships Theta to read and write model weights",
@@ -389,6 +394,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/HassamAbdulGani/status/2130421783606296865" },
             ],
             notes: "Callback to Nov 11's Weight Space Programming (MIT CSAIL / RikiyaT using GPT-6 Astra to edit 0.016% of Qwen3.5-0.8B) and Nov 25's hand-written looped maze solver—now both right at the top of Previously On. Founded by Damian Borth (U. St. Gallen) and Boris Knyazev (~3.5×10^21 FLOPs, ~2x GPT-2, loss still falling; pip install wsl-theta). Self-reported numbers so far: held-out CIFAR-10 ResNet-18 reconstructs 84.4% vs 86.3% original, ResNet-50 67.4% vs 76.3%, ViT-S 30.6% vs 79.4%; 2.8x fewer steps is vs untuned Adam (tuned Adam is 5,804 vs 2,822)—no independent replication yet. Hassam Gani's 95s Opus 5.5 3Blue1Brown-style explainer video is embedded for a quick visual walkthrough.",
+            topStory: true,
           },
           {
             title: "OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof",
@@ -458,6 +464,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/TimSweeneyEpic/status/2125661964617871830" },
             ],
             notes: "@MartinSzerment's line nails it: \"Google is happy to run the distillery, just not from its own barrel\" (Google's separate allowlisted Gemini 3.1 Pro → 2.5 Flash service dates to May 2026 and its English doc currently 404s). Meanwhile Reuters (Nov 26) reported anti-distillation crackdowns + compute curbs helped delay Z.ai's 3T GLM-5.5 into Q1 2027+, and Tim Sweeney's false positive shows who pays the collateral damage.",
+            topStory: true,
           },
         ],
       },
