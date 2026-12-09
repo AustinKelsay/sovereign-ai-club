@@ -7,6 +7,45 @@ export function getWikiSourceLinkLabel(href) {
   }
 }
 
+const X_RESERVED_SEGMENTS = new Set(["i", "home", "search", "hashtag", "explore", "intent", "share"]);
+
+/**
+ * Short domain label for a source link ("openai.com", "x.com/@DarioAmodei",
+ * "github.com/owner/repo"). The full URL belongs in the link's title attribute.
+ */
+export function getWikiSourceShortLabel(href) {
+  try {
+    const url = new URL(href);
+    const host = url.hostname.replace(/^www\./, "");
+    const segments = url.pathname.split("/").filter(Boolean);
+    if ((host === "x.com" || host === "twitter.com") && segments[0] && !X_RESERVED_SEGMENTS.has(segments[0])) {
+      return `x.com/@${segments[0]}`;
+    }
+    if (host === "github.com" && segments.length >= 2) {
+      return `github.com/${segments[0]}/${segments[1]}`;
+    }
+    return host;
+  } catch {
+    return href;
+  }
+}
+
+/** Orders links so the first link per distinct label comes first; repeated domains follow. */
+export function orderSourcesByDistinctLabel(items, getLabel) {
+  const seen = new Set();
+  const first = [];
+  const rest = [];
+  for (const item of items) {
+    const label = getLabel(item);
+    if (seen.has(label)) rest.push(item);
+    else {
+      seen.add(label);
+      first.push(item);
+    }
+  }
+  return [...first, ...rest];
+}
+
 export function buildWikiSourceItems(page) {
   const links = page.sourceLinks ?? [];
   const references = page.sourceReferences ?? [];

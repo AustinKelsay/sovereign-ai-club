@@ -3,6 +3,7 @@ import RouteLink from "../../components/RouteLink.jsx";
 
 const INITIAL_OPEN_COUNT = 3;
 const JUMP_STRIP_THRESHOLD = 6;
+const SOURCE_PREVIEW_LIMIT = 3;
 
 function pluralize(count, singular) {
   return `${count} ${singular}${count === 1 ? "" : "s"}`;
@@ -10,6 +11,40 @@ function pluralize(count, singular) {
 
 function getInitialOpen(groups) {
   return new Set(groups.slice(0, INITIAL_OPEN_COUNT).map((group) => group.meetupId));
+}
+
+/** At most three short domain links per Topic; the rest fold behind "+N more". */
+function TopicSources({ sources }) {
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? sources : sources.slice(0, SOURCE_PREVIEW_LIMIT);
+  const hidden = sources.length - SOURCE_PREVIEW_LIMIT;
+
+  return (
+    <span className="wiki-timeline-sources">
+      {visible.map((source) => (
+        <a
+          key={source.href}
+          href={source.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="wiki-timeline-source"
+          title={source.href}
+        >
+          {source.label}
+        </a>
+      ))}
+      {hidden > 0 ? (
+        <button
+          type="button"
+          className="wiki-more-toggle"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((current) => !current)}
+        >
+          {expanded ? "Show fewer" : `+${hidden} more`}
+        </button>
+      ) : null}
+    </span>
+  );
 }
 
 /**
@@ -66,17 +101,24 @@ export function WikiMeetupTimeline({ groups, pageId, pagesById, onOpenRoute }) {
 
       {groups.length > JUMP_STRIP_THRESHOLD ? (
         <nav className="wiki-timeline-jump" aria-label="Jump to a Meetup date">
-          {groups.map((group) => (
-            <button
-              key={group.meetupId}
-              type="button"
-              className="wiki-timeline-jump-chip"
-              onClick={() => jumpTo(group)}
-              title={group.meetupTitle}
-            >
-              {group.dateLabel}
-            </button>
-          ))}
+          {groups.map((group, index) => {
+            const year = group.slug.slice(0, 4);
+            const newYear = index === 0 || groups[index - 1].slug.slice(0, 4) !== year;
+            return (
+              <span key={group.meetupId} className="wiki-timeline-jump-item">
+                {newYear ? <span className="wiki-timeline-jump-year">{year}</span> : null}
+                <button
+                  type="button"
+                  className="wiki-timeline-jump-chip"
+                  onClick={() => jumpTo(group)}
+                  title={group.meetupTitle}
+                  aria-label={`Jump to ${group.dateLabel}`}
+                >
+                  {group.shortDateLabel}
+                </button>
+              </span>
+            );
+          })}
         </nav>
       ) : null}
 
@@ -137,22 +179,7 @@ export function WikiMeetupTimeline({ groups, pageId, pagesById, onOpenRoute }) {
                         <span className="wiki-timeline-track">{topic.section}</span>
                       ) : null}
                     </div>
-                    {topic.sources.length > 0 ? (
-                      <span className="wiki-timeline-sources">
-                        {topic.sources.map((source) => (
-                          <a
-                            key={source.href}
-                            href={source.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="wiki-timeline-source"
-                            title={source.href}
-                          >
-                            {source.label}
-                          </a>
-                        ))}
-                      </span>
-                    ) : null}
+                    {topic.sources.length > 0 ? <TopicSources sources={topic.sources} /> : null}
                   </li>
                 ))}
               </ul>

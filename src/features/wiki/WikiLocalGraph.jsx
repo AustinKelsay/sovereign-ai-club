@@ -14,11 +14,14 @@ import { layoutLocalGraph } from "./wikiLocalGraphLayout.js";
 import { usePrefersReducedMotion, useTweenedNodes } from "./wikiLocalGraphMotion.js";
 
 const SETTINGS_KEY = "wiki-local-graph-settings-v1";
-const MIN_ZOOM = 0.6;
-const MAX_ZOOM = 4;
+const MIN_ZOOM = 0.3;
+const MAX_ZOOM = 6;
+const FIT_PAD_X = 30;
+const FIT_PAD_Y = 20;
+const FIT_MAX_K = 2.2;
+const FIT_MIN_K = 0.5;
 const DRAG_THRESHOLD_PX = 4;
-const IDENTITY_VIEW = { k: 1, x: 0, y: 0 };
-const LABEL_PX = 10.5;
+const LABEL_PX = 11.5;
 const BASE_LABEL_COUNT = 7;
 
 const DEPTH_OPTIONS = [
@@ -51,6 +54,29 @@ function saveSettings(settings) {
   } catch {
     // Storage can be unavailable (private mode); settings simply do not persist.
   }
+}
+
+/** Scale + translate (in viewBox units) that fits the settled node bounds into the stage. */
+function computeFit(model, targets, vbW, vbH) {
+  const identity = { k: 1, x: 0, y: 0 };
+  if (!model?.center || !targets || targets.size === 0) return identity;
+  let x1 = Infinity;
+  let y1 = Infinity;
+  let x2 = -Infinity;
+  let y2 = -Infinity;
+  for (const node of model.nodes) {
+    const point = targets.get(node.id);
+    if (!point) continue;
+    x1 = Math.min(x1, point.x - node.radius);
+    x2 = Math.max(x2, point.x + node.radius);
+    y1 = Math.min(y1, point.y - node.radius);
+    y2 = Math.max(y2, point.y + node.radius);
+  }
+  if (!Number.isFinite(x1)) return identity;
+  const bw = Math.max(x2 - x1, 40);
+  const bh = Math.max(y2 - y1, 40);
+  const k = Math.min(FIT_MAX_K, Math.max(FIT_MIN_K, Math.min((vbW - FIT_PAD_X * 2) / bw, (vbH - FIT_PAD_Y * 2) / bh)));
+  return { k, x: vbW / 2 - ((x1 + x2) / 2) * k, y: vbH / 2 - ((y1 + y2) / 2) * k };
 }
 
 function Segmented({ label, value, options, onChange }) {
@@ -102,8 +128,9 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
   const [hoveredId, setHoveredId] = useState(null);
   const [rovingId, setRovingId] = useState(null);
   const [draggingId, setDraggingId] = useState(null);
-  const [viewState, setViewState] = useState({ ...IDENTITY_VIEW, centerId: null });
-  const [scale, setScale] = useState(1);
+  const [userView, setUserView] = useState(null);
+  const [stageSize, setStageSize] = useState({ w: LOCAL_GRAPH_WIDTH, h: LOCAL_GRAPH_HEIGHT });
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const stageRef = useRef(null);
   const svgRef = useRef(null);
@@ -118,9 +145,33 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
   const clickTimerRef = useRef(0);
 
   const meetupsExpanded = expandedState.centerId === centerId && expandedState.on;
-  const view = viewState.centerId === centerId ? viewState : { ...IDENTITY_VIEW, centerId };
+  const scale = stageSize.w / LOCAL_GRAPH_WIDTH;
+  const vbH = Math.max(120, stageSize.h / scale);
+  const menuRef = useRef(null);
 
   useEffect(() => saveSettings(settings), [settings]);
+
+  // Changing a filter re-fits the graph, discarding the reader's manual zoom/pan.
+  const updateSettings = useCallback((patch) => {
+    setSettings((current) => ({ ...current, ...patch }));
+    setUserView(null);
+  }, []);
+
+  useEffect(() => {
+    if (!menuOpen) return undefined;
+    const onPointerDown = (event) => {
+      if (menuRef.current && !menuRef.current.contains(event.target)) setMenuOpen(false);
+    };
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [menuOpen]);
 
   // The pointer may now be over a different node after navigation, so drop stale hover state.
   useEffect(() => {
@@ -131,8 +182,12 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     const stage = stageRef.current;
     if (!stage || typeof ResizeObserver === "undefined") return undefined;
     const observer = new ResizeObserver(([entry]) => {
-      const width = entry.contentRect.width;
-      if (width > 0) setScale(width / LOCAL_GRAPH_WIDTH);
+      const { width, height } = entry.contentRect;
+      if (width > 0 && height > 0) {
+        setStageSize((current) =>
+          Math.abs(current.w - width) < 0.5 && Math.abs(current.h - height) < 0.5 ? current : { w: width, h: height },
+        );
+      }
     });
     observer.observe(stage);
     return () => observer.disconnect();
@@ -168,6 +223,17 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     lastLayoutRef.current = { key: model.key, positions: targets };
   }, [model, targets]);
 
+  // Auto-fit from the settled layout. Recomputed on model change or stage resize, but not while a
+  // node is being dragged (pinning moves targets, and the camera must hold still).
+  const fit = useMemo(
+    () => computeFit(model, targets, LOCAL_GRAPH_WIDTH, vbH),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [model.key, vbH],
+  );
+  const view = userView && userView.centerId === centerId ? userView : fit;
+  const viewRef = useRef(view);
+  viewRef.current = view;
+
   const items = useTweenedNodes(model.nodes, targets, {
     immediate: draggingId !== null,
     reduced,
@@ -198,8 +264,8 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
   // ---- view (zoom / pan) -------------------------------------------------------------------
   const updateView = useCallback(
     (updater) => {
-      setViewState((current) => {
-        const base = current.centerId === centerId ? current : { ...IDENTITY_VIEW, centerId };
+      setUserView((current) => {
+        const base = current && current.centerId === centerId ? current : viewRef.current;
         return { ...updater(base), centerId };
       });
     },
@@ -210,9 +276,9 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     const rect = svgRef.current.getBoundingClientRect();
     return {
       x: ((clientX - rect.left) / rect.width) * LOCAL_GRAPH_WIDTH,
-      y: ((clientY - rect.top) / rect.height) * LOCAL_GRAPH_HEIGHT,
+      y: ((clientY - rect.top) / rect.height) * vbH,
     };
-  }, []);
+  }, [vbH]);
 
   const zoomAt = useCallback(
     (point, factor) => {
@@ -450,32 +516,34 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
       x1: (2 - view.x) / view.k,
       y1: (2 - view.y) / view.k,
       x2: (LOCAL_GRAPH_WIDTH - 2 - view.x) / view.k,
-      y2: (LOCAL_GRAPH_HEIGHT - 2 - view.y) / view.k,
+      y2: (vbH - 2 - view.y) / view.k,
     };
     const placed = placeLabels(candidates, { fontSize: worldFont, bounds });
     return candidates.filter((c) => placed.has(c.id)).map((c) => ({ ...c, ...placed.get(c.id) }));
-  }, [items, model, connectedIds, activeId, activePinned, view.k, view.x, view.y, worldFont]);
+  }, [items, model, connectedIds, activeId, activePinned, view.k, view.x, view.y, worldFont, vbH]);
 
   // ---- derived text ------------------------------------------------------------------------------
   const { counts } = model;
   const represented = counts.shown + counts.meetupsGrouped;
+  // One definition everywhere: "shown" = pages drawn + meetups (grouped or expanded) = header number.
   const metaText =
     counts.total > represented
       ? `${represented} of ${counts.total}`
       : `${counts.total} ${counts.total === 1 ? "node" : "nodes"}`;
   const statusParts = [];
   if (model.center) {
-    statusParts.push(`${counts.shown} shown`);
-    if (counts.meetupsGrouped) statusParts.push(`${counts.meetupsGrouped} ${counts.meetupsGrouped === 1 ? "meetup" : "meetups"} grouped`);
+    const meetupWord = counts.meetupsGrouped === 1 ? "meetup" : "meetups";
+    statusParts.push(`${counts.shown} ${counts.shown === 1 ? "page" : "pages"}`);
+    if (counts.meetupsGrouped) statusParts[0] += ` + ${counts.meetupsGrouped} ${meetupWord} grouped`;
     if (counts.hop2) statusParts.push(`+${counts.hop2} at depth 2`);
-    if (counts.hidden) statusParts.push(`${counts.hidden} hidden`);
+    if (counts.hidden) statusParts.push(`${counts.hidden} lower-ranked not shown`);
     if (counts.total === 0) statusParts.splice(0, statusParts.length, "No links match these filters");
   }
-  const viewChanged = view.k !== 1 || view.x !== 0 || view.y !== 0;
+  const viewChanged = Boolean(userView && userView.centerId === centerId);
   const edgeMarkerId = (name) => `wiki-lg-${name}-${reactId}`;
   const pinnedCount = activePinned.size;
   const description = model.center
-    ? `Force-directed local graph for ${model.center.title}. ${represented} of ${counts.total} connected pages are represented. Use arrow keys to move between nodes, Enter to open a page, Space to pin or unpin.`
+    ? `Force-directed local graph for ${model.center.title}. ${represented} of ${counts.total} connected pages are shown. Use arrow keys to move between nodes, Enter to open a page, Space to pin or unpin.`
     : "";
 
   const edgeEls = model.edges.map((edge) => {
@@ -495,11 +563,13 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     const y2 = b.y - uy * (targetNode.radius + 0.8);
     const touches = activeId && (edge.source === activeId || edge.target === activeId);
     const dimmed = activeId && !touches;
+    if (!edge.incident && !touches && !settings.neighborLinks) return null;
     const showArrows = edge.incident || touches;
     const className = [
       "wiki-lg-edge",
       `wiki-lg-edge--${edge.kind}`,
       edge.incident ? "wiki-lg-edge--incident" : "wiki-lg-edge--secondary",
+      !edge.incident && edge.kind === "topic" ? "wiki-lg-edge--hub" : "",
       edge.reciprocal ? "wiki-lg-edge--mutual" : "",
       touches ? "is-active" : "",
       dimmed ? "is-dim" : "",
@@ -531,7 +601,9 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     <section className="wiki-ego-card wiki-lg" aria-label="Local graph">
       <div className="wiki-rail-heading">
         <span className="wiki-rail-label">Local Graph ({settings.depth}-Hop)</span>
-        <span className="wiki-rail-meta">{metaText}</span>
+        <span className="wiki-rail-meta" title={`${represented} of ${counts.total} linked pages are drawn; meetups are grouped into one node until expanded`}>
+          {metaText}
+        </span>
       </div>
 
       <div className="wiki-lg-toolbar" role="group" aria-label="Local graph options">
@@ -539,27 +611,53 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
           label="Depth"
           value={settings.depth}
           options={DEPTH_OPTIONS}
-          onChange={(depth) => setSettings((current) => ({ ...current, depth }))}
+          onChange={(depth) => updateSettings({ depth })}
         />
         <Segmented
           label="Links"
           value={settings.linkKind}
           options={KIND_OPTIONS}
-          onChange={(linkKind) => setSettings((current) => ({ ...current, linkKind }))}
+          onChange={(linkKind) => updateSettings({ linkKind })}
         />
-        <Segmented
-          label="Direction"
-          value={settings.direction}
-          options={DIRECTION_OPTIONS}
-          onChange={(direction) => setSettings((current) => ({ ...current, direction }))}
-        />
+        <div className="wiki-lg-more" ref={menuRef}>
+          <button
+            type="button"
+            className="wiki-lg-more-btn"
+            aria-label="More graph options"
+            aria-haspopup="true"
+            aria-expanded={menuOpen}
+            aria-controls={`wiki-lg-menu-${reactId}`}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span aria-hidden="true">⋯</span>
+          </button>
+          {menuOpen ? (
+            <div className="wiki-lg-menu" id={`wiki-lg-menu-${reactId}`} role="group" aria-label="More graph options">
+              <Segmented
+                label="Direction"
+                value={settings.direction}
+                options={DIRECTION_OPTIONS}
+                onChange={(direction) => updateSettings({ direction })}
+              />
+              <button
+                type="button"
+                className="wiki-lg-toggle"
+                aria-pressed={settings.neighborLinks}
+                onClick={() => updateSettings({ neighborLinks: !settings.neighborLinks })}
+              >
+                <span className="wiki-lg-toggle-box" aria-hidden="true" />
+                Neighbor links
+              </button>
+            </div>
+          ) : null}
+        </div>
       </div>
 
       <div className="wiki-ego-stage wiki-lg-stage" ref={stageRef}>
         {model.center ? (
           <svg
             ref={svgRef}
-            viewBox={`0 0 ${LOCAL_GRAPH_WIDTH} ${LOCAL_GRAPH_HEIGHT}`}
+            viewBox={`0 0 ${LOCAL_GRAPH_WIDTH} ${vbH}`}
             className="wiki-ego-svg wiki-lg-svg"
             role="group"
             aria-roledescription="graph"
@@ -716,7 +814,7 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
         {model.center ? (
           <div className="wiki-lg-stage-actions">
             {viewChanged ? (
-              <button type="button" className="wiki-lg-mini" onClick={() => setViewState({ ...IDENTITY_VIEW, centerId })}>
+              <button type="button" className="wiki-lg-mini" onClick={() => setUserView(null)}>
                 Reset view
               </button>
             ) : null}
@@ -743,11 +841,18 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
           <p className="wiki-lg-status-text" aria-live="polite">
             {statusParts.join(" · ")}
           </p>
-          {model.meetupCount > 0 ? (
-            <button type="button" className="wiki-lg-chip" aria-pressed={meetupsExpanded} onClick={toggleMeetups}>
-              {meetupsExpanded ? "Group meetups" : `Show ${model.meetupCount} ${model.meetupCount === 1 ? "meetup" : "meetups"}`}
-            </button>
-          ) : null}
+          <div className="wiki-lg-status-actions">
+            {model.meetupCount > 0 ? (
+              <button type="button" className="wiki-lg-chip" aria-pressed={meetupsExpanded} onClick={toggleMeetups}>
+                {meetupsExpanded ? "Group meetups" : `Show ${model.meetupCount} ${model.meetupCount === 1 ? "meetup" : "meetups"}`}
+              </button>
+            ) : null}
+            {counts.hidden > 0 ? (
+              <button type="button" className="wiki-lg-chip wiki-lg-chip--map" onClick={onOpenFullMap}>
+                Show all in Full Map ⤢
+              </button>
+            ) : null}
+          </div>
         </div>
       ) : null}
 

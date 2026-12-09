@@ -7,10 +7,89 @@
 
 /* Toolbar */
 .wiki-lg-toolbar {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem 0.55rem;
+  gap: 0.3rem 0.4rem;
   align-items: center;
+  min-width: 0;
+}
+
+.wiki-lg-more {
+  position: relative;
+  margin-left: auto;
+}
+
+.wiki-lg-more-btn {
+  min-width: 1.7rem;
+  padding: 0.12rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: var(--bg-alt);
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.wiki-lg-more-btn:hover,
+.wiki-lg-more-btn[aria-expanded="true"] {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-alt));
+}
+
+.wiki-lg-more-btn:focus-visible,
+.wiki-lg-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.wiki-lg-menu {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 0.3rem);
+  right: 0;
+  display: grid;
+  gap: 0.45rem;
+  width: max-content;
+  max-width: min(16rem, 86vw);
+  padding: 0.55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-elevated);
+  box-shadow: 0 8px 22px rgb(0 0 0 / 0.35);
+}
+
+.wiki-lg-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.2rem 0.1rem;
+  border: 0;
+  background: transparent;
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
+.wiki-lg-toggle-box {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+}
+
+.wiki-lg-toggle[aria-pressed="true"] {
+  color: var(--text);
+}
+
+.wiki-lg-toggle[aria-pressed="true"] .wiki-lg-toggle-box {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--bg-alt);
 }
 
 .wiki-lg-seg {
@@ -27,7 +106,7 @@
   align-items: center;
   padding: 0 0.4rem;
   color: var(--muted);
-  font-size: 0.58rem;
+  font-size: 0.6rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border-right: 1px solid var(--line);
@@ -78,8 +157,11 @@
     radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 65%),
     var(--bg-alt);
   overflow: hidden;
-  aspect-ratio: 320 / 300;
-  min-height: 15rem;
+  /* Fluid: ~70% of the width, clamped to 260-420px, so it suits a 300px rail and a wide tab. */
+  aspect-ratio: 10 / 7;
+  min-height: 260px;
+  max-height: 420px;
+  width: 100%;
 }
 
 .wiki-ego-svg {
@@ -123,14 +205,19 @@
   stroke-dasharray: 3 3;
 }
 
+/* Neighbor-to-neighbor links: Obsidian draws them, but faintly, so the hub's own spokes read first. */
 .wiki-lg-edge--secondary.wiki-lg-edge--wiki {
-  stroke-opacity: 0.2;
-  stroke-width: 0.9px;
+  stroke-opacity: 0.1;
+  stroke-width: 0.7px;
 }
 
 .wiki-lg-edge--secondary.wiki-lg-edge--topic {
-  stroke-opacity: 0.2;
-  stroke-width: 0.8px;
+  stroke-opacity: 0.07;
+  stroke-width: 0.6px;
+}
+
+.wiki-lg-edge--secondary.wiki-lg-edge--hub {
+  stroke-opacity: 0.045;
 }
 
 .wiki-lg-edge--mutual {
@@ -141,18 +228,20 @@
 }
 
 .wiki-lg-edge--secondary.wiki-lg-edge--mutual {
-  stroke-opacity: 0.26;
-  stroke-width: 1px;
+  stroke-opacity: 0.14;
+  stroke-width: 0.8px;
 }
 
-.wiki-lg-edge.is-active {
+.wiki-lg-edge.is-active,
+.wiki-lg-edge--secondary.is-active {
   stroke: var(--accent);
   stroke-opacity: 0.95;
   stroke-width: 2px;
 }
 
-.wiki-lg-edge.is-dim {
-  stroke-opacity: 0.06;
+.wiki-lg-edge.is-dim,
+.wiki-lg-edge--secondary.is-dim {
+  stroke-opacity: 0.03;
 }
 
 .wiki-lg-arrow path {
@@ -327,10 +416,27 @@
 }
 
 .wiki-lg-status-text {
+  flex: 1 1 12rem;
   margin: 0;
   color: var(--muted);
   font-size: 0.62rem;
   font-variant-numeric: tabular-nums;
+}
+
+.wiki-lg-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.wiki-lg-chip--map {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+}
+
+.wiki-lg-chip--map:hover {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
 }
 
 .wiki-lg-chip {

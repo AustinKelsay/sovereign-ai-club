@@ -184,8 +184,15 @@ describe("helpers", () => {
       depth: 1,
       linkKind: "all",
       direction: "out",
+      neighborLinks: true,
     });
-    expect(sanitizeLocalGraphSettings(null)).toEqual({ depth: 1, linkKind: "all", direction: "both" });
+    expect(sanitizeLocalGraphSettings({ neighborLinks: false }).neighborLinks).toBe(false);
+    expect(sanitizeLocalGraphSettings(null)).toEqual({
+      depth: 1,
+      linkKind: "all",
+      direction: "both",
+      neighborLinks: true,
+    });
   });
 
   it("parses meetup dates from titles", () => {

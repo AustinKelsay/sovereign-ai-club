@@ -15,7 +15,8 @@ import {
   buildWikiSourceFilterOptions,
   buildWikiSourceItems,
   filterWikiSourceItems,
-  getWikiSourceLinkLabel,
+  getWikiSourceShortLabel,
+  orderSourcesByDistinctLabel,
   groupWikiSourceItemsByTopic,
 } from "./wikiSourceFilters.js";
 import { buildMeetupTimeline, getMeetupSlug } from "./wikiTimeline.js";
@@ -117,7 +118,7 @@ function getSectionLabel(section) {
 
 /** One compact source row; Topic groups show the Topic title once above their rows. */
 function SourceRow({ item, inTopic = false }) {
-  const hostLabel = getWikiSourceLinkLabel(item.href);
+  const hostLabel = getWikiSourceShortLabel(item.href);
   const showTitle = !inTopic && Boolean(item.title) && item.title !== hostLabel;
 
   return (
@@ -137,15 +138,41 @@ function SourceRow({ item, inTopic = false }) {
   );
 }
 
+const TOPIC_SOURCE_LIMIT = 3;
+const LOOSE_SOURCE_LIMIT = 6;
+
+/** Source rows capped per Topic; the rest fold behind a "+N more" toggle. */
+function SourceRows({ items, inTopic = false, limit }) {
+  const [expanded, setExpanded] = useState(false);
+  const ordered = useMemo(
+    () => orderSourcesByDistinctLabel(items, (item) => getWikiSourceShortLabel(item.href)),
+    [items],
+  );
+  const visible = expanded ? ordered : ordered.slice(0, limit);
+  const hidden = ordered.length - limit;
+
+  return (
+    <div className="wiki-source-rows">
+      {visible.map((item) => (
+        <SourceRow key={item.href} item={item} inTopic={inTopic} />
+      ))}
+      {hidden > 0 ? (
+        <button
+          type="button"
+          className="wiki-more-toggle"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((current) => !current)}
+        >
+          {expanded ? "Show fewer" : `+${hidden} more`}
+        </button>
+      ) : null}
+    </div>
+  );
+}
+
 function SourceTopicGroup({ group }) {
   if (!group.title) {
-    return (
-      <div className="wiki-source-rows">
-        {group.items.map((item) => (
-          <SourceRow key={item.href} item={item} />
-        ))}
-      </div>
-    );
+    return <SourceRows items={group.items} limit={LOOSE_SOURCE_LIMIT} />;
   }
 
   const provenance = group.items[0]?.provenance;
@@ -160,11 +187,7 @@ function SourceTopicGroup({ group }) {
           </small>
         ) : null}
       </div>
-      <div className="wiki-source-rows">
-        {group.items.map((item) => (
-          <SourceRow key={item.href} item={item} inTopic />
-        ))}
-      </div>
+      <SourceRows items={group.items} inTopic limit={TOPIC_SOURCE_LIMIT} />
     </div>
   );
 }
