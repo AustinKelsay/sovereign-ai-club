@@ -922,6 +922,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
           graph={manifest.graph}
           selectedId={graphSelectedId}
           selectedPageTitle={selectedPage?.title ?? ""}
+          readerPageId={selectedPage?.id}
           visibleTypes={visibleTypes}
           onToggleType={handleToggleType}
           onSelectPage={selectPage}
