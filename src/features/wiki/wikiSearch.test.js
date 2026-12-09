@@ -1,5 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { buildPageSearchHaystack, filterPagesByQuery, getPageBodyText, matchesPageSearch } from "./wikiSearch.js";
+import {
+  buildPageSearchHaystack,
+  filterPagesByQuery,
+  fuzzyWordMatches,
+  getBodySnippet,
+  getHighlightSegments,
+  getPageBodyText,
+  isWithinOneEdit,
+  matchesPageSearch,
+  searchPages,
+} from "./wikiSearch.js";
 
 function page(overrides) {
   return {
@@ -227,5 +237,73 @@ describe("wikiSearch", () => {
     expect(text).not.toContain("example.com");
     expect(text).not.toContain("[[");
     expect(getPageBodyText({})).toBe("");
+  });
+});
+
+describe("typo tolerance", () => {
+  it("detects single edits", () => {
+    expect(isWithinOneEdit("anthropic", "anthropc")).toBe(true);
+    expect(isWithinOneEdit("anthropic", "anthropik")).toBe(true);
+    expect(isWithinOneEdit("anthropic", "anthropicc")).toBe(true);
+    expect(isWithinOneEdit("anthropic", "anthrapok")).toBe(false);
+  });
+
+  it("only applies to tokens of five or more characters", () => {
+    expect(fuzzyWordMatches("qwem", "qwen")).toBe(false);
+    expect(fuzzyWordMatches("claud", "claude")).toBe(true);
+    expect(fuzzyWordMatches("anthropc", "anthropic")).toBe(true);
+  });
+
+  it("falls back to close matches only when nothing matches exactly", () => {
+    const pages = [page({ id: "a", title: "Anthropic" }), page({ id: "b", title: "OpenAI" })];
+
+    const exact = searchPages(pages, "anthropic", {});
+    expect(exact.fuzzy).toBe(false);
+    expect(exact.pages.map((p) => p.id)).toEqual(["a"]);
+
+    const typo = searchPages(pages, "anthropc", {});
+    expect(typo.fuzzy).toBe(true);
+    expect(typo.pages.map((p) => p.id)).toEqual(["a"]);
+
+    expect(searchPages(pages, "zzzzzzz", {}).pages).toEqual([]);
+  });
+
+  it("does not loosen a query that already has exact hits", () => {
+    const pages = [page({ id: "a", title: "Claude" }), page({ id: "b", title: "Claudia Notes" })];
+    expect(filterPagesByQuery(pages, "claude", {}).map((p) => p.id)).toEqual(["a"]);
+  });
+});
+
+describe("highlighting and snippets", () => {
+  it("marks every matched term, case-insensitively", () => {
+    expect(getHighlightSegments("Open Models and OPEN weights", "open")).toEqual([
+      { text: "Open", match: true },
+      { text: " Models and ", match: false },
+      { text: "OPEN", match: true },
+      { text: " weights", match: false },
+    ]);
+  });
+
+  it("returns one plain segment without a match", () => {
+    expect(getHighlightSegments("Cursor", "zzz")).toEqual([{ text: "Cursor", match: false }]);
+  });
+
+  it("highlights close word matches when no literal match exists", () => {
+    const segments = getHighlightSegments("Anthropic ships Claude", "anthropc");
+    expect(segments[0]).toEqual({ text: "Anthropic", match: true });
+  });
+
+  it("builds a body snippet around the first match", () => {
+    const body = `${"intro words ".repeat(20)}The sandbox isolates untrusted agents ${"tail words ".repeat(20)}`;
+    const snippet = getBodySnippet(page({ title: "Other", bodyMarkdown: body }), "sandbox");
+    const text = snippet.map((s) => s.text).join("");
+    expect(text.startsWith("…")).toBe(true);
+    expect(text).toContain("sandbox isolates");
+    expect(snippet.some((s) => s.match && s.text === "sandbox")).toBe(true);
+  });
+
+  it("skips the snippet when the title already shows the match", () => {
+    expect(getBodySnippet(page({ title: "Sandbox", bodyMarkdown: "A sandbox." }), "sandbox")).toBeNull();
+    expect(getBodySnippet(page({ title: "Other", bodyMarkdown: "Nothing here." }), "sandbox")).toBeNull();
   });
 });

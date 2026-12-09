@@ -187,7 +187,7 @@ async function readWikiManifestPages() {
   try {
     const raw = await fs.readFile(wikiManifestPath, "utf8");
     const manifest = JSON.parse(raw);
-    return Object.values(manifest?.pagesById ?? {});
+    return manifest?.pages ?? [];
   } catch (error) {
     if (error?.code === "ENOENT") {
       return [];

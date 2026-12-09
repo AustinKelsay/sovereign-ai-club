@@ -1,0 +1,716 @@
+/* ================= FULL MAP: MODAL, LEGEND, CANVAS, SETTINGS ================= */
+/* Owned by the Full Map (WikiFullGraphModal / WikiGraph). Doubled selectors where an
+   older wiki.css rule (phone padding) could otherwise win by source order. */
+
+.wiki-graph-modal-backdrop.wiki-graph-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  height: 100vh;
+  height: 100dvh;
+  padding: clamp(0.5rem, 1.6vw, 1.25rem);
+  background: color-mix(in srgb, var(--bg-fade) 88%, transparent);
+  backdrop-filter: blur(4px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: stretch;
+}
+
+.wiki-graph-modal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-panel-elevated);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  outline: none;
+}
+
+.wiki-graph-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  flex-wrap: wrap;
+  min-width: 0;
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-alt);
+}
+
+.wiki-graph-modal-title {
+  order: 1;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.6rem;
+  min-width: 0;
+}
+
+.wiki-graph-modal-header .wiki-graph-legend {
+  order: 2;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.wiki-graph-modal-actions {
+  order: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.wiki-modal-close {
+  min-height: 1.85rem;
+  padding: 0 0.6rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-quiet);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-modal-close:hover,
+.wiki-modal-close:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.wiki-graph-modal-canvas {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.wiki-graph-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.85rem;
+  flex-wrap: wrap;
+  min-width: 0;
+  padding: 0.55rem 0.9rem;
+  border-top: 1px solid var(--line);
+  background: var(--bg-alt);
+}
+
+.wiki-graph-modal-focused {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.75rem;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  overflow-wrap: anywhere;
+}
+
+.wiki-graph-modal-focused strong {
+  color: var(--text);
+}
+
+.wiki-graph-modal-hint {
+  color: var(--muted);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  opacity: 0.8;
+}
+
+/* ---- top bar controls shared with the legend ---- */
+
+.wiki-surprise {
+  min-height: 1.85rem;
+  padding: 0.16rem 0.52rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.wiki-surprise:hover,
+.wiki-surprise:focus-visible {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.wiki-graph-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
+}
+
+.wiki-graph-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.65rem;
+  padding: 0.16rem 0.46rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease, opacity 150ms ease;
+}
+
+.wiki-graph-legend-item:hover,
+.wiki-graph-legend-item:focus-visible {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+.wiki-graph-legend-item--on {
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.wiki-graph-legend-item--off {
+  opacity: 0.48;
+  text-decoration: line-through;
+}
+
+.wiki-graph-legend-dot {
+  flex: 0 0 auto;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+}
+
+/* ---- canvas frame ---- */
+
+.wiki-graph-frame {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 30rem;
+  height: clamp(30rem, 62vh, 44rem);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 45%, color-mix(in srgb, var(--accent) 6%, transparent), transparent 50%),
+    var(--bg-alt);
+}
+
+.wiki-graph-modal-canvas .wiki-graph-frame,
+.wiki-graph-frame--modal {
+  position: absolute;
+  inset: 0;
+  height: auto;
+  min-height: 0;
+}
+
+.wiki-graph-canvas {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.wiki-graph-canvas:focus {
+  outline: none;
+}
+
+.wiki-graph-canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.wiki-graph-canvas > div,
+.wiki-graph-canvas canvas {
+  max-width: 100%;
+}
+
+.wiki-graph-frame canvas {
+  display: block;
+  cursor: grab;
+}
+
+.wiki-graph-frame canvas.clickable {
+  cursor: pointer;
+}
+
+.wiki-graph-frame canvas:active,
+.wiki-graph-frame canvas.grabbable {
+  cursor: grabbing;
+}
+
+.wiki-graph-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- view controls (top-left) ---- */
+
+.wiki-graph-controls {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.75rem;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.4rem;
+  max-width: calc(100% - 7.5rem);
+  pointer-events: none;
+}
+
+.wiki-graph-controls > * {
+  pointer-events: auto;
+}
+
+.wiki-graph-fit-controls {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.22rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-panel-quiet);
+  box-shadow: var(--shadow-soft);
+}
+
+.wiki-graph-fit-controls button {
+  min-height: 2.1rem;
+  padding: 0 0.65rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-graph-fit-controls button:hover,
+.wiki-graph-fit-controls button:focus-visible,
+.wiki-graph-fit-controls button[aria-pressed="true"] {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+/* ---- segmented control (Meetups, Color by) ---- */
+
+.wiki-graph-segmented {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.22rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-panel-quiet);
+  box-shadow: var(--shadow-soft);
+}
+
+.wiki-graph-segmented-label {
+  padding: 0 0.4rem 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wiki-graph-segmented-option {
+  min-height: 2.1rem;
+  padding: 0 0.6rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-graph-segmented-option:hover,
+.wiki-graph-segmented-option:focus-visible {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+.wiki-graph-segmented-option[data-active="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+/* ---- settings panel (top-right) ---- */
+
+.wiki-graph-settings {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+  max-width: calc(100% - 1.5rem);
+  max-height: calc(100% - 1.3rem);
+  pointer-events: none;
+}
+
+.wiki-graph-settings > * {
+  pointer-events: auto;
+}
+
+.wiki-graph-settings-toggle {
+  min-height: 2.1rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-panel-quiet);
+  box-shadow: var(--shadow-soft);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-graph-settings-toggle:hover,
+.wiki-graph-settings-toggle:focus-visible,
+.wiki-graph-settings-toggle[aria-expanded="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.wiki-graph-settings-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  width: min(19rem, 100%);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.6rem 0.75rem 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface-panel-elevated) 94%, transparent);
+  backdrop-filter: blur(6px);
+  box-shadow: var(--shadow);
+  font-size: 0.72rem;
+  color: var(--text-sub);
+}
+
+.wiki-graph-settings-panel[hidden] {
+  display: none;
+}
+
+.wiki-graph-settings-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.4rem;
+  color: var(--text);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wiki-graph-settings-head strong {
+  flex: 1 1 auto;
+  font-weight: 600;
+}
+
+.wiki-graph-link-button {
+  min-height: 1.6rem;
+  padding: 0 0.35rem;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.wiki-graph-link-button:hover,
+.wiki-graph-link-button:focus-visible {
+  color: var(--text);
+}
+
+.wiki-graph-section {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.5rem 0 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.wiki-graph-section > summary {
+  cursor: pointer;
+  color: var(--text);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  list-style-position: inside;
+}
+
+.wiki-graph-section[open] > summary {
+  margin-bottom: 0.15rem;
+}
+
+.wiki-graph-field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.wiki-graph-field > label {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--text-sub);
+}
+
+.wiki-graph-field output {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.wiki-graph-field input[type="range"] {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.wiki-graph-field input[type="search"] {
+  width: 100%;
+  min-height: 2rem;
+  padding: 0 0.55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-quiet);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.78rem;
+}
+
+.wiki-graph-field input[type="search"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.wiki-graph-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.6rem;
+  color: var(--text-sub);
+  cursor: pointer;
+}
+
+.wiki-graph-check input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.wiki-graph-groups {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wiki-graph-groups li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.wiki-graph-groups em {
+  margin-left: auto;
+  color: var(--muted);
+  font-style: normal;
+}
+
+.wiki-graph-hint {
+  margin: 0;
+  color: var(--muted);
+}
+
+.wiki-graph-settings .wiki-graph-segmented {
+  box-shadow: none;
+  background: transparent;
+  flex-wrap: wrap;
+}
+
+/* ---- canvas tooltip ---- */
+
+.wiki-graph-tooltip {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-elevated);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.3;
+  box-shadow: var(--shadow);
+  pointer-events: none;
+}
+
+.wiki-graph-tooltip strong {
+  font-size: 0.82rem;
+}
+
+.wiki-graph-tooltip span {
+  color: var(--muted);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ================= TABLET / PHONE ================= */
+
+@media (max-width: 900px) {
+  .wiki-graph-modal-header .wiki-graph-legend {
+    order: 4;
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+    scrollbar-width: thin;
+  }
+}
+
+@media (max-width: 700px) {
+  .wiki-graph-modal-backdrop.wiki-graph-modal-backdrop {
+    padding: 0;
+  }
+
+  .wiki-graph-modal {
+    border-radius: 0;
+    border-width: 0;
+  }
+
+  .wiki-graph-modal-header {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .wiki-graph-modal-hint,
+  .wiki-graph-modal-header .wiki-rail-meta {
+    display: none;
+  }
+
+  /* settings become a bottom sheet */
+  .wiki-graph-settings {
+    position: static;
+    max-width: none;
+    max-height: none;
+  }
+
+  .wiki-graph-settings-toggle {
+    position: absolute;
+    top: 0.65rem;
+    right: 0.75rem;
+    z-index: 4;
+  }
+
+  .wiki-graph-settings-panel {
+    position: absolute;
+    inset: auto 0 0 0;
+    z-index: 5;
+    width: auto;
+    max-height: 62%;
+    border-width: 1px 0 0;
+    border-radius: 0;
+    padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .wiki-graph-controls {
+    max-width: calc(100% - 6.4rem);
+  }
+
+  .wiki-graph-segmented-label {
+    display: none;
+  }
+}
+
+/* ================= TOUCH TARGETS ================= */
+
+@media (pointer: coarse) {
+  .wiki-surprise,
+  .wiki-modal-close,
+  .wiki-graph-legend-item,
+  .wiki-graph-fit-controls button,
+  .wiki-graph-segmented-option,
+  .wiki-graph-settings-toggle,
+  .wiki-graph-link-button,
+  .wiki-graph-modal-footer .wiki-source-link {
+    min-height: 2.75rem;
+    min-width: 2.75rem;
+  }
+
+  .wiki-graph-check {
+    min-height: 2.75rem;
+  }
+
+  .wiki-graph-check input {
+    width: 1.35rem;
+    height: 1.35rem;
+  }
+
+  .wiki-graph-field input[type="range"] {
+    min-height: 2.75rem;
+  }
+
+  .wiki-graph-field input[type="search"] {
+    min-height: 2.75rem;
+    font-size: 1rem;
+  }
+
+  .wiki-graph-section > summary {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wiki-surprise,
+  .wiki-graph-legend-item {
+    transition: none;
+  }
+}

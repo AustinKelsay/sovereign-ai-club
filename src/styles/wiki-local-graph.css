@@ -1,0 +1,480 @@
+/* Rail local graph (Obsidian-style). Component: src/features/wiki/WikiLocalGraph.jsx */
+.wiki-ego-card {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+/* Toolbar */
+.wiki-lg-toolbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.4rem;
+  align-items: center;
+  min-width: 0;
+}
+
+.wiki-lg-more {
+  position: relative;
+  margin-left: auto;
+}
+
+.wiki-lg-more-btn {
+  min-width: 1.7rem;
+  padding: 0.12rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: var(--bg-alt);
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.wiki-lg-more-btn:hover,
+.wiki-lg-more-btn[aria-expanded="true"] {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-alt));
+}
+
+.wiki-lg-more-btn:focus-visible,
+.wiki-lg-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.wiki-lg-menu {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 0.3rem);
+  right: 0;
+  display: grid;
+  gap: 0.45rem;
+  width: max-content;
+  max-width: min(16rem, 86vw);
+  padding: 0.55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-elevated);
+  box-shadow: 0 8px 22px rgb(0 0 0 / 0.35);
+}
+
+.wiki-lg-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.2rem 0.1rem;
+  border: 0;
+  background: transparent;
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.68rem;
+  cursor: pointer;
+}
+
+.wiki-lg-toggle-box {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+}
+
+.wiki-lg-toggle[aria-pressed="true"] {
+  color: var(--text);
+}
+
+.wiki-lg-toggle[aria-pressed="true"] .wiki-lg-toggle-box {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--bg-alt);
+}
+
+.wiki-lg-seg {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  overflow: hidden;
+  background: var(--bg-alt);
+}
+
+.wiki-lg-seg-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-right: 1px solid var(--line);
+}
+
+.wiki-lg-seg-btn {
+  min-width: 1.5rem;
+  padding: 0.2rem 0.42rem;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 0.62rem;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.wiki-lg-seg-btn:last-child {
+  border-right: 0;
+}
+
+.wiki-lg-seg-btn:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.wiki-lg-seg-btn[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent) 20%, transparent);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.wiki-lg-seg-btn:focus-visible,
+.wiki-lg-mini:focus-visible,
+.wiki-lg-chip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* Stage */
+.wiki-ego-stage {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background:
+    radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 65%),
+    var(--bg-alt);
+  overflow: hidden;
+  /* Fluid: ~70% of the width, clamped to 260-420px, so it suits a 300px rail and a wide tab. */
+  aspect-ratio: 10 / 7;
+  min-height: 260px;
+  max-height: 420px;
+  width: 100%;
+}
+
+.wiki-ego-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.wiki-lg-bg {
+  fill: transparent;
+  cursor: grab;
+}
+
+.wiki-lg-svg[data-dragging="true"],
+.wiki-lg-svg[data-dragging="true"] .wiki-lg-node {
+  cursor: grabbing;
+}
+
+/* Edges */
+.wiki-lg-edge {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+  pointer-events: none;
+  transition: stroke 140ms ease, stroke-opacity 140ms ease, stroke-width 140ms ease;
+}
+
+.wiki-lg-edge--wiki {
+  stroke: var(--graph-node-default);
+  stroke-opacity: 0.42;
+  stroke-width: 1.15px;
+}
+
+.wiki-lg-edge--topic {
+  stroke: var(--graph-entity);
+  stroke-opacity: 0.4;
+  stroke-width: 1px;
+  stroke-dasharray: 3 3;
+}
+
+/* Neighbor-to-neighbor links: Obsidian draws them, but faintly, so the hub's own spokes read first. */
+.wiki-lg-edge--secondary.wiki-lg-edge--wiki {
+  stroke-opacity: 0.1;
+  stroke-width: 0.7px;
+}
+
+.wiki-lg-edge--secondary.wiki-lg-edge--topic {
+  stroke-opacity: 0.07;
+  stroke-width: 0.6px;
+}
+
+.wiki-lg-edge--secondary.wiki-lg-edge--hub {
+  stroke-opacity: 0.045;
+}
+
+.wiki-lg-edge--mutual {
+  stroke: color-mix(in srgb, var(--accent) 70%, var(--graph-node-default));
+  stroke-opacity: 0.5;
+  stroke-width: 1.5px;
+  stroke-dasharray: none;
+}
+
+.wiki-lg-edge--secondary.wiki-lg-edge--mutual {
+  stroke-opacity: 0.14;
+  stroke-width: 0.8px;
+}
+
+.wiki-lg-edge.is-active,
+.wiki-lg-edge--secondary.is-active {
+  stroke: var(--accent);
+  stroke-opacity: 0.95;
+  stroke-width: 2px;
+}
+
+.wiki-lg-edge.is-dim,
+.wiki-lg-edge--secondary.is-dim {
+  stroke-opacity: 0.03;
+}
+
+.wiki-lg-arrow path {
+  fill: var(--graph-node-default);
+  fill-opacity: 0.7;
+}
+
+.wiki-lg-arrow--topic path {
+  fill: var(--graph-entity);
+}
+
+.wiki-lg-arrow--active path {
+  fill: var(--accent);
+  fill-opacity: 1;
+}
+
+/* Nodes */
+.wiki-lg-node {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 140ms ease;
+}
+
+.wiki-lg-node--center {
+  cursor: default;
+}
+
+.wiki-lg-node.is-dim {
+  opacity: 0.16;
+}
+
+.wiki-lg-hit {
+  fill: transparent;
+}
+
+.wiki-lg-dot {
+  stroke: color-mix(in srgb, var(--bg-alt) 70%, transparent);
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+  transition: stroke 120ms ease;
+}
+
+.wiki-lg-node--center .wiki-lg-dot {
+  stroke: var(--graph-node-selected);
+  stroke-width: 1.8px;
+}
+
+.wiki-lg-node:hover .wiki-lg-dot,
+.wiki-lg-node.is-hovered .wiki-lg-dot,
+.wiki-lg-node:focus-visible .wiki-lg-dot {
+  stroke: var(--graph-node-selected);
+  stroke-width: 1.8px;
+}
+
+.wiki-lg-node:focus-visible .wiki-lg-hit {
+  stroke: var(--accent);
+  stroke-width: 1.5px;
+  stroke-dasharray: 3 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.wiki-lg-glow {
+  pointer-events: none;
+}
+
+.wiki-lg-glow--outer {
+  opacity: 0.1;
+}
+
+.wiki-lg-glow--inner {
+  opacity: 0.2;
+}
+
+.wiki-lg-group-ring {
+  fill: none;
+  stroke: var(--graph-meetup);
+  stroke-width: 1.2px;
+  stroke-dasharray: 3 2.5;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.wiki-lg-group-count {
+  fill: var(--bg-alt);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.wiki-lg-pin-ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-opacity: 0.75;
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+/* Labels (constant on-screen size; sized in JS) */
+.wiki-lg-label {
+  fill: var(--text-sub);
+  font-family: var(--font-mono);
+  stroke: var(--bg-alt);
+  paint-order: stroke;
+  stroke-linejoin: round;
+  pointer-events: none;
+  user-select: none;
+  transition: fill 120ms ease;
+}
+
+.wiki-lg-label--center {
+  fill: var(--text);
+  font-weight: 700;
+}
+
+.wiki-lg-label.is-dim {
+  fill-opacity: 0.35;
+}
+
+.wiki-ego-empty {
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Stage overlays */
+.wiki-lg-stage-actions {
+  position: absolute;
+  left: 0.45rem;
+  bottom: 0.45rem;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.wiki-lg-mini,
+.wiki-ego-expand {
+  padding: 0.2rem 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  border-radius: var(--radius-inner);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.wiki-ego-expand {
+  position: absolute;
+  right: 0.45rem;
+  bottom: 0.45rem;
+  font-size: 0.64rem;
+}
+
+.wiki-lg-mini:hover,
+.wiki-ego-expand:hover,
+.wiki-ego-expand:focus-visible {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, var(--bg));
+  color: var(--text);
+}
+
+/* Status row */
+.wiki-lg-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem 0.6rem;
+}
+
+.wiki-lg-status-text {
+  flex: 1 1 12rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.wiki-lg-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.wiki-lg-chip--map {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+}
+
+.wiki-lg-chip--map:hover {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.wiki-lg-chip {
+  padding: 0.18rem 0.5rem;
+  border: 1px dashed color-mix(in srgb, var(--graph-meetup) 60%, transparent);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--graph-meetup);
+  font-family: inherit;
+  font-size: 0.62rem;
+  cursor: pointer;
+}
+
+.wiki-lg-chip:hover,
+.wiki-lg-chip[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--graph-meetup) 14%, transparent);
+  color: var(--text);
+}
+
+/* Visually hidden fallback list */
+.wiki-lg-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+  list-style: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wiki-lg-node,
+  .wiki-lg-edge,
+  .wiki-lg-label,
+  .wiki-lg-dot {
+    transition: none;
+  }
+}

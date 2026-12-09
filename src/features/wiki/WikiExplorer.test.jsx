@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { WikiContextRail } from "./WikiContextRail.jsx";
 import { WikiDetail } from "./WikiDetail.jsx";
-import { WikiTopicResults, WikiTopicSpotlight } from "./WikiTopicResults.jsx";
+import { WikiTopicHitsLink, WikiTopicResults } from "./WikiTopicResults.jsx";
 
 function buildPage(overrides) {
   return {
@@ -216,7 +216,7 @@ OpenAI publishes **model research** and [release notes](https://openai.com/resea
     expect(html).toContain('aria-label="OpenAI Wiki page body"');
     expect(html).not.toContain("Read Wiki Page");
     expect(html).not.toContain("<h1>OpenAI</h1>");
-    expect(html).toContain("<h2>Related</h2>");
+    expect(html).toMatch(/<h2[^>]*>Related</);
     expect(html).toContain("<strong>model research</strong>");
     expect(html).toContain('href="https://openai.com/research"');
     expect(html).toContain('href="/wiki/coding-agents"');
@@ -303,7 +303,7 @@ OpenAI ships [[GPT]] models.
       />,
     );
 
-    expect(html).toContain("<h1>AI</h1>");
+    expect(html).toMatch(/<h1[^>]*>AI</);
   });
 
   it("drops leading headings that only restate a meetup page title", () => {
@@ -333,7 +333,7 @@ Related wiki pages: [[Security]].
 
     expect(html).not.toContain("<h1>Sovereign AI Club</h1>");
     expect(html).not.toContain("<h2>April 1, 2026</h2>");
-    expect(html).toContain("<h3>Agent Infrastructure</h3>");
+    expect(html).toMatch(/<h3[^>]*>Agent Infrastructure</);
     expect(html).not.toContain("Not mentioned in a meetup yet.");
   });
 
@@ -687,42 +687,35 @@ describe("WikiContextRail", () => {
 });
 
 describe("WikiTopicResults", () => {
-  it("renders compact Topic hits for search discovery", () => {
+  it("points the catalog at the single Topic results list instead of repeating the hits", () => {
+    const html = renderToStaticMarkup(<WikiTopicHitsLink count={185} onJump={() => {}} />);
+
+    expect(html).toContain("185");
+    expect(html).toContain("Topic hits");
+    expect(html).toContain("Jump to Topic results");
+    expect(html).not.toContain("wiki-topic-hit-list");
+  });
+
+  it("shows the first 20 Topics and offers the rest", () => {
+    const topics = Array.from({ length: 45 }, (_, index) => ({
+      id: `topic-${index}`,
+      title: `Topic number ${index}`,
+      section: "Models",
+      meetupTitle: "Sovereign AI Club - June 24, 2026",
+      meetupSlug: "2026-06-24",
+      sourceLinks: [],
+      wikiIds: [],
+    }));
     const html = renderToStaticMarkup(
-      <WikiTopicSpotlight
-        topics={[
-          {
-            id: "cursor-origin",
-            title: "Cursor previews Origin, a GitHub competitor",
-            section: "Big Tech Moves",
-            meetupTitle: "Sovereign AI Club - June 24, 2026",
-            meetupSlug: "2026-06-24",
-            wikiIds: ["cursor", "big-tech-moves"],
-          },
-          {
-            id: "cursor-spacex",
-            title: "SpaceX options Cursor for $60B",
-            section: "Big Tech Moves",
-            meetupTitle: "Sovereign AI Club - May 27, 2026",
-            meetupSlug: "2026-05-27",
-            wikiIds: ["cursor", "spacex"],
-          },
-        ]}
-        pagesById={{
-          cursor: { id: "cursor", title: "Cursor", type: "entity" },
-          spacex: { id: "spacex", title: "SpaceX", type: "entity" },
-          "big-tech-moves": { id: "big-tech-moves", title: "Big Tech Moves", type: "concept" },
-        }}
-        onOpenRoute={() => {}}
-      />,
+      <WikiTopicResults topics={topics} pagesById={{}} onOpenRoute={() => {}} />,
     );
 
-    expect(html).toContain("Topic hits");
-    expect(html).toContain("Cursor previews Origin");
-    expect(html).toContain("SpaceX options Cursor for $60B");
-    expect(html).toContain("Sovereign AI Club - June 24, 2026");
-    expect(html).toContain("Cursor");
-    expect(html).toContain("SpaceX");
+    expect(html).toContain("45 matching Topics");
+    expect(html).toContain("Topic number 19");
+    expect(html).not.toContain("Topic number 20<");
+    expect(html).toContain("Showing 20 of 45");
+    expect(html).toContain("Show 20 more");
+    expect(html).toContain('id="wiki-topic-results"');
   });
 
   it("renders filtered Topic Results with wiki chips and source links", () => {
@@ -760,32 +753,228 @@ describe("WikiTopicResults", () => {
   });
 });
 
-describe("WikiExplorer mobile catalog", () => {
-  it("renders search before the article and folds the page list behind a toggle", async () => {
+describe("WikiExplorer layout modes", () => {
+  async function renderAtWidth(innerWidth) {
     const { default: WikiExplorer } = await import("./WikiExplorer.jsx");
-    const page = buildPage({ bodyMarkdown: "# OpenAI\n\nBody copy." });
+    const page = buildPage({ bodyMarkdown: "# OpenAI\n\nBody copy.", outgoingIds: ["open-models"] });
+    const other = buildPage({ id: "open-models", title: "Open Models", type: "concept" });
     const manifest = {
-      pages: [page],
-      pagesById: { [page.id]: page },
+      pages: [page, other],
+      pagesById: { [page.id]: page, [other.id]: other },
       graph: { nodes: [], links: [] },
       topics: [],
     };
     const originalWindow = globalThis.window;
-    globalThis.window = { location: { pathname: "/wiki/openai", search: "" } };
-
+    globalThis.window = { innerWidth, location: { pathname: "/wiki/openai", search: "" } };
     try {
-      const html = renderToStaticMarkup(
+      return renderToStaticMarkup(
         <WikiExplorer manifest={manifest} focusedWikiId="openai" onOpenRoute={() => {}} />,
       );
-
-      expect(html.indexOf('class="wiki-search"')).toBeLessThan(html.indexOf('class="wiki-detail-stack"'));
-      expect(html).toContain('data-mobile-open="false"');
-      expect(html).toMatch(/class="wiki-mobile-browse-toggle"[^>]*aria-expanded="false"/);
-      expect(html).toContain('aria-controls="wiki-index-browser"');
-      expect(html).toContain('id="wiki-index-browser"');
-      expect(html).toMatch(/aria-current="page"[^>]*href="\/wiki"/);
     } finally {
       globalThis.window = originalWindow;
     }
+  }
+
+  it("phones get a Browse sheet, a bottom Context bar and an inert, closed catalog", async () => {
+    const html = await renderAtWidth(390);
+
+    expect(html).toContain('data-layout="phone"');
+    expect(html).toMatch(/class="wiki-pane-layer wiki-pane-layer--full"[^>]*data-open="false"/);
+    expect(html).toContain('id="wiki-catalog-layer"');
+    expect(html).toContain("wiki-topbar-btn--browse");
+    expect(html).toContain('class="wiki-context-bar"');
+    expect(html).toContain("1 links");
+    expect(html).toMatch(/class="wiki-filters-toggle"[^>]*aria-expanded="false"/);
+    expect(html).toContain('id="wiki-index-browser"');
+    expect(html).not.toContain("data-mobile-open");
+    expect(html).toMatch(/aria-current="page"[^>]*href="\/wiki"/);
+  });
+
+  it("tablets keep the rail behind an Article | Graph & links switch", async () => {
+    const html = await renderAtWidth(820);
+
+    expect(html).toContain('data-layout="tablet"');
+    expect(html).toContain('class="wiki-view-tabs"');
+    expect(html).toMatch(/class="wiki-view-tab"[^>]*aria-pressed="true"[^>]*>Article/);
+    expect(html).not.toContain('class="wiki-context-rail"');
+    expect(html).toContain("wiki-pane-layer--left");
+  });
+
+  it("mid widths keep the rail beside the reader and move the catalog to a drawer", async () => {
+    const html = await renderAtWidth(1280);
+
+    expect(html).toContain('data-layout="mid"');
+    expect(html).toContain('class="wiki-context-rail"');
+    expect(html).toContain("wiki-pane-layer--left");
+    expect(html).toContain("wiki-topbar-btn--browse");
+  });
+
+  it("wide screens render the catalog inline with no drawer", async () => {
+    const html = await renderAtWidth(1920);
+
+    expect(html).toContain('data-layout="wide"');
+    expect(html).toContain('data-in-drawer="false"');
+    expect(html).not.toContain("wiki-pane-layer");
+    expect(html.indexOf('class="wiki-search"')).toBeLessThan(html.indexOf('class="wiki-detail-stack"'));
+  });
+});
+
+describe("WikiExplorer catalog", () => {
+  function buildCatalogManifest() {
+    const pages = [
+      buildPage({ id: "openai", title: "OpenAI", tags: ["entity", "company"], outgoingIds: ["open-models"] }),
+      buildPage({
+        id: "open-models",
+        title: "Open Models",
+        type: "concept",
+        tags: ["concept", "open-source"],
+        backlinkIds: ["openai"],
+        bodyMarkdown: "# Open Models\n\nWeights anyone can run.",
+      }),
+      buildPage({
+        id: "sovereign-ai-club-december-9-2026",
+        title: "Sovereign AI Club - December 9, 2026",
+        type: "meetup",
+        tags: ["meetup", "topic-board"],
+        sourceLinks: [],
+        relativePath: "2026-12-09.md",
+      }),
+      buildPage({
+        id: "december-9-2026-source-link-records",
+        title: "December 9, 2026 Source Link Records",
+        type: "summary",
+        tags: ["source-record", "meetup"],
+        relativePath: "raw/articles/2026-12-09-link-records.md",
+      }),
+      buildPage({ id: "cmp-a", title: "Cursor and SpaceX", type: "comparison", tags: ["comparison"] }),
+      buildPage({ id: "qry-a", title: "Sandbox Stacks", type: "query", tags: ["query"] }),
+    ];
+    return {
+      pages,
+      pagesById: Object.fromEntries(pages.map((p) => [p.id, p])),
+      graph: { nodes: [], links: [] },
+      topics: [
+        {
+          id: "t1",
+          title: "Open weights land",
+          section: "Models",
+          meetupTitle: "Sovereign AI Club - Dec 9",
+          meetupSlug: "2026-12-09",
+          wikiIds: [],
+          sourceLinks: [],
+        },
+      ],
+    };
+  }
+
+  async function renderExplorer(search = "", focusedWikiId) {
+    const { default: WikiExplorer } = await import("./WikiExplorer.jsx");
+    const originalWindow = globalThis.window;
+    globalThis.window = { location: { pathname: "/wiki", search } };
+    try {
+      return renderToStaticMarkup(
+        <WikiExplorer
+          manifest={buildCatalogManifest()}
+          search={search}
+          focusedWikiId={focusedWikiId}
+          onOpenRoute={() => {}}
+        />,
+      );
+    } finally {
+      globalThis.window = originalWindow;
+    }
+  }
+
+  it("shows short meetup titles with the full title kept for hover and screen readers", async () => {
+    const html = await renderExplorer();
+
+    expect(html).toContain("Dec 9, 2026");
+    expect(html).toContain('title="Sovereign AI Club - December 9, 2026"');
+    expect(html).toContain('aria-label="Open Sovereign AI Club - December 9, 2026 wiki page"');
+  });
+
+  it("folds single-page types under More and offers the new sort choices", async () => {
+    const html = await renderExplorer();
+
+    expect(html).toContain("<span>More</span>");
+    expect(html).not.toContain("<span>Comparisons</span>");
+    expect(html).toContain("Newest meetups first");
+    expect(html).toContain("A–Z");
+    expect(html).toContain("Most connected");
+    expect(html).toContain("Most sources");
+    expect(html).not.toContain(">Updated<");
+  });
+
+  it("starts the Source records section collapsed", async () => {
+    const html = await renderExplorer();
+
+    expect(html).toMatch(/aria-expanded="false"[^>]*aria-controls="wiki-index-list-summary"/);
+    expect(html).not.toContain("Dec 9, 2026 sources");
+  });
+
+  it("replaces the tag select with count-sorted chips that skip type-duplicate tags", async () => {
+    const html = await renderExplorer();
+
+    expect(html).not.toContain("All tags");
+    expect(html).toContain('aria-label="Filter by tag"');
+    expect(html).toContain("company");
+    expect(html).toContain("open-source");
+    expect(html).not.toMatch(/<span>entity<\/span>/);
+    expect(html).not.toMatch(/<span>topic-board<\/span>/);
+  });
+
+  it("keeps an incoming ?tag= link visible even when the tag duplicates a type", async () => {
+    const html = await renderExplorer("?tag=entity");
+
+    expect(html).toContain("Clear tag filter: entity");
+  });
+
+  it("highlights matches and points to one Topic results list", async () => {
+    const html = await renderExplorer("?q=open");
+
+    expect(html).toContain('<mark class="wiki-hl">Open</mark>');
+    expect(html).toContain("wiki-topic-hits-link");
+    expect(html).toContain("1 matching Topic");
+    expect(html).not.toContain("wiki-topic-spotlight");
+  });
+
+  it("shows the history trail with the short current title in place of the raw slug", async () => {
+    const html = await renderExplorer("", "sovereign-ai-club-december-9-2026");
+
+    expect(html).toContain('aria-label="Wiki history"');
+    expect(html).toMatch(/class="wiki-trail-current" aria-current="page"[^>]*>Dec 9, 2026</);
+    expect(html).not.toContain("/ sovereign-ai-club-december-9-2026");
+    expect(html).toContain("Open quick switcher");
+  });
+});
+
+describe("WikiQuickSwitcher", () => {
+  it("renders nothing while closed and an accessible combobox dialog when open", async () => {
+    const { WikiQuickSwitcher } = await import("./WikiQuickSwitcher.jsx");
+    const pages = [
+      buildPage({ id: "openai", title: "OpenAI" }),
+      buildPage({ id: "mt", title: "Sovereign AI Club - December 9, 2026", type: "meetup", tags: ["meetup"] }),
+    ];
+    const pagesById = Object.fromEntries(pages.map((p) => [p.id, p]));
+    const props = {
+      pages,
+      pagesById,
+      recentIds: ["mt"],
+      onClose: () => {},
+      onSelectPage: () => {},
+      onSearchTopics: () => {},
+    };
+
+    expect(renderToStaticMarkup(<WikiQuickSwitcher {...props} open={false} />)).toBe("");
+
+    const html = renderToStaticMarkup(<WikiQuickSwitcher {...props} open />);
+    expect(html).toContain('role="dialog"');
+    expect(html).toContain('aria-modal="true"');
+    expect(html).toContain('role="combobox"');
+    expect(html).toContain('role="listbox"');
+    expect(html).toContain("Recent");
+    expect(html).toContain("Dec 9, 2026");
+    expect(html).toContain("Meetup");
+    expect(html).toContain("search Topics");
   });
 });

@@ -18,6 +18,7 @@ import {
 } from "./features/presentation/slides.js";
 import SubmissionScreen from "./features/submissions/SubmissionScreen.jsx";
 import WikiExplorer from "./features/wiki/WikiExplorer.jsx";
+import { hydrateWikiManifest } from "./features/wiki/wikiManifestClient.js";
 import { buildMeetupTopicLookup } from "./features/wiki/wikiTopicEntryPoints.js";
 
 const PRESENTATION_ENTRY_MODE = {
@@ -139,7 +140,7 @@ export default function App() {
       })
       .then((manifest) => {
         if (isActive) {
-          setWikiManifest(manifest);
+          setWikiManifest(hydrateWikiManifest(manifest));
         }
       })
       .catch(() => {

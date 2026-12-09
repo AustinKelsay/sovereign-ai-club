@@ -3,4 +3,7 @@
 @import "./styles/submission.css";
 @import "./styles/archive.css";
 @import "./styles/wiki.css";
+@import "./styles/wiki-reader.css";
+@import "./styles/wiki-nav.css";
+@import "./styles/wiki-layout.css";
 @import "./styles/presentation.css";

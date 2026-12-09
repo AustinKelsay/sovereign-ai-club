@@ -7,6 +7,45 @@ export function getWikiSourceLinkLabel(href) {
   }
 }
 
+const X_RESERVED_SEGMENTS = new Set(["i", "home", "search", "hashtag", "explore", "intent", "share"]);
+
+/**
+ * Short domain label for a source link ("openai.com", "x.com/@DarioAmodei",
+ * "github.com/owner/repo"). The full URL belongs in the link's title attribute.
+ */
+export function getWikiSourceShortLabel(href) {
+  try {
+    const url = new URL(href);
+    const host = url.hostname.replace(/^www\./, "");
+    const segments = url.pathname.split("/").filter(Boolean);
+    if ((host === "x.com" || host === "twitter.com") && segments[0] && !X_RESERVED_SEGMENTS.has(segments[0])) {
+      return `x.com/@${segments[0]}`;
+    }
+    if (host === "github.com" && segments.length >= 2) {
+      return `github.com/${segments[0]}/${segments[1]}`;
+    }
+    return host;
+  } catch {
+    return href;
+  }
+}
+
+/** Orders links so the first link per distinct label comes first; repeated domains follow. */
+export function orderSourcesByDistinctLabel(items, getLabel) {
+  const seen = new Set();
+  const first = [];
+  const rest = [];
+  for (const item of items) {
+    const label = getLabel(item);
+    if (seen.has(label)) rest.push(item);
+    else {
+      seen.add(label);
+      first.push(item);
+    }
+  }
+  return [...first, ...rest];
+}
+
 export function buildWikiSourceItems(page) {
   const links = page.sourceLinks ?? [];
   const references = page.sourceReferences ?? [];
@@ -80,4 +119,40 @@ export function filterWikiSourceItems(items, filters = {}) {
 
     return true;
   });
+}
+
+/**
+ * Groups source rows by Topic title so a title appears once above its links, and drops
+ * links whose href and title repeat inside the same Topic. Rows without a Topic of their own
+ * (direct links, Meetup-level links) come back in one untitled group.
+ * @param {ReturnType<typeof buildWikiSourceItems>} items
+ * @returns {{ key: string, title: string | null, meetup: string | null, items: object[] }[]}
+ */
+export function groupWikiSourceItemsByTopic(items) {
+  const groups = new Map();
+
+  for (const item of items) {
+    const hasTopic = Boolean(item.section) && item.section !== "source" && Boolean(item.topicTitle);
+    const key = hasTopic ? `${item.meetup ?? ""}|${item.topicTitle}` : "|loose";
+    let group = groups.get(key);
+
+    if (!group) {
+      group = {
+        key,
+        title: hasTopic ? item.topicTitle : null,
+        meetup: hasTopic ? (item.meetup ?? null) : null,
+        items: [],
+        hrefs: new Set(),
+      };
+      groups.set(key, group);
+    }
+
+    // Distinct titles that share a URL stay separate rows; only exact repeats collapse.
+    const itemKey = `${item.href}\u0000${item.title ?? ""}`;
+    if (group.hrefs.has(itemKey)) continue;
+    group.hrefs.add(itemKey);
+    group.items.push(item);
+  }
+
+  return [...groups.values()].map(({ hrefs: _hrefs, ...group }) => group);
 }

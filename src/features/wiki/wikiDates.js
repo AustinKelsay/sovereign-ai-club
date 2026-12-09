@@ -85,3 +85,26 @@ export function getMeetupDateFromTitle(title) {
   const [, year, month, day] = match;
   return `${year}-${month}-${day}`;
 }
+
+const SHORT_MONTHS = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
+/**
+ * "Sovereign AI Club - December 9, 2026" -> "Dec 9, 2026" (or "Dec 9" without the year).
+ * Falls back to the original title when it carries no date.
+ */
+export function shortMeetupTitleDate(title, { year = true } = {}) {
+  const match = /([A-Za-z]{3,9})\.?\s+(\d{1,2}),\s*(\d{4})/.exec(title ?? "");
+  const month = match
+    ? SHORT_MONTHS.findIndex((name) => match[1].toLowerCase().startsWith(name.toLowerCase()))
+    : -1;
+
+  if (!match || month === -1) {
+    return title ?? "";
+  }
+
+  const label = `${SHORT_MONTHS[month]} ${Number(match[2])}`;
+  return year ? `${label}, ${match[3]}` : label;
+}
