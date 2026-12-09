@@ -151,6 +151,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://huggingface.co/ibm-granite/granite-docling-v2-2b
 - Source: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
 - Post: https://x.com/AntLingAGI/status/2125916926048358827
+- Source: https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+- Post: https://x.com/ArtificialAnlys/status/2130592721077465270
 
 ### llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs
 
@@ -432,6 +434,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Article: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
 - Post: https://x.com/satyanadella/status/2130308889682063790
 - Post: https://x.com/BradSmi/status/2130306102617309485
+- Post: https://x.com/valkenburgh/status/2130700715685466444
 - Post: https://x.com/Conner_Brown/status/2130318585755001340
 - Post: https://x.com/anthonyronning/status/2130326185867722768
 - Post: https://x.com/ErikVoorhees/status/2130335476716630494
@@ -489,6 +492,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/CillianCrosson/status/2126380483563184355
 - Post: https://x.com/kevinnbass/status/2099621874279817638
 - Post: https://x.com/KimChiSpicey/status/2130241528522326252
+
+### Alex Gladstein frames open weights as the second Crypto War
+
+- Post: https://x.com/gladstein/status/2130461539228594462
+- Dashboard: https://aifreedombench.atlbitlab.com/
+- Repo: https://github.com/ATLBitLab/ai-freedom-benchmark
 
 ## Community Slot
 

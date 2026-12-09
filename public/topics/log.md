@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Add Nanbeige4.3-3B, Coin Center FATF/KYC post, and Alex Gladstein's "AI and Freedom, Part IV" to Dec 9 board
+
+- Joined Apache 2.0 `Nanbeige/Nanbeige4.3-3B` and Artificial Analysis's Dec 9 benchmark (`x.com/ArtificialAnlys/status/2130592721077465270`, 145K views) to **Open model releases**.
+- Joined Coin Center ED Peter Van Valkenburgh's Dec 9 post flagging Microsoft praising FATF (`x.com/valkenburgh/status/2130700715685466444`) to **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
+- Added **Alex Gladstein frames open weights as the second Crypto War** (`x.com/gladstein/status/2130461539228594462`, `aifreedombench.atlbitlab.com`, `github.com/ATLBitLab/ai-freedom-benchmark`) to `Big Tech Moves` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `entities/human-rights-foundation.md`, and `concepts/big-tech-moves.md`.
+
 ## [2026-12-09] update | Add Hassam Gani's 3Blue1Brown-style Theta explainer video post to Dec 9 board
 
 - Joined Hassam Gani's Dec 8 post (`x.com/HassamAbdulGani/status/2130421783606296865`, 95s Opus 5.5 3Blue1Brown-style explainer video) to **Weight Space Labs ships Theta to read and write model weights** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.

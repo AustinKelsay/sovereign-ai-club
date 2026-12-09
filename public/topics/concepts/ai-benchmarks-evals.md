@@ -15,7 +15,7 @@ AI Benchmarks & Evals covers recurring Sovereign AI Club references to leaderboa
 
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **Open model releases**, **Vals launches a public ledger of models caught cheating**, and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - October 21, 2026]]: **Same model, different harness: 8090's DeepSWE run** and **Hugging Face trains open models inside Claude Code and Codex**; **flow-1, a model for checking agent traces**.
 - [[Sovereign AI Club - August 26, 2026]]: **OpenAI writes up the Hugging Face eval as a warning shot**, **Abliterlitics measures what abliteration actually changed**, and **fal's H3 Max leads AA's with-audio video boards**.

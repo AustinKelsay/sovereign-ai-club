@@ -262,7 +262,7 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description: "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs. Specialists filled in around them—Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3), Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design. Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
+            description: "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs. Specialists filled in around them—Apache 2.0 Nanbeige4.3-3B (a 4.17B looped Transformer taking the #1 open score under 20B on Artificial Analysis), Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3), Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design. Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
             href: "https://www.aboutamazon.com/amazon-ergo",
             linkPair: [
               "https://huggingface.co/Amazon-FMR/Ergo",
@@ -288,6 +288,7 @@ export const meetups = [
               "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
               "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
               "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+              "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/ajassy/status/2127848356768837910" },
@@ -295,6 +296,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Alibaba_Qwen/status/2128672205282435077" },
               { type: "tweet", href: "https://x.com/huggingface/status/2128682577812914188" },
               { type: "tweet", href: "https://x.com/ArtificialAnlys/status/2128682939198374000" },
+              { type: "tweet", href: "https://x.com/ArtificialAnlys/status/2130592721077465270" },
               { type: "tweet", href: "https://x.com/allen_ai/status/2128921067645194431" },
               { type: "tweet", href: "https://x.com/salesforce/status/2128945306309988731" },
               { type: "tweet", href: "https://x.com/Benioff/status/2128673280483852751" },
@@ -302,7 +304,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/GoogleResearch/status/2128589957921206527" },
               { type: "tweet", href: "https://x.com/AntLingAGI/status/2125916926048358827" },
             ],
-            notes: "Amazon Ergo (1.1T/55B active, 256+1 experts, 1M context) ships MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) plus Bedrock Trainium3 ($1/$3, >400 tok/s; Turbo 2,200 tok/s), with an AUP and $20M MaaS cap. Qwen4-35B-A3B (Apache 2.0, Dec 4 + Dec 7 MTP speedup) leads AA's <150B index by 5 points over Inkling 2 Mini and is Ben's base in Track 1. Also out: Cohere Transcribe 2 / 2 Nano (Apache 2.0, Dec 7), Recursive Flint 1.1 (39.8B/2.5B), Shengshu Vidu S3 real-time video, Mistral Crashtral preview (Jan 2027 weights), and NVIDIA Nemotron 4 Super teased for early 2027.",
+            notes: "Amazon Ergo (1.1T/55B active, 256+1 experts, 1M context) ships MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) plus Bedrock Trainium3 ($1/$3, >400 tok/s; Turbo 2,200 tok/s), with an AUP and $20M MaaS cap. Qwen4-35B-A3B (Apache 2.0, Dec 4 + Dec 7 MTP speedup) leads AA's <150B index by 5 points over Inkling 2 Mini and is Ben's base in Track 1. Nanbeige4.3-3B (Apache 2.0, Dec 8, 4.17B total / 3B non-embedding looped Transformer) scores 15 on AA Intelligence Index (beating MiniCPM5-15B-A2.5B at 11) and -3 on AA-Omniscience (beating Qwen3.8 27B at -6), with a verbosity catch: 121k output tokens per task. Also out: Cohere Transcribe 2 / 2 Nano (Apache 2.0, Dec 7), Recursive Flint 1.1 (39.8B/2.5B), Shengshu Vidu S3 real-time video, Mistral Crashtral preview (Jan 2027 weights), and NVIDIA Nemotron 4 Super teased for early 2027.",
             releaseRoundup: true,
           },
           {
@@ -717,7 +719,7 @@ export const meetups = [
         items: [
           {
             title: "Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC",
-            description: "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement (and later admitted on X he \"didn't actually read\" Anthropic's leaked framework), OpenAI pitched limits on superintelligence relative to humans, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights. As Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees flagged on Satya Nadella's post, \"AI safety\" now explicitly includes Know-Your-Customer surveillance across cloud compute.",
+            description: "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement (and later admitted on X he \"didn't actually read\" Anthropic's leaked framework), OpenAI pitched limits on superintelligence relative to humans, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights. As Coin Center's Peter Van Valkenburgh, Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees flagged, Microsoft literally praises FATF as the model for gating AI access—making \"AI safety\" explicit Know-Your-Customer surveillance across cloud compute.",
             href: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
             linkPair: [
               "https://openai.com/index/people-must-remain-in-control-of-the-future/",
@@ -727,6 +729,7 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/satyanadella/status/2130308889682063790" },
               { type: "tweet", href: "https://x.com/BradSmi/status/2130306102617309485" },
+              { type: "tweet", href: "https://x.com/valkenburgh/status/2130700715685466444" },
               { type: "tweet", href: "https://x.com/Conner_Brown/status/2130318585755001340" },
               { type: "tweet", href: "https://x.com/anthonyronning/status/2130326185867722768" },
               { type: "tweet", href: "https://x.com/ErikVoorhees/status/2130335476716630494" },
@@ -799,6 +802,40 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/KimChiSpicey/status/2130241528522326252" },
             ],
             notes: "Great source-vetting exercise for the room—separate hard filings from X spin: (1) FEC through Nov 23 shows Jobs and Democracy ($18.47M IE) + Defending Our Values ($7.88M IE) = $26.36M in candidate ads, AnthroPAC raised $441K ($0 IE), and Public First Action received $40M corporate with a stated non-election restriction; Bloomberg cited the network's own $63M total and 10/17 congressional wins. Kim Chi's 178 House figure drops to 77 without ordinary employee checks, and her Dec 8 \"false flag\" cyberattack post has zero official corroboration. (2) Even Kevin Bass's repo finds no direct Good Ventures/Coefficient grant to METR (Coefficient CEO Alexander Berger said Moskovitz's stake went \"not to us\"). (3) Omidyar's ~50k FTX-auction Anthropic shares were valued >$55M at the Nov 18 IPO open (Forbes); Jasmine Sun discloses Omidyar on jasmi.news/about, Tarbell ED Cillian Crosson clarified Tarbell didn't fund the NYT piece, and no NYT editor's note has surfaced.",
+          },
+          {
+            title: "Alex Gladstein frames open weights as the second Crypto War",
+            description: "In \"AI and Freedom, Part IV,\" Human Rights Foundation's Alex Gladstein argues private AI is impossible without open weights—leaving only local rigs or TEE inference—and compares today's regulatory push to the 1990s Crypto Wars. His proof point comes from HRF's fourth AI Hack for Freedom, where a Tiananmen Square survivor's team shipped an open CCP-censorship benchmark and fine-tuned open models from 67% problematic responses down to 2%.",
+            href: "https://x.com/gladstein/status/2130461539228594462",
+            linkPair: [
+              "https://aifreedombench.atlbitlab.com/",
+              "https://github.com/ATLBitLab/ai-freedom-benchmark",
+            ],
+            mediaPair: {
+              left: xArticle({
+                title: "AI and Freedom, Part IV",
+                source: "Alex Gladstein (HRF)",
+                date: "December 9, 2026",
+                href: "https://x.com/gladstein/status/2130461539228594462",
+                image: "https://pbs.twimg.com/media/HZCgT_ybIAANtKc.jpg",
+                description: "Who's going to stand up for open weights and protect freedom and innovation in the 21st century? Fear vs. freedom, local agents + organizational brains, and HRF's fourth AI Hack for Freedom.",
+                links: [
+                  {
+                    label: "Benchmark",
+                    href: "https://aifreedombench.atlbitlab.com/",
+                  },
+                  {
+                    label: "GitHub",
+                    href: "https://github.com/ATLBitLab/ai-freedom-benchmark",
+                  },
+                ],
+              }),
+              right: {
+                type: "tweet",
+                href: "https://x.com/gladstein/status/2130461539228594462",
+              },
+            },
+            notes: "Follow-up to June 24 & Sept 30 HRF coverage: Gladstein runs a local Hermes agent on Qwen4/Inkling Mini (128 GB MacBook Pro), cites Maple and Tinfoil for TEE privacy, and describes HRF replacing SaaS tools like Salesforce with local \"org brain\" wikis (building hrf.org/ai via voice notes alone). Clean capstone bridge into Ben's Spellbreaker demo and Routstr in Community Slot.",
           },
         ],
       },
