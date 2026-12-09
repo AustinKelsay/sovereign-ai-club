@@ -47,8 +47,13 @@ export function useWikiLayout() {
     const shell = node.closest(".shell");
     const header = shell?.querySelector(".topbar");
     const host = node.parentElement;
+    // The container queries resolve against the frame's content box, so measure that,
+    // not the (possibly bordered) workspace child.
+    const frame = node.closest(".wiki-workspace-frame") ?? node;
     const measure = () => {
-      setMode(getWikiLayoutMode(node.clientWidth));
+      const frameStyle = getComputedStyle(frame);
+      const padding = (parseFloat(frameStyle.paddingLeft) || 0) + (parseFloat(frameStyle.paddingRight) || 0);
+      setMode(getWikiLayoutMode(frame.clientWidth - padding));
       if (header && host) {
         const headerSticky = getComputedStyle(header).position === "sticky";
         const top = getStickyTop({ headerSticky, headerHeight: header.offsetHeight });
@@ -57,7 +62,7 @@ export function useWikiLayout() {
     };
     measure();
     const observer = new ResizeObserver(measure);
-    observer.observe(node);
+    observer.observe(frame);
     if (header) observer.observe(header);
     cleanupRef.current = () => observer.disconnect();
   }, []);

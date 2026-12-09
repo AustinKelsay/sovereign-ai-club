@@ -14,7 +14,8 @@ const MONTH_ABBREVIATIONS = {
 };
 
 const MEETUP_TITLE = /^(?:Sovereign|Austin) AI Club\s*[-–—]\s*([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/;
-const SOURCE_RECORD_TITLE = /^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})\s+Source Link Records$/i;
+const SOURCE_RECORD_TITLE =
+  /^(?:(?:Sovereign|Austin) AI Club\s*[-–—]\s*)?([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})(?:\s*[-–—]\s*|\s+)Source Link Records$/i;
 
 function formatShortDate(month, day, year) {
   const abbreviation = MONTH_ABBREVIATIONS[month.toLowerCase()];

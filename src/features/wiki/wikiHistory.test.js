@@ -58,7 +58,8 @@ describe("trail helpers", () => {
       canGoBack: true,
       canGoForward: false,
     });
-    expect(getHistoryReach({ history: { length: 1 } }).canGoBack).toBe(false);
+    expect(getHistoryReach({ history: { length: 1 } })).toEqual({ canGoBack: false, canGoForward: false });
+    expect(getHistoryReach({ history: { length: 3 } })).toEqual({ canGoBack: true, canGoForward: true });
     expect(getHistoryReach(null)).toEqual({ canGoBack: false, canGoForward: false });
   });
 });

@@ -2,7 +2,27 @@
 const EXTRA_TYPE_DUPLICATE_TAGS = ["source-record", "topic-board"];
 
 export function getTypeDuplicateTags(pages) {
-  return new Set([...pages.map((page) => page.type), ...EXTRA_TYPE_DUPLICATE_TAGS]);
+  const duplicates = new Set(EXTRA_TYPE_DUPLICATE_TAGS);
+  const typeCounts = new Map();
+  const taggedTypeCounts = new Map();
+
+  for (const page of pages) {
+    typeCounts.set(page.type, (typeCounts.get(page.type) ?? 0) + 1);
+    // A tag named like a type is redundant only when its pages are exactly that type's pages.
+    if (new Set(page.tags ?? []).has(page.type)) {
+      taggedTypeCounts.set(page.type, (taggedTypeCounts.get(page.type) ?? 0) + 1);
+    }
+  }
+
+  const tagCounts = new Map();
+  for (const page of pages) {
+    for (const tag of new Set(page.tags ?? [])) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+  }
+
+  for (const [type, count] of typeCounts) {
+    if (taggedTypeCounts.get(type) === count && tagCounts.get(type) === count) duplicates.add(type);
+  }
+  return duplicates;
 }
 
 /**

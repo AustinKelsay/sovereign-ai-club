@@ -62,5 +62,8 @@ export function getHistoryReach(win = typeof window !== "undefined" ? window : n
   if (nav && typeof nav.canGoBack === "boolean") {
     return { canGoBack: nav.canGoBack, canGoForward: nav.canGoForward };
   }
-  return { canGoBack: (win.history?.length ?? 0) > 1, canGoForward: true };
+  // Without the Navigation API forward reach is unknowable; a one-entry session
+  // certainly has none, so only offer Forward when there is history to move through.
+  const length = win.history?.length ?? 0;
+  return { canGoBack: length > 1, canGoForward: length > 1 };
 }

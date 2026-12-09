@@ -5,11 +5,22 @@ const pages = [
   { type: "entity", tags: ["entity", "company", "open-source"] },
   { type: "entity", tags: ["entity", "company"] },
   { type: "meetup", tags: ["meetup", "open-source"] },
-  { type: "summary", tags: ["source-record", "meetup"] },
+  { type: "summary", tags: ["source-record"] },
 ];
 
 describe("buildTagCounts", () => {
   const hidden = getTypeDuplicateTags(pages);
+
+  it("keeps a type-named tag that spans other types or misses some pages of its type", () => {
+    const mixed = [
+      { type: "concept", tags: ["concept"] },
+      { type: "concept", tags: [] },
+      { type: "comparison", tags: ["concept", "comparison"] },
+    ];
+    const set = getTypeDuplicateTags(mixed);
+    expect(set.has("concept")).toBe(false);
+    expect(set.has("comparison")).toBe(true);
+  });
 
   it("sorts by count and hides type-duplicate tags", () => {
     expect(buildTagCounts(pages, { hidden })).toEqual([

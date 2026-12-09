@@ -278,7 +278,8 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   const catalogRef = useRef(null);
   const catalogListRef = useRef(null);
   const lastGRef = useRef(0);
-  const pendingJumpRef = useRef(false);
+  const [topicJumpRequest, setTopicJumpRequest] = useState(0);
+  const handledJumpRef = useRef(0);
   const pages = manifest?.pages ?? [];
   const activeSort = normalizeCatalogSort(sort);
 
@@ -493,16 +494,16 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   }, [isCatalogOpen]);
 
   const searchTopicsFromSwitcher = useCallback((text) => {
-    pendingJumpRef.current = true;
     setQuery(text);
+    setTopicJumpRequest((count) => count + 1);
   }, []);
 
   useEffect(() => {
-    if (pendingJumpRef.current && shouldShowTopicResults) {
-      pendingJumpRef.current = false;
+    if (topicJumpRequest !== handledJumpRef.current && shouldShowTopicResults) {
+      handledJumpRef.current = topicJumpRequest;
       jumpToTopicResults();
     }
-  }, [filteredTopics, shouldShowTopicResults, jumpToTopicResults]);
+  }, [topicJumpRequest, filteredTopics, shouldShowTopicResults, jumpToTopicResults]);
 
   useEffect(() => {
     const handler = (event) => {
@@ -726,6 +727,11 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
           aria-label="Wiki pages"
           ref={catalogListRef}
           onKeyDown={handleCatalogKeyDown}
+          onClick={(event) => {
+            // Re-selecting the page already open does not change the route, so close the drawer here.
+            const plain = event.button === 0 && !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey);
+            if (plain && event.target.closest?.("a[href]")) setIsCatalogOpen(false);
+          }}
         >
           {groupedPages.length > 0 ? (
             groupedPages.map((group) => (

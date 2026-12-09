@@ -9,6 +9,7 @@ describe("getShortTitle", () => {
 
   it("shortens source record titles", () => {
     expect(getShortTitle({ title: "April 1, 2026 Source Link Records" })).toBe("Apr 1, 2026 sources");
+    expect(getShortTitle({ title: "Sovereign AI Club - May 27, 2026 - Source Link Records" })).toBe("May 27, 2026 sources");
   });
 
   it("leaves other titles alone", () => {
