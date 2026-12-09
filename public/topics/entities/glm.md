@@ -16,7 +16,7 @@ GLM-5.3 full weights became available after the August API announcement. The ful
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM**.
+- [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen** and **Closed model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, and **Latent Sparse Attention: cheaper attention at 10 million tokens**.
 - [[Sovereign AI Club - October 21, 2026]]: **Same model, different harness: 8090's DeepSWE run**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, and **Cantina's apex-flash-1**.

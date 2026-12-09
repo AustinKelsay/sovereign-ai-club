@@ -14,7 +14,7 @@ Supply Chain Security covers dependency compromise, leaked build artifacts, mali
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **HashiCorp pauses software releases after CI bots exfiltrate build and signing keys**.
+- [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **HashiCorp suspends HCP Terraform after CI breach—disputes key leak**.
 - [[Sovereign AI Club - November 25, 2026]]: **Fireworks breach cascades into a fake Claude Code inside Cursor**, **1Password discloses a CI/CD backend breach—vaults stayed encrypted**, **Optimizely signup flaw injects malware across 178 major websites**, and **Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI**.
 - [[Sovereign AI Club - November 11, 2026]]: **Lazarus and encrypted lockers hide backdoors in model weights**.
 - [[Sovereign AI Club - October 21, 2026]]: **LiteLLM 1.107.0 wheels shipped a credential stealer**, **Eight eMudhra intermediate CA keys were recoverable**, and **ProjectDiscovery's $50 LoRA backdoor**; **Node.js patches a Brotli RCE and three other High-severity bugs**.

@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Pre-meetup Dec 9 accuracy, pacing, and source polish (HashiCorp Dec 9 HCP update, Latitude.sh, NemesIIS, Cloudflare parody debunk, MiniCPM5, track prompts)
+
+- Retitled and updated three Security topics across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and 13 reciprocal `Mentioned In` pages: **HashiCorp suspends HCP Terraform after CI breach—disputes key leak** (reflecting Dec 9 `HCSEC-2026-64` HCP Terraform suspension and key-leak dispute), **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh** (folding in Latitude.sh's confirmed Dec 7–9 status-page breach).
+- Added Searchlight Cyber + OpenAI's NemesIIS (`CVE-2026-142748`, CVSS 9.8 IIS/ASP.NET RCE) to the Patch list, folded the `@callebtc` / Cloudflare parody breach debunk (`protos.com`, `cloudflarestatus.com`) into the ECC panic slide, added Dragos's canary-token context link to Venice, fixed the OpenAI Poincaré Lean proof date to `Dec 4 CT`, and added Apache 2.0 `openbmb/MiniCPM5-15B-A2.5B` (+ `Q4_K_M-LCO-GGUF`) to `Open model releases`.
+- Marked 5 Security anchor topics with `topStory: true`, gave Ben Carman's live Spellbreaker demo a dedicated `7:05` slot (or earlier if he chooses) in `presentationIntro.hostNote`, and added a Socratic `outro` discussion-prompt slide to all five tracks in `src/data.js`.
+
 ## [2026-12-09] update | Add Nanbeige4.3-3B, Coin Center FATF/KYC post, and Alex Gladstein's "AI and Freedom, Part IV" to Dec 9 board
 
 - Joined Apache 2.0 `Nanbeige/Nanbeige4.3-3B` and Artificial Analysis's Dec 9 benchmark (`x.com/ArtificialAnlys/status/2130592721077465270`, 145K views) to **Open model releases**.

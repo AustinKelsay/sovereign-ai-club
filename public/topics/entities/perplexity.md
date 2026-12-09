@@ -13,7 +13,7 @@ Perplexity makes Computer, an agent that can work across a Mac's local files and
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface**.
+- [[Sovereign AI Club - December 9, 2026]]: **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**, **Perplexity Computer goes fully local on Mac**, and **Open model releases**.
 
 ## Related

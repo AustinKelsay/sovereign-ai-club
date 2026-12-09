@@ -153,6 +153,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/AntLingAGI/status/2125916926048358827
 - Source: https://huggingface.co/Nanbeige/Nanbeige4.3-3B
 - Post: https://x.com/ArtificialAnlys/status/2130592721077465270
+- Source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+- Source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF
 
 ### llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs
 
@@ -239,6 +241,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Blog: https://kendell.dev/blog/venicewrapper/
 - Source: https://zoan.space/llm-verification/venice.html
 - Repo: https://github.com/zoan37/llm-verification
+- Blog: https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens
 - Source: https://github.com/veniceai/api-docs/commit/b0585a6539f54c34bace39d5d6d2e957573723ff
 - Source: https://github.com/veniceai/api-docs/commit/bce66cc2a02dc4ddc9b697b5de49a98f79d71de0
 - Blog: https://safehivemind.com/posts/private-inference-november-2026
@@ -296,6 +299,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://claude.com/changelog/cyber-safeguards-cryptanalysis
 - Source: https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166
 - Article: https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda
+- Article: https://protos.com/fake-cloudflare-outage-goes-viral-sends-shares-lower/
+- Source: https://www.cloudflarestatus.com/
 - Blog: https://blog.google/security/keeping-https-connections-safe-in-chrome/
 - Blog: https://blog.cloudflare.com/project-quantum-leap/
 - Blog: https://letsencrypt.org/2026/12/03/crypto-algorithms
@@ -385,22 +390,23 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx
 - Source: https://github.com/modelcontextprotocol/servers/releases
 
-### CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM
+### CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model
 
 - Blog: https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/
 - Article: https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/
 - Source: https://apereo.github.io/2026/09/08/vuln/
 
-### Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface
+### Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh
 
 - Source: https://status.pipedream.com/incidents/b0z0nrj3gdk9
 - Blog: https://www.stepsecurity.io/blog/pipedream-security-incident
 - Source: https://statuspage.incident.io/openhands/incidents/01M8Z7MJ5CHA4RNZ8MHDC1F7EY
 - Source: https://news.ycombinator.com/item?id=50770897
+- Source: https://status.latitude.sh/incidents/a723910e3e094c11b727e16b53f2265f
 
-### HashiCorp pauses software releases after CI bots exfiltrate build and signing keys
+### HashiCorp suspends HCP Terraform after CI breach—disputes key leak
 
-- Source: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+- Source: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844
 - Blog: https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
 - Blog: https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline
 - Article: https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
@@ -409,6 +415,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 ### Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs
 
 - Source: https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec
+- Source: https://www.slcyber.io/research/nemesiis
+- Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
 - Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 - Article: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
 - Article: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/

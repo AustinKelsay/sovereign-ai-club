@@ -76,7 +76,7 @@ export const meetups = [
         embeds: [
           { type: "tweet", href: "https://x.com/benthecarman/status/2130344431173976560" },
         ],
-        notes: "Live presentation by Ben Carman (~10–15 min) walking through Spellbreaker's architecture, head-to-head Qwen4-35B-A3B benchmarks against 8 public uncensored builds (including Heretic and Obliteratus), and ReasonParity/VoiceParity evals.",
+        notes: "Live presentation by Ben Carman (~15 min, planned for the dedicated 7:05 slot—or earlier if Ben prefers—after introducing Spellbreaker up front in Local Builds) walking through Spellbreaker's architecture, head-to-head Qwen4-35B-A3B benchmarks against 8 public uncensored builds (including Heretic and Obliteratus), and ReasonParity/VoiceParity evals.",
       },
       {
         title: "Routstr: pay-per-request AI inference in sats over Nostr and Cashu",
@@ -107,12 +107,16 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Tonight: Ben Carman presents Spellbreaker live + open Community Slot.",
       ],
-      hostNote: "5:30 Welcome · 5:35 Local Builds & Projects · 5:45 Agent Infrastructure · 6:00 Models & Research · 6:30 Security · 7:00 Big Tech Moves · 7:15 Ben Carman: Spellbreaker live demo & Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · 5:35 Local Builds (intro Spellbreaker) · 5:45 Agent Infrastructure · 6:00 Models & Research · 6:25 Security (5 top-story anchors, skim rest) · 6:50 Big Tech Moves · 7:05 Ben Carman: Spellbreaker live demo (or earlier if Ben prefers) · 7:20 Routstr & Community Slot · 7:30 Wrap-up",
     },
     tracks: [
       {
         id: "local-builds-projects",
         title: "Local Builds & Projects",
+        outro: {
+          title: "What are you running or shipping locally right now?",
+          body: "Which local model, harness, or uncensoring trick actually stuck in your daily workflow this month—and what still pushes you back to the cloud?",
+        },
         items: [
           {
             title: "Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals",
@@ -148,6 +152,10 @@ export const meetups = [
       {
         id: "agent-infrastructure",
         title: "Agent Infrastructure",
+        outro: {
+          title: "Heavy harnesses, RL adapters, or one raw bash tool?",
+          body: "As models get stronger, are custom agent harnesses becoming a moat—or technical debt that a thin sandboxed loop replaces?",
+        },
         items: [
           {
             title: "Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab",
@@ -225,6 +233,10 @@ export const meetups = [
       {
         id: "models-research",
         title: "Models & Research",
+        outro: {
+          title: "Where is the real local-AI bottleneck now?",
+          body: "With Apache 2.0 3B–35B models and SSD offloading landing every two weeks, is hardware memory, tooling, or evaluation trust holding local setups back?",
+        },
         items: [
           {
             title: "Closed model releases",
@@ -262,7 +274,7 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description: "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs. Specialists filled in around them—Apache 2.0 Nanbeige4.3-3B (a 4.17B looped Transformer taking the #1 open score under 20B on Artificial Analysis), Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3), Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design. Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
+            description: "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs. Specialists filled in around them—Apache 2.0 Nanbeige4.3-3B (a 4.17B looped Transformer taking the #1 open score under 20B on Artificial Analysis), OpenBMB's Apache 2.0 MiniCPM5-15B-A2.5B (~8.6 GiB 4-bit GGUF), Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3), Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design. Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
             href: "https://www.aboutamazon.com/amazon-ergo",
             linkPair: [
               "https://huggingface.co/Amazon-FMR/Ergo",
@@ -289,6 +301,8 @@ export const meetups = [
               "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
               "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
               "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+              "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+              "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/ajassy/status/2127848356768837910" },
@@ -304,7 +318,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/GoogleResearch/status/2128589957921206527" },
               { type: "tweet", href: "https://x.com/AntLingAGI/status/2125916926048358827" },
             ],
-            notes: "Amazon Ergo (1.1T/55B active, 256+1 experts, 1M context) ships MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) plus Bedrock Trainium3 ($1/$3, >400 tok/s; Turbo 2,200 tok/s), with an AUP and $20M MaaS cap. Qwen4-35B-A3B (Apache 2.0, Dec 4 + Dec 7 MTP speedup) leads AA's <150B index by 5 points over Inkling 2 Mini and is Ben's base in Track 1. Nanbeige4.3-3B (Apache 2.0, Dec 8, 4.17B total / 3B non-embedding looped Transformer) scores 15 on AA Intelligence Index (beating MiniCPM5-15B-A2.5B at 11) and -3 on AA-Omniscience (beating Qwen3.8 27B at -6), with a verbosity catch: 121k output tokens per task. Also out: Cohere Transcribe 2 / 2 Nano (Apache 2.0, Dec 7), Recursive Flint 1.1 (39.8B/2.5B), Shengshu Vidu S3 real-time video, Mistral Crashtral preview (Jan 2027 weights), and NVIDIA Nemotron 4 Super teased for early 2027.",
+            notes: "Amazon Ergo (1.1T/55B active, 256+1 experts, 1M context) ships MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) plus Bedrock Trainium3 ($1/$3, >400 tok/s; Turbo 2,200 tok/s), with an AUP and $20M MaaS cap. Qwen4-35B-A3B (Apache 2.0, Dec 4 + Dec 7 MTP speedup) leads AA's <150B index by 5 points over Inkling 2 Mini and is Ben's base in Track 1. Nanbeige4.3-3B (Apache 2.0, Dec 8, 4.17B total / 3B non-embedding looped Transformer) scores 15 on AA Intelligence Index (beating OpenBMB's Apache 2.0 MiniCPM5-15B-A2.5B at 11, whose 9.19 GB Q4_K_M-LCO GGUF dropped Nov 26) and -3 on AA-Omniscience, with a verbosity catch: 121k output tokens per task. Also out: Cohere Transcribe 2 / 2 Nano (Apache 2.0, Dec 7), Recursive Flint 1.1 (39.8B/2.5B), Shengshu Vidu S3 real-time video, Mistral Crashtral preview (Jan 2027 weights), and NVIDIA Nemotron 4 Super teased for early 2027.",
             releaseRoundup: true,
           },
           {
@@ -368,7 +382,7 @@ export const meetups = [
           },
           {
             title: "OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof",
-            description: "OpenAI (417K lines of Lean 4, Dec 5) and Anthropic's Levent Alpöge with an internal Claude (722K lines posted Dec 7 by Ciprian Manolescu and topologists) independently produced Lean-verified disproofs of the smooth 4D Poincaré conjecture using different gauge constructions and zero shared code—and MIT's Andrew Sutherland rebuilt both cleanly on standard axioms. The catch is the human-understanding gap: the topologists wrote \"we do not claim to understand these documents yet,\" OpenAI's six accompanying manuscripts (exact Yamabe invariant, infinitely many exotic 4-spheres) remain unformalized and unreviewed, and the two formal statements still need an unformalized homology lemma to prove equivalence.",
+            description: "OpenAI (417K lines of Lean 4, Dec 4 CT) and Anthropic's Levent Alpöge with an internal Claude (722K lines posted Dec 7 by Ciprian Manolescu and topologists) independently produced Lean-verified disproofs of the smooth 4D Poincaré conjecture using different gauge constructions and zero shared code—and MIT's Andrew Sutherland rebuilt both cleanly on standard axioms. The catch is the human-understanding gap: the topologists wrote \"we do not claim to understand these documents yet,\" OpenAI's six accompanying manuscripts (exact Yamabe invariant, infinitely many exotic 4-spheres) remain unformalized and unreviewed, and the two formal statements still need an unformalized homology lemma to prove equivalence.",
             href: "https://github.com/openai/math/blob/main/lean/docs/381.md",
             linkPair: [
               "https://github.com/openai/math/pull/7",
@@ -432,14 +446,19 @@ export const meetups = [
       {
         id: "security",
         title: "Security",
+        outro: {
+          title: "What's your real trust boundary for AI today?",
+          body: "Between broken ZDR wrappers, trojanized GGUFs/MCPs, and CI/cloud breaches, what do you actually verify yourself versus take on faith?",
+        },
         items: [
           {
             title: "Venice AI caught routing \"self-hosted\" private traffic through third parties",
-            description: "Follow-up to November 25's ZDR canary fallout: researchers caught Venice forwarding most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail—with Zoan's audit matching 24 of 32 endpoints, flagging lower quantizations, cross-provider KV-cache hits, and a fail-open web E2EE verifier. Founder Erik Voorhees defended \"private\" as contractual zero logging on partner GPUs while Venice quietly committed two docs wording fixes (PR #938 and PR #939, admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS) without a protocol fix.",
+            description: "Follow-up to Dragos's canary-token router audit (November 25), which showed hosted ZDR flags don't stop third-party forwarding: researchers caught Venice routing most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail—with Zoan's audit matching 24 of 32 endpoints, flagging lower quantizations, cross-provider KV-cache hits, and a fail-open web E2EE verifier. Founder Erik Voorhees defended \"private\" as contractual zero logging on partner GPUs while Venice quietly committed two docs wording fixes (PR #938 and PR #939, admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS) without a protocol fix.",
             href: "https://kendell.dev/blog/venicewrapper/",
             linkPair: [
               "https://zoan.space/llm-verification/venice.html",
               "https://github.com/zoan37/llm-verification",
+              "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
               "https://github.com/veniceai/api-docs/commit/b0585a6539f54c34bace39d5d6d2e957573723ff",
               "https://github.com/veniceai/api-docs/commit/bce66cc2a02dc4ddc9b697b5de49a98f79d71de0",
               "https://safehivemind.com/posts/private-inference-november-2026",
@@ -513,7 +532,7 @@ export const meetups = [
           },
           {
             title: "Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans",
-            description: "Separate from the lattice papers, vague NSA warnings, unverified anonymous New York Times leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve: Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude on December 8. Cryptographers Nadim Kobeissi, Adam Back, Jonas Nick, and the Bitcoin Security Consortium stressed nothing public breaks 256-bit curves—while nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack.",
+            description: "Separate from the lattice papers, vague NSA warnings, unverified anonymous New York Times leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve: Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude on December 8. Cryptographers Nadim Kobeissi, Adam Back, Jonas Nick, and the Bitcoin Security Consortium stressed nothing public breaks 256-bit curves—while nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack, and crypto X (@callebtc plus a parody account) turned Matthew Prince's vagueposting back on Cloudflare with fake breach rumors that briefly dipped NET ~4% despite normal operations.",
             href: "https://www.anthropic.com/news/joint-statement-cryptography",
             linkPair: [
               "https://openai.com/index/joint-statement-recent-advances-cryptography/",
@@ -522,6 +541,8 @@ export const meetups = [
               "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
               "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
               "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
+              "https://protos.com/fake-cloudflare-outage-goes-viral-sends-shares-lower/",
+              "https://www.cloudflarestatus.com/",
               "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
               "https://blog.cloudflare.com/project-quantum-leap/",
               "https://letsencrypt.org/2026/12/03/crypto-algorithms",
@@ -551,7 +572,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/kimmonismus/status/2130203726392516671" },
               { type: "tweet", href: "https://x.com/BitcoinNewsCom/status/2126401925302088161" },
             ],
-            notes: "The gap is the story: (1) Zero proof, paper, or curve name is public—Adam Back & Jonas Nick note the NSA PDF table excluding P-256 dates back to Oct 2016, Justin Drake labeled his 2^(n/3) secp256k1 figure \"speculative best guesses,\" and Nick Sullivan launched ecdlp.live begging for an anonymous proof. (2) Yet real cutoffs hit: Chrome/Edge drop P-256 CA keys Mar 15, 2027 (leaf keys & secp256k1 unaffected); Sam McCandlish confirmed Claude's Dec 8 cryptanalysis classifiers hit Opus 5.5/Fable 5.2/Mythos 5.2—even verified cyber researchers—and may block legit number-theory work.",
+            notes: "The gap is the story: (1) Zero proof, paper, or curve name is public—Adam Back & Jonas Nick note the NSA PDF table excluding P-256 dates back to Oct 2016, Justin Drake labeled his 2^(n/3) secp256k1 figure \"speculative best guesses,\" and Nick Sullivan launched ecdlp.live begging for an anonymous proof. (2) Yet real cutoffs hit: Chrome/Edge drop P-256 CA keys Mar 15, 2027 (leaf keys & secp256k1 unaffected); Sam McCandlish confirmed Claude's Dec 8 cryptanalysis classifiers hit Opus 5.5/Fable 5.2/Mythos 5.2. (3) 60s debunk: @callebtc parodied Matthew Prince's vaguepost (\"credible rumors of existential vulnerabilities in Cloudflare\") + a parody account claimed \"5 code reds\"—Cloudflare operated normally with zero breach, showing why primary sources matter.",
             topStory: true,
           },
           {
@@ -625,6 +646,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Root0ne/status/2126777225894641841" },
             ],
             notes: "Direct tie to Ben's Spellbreaker talk: attackers targeted people hunting \"uncensored\" Qwen3/Inkling-2-Mini GGUFs (1,488 downloads on Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF alone). Always inspect chat templates and check trailing GGUF bytes with gguf-radar before running community repacks inside a shell-enabled coding agent.",
+            topStory: true,
           },
           {
             title: "Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call",
@@ -651,32 +673,33 @@ export const meetups = [
             notes: "Five critical GHSAs in mcp-server-git < 2026.12.5: GHSA-3r4g-w7c3-fqrx (gpg.program), GHSA-72h3-v69g-xwxj, GHSA-crwj-9h86-9238, GHSA-pjvq-3c9r-6h2q (core.worktree), and GHSA-xg98-h8vw-5545 (hidden .git filter). Distinct from Cyata's earlier Dec 2025 mcp-server-git CVEs.",
           },
           {
-            title: "CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM",
-            description: "CrowdStrike reported an LLM-assisted attacker breached three enterprises (a US logistics firm and two insurers, grabbing ~9,000 password/TOTP secrets in a 74-minute session) via a CVE-less Apereo CAS SpEL RCE, assessing with moderate confidence the actor used a custom open-source GLM model. The practical twist: Apereo doesn't request CVEs by policy and had already shipped patch 7.3.8.3 26 days earlier on September 8 (after an AI-assisted disclosure), making this a live case of AI-accelerated exploitation against unpatched CVE-less software.",
+            title: "CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model",
+            description: "CrowdStrike reported an LLM-assisted attacker breached three enterprises (a US logistics firm and two insurers, grabbing ~9,000 password/TOTP secrets in a 74-minute session) via a CVE-less Apereo CAS SpEL RCE, assessing with moderate confidence the actor used a custom open-source model—which CyberScoop reported was GLM-based. The practical twist: Apereo doesn't request CVEs by policy and had already shipped patch 7.3.8.3 26 days earlier on September 8 (after an AI-assisted disclosure), making this a live case of AI-accelerated exploitation against unpatched CVE-less software.",
             href: "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
             linkPair: [
               "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
               "https://apereo.github.io/2026/09/08/vuln/",
             ],
             embeds: [],
-            notes: "Fact-check on \"zero-day\": Apereo patched the SpEL theme-header RCE in 7.3.8.3 on Sept 8 (attacks ran Oct 4–9 on unpatched servers), and CyberScoop specifies a custom Chinese open-source GLM rather than confirming an uncensored fine-tune. Pairs with Accenture's AI-assisted MiCollab intrusion on the Patch list slide.",
+            notes: "Fact-check on \"zero-day\" and attribution: Apereo patched the SpEL theme-header RCE in 7.3.8.3 on Sept 8 (attacks ran Oct 4–9 on unpatched servers); CrowdStrike stated only \"moderate confidence\" in a custom model, while CyberScoop reported the GLM link. Pairs with Accenture's AI-assisted MiCollab intrusion on the Patch list slide.",
           },
           {
-            title: "Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface",
-            description: "Pipedream shut down its platform on December 4 after a dev-environment code breach and a Workspace Invitation bug let an attacker steal end-user static API keys—noting re-entry attempts \"aligned with attacks using the latest agentic frameworks\"—and pushed its Connect restore out to Friday, December 11 (knocking out Perplexity connectors in the process). Meanwhile, OpenHands Cloud's status page still only cites \"availability and login\" issues since December 3, while a leaked CEO email on Hacker News warned agent traces were mined for leaked LLM and MCP tokens and two unnamed vendors had zero-days patched internally.",
+            title: "Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh",
+            description: "Pipedream shut down on December 4 after a dev-environment breach and Workspace Invitation bug exposed static API keys (pushing Connect restore to December 11 and knocking out Perplexity connectors), while OpenHands Cloud's leaked CEO email warned agent traces were mined for LLM and MCP tokens alongside two internally patched zero-days. Bare-metal host Latitude.sh also confirmed a December 7 intrusion hitting a back-office database and 20 of ~13,000 analyzed physical servers (5 compromised), forcing temporary API/control-plane and VM restrictions—another AI SaaS supply-chain reminder to isolate credentials.",
             href: "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
             linkPair: [
               "https://www.stepsecurity.io/blog/pipedream-security-incident",
               "https://statuspage.incident.io/openhands/incidents/01M8Z7MJ5CHA4RNZ8MHDC1F7EY",
               "https://news.ycombinator.com/item?id=50770897",
+              "https://status.latitude.sh/incidents/a723910e3e094c11b727e16b53f2265f",
             ],
             embeds: [],
-            notes: "Separate verified status from leaks: Pipedream confirmed static API key theft (not OAuth) on its own status page and slipped its Dec 8 5pm PST restore to Dec 11; OpenHands's status page still says \"Investigating\" with no public confirmation of the HN email. If you ran either platform, rotate LLM, MCP, and static connector keys now.",
+            notes: "Separate verified status from rumors: Pipedream confirmed static API key theft (not OAuth) and slipped restore to Dec 11; OpenHands's status page still says \"Investigating\" without confirming the HN email; Latitude.sh confirmed 20 servers accessed / 5 compromised and back-office DB access (API/portal returning with limits Dec 9; skip unconfirmed third-party Fly.io claims). Rotate LLM, MCP, and static host keys if affected.",
           },
           {
-            title: "HashiCorp pauses software releases after CI bots exfiltrate build and signing keys",
-            description: "HashiCorp confirmed a December 5 CI intrusion (HCSEC-2026-64) affecting build, signing, and distribution credentials and paused new software releases while warning users off automated upgrades. Aikido and StepSecurity traced two compromised GitHub automation bots pushing secret-stealing workflows to 12 HashiCorp repos—including vault, packer, and the AWS, Google, and Azure Terraform providers—though no evidence of tampered published releases has surfaced so far.",
-            href: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+            title: "HashiCorp suspends HCP Terraform after CI breach—disputes key leak",
+            description: "Following its December 5 CI intrusion (HCSEC-2026-64), HashiCorp's December 9 update confirmed unauthorized access inside HCP Terraform (Terraform Cloud/SaaS) and suspended HCP Terraform services while verifying published self-hosted releases (Vault, Terraform, Packer, and AWS, Google, and Azure providers) as authentic. Aikido and StepSecurity traced two compromised GitHub automation bots pushing secret-stealing workflows to 12 HashiCorp repos—Aikido says signing keys appeared in leaked CI logs while HashiCorp reports no evidence published releases were compromised, leaving a live CI supply-chain dispute.",
+            href: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
             linkPair: [
               "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
               "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
@@ -685,13 +708,16 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/DFIR_Radar/status/2130241831707324575" },
             ],
-            notes: "Two bots (hc-github-team-secure-vault-core, hashibot-web) ran six payloads in 80 minutes; Aikido reports HC_RELEASES_KEY_PROD and SIGNORE_CLIENT_SECRET appeared in exfiltrated logs (HashiCorp has not confirmed specific keys). Pin Terraform/Vault versions and disable auto-upgrades until HCSEC-2026-64 clears.",
+            notes: "Dec 9 escalation on HCSEC-2026-64: HashiCorp suspended HCP Terraform after finding unauthorized access there, while certifying self-hosted releases and AWS/Azure/GCP providers authentic. Two bots (hc-github-team-secure-vault-core, hashibot-web) ran six payloads in 80 minutes; Aikido reports HC_RELEASES_KEY_PROD and SIGNORE_CLIENT_SECRET appeared in leaked logs, which HashiCorp has not confirmed.",
+            topStory: true,
           },
           {
             title: "Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs",
-            description: "Microsoft dropped its largest Patch Tuesday ever—1,541 flaws (1,329 Microsoft-product CVEs) fueled by AI bug hunting—while CISA added 20 actively exploited bugs since November 25 under 3-day BOD 26-04 deadlines, including a still-unpatched Exchange OWA zero-day (CVE-2026-145693), an Azure APIM secrets bypass (CVE-2026-139934) used against Norwegian energy targets, HPE Juniper root command injection (CVE-2026-103406), and Vates Xen Orchestra's empty-JSON admin bypass (CVE-2026-133469). Accenture APEX Labs caught the offensive side of the same AI curve on Mitel MiCollab (CVE-2026-133323): root in 30 minutes and domain-controller creds in 32 while the attacker's box called two commercial AI APIs in real time—plus builders should patch JetBrains TeamCity (CVE-2026-136858) and n8n (GHSA-w6f8-8qh4-h3j4).",
+            description: "Microsoft dropped its largest Patch Tuesday ever—1,541 flaws (1,329 Microsoft-product CVEs) fueled by AI bug hunting, headlined by NemesIIS (CVE-2026-142748, CVSS 9.8 pre-auth RCE in IIS / classic ASP.NET found by Searchlight Cyber + OpenAI Daybreak models)—while CISA added 20 actively exploited bugs since November 25 under 3-day BOD 26-04 deadlines, including a still-unpatched Exchange OWA zero-day (CVE-2026-145693), an Azure APIM secrets bypass (CVE-2026-139934), HPE Juniper root command injection (CVE-2026-103406), and Vates Xen Orchestra's admin bypass (CVE-2026-133469). Accenture APEX Labs caught the offensive side on Mitel MiCollab (CVE-2026-133323): root in 30 minutes while calling two commercial AI APIs in real time—plus patch JetBrains TeamCity (CVE-2026-136858) and n8n (GHSA-w6f8-8qh4-h3j4).",
             href: "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
             linkPair: [
+              "https://www.slcyber.io/research/nemesiis",
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
               "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
               "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
               "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
@@ -709,13 +735,18 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/BleepinComputer/status/2130378378007998858" },
               { type: "tweet", href: "https://x.com/BleepinComputer/status/2130265039781126586" },
             ],
-            notes: "Watch the Exchange catch: CISA's live Dec 8 KEV feed (2026.12.08) and SecurityWeek confirm CVE-2026-145693 (CVSS 9.3, due Dec 10) still has no permanent patch—apply EEMS/EOMT CSP mitigations—even though BleepingComputer counted it in the Dec 8 1,541-flaw wave (105 Critical, 78 RCE). Azure APIM (CVE-2026-139934, CVSS 9.8) was patched server-side Nov 19, but customers must rotate all exposed API keys and Key Vault secrets. Other KEVs in this 20-bug window: PingIDM (CVE-2026-80325/80326), GeoServer RCE chain (CVE-2026-120705/129243), Rejetto HFS weak-PRNG RCE (CVE-2026-61500), Drupal Core (CVE-2026-136716), and Danfoss AK-SM 800A ICS controllers; watchTowr saw honeypot probing on TeamCity Dec 3, and n8n fixes its sandbox escape in 2.49.2 / 3.4.0.",
+            notes: "NemesIIS (CVE-2026-142748, CVSS 9.8, Searchlight Cyber + OpenAI Daybreak, reported Dec 2) had first-line WAF mitigations shared with Cloudflare and Akamai ahead of Patch Tuesday. Watch the Exchange catch: CVE-2026-145693 (CVSS 9.3, KEV due Dec 10) still has no permanent patch—apply EEMS/EOMT CSP mitigations. Azure APIM (CVE-2026-139934, 9.8) was patched server-side Nov 19, but customers must rotate exposed API keys/Key Vault secrets; also patch PingIDM, GeoServer, Rejetto HFS, Drupal Core, Danfoss ICS, TeamCity, and n8n (2.49.2 / 3.4.0).",
+            topStory: true,
           },
         ],
       },
       {
         id: "big-tech-moves",
         title: "Big Tech Moves",
+        outro: {
+          title: "Can open weights win the second Crypto War?",
+          body: "If frontier labs get federal 10^25 FLOP caps and FATF-style cloud KYC, what practical tools keep local and uncensored AI out of reach?",
+        },
         items: [
           {
             title: "Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC",
@@ -877,6 +908,10 @@ export const meetups = [
       {
         id: "local-builds-projects",
         title: "Local Builds & Projects",
+        outro: {
+          title: "What are you running or shipping locally right now?",
+          body: "Which local model, harness, or uncensoring trick actually stuck in your daily workflow this month—and what still pushes you back to the cloud?",
+        },
         items: [
           {
             title: "Ben Carman uncensors Inkling 2 Mini without breaking tool calling",
@@ -912,6 +947,10 @@ export const meetups = [
       {
         id: "agent-infrastructure",
         title: "Agent Infrastructure",
+        outro: {
+          title: "Heavy harnesses, RL adapters, or one raw bash tool?",
+          body: "As models get stronger, are custom agent harnesses becoming a moat—or technical debt that a thin sandboxed loop replaces?",
+        },
         items: [
           {
             title: "Vercel ships a shared message board for agent swarms",
@@ -1018,6 +1057,10 @@ export const meetups = [
       {
         id: "models-research",
         title: "Models & Research",
+        outro: {
+          title: "Where is the real local-AI bottleneck now?",
+          body: "With Apache 2.0 3B–35B models and SSD offloading landing every two weeks, is hardware memory, tooling, or evaluation trust holding local setups back?",
+        },
         items: [
           {
             title: "Closed model releases",
@@ -1494,6 +1537,10 @@ export const meetups = [
       {
         id: "big-tech-moves",
         title: "Big Tech Moves",
+        outro: {
+          title: "Can open weights win the second Crypto War?",
+          body: "If frontier labs get federal 10^25 FLOP caps and FATF-style cloud KYC, what practical tools keep local and uncensored AI out of reach?",
+        },
         items: [
           {
             title: "NVIDIA's board reinstates Jensen Huang eleven days after he resigned",

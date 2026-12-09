@@ -16,7 +16,7 @@ Across 2026 meetups, Sovereign AI Club tracked the progression from brittle heur
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**, **CrowdStrike links LLM-assisted Apereo CAS breaches to an open-source GLM**, and **Ben Carman live demo: Spellbreaker & surgical uncensoring**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
+- [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**, and **Ben Carman live demo: Spellbreaker & surgical uncensoring**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling** and **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**.
 - [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B** and **Railway's final report: abliterated models and $740,000 of stolen AI spend**.
 - [[Sovereign AI Club - August 26, 2026]]: **Abliterlitics measures what abliteration actually changed**.

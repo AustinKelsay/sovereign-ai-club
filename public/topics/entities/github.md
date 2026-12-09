@@ -16,7 +16,7 @@ Across 2026 meetups, GitHub recurred both as a competitive battleground for agen
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, and **HashiCorp pauses software releases after CI bots exfiltrate build and signing keys**; **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.
+- [[Sovereign AI Club - December 9, 2026]]: **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, and **HashiCorp suspends HCP Terraform after CI breach—disputes key leak**; **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**.
 - [[Sovereign AI Club - November 25, 2026]]: **1Password discloses a CI/CD backend breach—vaults stayed encrypted**; **Treasury's CIO vibecodes a Civ clone during a FinCEN breach**.
 - [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars** and **LiteLLM 1.107.0 wheels shipped a credential stealer**.
 - [[Sovereign AI Club - August 26, 2026]]: **Encrypted reasoning blobs decrypt via weaker sibling models**.

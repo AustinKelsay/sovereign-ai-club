@@ -15,7 +15,7 @@ Club discussions tracked both MCP's adoption and its widening attack surface acr
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Agent platforms hit by key theft: Pipedream stays down as OpenHands leaks surface**.
+- [[Sovereign AI Club - December 9, 2026]]: **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.
 - [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.
 - [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.
 - [[Sovereign AI Club - April 1, 2026]]: **Chrome DevTools MCP** and **402 Index paid API loop demo**.
