@@ -119,6 +119,9 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/alex_whedon/status/2128158992551587996
 - Post: https://x.com/alex_whedon/status/2130070417670836446
 - Post: https://x.com/arihantdeva/status/2130332218900050277
+- Paper: https://arxiv.org/abs/2612.08728
+- Repo: https://github.com/UpstageAI/FlashSDA
+- Post: https://x.com/TeksEdge/status/2130475014277509624
 
 ### Open model releases
 

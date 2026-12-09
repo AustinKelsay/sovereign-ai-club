@@ -252,7 +252,7 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description: "A packed two weeks across text, speech, and media: Google shipped Gemini 4 Live and December 8 GA Nano Banana 3, Meta dropped Muse Ember 1.1 on OpenRouter, MiniMax (M4) and Z.ai (GLM-5.4) pushed frontier APIs, OpenAI teased gated GPT-6.2 Cyber, and FLUX 3.1, Microsoft, and Amazon refreshed image and speech. The catch: MiniMax M4 and Step 5 still haven't shipped promised open weights, and GPT-6.2 Cyber has no public evals.",
+            description: "A packed two weeks across text, speech, and media: Google shipped Gemini 4 Live and December 8 GA Nano Banana 3, Meta dropped Muse Ember 1.1 on OpenRouter, MiniMax (M4), Z.ai (GLM-5.4), and Upstage (34B/3B Solar Mini 4.5) pushed frontier and compact APIs, OpenAI teased gated GPT-6.2 Cyber, and FLUX 3.1, Microsoft, and Amazon refreshed image and speech. The catch: MiniMax M4, Step 5, and Upstage's Solar Mini 4.5 still haven't shipped open weights (Upstage open-sourced only its MIT FlashSDA kernel), and GPT-6.2 Cyber has no public evals.",
             href: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             linkPair: [
               "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
@@ -266,6 +266,8 @@ export const meetups = [
               "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
               "https://www.deepl.com/en/products/voice/aure",
               "https://subq.ai",
+              "https://arxiv.org/abs/2612.08728",
+              "https://github.com/UpstageAI/FlashSDA",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/NanoBanana/status/2130347878157889653" },
@@ -273,6 +275,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/MiniMax_AI/status/2128508504067436763" },
               { type: "tweet", href: "https://x.com/StepFun_ai/status/2127593712020799889" },
               { type: "tweet", href: "https://x.com/Zai_org/status/2127978422441767192" },
+              { type: "tweet", href: "https://x.com/TeksEdge/status/2130475014277509624" },
               { type: "tweet", href: "https://x.com/HappyWanAI/status/2129968179116113926" },
               { type: "tweet", href: "https://x.com/bfl_ai/status/2128552176729694556" },
               { type: "tweet", href: "https://x.com/MicrosoftAI/status/2128538723214135318" },
@@ -281,7 +284,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/alex_whedon/status/2130070417670836446" },
               { type: "tweet", href: "https://x.com/arihantdeva/status/2130332218900050277" },
             ],
-            notes: "Nano Banana 3 (Dec 8, $0.034/1K) adds layers, masks, hex/font control, SVG, and 8K upscale; Meta Muse Ember 1.1 (Dec 8) is a lightweight 1M-ctx coding model; HappyWan does 45s video + 70 refs; FLUX 3.1 runs ~3s at 1MP ($0.015/$0.030); Step 5 is 600B/27B active ($1/$2.70); MAI Transcribe 2.5 hits 65 langs at $0.10/hr. MiniMax M4 (2.74T/66B) and Step 5 promise open weights later; @arihantdeva's SubQ/DeepSeek tokenizer claim is unverified.",
+            notes: "Nano Banana 3 (Dec 8, $0.034/1K) adds layers, masks, hex/font control, SVG, and 8K upscale; Meta Muse Ember 1.1 (Dec 8) is a lightweight 1M-ctx coding model; Upstage Solar Mini 4.5 (34B/3B active, 512K ctx, MIT FlashSDA attention kernel) scores 24.45 on AA Intelligence Index right next to Qwen4-35B's 24.70—only the tokenizer is on HF so far, no public weights yet; HappyWan does 45s video + 70 refs; FLUX 3.1 runs ~3s at 1MP ($0.015/$0.030); Step 5 is 600B/27B active ($1/$2.70); MAI Transcribe 2.5 hits 65 langs at $0.10/hr. MiniMax M4 (2.74T/66B) and Step 5 promise open weights later; @arihantdeva's SubQ/DeepSeek tokenizer claim is unverified.",
             releaseRoundup: true,
           },
           {
