@@ -1,11 +1,15 @@
-import { useRef } from "react";
+import { useCallback, useRef, useState } from "react";
+import "../../styles/wiki-graph-map.css";
 import { useModalFocus } from "../../lib/useModalFocus.js";
 import { WikiGraphLegend } from "./WikiGraphLegend.jsx";
 import WikiGraphView from "./WikiGraphView.jsx";
 
 /**
- * Full-viewport modal hosting the complete 262-node interactive force-directed graph.
+ * Full-viewport modal hosting the complete interactive force-directed graph.
  * Lazy-loaded via WikiGraphView so initial /wiki page reads stay instant.
+ *
+ * Clicking a node focuses it inside the map (footer "Focused: X"); only
+ * "Open in Reader", double-click or Enter navigate and then close the modal.
  */
 export function WikiFullGraphModal({
   open,
@@ -18,12 +22,53 @@ export function WikiFullGraphModal({
   onSelectPage,
   onSurprise,
 }) {
-  const dialogRef = useRef(null);
-  useModalFocus(dialogRef, open, onClose);
-
   if (!open) {
     return null;
   }
+
+  return (
+    <WikiFullGraphModalBody
+      onClose={onClose}
+      graph={graph}
+      selectedId={selectedId}
+      selectedPageTitle={selectedPageTitle}
+      visibleTypes={visibleTypes}
+      onToggleType={onToggleType}
+      onSelectPage={onSelectPage}
+      onSurprise={onSurprise}
+    />
+  );
+}
+
+function WikiFullGraphModalBody({
+  onClose,
+  graph,
+  selectedId,
+  selectedPageTitle,
+  visibleTypes,
+  onToggleType,
+  onSelectPage,
+  onSurprise,
+}) {
+  const dialogRef = useRef(null);
+  const [focusedId, setFocusedId] = useState(selectedId ?? null);
+  useModalFocus(dialogRef, true, onClose);
+
+  const focusedNode = focusedId ? graph.nodes.find((node) => node.id === focusedId) : null;
+  const focusedTitle =
+    focusedId && focusedId === selectedId && selectedPageTitle
+      ? selectedPageTitle
+      : (focusedNode?.label ?? selectedPageTitle ?? "");
+
+  const openPage = useCallback(
+    (id) => {
+      if (id && id !== selectedId) {
+        onSelectPage(id);
+      }
+      onClose();
+    },
+    [onClose, onSelectPage, selectedId],
+  );
 
   return (
     <div className="wiki-graph-modal-backdrop" onClick={onClose}>
@@ -44,8 +89,6 @@ export function WikiFullGraphModal({
             </span>
           </div>
 
-          <WikiGraphLegend visibleTypes={visibleTypes} onToggle={onToggleType} />
-
           <div className="wiki-graph-modal-actions">
             <button type="button" className="wiki-surprise" onClick={onSurprise}>
               Surprise
@@ -59,6 +102,8 @@ export function WikiFullGraphModal({
               Close
             </button>
           </div>
+
+          <WikiGraphLegend visibleTypes={visibleTypes} onToggle={onToggleType} />
         </div>
 
         <div className="wiki-graph-modal-canvas">
@@ -66,17 +111,22 @@ export function WikiFullGraphModal({
             graph={graph}
             selectedId={selectedId}
             onSelectPage={onSelectPage}
+            onOpenPage={openPage}
+            onFocusChange={setFocusedId}
             visibleTypes={visibleTypes}
             embeddedInModal
           />
         </div>
 
-        {selectedPageTitle ? (
+        {focusedTitle ? (
           <div className="wiki-graph-modal-footer">
             <span className="wiki-graph-modal-focused">
-              Focused: <strong>{selectedPageTitle}</strong>
+              Focused: <strong>{focusedTitle}</strong>
+              <span className="wiki-graph-modal-hint">
+                click focus · double-click or Enter open · drag pins · / search
+              </span>
             </span>
-            <button type="button" className="wiki-source-link" onClick={onClose}>
+            <button type="button" className="wiki-source-link" onClick={() => openPage(focusedId)}>
               Open in Reader →
             </button>
           </div>
