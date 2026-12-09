@@ -81,3 +81,37 @@ export function filterWikiSourceItems(items, filters = {}) {
     return true;
   });
 }
+
+/**
+ * Groups source rows by Topic title so a title appears once above its links, and drops
+ * links whose href repeats inside the same Topic. Rows without a Topic of their own
+ * (direct links, Meetup-level links) come back in one untitled group.
+ * @param {ReturnType<typeof buildWikiSourceItems>} items
+ * @returns {{ key: string, title: string | null, meetup: string | null, items: object[] }[]}
+ */
+export function groupWikiSourceItemsByTopic(items) {
+  const groups = new Map();
+
+  for (const item of items) {
+    const hasTopic = Boolean(item.section) && item.section !== "source" && Boolean(item.topicTitle);
+    const key = hasTopic ? `${item.meetup ?? ""}|${item.topicTitle}` : "|loose";
+    let group = groups.get(key);
+
+    if (!group) {
+      group = {
+        key,
+        title: hasTopic ? item.topicTitle : null,
+        meetup: hasTopic ? (item.meetup ?? null) : null,
+        items: [],
+        hrefs: new Set(),
+      };
+      groups.set(key, group);
+    }
+
+    if (group.hrefs.has(item.href)) continue;
+    group.hrefs.add(item.href);
+    group.items.push(item);
+  }
+
+  return [...groups.values()].map(({ hrefs: _hrefs, ...group }) => group);
+}

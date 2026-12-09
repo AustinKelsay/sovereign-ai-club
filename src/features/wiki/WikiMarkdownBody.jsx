@@ -1,10 +1,26 @@
 import { createElement } from "react";
 import { buildWikiPath } from "../../app/routes.js";
 import RouteLink from "../../components/RouteLink.jsx";
-import { normalizeWikiId, stabilizeWikiPageId } from "./wikiIds.js";
+import { resolveWikiLinkTarget, stripWikiMarkdown } from "./wikiBacklinks.js";
+
+const INLINE_PATTERN = new RegExp(
+  [
+    "\\[\\[[^\\]\\n]+\\]\\]", // [[wikilink]]
+    "\\[[^\\]\\n]+\\]\\([^)\\n]+\\)", // [text](href)
+    "\\*\\*[^*\\n]+\\*\\*", // **bold**
+    "(?<![*\\w])\\*(?![\\s*])[^*\\n]+?(?<![\\s*])\\*(?![*\\w])", // *italic*
+    "(?<![\\w])_(?![\\s_])[^_\\n]+?(?<![\\s_])_(?![\\w])", // _italic_
+    "`[^`\\n]+`", // `code`
+  ]
+    .map((part) => `(?:${part})`)
+    .join("|"),
+  "g",
+);
+
+export const UNRESOLVED_WIKILINK_TITLE = "Not yet in the wiki";
 
 function renderInline(text, onOpenRoute, pagesById) {
-  const pattern = /(\[\[[^\]\n]+\]\]|\[[^\]\n]+\]\([^)\n]+\)|\*\*[^*\n]+\*\*|`[^`\n]+`)/g;
+  const pattern = new RegExp(INLINE_PATTERN.source, "g");
   const parts = [];
   let cursor = 0;
   let match;
@@ -20,8 +36,7 @@ function renderInline(text, onOpenRoute, pagesById) {
     if (token.startsWith("[[")) {
       const [rawTarget, alias] = token.slice(2, -2).split("|");
       const target = rawTarget.trim();
-      const stableId = stabilizeWikiPageId(target);
-      const targetId = pagesById[stableId] ? stableId : normalizeWikiId(target);
+      const targetId = resolveWikiLinkTarget(target, pagesById);
       const label = (alias || target).trim();
       if (pagesById[targetId]) {
         parts.push(
@@ -30,13 +45,18 @@ function renderInline(text, onOpenRoute, pagesById) {
             to={buildWikiPath(targetId)}
             onOpenRoute={onOpenRoute}
             className="wiki-markdown-wikilink"
+            data-wiki-preview={targetId}
           >
             {label}
           </RouteLink>,
         );
       } else {
         parts.push(
-          <span key={key} className="wiki-markdown-wikilink--unresolved">
+          <span
+            key={key}
+            className="wiki-markdown-wikilink--unresolved"
+            title={UNRESOLVED_WIKILINK_TITLE}
+          >
             {label}
           </span>,
         );
@@ -49,6 +69,7 @@ function renderInline(text, onOpenRoute, pagesById) {
         <a
           key={key}
           href={href}
+          className={external ? "wiki-external-link" : undefined}
           target={external ? "_blank" : undefined}
           rel={external ? "noopener noreferrer" : undefined}
         >
@@ -56,9 +77,11 @@ function renderInline(text, onOpenRoute, pagesById) {
         </a>,
       );
     } else if (token.startsWith("**")) {
-      parts.push(<strong key={key}>{token.slice(2, -2)}</strong>);
-    } else {
+      parts.push(<strong key={key}>{renderInline(token.slice(2, -2), onOpenRoute, pagesById)}</strong>);
+    } else if (token.startsWith("`")) {
       parts.push(<code key={key}>{token.slice(1, -1)}</code>);
+    } else {
+      parts.push(<em key={key}>{renderInline(token.slice(1, -1), onOpenRoute, pagesById)}</em>);
     }
 
     cursor = pattern.lastIndex;
@@ -123,6 +146,112 @@ function isTableStart(lines, index) {
   return headerLine.includes("|") && TABLE_DIVIDER_ROW.test(dividerLine);
 }
 
+const LIST_LINE = /^(\s*)([-*+]|\d+\.)\s+(.+)$/;
+
+function indentWidth(whitespace) {
+  return whitespace.replace(/\t/g, "    ").length;
+}
+
+/**
+ * Parses a (possibly nested) list starting at `start`. Nesting follows indentation; an
+ * indented non-marker line continues the previous item.
+ * @returns {{ ordered: boolean, items: { text: string, children: object[] }[], nextIndex: number }}
+ */
+function parseList(lines, start) {
+  const first = lines[start].match(LIST_LINE);
+  const root = { ordered: /^\d/.test(first[2]), items: [] };
+  const stack = [{ indent: indentWidth(first[1]), list: root }];
+  let lastItem = null;
+  let index = start;
+
+  while (index < lines.length) {
+    const raw = lines[index];
+    const match = raw.match(LIST_LINE);
+
+    if (!match) {
+      if (lastItem && /^\s+\S/.test(raw) && !/^\s*(#{1,6}\s|\|)/.test(raw)) {
+        lastItem.text += ` ${raw.trim()}`;
+        index += 1;
+        continue;
+      }
+      break;
+    }
+
+    const indent = indentWidth(match[1]);
+    const ordered = /^\d/.test(match[2]);
+
+    while (stack.length > 1 && indent < stack[stack.length - 1].indent) {
+      stack.pop();
+    }
+
+    const top = stack[stack.length - 1];
+    if (indent > top.indent && top.list.items.length > 0) {
+      const nested = { ordered, items: [] };
+      top.list.items[top.list.items.length - 1].children.push(nested);
+      stack.push({ indent, list: nested });
+    } else if (stack.length === 1 && ordered !== root.ordered) {
+      break;
+    }
+
+    lastItem = { text: match[3], children: [] };
+    stack[stack.length - 1].list.items.push(lastItem);
+    index += 1;
+  }
+
+  return { ordered: root.ordered, items: root.items, nextIndex: index };
+}
+
+function renderList(list, key, onOpenRoute, pagesById) {
+  const List = list.ordered ? "ol" : "ul";
+  return (
+    <List key={key}>
+      {list.items.map((item, itemIndex) => (
+        <li key={`${itemIndex}-${item.text}`}>
+          {renderInline(item.text, onOpenRoute, pagesById)}
+          {item.children.map((child, childIndex) =>
+            renderList(child, `child-${childIndex}`, onOpenRoute, pagesById),
+          )}
+        </li>
+      ))}
+    </List>
+  );
+}
+
+function slugifyHeading(text) {
+  return (
+    stripWikiMarkdown(text)
+      .toLowerCase()
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "section"
+  );
+}
+
+/** Heading ids for a block list: slugified text, `-2`, `-3` for repeats. */
+function assignHeadingIds(blocks) {
+  const used = new Map();
+  return blocks.map((block) => {
+    if (block.type !== "heading") return block;
+    const base = slugifyHeading(block.text);
+    const count = (used.get(base) ?? 0) + 1;
+    used.set(base, count);
+    return { ...block, id: count === 1 ? base : `${base}-${count}` };
+  });
+}
+
+function jumpToHeading(event, id) {
+  event.preventDefault();
+  const target = document.getElementById(id);
+  if (!target) return;
+  const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  try {
+    window.history.replaceState(window.history.state, "", `#${id}`);
+  } catch {
+    // Hash updates are a convenience; scrolling already happened.
+  }
+}
+
 function parseMarkdownBlocks(markdown, pageTitle) {
   const lines = markdown.split("\n");
   const blocks = [];
@@ -163,19 +292,10 @@ function parseMarkdownBlocks(markdown, pageTitle) {
       continue;
     }
 
-    const listItem = line.match(/^([-*+]\s+|\d+\.\s+)(.+)$/);
-    if (listItem) {
-      const ordered = /^\d/.test(listItem[1]);
-      const items = [];
-      while (index < lines.length) {
-        const next = lines[index].trim().match(/^([-*+]\s+|\d+\.\s+)(.+)$/);
-        if (!next || /^\d/.test(next[1]) !== ordered) {
-          break;
-        }
-        items.push(next[2]);
-        index += 1;
-      }
-      blocks.push({ type: "list", ordered, items });
+    if (LIST_LINE.test(lines[index])) {
+      const list = parseList(lines, index);
+      index = list.nextIndex;
+      blocks.push({ type: "list", ordered: list.ordered, items: list.items });
       continue;
     }
 
@@ -251,80 +371,101 @@ export function WikiMarkdownBody({
   pagesById,
   onOpenRoute,
   omitLeadParagraph = false,
+  sectionOverrides = null,
 }) {
   if (!markdown) {
     return null;
   }
 
   const parsed = parseMarkdownBlocks(markdown, pageTitle);
-  const blocks =
-    omitLeadParagraph && parsed[0]?.type === "paragraph" ? parsed.slice(1) : parsed;
+  const blocks = assignHeadingIds(
+    omitLeadParagraph && parsed[0]?.type === "paragraph" ? parsed.slice(1) : parsed,
+  );
 
   if (blocks.length === 0) {
     return null;
   }
 
+  const rendered = [];
+  let index = 0;
+
+  while (index < blocks.length) {
+    const block = blocks[index];
+
+    if (block.type === "heading") {
+      const key = `heading-${index}`;
+      rendered.push(
+        createElement(
+          `h${block.level}`,
+          { key, id: block.id, className: "wiki-markdown-heading" },
+          renderInline(block.text, onOpenRoute, pagesById),
+          <a
+            className="wiki-heading-anchor"
+            href={`#${block.id}`}
+            aria-label="Link to this section"
+            title="Link to this section"
+            onClick={(event) => jumpToHeading(event, block.id)}
+          >
+            #
+          </a>,
+        ),
+      );
+
+      const override = block.level === 2 ? sectionOverrides?.[block.text.toLowerCase()] : null;
+      index += 1;
+      if (override) {
+        rendered.push(<div key={`override-${index}`}>{override}</div>);
+        while (
+          index < blocks.length &&
+          !(blocks[index].type === "heading" && blocks[index].level <= block.level)
+        ) {
+          index += 1;
+        }
+      }
+      continue;
+    }
+
+    if (block.type === "table") {
+      rendered.push(
+        <div key={`table-${index}`} className="wiki-markdown-table-wrap">
+          <table className="wiki-markdown-table">
+            <thead>
+              <tr>
+                {block.headers.map((header, headerIndex) => (
+                  <th key={`${headerIndex}-${header}`}>
+                    {renderInline(header, onOpenRoute, pagesById)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row, rowIndex) => (
+                <tr key={`row-${rowIndex}`}>
+                  {block.headers.map((_, cellIndex) => (
+                    <td key={`cell-${rowIndex}-${cellIndex}`}>
+                      {renderInline(row[cellIndex] ?? "", onOpenRoute, pagesById)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
+    } else if (block.type === "list") {
+      rendered.push(renderList(block, `list-${index}`, onOpenRoute, pagesById));
+    } else {
+      rendered.push(
+        <p key={`paragraph-${index}`}>{renderInline(block.text, onOpenRoute, pagesById)}</p>,
+      );
+    }
+
+    index += 1;
+  }
+
   return (
     <section className="wiki-markdown-reading" aria-label={`${pageTitle} Wiki page body`}>
-      <div className="wiki-markdown-body">
-        {blocks.map((block, index) => {
-          if (block.type === "heading") {
-            return createElement(
-              `h${block.level}`,
-              { key: `heading-${index}` },
-              renderInline(block.text, onOpenRoute, pagesById),
-            );
-          }
-
-          if (block.type === "table") {
-            return (
-              <div key={`table-${index}`} className="wiki-markdown-table-wrap">
-                <table className="wiki-markdown-table">
-                  <thead>
-                    <tr>
-                      {block.headers.map((header, headerIndex) => (
-                        <th key={`${headerIndex}-${header}`}>
-                          {renderInline(header, onOpenRoute, pagesById)}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {block.rows.map((row, rowIndex) => (
-                      <tr key={`row-${rowIndex}`}>
-                        {block.headers.map((_, cellIndex) => (
-                          <td key={`cell-${rowIndex}-${cellIndex}`}>
-                            {renderInline(row[cellIndex] ?? "", onOpenRoute, pagesById)}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            );
-          }
-
-          if (block.type === "list") {
-            const List = block.ordered ? "ol" : "ul";
-            return (
-              <List key={`list-${index}`}>
-                {block.items.map((item, itemIndex) => (
-                  <li key={`${itemIndex}-${item}`}>
-                    {renderInline(item, onOpenRoute, pagesById)}
-                  </li>
-                ))}
-              </List>
-            );
-          }
-
-          return (
-            <p key={`paragraph-${index}`}>
-              {renderInline(block.text, onOpenRoute, pagesById)}
-            </p>
-          );
-        })}
-      </div>
+      <div className="wiki-markdown-body">{rendered}</div>
     </section>
   );
 }
