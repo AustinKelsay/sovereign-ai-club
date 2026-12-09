@@ -483,6 +483,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/DavidSacks/status/2127475954708557835
 - Post: https://x.com/ajscalia/status/2128218886428393905
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
+- Post: https://x.com/AndrewCurran_/status/2130728704242491826
 
 ### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
 

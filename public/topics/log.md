@@ -5,6 +5,7 @@
 ## [2026-12-09] update | Add Hermes Agent 1.0.0 ("The Olympus Release") lead topic to Dec 9 Agent Infrastructure track
 
 - Added **Hermes Agent 1.0.0 turns local bots into always-on daemons** (`github.com/NousResearch/hermes-agent/releases/tag/v1.0.0`, `hermesagent.com/docs`, plus host cue for Austin's quick local demo) as the lead topic in `Agent Infrastructure` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `entities/hermes-agent.md`, `entities/nous-research.md`, and reciprocal concept/entity pages.
+- Added Andrew Curran's Dec 9 post (`x.com/AndrewCurran_/status/2130728704242491826`) bridging the unproven AI cryptography panic to the pre-summer-2027 open-weights crackdown thesis on **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**.
 
 ## [2026-12-09] update | Pre-meetup Dec 9 accuracy, pacing, and source polish (HashiCorp Dec 9 HCP update, Latitude.sh, NemesIIS, Cloudflare parody debunk, MiniCPM5, track prompts)
 
