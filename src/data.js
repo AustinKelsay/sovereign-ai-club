@@ -234,20 +234,6 @@ export const meetups = [
             embeds: [],
             notes: "Author-reported headline runs (arXiv:2612.02442, Dec 1; no independent replication yet): Terminal-Bench 4 GPT-6 Astra 57.1% ($3.12) vs Codex 54.6% ($5.88); OSWorld 2.1 76.2% ($3.96) vs Codex 68.3% ($14.94). Reverses on weaker models: Sonnet 5.5 Claude Code 41.6% vs FreeHand 34.9%. Wild contrast right after HF's specialized harness-adapter slide.",
           },
-          {
-            title: "Google's Stitch Loop pitches a hosted background agent to clean up AI slop",
-            description: "Google Labs' Stitch Loop watches live metrics, latency, security, and accessibility around the clock, opens GitHub pull requests, and checks whether the metric actually moved after deploy. Waitlisted and tied to Google's cloud sandbox, it turns cleanup of AI-written code into another hosted loop.",
-            href: "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
-            linkPair: [
-              "https://stitch.google.com/loop/",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/stitchbygoogle/status/2123100817863663686" },
-              { type: "tweet", href: "https://x.com/GoogleLabs/status/2123102389775573314" },
-              { type: "tweet", href: "https://x.com/tokumin/status/2130045096527892760" },
-            ],
-            notes: "Launched Nov 18 by Google Labs and waitlisted inside Google's cloud sandbox. Good room question: do always-on cleanup agents actually cut AI-generated tech debt, or just multiply PR review load?",
-          },
         ],
       },
       {

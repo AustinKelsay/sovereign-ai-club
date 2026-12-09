@@ -90,14 +90,6 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://microsoft.github.io/FreeHand/
 - Source: https://github.com/microsoft/FreeHand/issues/270
 
-### Google's Stitch Loop pitches a hosted background agent to clean up AI slop
-
-- Blog: https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/
-- Source: https://stitch.google.com/loop/
-- Post: https://x.com/stitchbygoogle/status/2123100817863663686
-- Post: https://x.com/GoogleLabs/status/2123102389775573314
-- Post: https://x.com/tokumin/status/2130045096527892760
-
 ## Models & Research
 
 ### Closed model releases

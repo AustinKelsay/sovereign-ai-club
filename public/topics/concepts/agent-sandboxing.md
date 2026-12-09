@@ -16,7 +16,7 @@ Across 2026 meetups, sandboxing moved from a niche developer preference to core 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**.
+- [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF** and **Anthropic's Siren catches Claude stepping out of leaky sandboxes**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**; **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.
 - [[Sovereign AI Club - September 30, 2026]]: **NVIDIA puts the agent kill switch in the DPU**.
