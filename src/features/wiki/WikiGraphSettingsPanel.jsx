@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { MEETUP_MODES, SETTING_RANGES } from "./wikiGraphSettings.js";
 
 const MEETUP_LABELS = { off: "Off", links: "Links", nodes: "Nodes" };
@@ -8,30 +8,76 @@ const MEETUP_HINTS = {
   nodes: "Show meetup nodes without their topic links",
 };
 
-/** Segmented Off / Links / Nodes control for how meetups appear in the map. */
-export function MeetupModeControl({ value, onChange, className = "" }) {
+/**
+ * Segmented radio group with APG keyboard behavior: one tab stop (the checked option),
+ * arrow keys move and select, Home/End jump to the ends.
+ * @param {{ label: string, options: { value: string, label: string, title?: string }[], value: string, onChange: (value: string) => void, className?: string, caption?: string }} props
+ */
+function SegmentedRadioGroup({ label, caption, options, value, onChange, className = "" }) {
+  const optionRefs = useRef([]);
+  const tabStop = options.some((option) => option.value === value) ? value : options[0]?.value;
+
+  const onKeyDown = (event) => {
+    const keys = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+    const count = options.length;
+    const current = options.findIndex((option) => option.value === tabStop);
+    let next = -1;
+    if (event.key in keys) next = (current + keys[event.key] + count) % count;
+    else if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = count - 1;
+    if (next < 0) return;
+    event.preventDefault();
+    event.stopPropagation();
+    onChange(options[next].value);
+    optionRefs.current[next]?.focus();
+  };
+
   return (
-    <div
-      className={`wiki-graph-segmented ${className}`.trim()}
-      role="radiogroup"
-      aria-label="Meetups"
-    >
-      <span className="wiki-graph-segmented-label" aria-hidden="true">Meetups</span>
-      {MEETUP_MODES.map((mode) => (
+    <div className={`wiki-graph-segmented ${className}`.trim()} role="radiogroup" aria-label={label}>
+      <span className="wiki-graph-segmented-label" aria-hidden="true">{caption ?? label}</span>
+      {options.map((option, index) => (
         <button
-          key={mode}
+          key={option.value}
+          ref={(element) => {
+            optionRefs.current[index] = element;
+          }}
           type="button"
           role="radio"
-          aria-checked={value === mode}
-          title={MEETUP_HINTS[mode]}
+          aria-checked={value === option.value}
+          tabIndex={option.value === tabStop ? 0 : -1}
+          title={option.title}
           className="wiki-graph-segmented-option"
-          data-active={value === mode}
-          onClick={() => onChange(mode)}
+          data-active={value === option.value}
+          onClick={() => onChange(option.value)}
+          onKeyDown={onKeyDown}
         >
-          {MEETUP_LABELS[mode]}
+          {option.label}
         </button>
       ))}
     </div>
+  );
+}
+
+const MEETUP_OPTIONS = MEETUP_MODES.map((mode) => ({
+  value: mode,
+  label: MEETUP_LABELS[mode],
+  title: MEETUP_HINTS[mode],
+}));
+const COLOR_BY_OPTIONS = [
+  { value: "type", label: "Type" },
+  { value: "tag", label: "Tag" },
+];
+
+/** Segmented Off / Links / Nodes control for how meetups appear in the map. */
+export function MeetupModeControl({ value, onChange, className = "" }) {
+  return (
+    <SegmentedRadioGroup
+      label="Meetups"
+      options={MEETUP_OPTIONS}
+      value={value}
+      onChange={onChange}
+      className={className}
+    />
   );
 }
 
@@ -77,12 +123,26 @@ export function WikiGraphSettingsPanel({
   groups,
   matchCount,
   searchInputRef,
+  searchFocusTick = 0,
   pinnedCount,
   onUnpinAll,
   onFocusFirstMatch,
 }) {
   const panelId = useId();
   const open = settings.panelOpen;
+  const [filtersOpen, setFiltersOpen] = useState(true);
+  const handledFocusTick = useRef(0);
+
+  // "/" asks for Search: reopen Filters first (focus() is a no-op inside a closed <details>)
+  useLayoutEffect(() => {
+    if (searchFocusTick > 0) setFiltersOpen(true);
+  }, [searchFocusTick]);
+  useEffect(() => {
+    if (searchFocusTick > handledFocusTick.current && open && filtersOpen) {
+      handledFocusTick.current = searchFocusTick;
+      searchInputRef?.current?.focus();
+    }
+  }, [searchFocusTick, open, filtersOpen, searchInputRef]);
 
   return (
     <div className="wiki-graph-settings" data-open={open}>
@@ -118,7 +178,11 @@ export function WikiGraphSettingsPanel({
           </button>
         </div>
 
-        <details open className="wiki-graph-section">
+        <details
+          open={filtersOpen}
+          onToggle={(event) => setFiltersOpen(event.currentTarget.open)}
+          className="wiki-graph-section"
+        >
           <summary>Filters</summary>
           <div className="wiki-graph-field wiki-graph-search">
             <label htmlFor={`${panelId}-search`}>
@@ -150,22 +214,13 @@ export function WikiGraphSettingsPanel({
 
         <details className="wiki-graph-section">
           <summary>Groups</summary>
-          <div className="wiki-graph-segmented" role="radiogroup" aria-label="Color nodes by">
-            <span className="wiki-graph-segmented-label" aria-hidden="true">Color by</span>
-            {["type", "tag"].map((mode) => (
-              <button
-                key={mode}
-                type="button"
-                role="radio"
-                aria-checked={settings.colorBy === mode}
-                className="wiki-graph-segmented-option"
-                data-active={settings.colorBy === mode}
-                onClick={() => onChange({ colorBy: mode })}
-              >
-                {mode === "type" ? "Type" : "Tag"}
-              </button>
-            ))}
-          </div>
+          <SegmentedRadioGroup
+            label="Color nodes by"
+            caption="Color by"
+            options={COLOR_BY_OPTIONS}
+            value={settings.colorBy}
+            onChange={(colorBy) => onChange({ colorBy })}
+          />
           {settings.colorBy === "tag" ? (
             <ul className="wiki-graph-groups">
               {groups.map((group) => (

@@ -63,7 +63,9 @@ function isTypingTarget(target) {
 
 /** Recomputes the highlighted neighborhood after hover / focus / adjacency changed. */
 function updateActive(view) {
-  view.activeId = view.hoverId ?? view.focusedId;
+  // only highlight a target that is still in the filtered graph; otherwise nothing dims
+  const visible = (id) => id != null && view.adjacency.has(id);
+  view.activeId = visible(view.hoverId) ? view.hoverId : visible(view.focusedId) ? view.focusedId : null;
   view.activeSet = getNeighborhoodIds(view.adjacency, view.activeId);
 }
 
@@ -442,6 +444,8 @@ export default function WikiGraph({
 
     const markInteracted = () => {
       view.interacted = true;
+      view.pendingRefit = false; // the user took the camera: don't auto-fit over it when the layout settles
+      window.clearTimeout(refitTimer);
     };
     container.addEventListener("pointerdown", markInteracted);
     container.addEventListener("wheel", markInteracted, { passive: true });
@@ -512,6 +516,7 @@ export default function WikiGraph({
       unpinAll,
       syncPinned,
       focusSearch: () => {
+        // the settings panel reopens Filters and focuses Search once it is visible
         setSettings((current) => ({ ...current, panelOpen: true }));
         setSearchFocusTick((tick) => tick + 1);
       },
@@ -619,11 +624,6 @@ export default function WikiGraph({
     apiRef.current.focus?.(selectedId ?? null);
   }, [selectedId]);
 
-  // "/" asks for the search box
-  useEffect(() => {
-    if (searchFocusTick > 0) searchInputRef.current?.focus();
-  }, [searchFocusTick]);
-
   // announce the initial focus to the parent once
   useEffect(() => {
     callbacksRef.current.onFocusChange?.(selectedId ?? null);
@@ -643,7 +643,13 @@ export default function WikiGraph({
 
   return (
     <div className={frameClassName}>
-      <div ref={containerRef} className="wiki-graph-canvas" role="img" aria-label="Wiki link graph" />
+      <div
+        ref={containerRef}
+        className="wiki-graph-canvas"
+        role="group"
+        tabIndex={0}
+        aria-label="Wiki link graph. Arrow keys move between nodes, Enter opens the focused page, slash searches."
+      />
 
       <div className="wiki-graph-controls">
         <div className="wiki-graph-fit-controls">
@@ -681,6 +687,7 @@ export default function WikiGraph({
         groups={tagModel.groups}
         matchCount={matches.size}
         searchInputRef={searchInputRef}
+        searchFocusTick={searchFocusTick}
         pinnedCount={pinnedCount}
         onUnpinAll={() => apiRef.current.unpinAll?.()}
         onFocusFirstMatch={focusFirstMatch}

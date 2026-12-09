@@ -378,12 +378,14 @@ export function buildLocalGraphModel({
   if (settings.depth === 2) {
     const budget = MAX_LOCAL_GRAPH_NODES_DEPTH_2 - nodes.length;
     const perParent = new Map();
+    // Every eligible direct neighbor (drawn or capped out) stays out of the depth-2 pool.
+    const directIds = new Set(ranked.map((entry) => entry.page.id));
     const seeds = picked.filter((entry) => getDegree(adjacency, entry.page.id) <= HUB_DEGREE_LIMIT);
     const queues = seeds.map((entry) => {
       const parentLinks = getLinksOf(adjacency, pagesById, entry.page);
       const candidates = [];
       for (const otherId of new Set([...parentLinks.out.keys(), ...parentLinks.in.keys()])) {
-        if (nodeById.has(otherId) || otherId === centerPage.id) continue;
+        if (nodeById.has(otherId) || directIds.has(otherId) || otherId === centerPage.id) continue;
         const other = pagesById[otherId];
         if (!other || other.type === "meetup") continue;
         const flags = directedFlags(parentLinks, otherId, settings, false);
@@ -548,12 +550,13 @@ export function findDirectionalNode(positions, fromId, direction) {
  * and is dropped if every slot collides with a placed label or a node dot. `forced` items fall back
  * to the below slot. Coordinates are in world units.
  * @param {Array<{id: string, x: number, y: number, r: number, text: string, forced?: boolean}>} items
- * @param {{ fontSize: number, charWidth?: number, bounds?: {x1:number,y1:number,x2:number,y2:number} }} options
+ * @param {{ fontSize: number, charWidth?: number, bounds?: {x1:number,y1:number,x2:number,y2:number}, obstacles?: Array<{id: string, x: number, y: number, r: number}> }} options
+ *   `obstacles` are all visible node dots to avoid (defaults to `items`), independent of which labels are candidates.
  * @returns {Map<string, {x: number, y: number, anchor: string}>}
  */
-export function placeLabels(items, { fontSize, charWidth = 0.6, bounds = null }) {
+export function placeLabels(items, { fontSize, charWidth = 0.6, bounds = null, obstacles = items }) {
   const placed = [];
-  const dots = items.map((item) => ({
+  const dots = obstacles.map((item) => ({
     id: item.id,
     x1: item.x - item.r,
     x2: item.x + item.r,

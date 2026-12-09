@@ -179,6 +179,7 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
   // The pointer may now be over a different node after navigation, so drop stale hover state.
   useEffect(() => {
     setHoveredId(null);
+    window.clearTimeout(clickTimerRef.current);
   }, [centerId]);
 
   useEffect(() => {
@@ -357,6 +358,8 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
 
   const activateNode = useCallback(
     (node) => {
+      // a newer activation supersedes any pending pinned-node navigation
+      window.clearTimeout(clickTimerRef.current);
       if (node.role === "center") return;
       if (node.role === "group") toggleMeetups();
       else onSelectPage(node.id);
@@ -461,7 +464,10 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
     if (event.key === "Enter") {
       event.preventDefault();
       activateNode(node);
-    } else if (event.key === " " && node.role !== "center" && node.role !== "group") {
+    } else if (event.key === " " && node.role === "group") {
+      event.preventDefault();
+      activateNode(node);
+    } else if (event.key === " " && node.role !== "center") {
       event.preventDefault();
       if (pinned.has(node.id)) setPin(node.id, null);
       else setPin(node.id, { x: positions.get(node.id).x, y: positions.get(node.id).y });
@@ -522,7 +528,8 @@ export function WikiLocalGraph({ graph, pagesById, selectedPage, onSelectPage, o
       x2: (LOCAL_GRAPH_WIDTH - 2 - view.x) / view.k,
       y2: (vbH - 2 - view.y) / view.k,
     };
-    const placed = placeLabels(candidates, { fontSize: worldFont, bounds });
+    const obstacles = live.map((item) => ({ id: item.node.id, x: item.x, y: item.y, r: item.node.radius }));
+    const placed = placeLabels(candidates, { fontSize: worldFont, bounds, obstacles });
     return candidates.filter((c) => placed.has(c.id)).map((c) => ({ ...c, ...placed.get(c.id) }));
   }, [items, model, connectedIds, activeId, activePinned, view.k, view.x, view.y, worldFont, vbH]);
 
