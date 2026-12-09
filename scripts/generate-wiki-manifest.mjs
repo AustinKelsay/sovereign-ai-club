@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildWikiManifest } from "./wiki-manifest.mjs";
+import { compactWikiManifest } from "./wiki-manifest-compact.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -44,7 +45,7 @@ function withoutGeneratedAt(payload) {
 
 async function main() {
   const previousPayload = await readJsonIfExists(outputPath);
-  const nextPayload = await buildWikiManifest({ topicsDir });
+  const nextPayload = compactWikiManifest(await buildWikiManifest({ topicsDir }));
   const payload =
     previousPayload &&
     JSON.stringify(withoutGeneratedAt(previousPayload)) ===
@@ -52,7 +53,7 @@ async function main() {
       ? { ...nextPayload, generatedAt: previousPayload.generatedAt }
       : nextPayload;
 
-  await writeTextIfChanged(outputPath, `${JSON.stringify(payload, null, 2)}\n`);
+  await writeTextIfChanged(outputPath, `${JSON.stringify(payload)}\n`);
   console.log(
     `Generated public/wiki-manifest.json (${payload.stats.pageCount} pages, ${payload.stats.linkCount} links).`,
   );
