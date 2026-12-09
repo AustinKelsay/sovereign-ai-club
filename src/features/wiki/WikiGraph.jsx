@@ -446,6 +446,9 @@ export default function WikiGraph({
       view.interacted = true;
       view.pendingRefit = false; // the user took the camera: don't auto-fit over it when the layout settles
       window.clearTimeout(refitTimer);
+      // A click's delayed focus fit is scheduled after its own pointerdown, so this only
+      // cancels a pending fit when new camera input (wheel, pan, another press) follows it.
+      window.clearTimeout(focusFitTimer);
     };
     container.addEventListener("pointerdown", markInteracted);
     container.addEventListener("wheel", markInteracted, { passive: true });
