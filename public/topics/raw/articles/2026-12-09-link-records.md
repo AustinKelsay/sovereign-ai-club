@@ -510,7 +510,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
 - Post: https://x.com/AndrewCurran_/status/2130728704242491826
 
-### Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance
+### Congress presses Jensen Huang on GPU diversion as chip-tracking bills advance
 
 - Source: https://www.banking.senate.gov/download/huang-testimony-12-3-26
 - Source: https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview
