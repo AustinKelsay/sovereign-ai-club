@@ -158,6 +158,18 @@ export const meetups = [
         },
         items: [
           {
+            title: "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+            description: "Nous Research's MIT-licensed Hermes Agent hit v1.0.0 (\"The Olympus Release\") on December 8 with a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen MCP steering, crash-recovering subagents, and auto-discovered Hermes Cloud machines. The trust boundary to watch is its new opt-in remote execution bridge—letting a cloud agent run commands and drive your local laptop—and Austin has updated his local bots to 1.0.0 for a quick live walkthrough.",
+            href: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+            linkPair: [
+              "https://github.com/NousResearch/hermes-agent",
+              "https://hermesagent.com/docs",
+            ],
+            embeds: [],
+            notes: "~22,110 commits and ~5,345 merged PRs since v0.23.0 (~2,300 contributors): starts at login, hot-adds messaging channels without restart, keeps prompt caches warm only when cost-saving, supports multi-machine group chats, and adds 1-file Backup & Transfer. Remote desktop control is off by default with per-command/chat approval cards and stripped API keys—quick live demo on Austin's updated local bots.",
+            topStory: true,
+          },
+          {
             title: "Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab",
             description: "Pooya Parsa's Unkernel hit v0.3.0 with Linux 7.3.8, browser USB/Bluetooth/camera/Tailscale passthrough, zram, Landlock, and full Wayland/X11 desktops—spawning demos from Android 17 (wasmdroid.dev) and OpenCode to unmodified Docker Hub containers inside a tab with no server. The catch is user-space emulation speed: independent benchmarks clock real sub-second boot and 58 ns syscalls, but roughly 35x slower Python loops than native, alongside split GPL-2.0 kernel / MIT SDK licensing.",
             href: "https://unkernel.dev",

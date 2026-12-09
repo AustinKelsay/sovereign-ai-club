@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Add Hermes Agent 1.0.0 ("The Olympus Release") lead topic to Dec 9 Agent Infrastructure track
+
+- Added **Hermes Agent 1.0.0 turns local bots into always-on daemons** (`github.com/NousResearch/hermes-agent/releases/tag/v1.0.0`, `hermesagent.com/docs`, plus host cue for Austin's quick local demo) as the lead topic in `Agent Infrastructure` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `entities/hermes-agent.md`, `entities/nous-research.md`, and reciprocal concept/entity pages.
+
 ## [2026-12-09] update | Pre-meetup Dec 9 accuracy, pacing, and source polish (HashiCorp Dec 9 HCP update, Latitude.sh, NemesIIS, Cloudflare parody debunk, MiniCPM5, track prompts)
 
 - Retitled and updated three Security topics across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and 13 reciprocal `Mentioned In` pages: **HashiCorp suspends HCP Terraform after CI breach—disputes key leak** (reflecting Dec 9 `HCSEC-2026-64` HCP Terraform suspension and key-leak dispute), **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh** (folding in Latitude.sh's confirmed Dec 7–9 status-page breach).

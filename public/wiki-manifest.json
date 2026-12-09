@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:39:01.582Z",
+  "generatedAt": "2026-12-09T18:44:58.432Z",
   "pages": [
     {
       "id": "1password",
@@ -1265,6 +1265,27 @@
           "section": "Agent Infrastructure",
           "sourcePageId": "sovereign-ai-club-august-5-2026",
           "sourcePageTitle": "Sovereign AI Club - August 5, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://unkernel.dev",
@@ -3815,7 +3836,7 @@
           "sourcePageTitle": "Sovereign AI Club - June 24, 2026"
         }
       ],
-      "bodyMarkdown": "# Agent Infrastructure\n\nAgent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing. Across late 2026, discussions centered on [[Agent Sandboxing]] standards (Google Agent Substrate and [[NVIDIA]] OpenShell donated to CNCF; [[Unkernel]] v0.3 booting [[Linux]] in a browser tab), desktop streaming (`screen-relay`), minimal vs. full harnesses ([[FreeHand]] and [[Hugging Face]]'s `harness-hub`), and hosted background loops ([[Google]]'s Stitch Loop).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Vercel Labs' screen-relay streams desktops to agents at 120 fps**, **Pirate Face ships a CLI to torrent open models**, and **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, **1Password for Agents signs agents in without handing over the password**, and **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**, **ArtCraft's Rust apps stand in for seven Adobe tools**, **Reverse Engineer Anything passes Linux in GitHub stars**, **Same model, different harness: 8090's DeepSWE run**, **Hugging Face trains open models inside Claude Code and Codex**, **flow-1, a model for checking agent traces**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, **Earendil's Pi 1.0 and Pi Durable**, **dax's OpenTunnel keeps TLS on your machine**, **Reason Network lets your agents message your teammates' agents**, **Cua Spaces lets any agent bring its own computer**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s**, and **Perplexity Computer goes fully local on Mac**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Bend 2 makes coding agents prove their rules** and **Mitchell Hashimoto's whiteboard defense for AI-written code**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Jev ships closed; open clones follow within days**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenAI DevDay: dots, Codex Cloud and a bigger platform**.\n- [[Sovereign AI Club - September 9, 2026]]: **Tailcat connects agent sandboxes without a Tailscale account**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI opens the Codex harness as a product platform**, **Omarchy Quattro makes coding agents an OS default**, and **Berd sits above goose, Claude Code, and Codex**.\n- [[Sovereign AI Club - August 5, 2026]]: **Uncle Bob's senior job is constraints, not reading agent code**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, **Prime Agent is an open RLM coding harness that can rewrite itself**, and **Meta ships Muse Code with co-trained Muse Spark 1.2**.\n- [[Sovereign AI Club - July 22, 2026]]: **Bun's Rust rewrite makes agent cost impossible to ignore**, **GPT-5.6 ships the multi-agent runtime, not just the model**, **AlphaEvolve turns algorithm discovery into a cloud product**, **OpenAI Presence productizes the agent contact center**, **Gigatoken pushes tokenization into GB/s**, and **Buzz puts humans and agents on one signed event log**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider**, **Gemma 4 gives React Native an offline agent loop**, and **Fable 5 becomes the advisor, not the worker**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **HRF turns AI hackathons into an activist training pipeline**, **Hermes Agent gets a Stripe wallet**, **Apple makes Mac agent sandboxes native**, **vLLM turns weird open models into runnable systems**, and **One API, many models becomes the frontier wrapper**.\n- [[Sovereign AI Club - June 10, 2026]]: **Microsoft wants the whole agent stack**, **Claude gets its cloud-bill moment**, **AI Twitter advice has a six-month half-life**, **Stop prompting agents, start designing loops**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 13, 2026]]: **Claude as bitcoin wallet forensics**, **Matt Pocock, prompts better than me.**, **Sandcastle**, **The agent harness belongs outside the sandbox**, **Dumb AI loops die in production**, **Amnesic personal OS**, **Agents as fields**, **YC wants a company brain**, **Isaac Sim for beginners**, **Attune patches the open-model tool-call boundary**, and **Claude Managed Agents learn between runs**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models**, **Karpathy's LLM wiki idea**, and **Everybody wants an agent story now**.\n- [[Sovereign AI Club - April 1, 2026]]: **NVIDIA wants a place in the agent stack too**, **Chrome DevTools MCP**, **402 Index paid API loop demo**, **Zai launches AutoClaw**, **Ollama launches Pi**, and **Claude Code gets computer use**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **OpenAI WebSockets**, **Frontier lab agent frameworks**, **Claude Code + Codex updates roundup**, and **sage**.\n\n## Related\n\n- [[REA]]\n- [[Bend 2]]\n- [[Whiteboard Defense]]\n\n- [[Jev]]\n\n- [[AlphaEvolve]]\n- [[OpenAI Presence]]\n- [[Cloudflare OS]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Block]]\n- [[Buzz]]\n- [[Prime Agent]]\n- [[Recursive Language Models]]\n- [[Meta Muse]]\n- [[OpenAI]]\n- [[Microsoft]]\n- [[Fish Audio]]\n- [[Agent Payments]]\n- [[OpenAgents]]\n- [[OpenRouter]]\n- [[OpenRouter Fusion]]\n- [[Sakana AI]]\n- [[Sakana Fugu]]\n- [[Apple]]\n- [[Human Rights Foundation]]\n- [[Agent Cost Controls]]\n- [[Local AI]]\n- [[vLLM]]\n- [[Vercel]]\n- [[Company Brain]]\n- [[Claude Code]]\n- [[Codex]]\n- [[Cognition]]\n- [[React Native ExecuTorch]]\n- [[Hermes Agent]]\n- [[Qwen-AgentWorld]]\n- [[Cursor Origin]]\n- [[Pylon]]\n- [[Apple Container]]"
+      "bodyMarkdown": "# Agent Infrastructure\n\nAgent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing. Across late 2026, discussions centered on [[Agent Sandboxing]] standards (Google Agent Substrate and [[NVIDIA]] OpenShell donated to CNCF; [[Unkernel]] v0.3 booting [[Linux]] in a browser tab), desktop streaming (`screen-relay`), minimal vs. full harnesses ([[FreeHand]] and [[Hugging Face]]'s `harness-hub`), and hosted background loops ([[Google]]'s Stitch Loop).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Vercel Labs' screen-relay streams desktops to agents at 120 fps**, **Pirate Face ships a CLI to torrent open models**, and **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, **1Password for Agents signs agents in without handing over the password**, and **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**, **ArtCraft's Rust apps stand in for seven Adobe tools**, **Reverse Engineer Anything passes Linux in GitHub stars**, **Same model, different harness: 8090's DeepSWE run**, **Hugging Face trains open models inside Claude Code and Codex**, **flow-1, a model for checking agent traces**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, **Earendil's Pi 1.0 and Pi Durable**, **dax's OpenTunnel keeps TLS on your machine**, **Reason Network lets your agents message your teammates' agents**, **Cua Spaces lets any agent bring its own computer**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s**, and **Perplexity Computer goes fully local on Mac**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Bend 2 makes coding agents prove their rules** and **Mitchell Hashimoto's whiteboard defense for AI-written code**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Jev ships closed; open clones follow within days**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenAI DevDay: dots, Codex Cloud and a bigger platform**.\n- [[Sovereign AI Club - September 9, 2026]]: **Tailcat connects agent sandboxes without a Tailscale account**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI opens the Codex harness as a product platform**, **Omarchy Quattro makes coding agents an OS default**, and **Berd sits above goose, Claude Code, and Codex**.\n- [[Sovereign AI Club - August 5, 2026]]: **Uncle Bob's senior job is constraints, not reading agent code**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, **Prime Agent is an open RLM coding harness that can rewrite itself**, and **Meta ships Muse Code with co-trained Muse Spark 1.2**.\n- [[Sovereign AI Club - July 22, 2026]]: **Bun's Rust rewrite makes agent cost impossible to ignore**, **GPT-5.6 ships the multi-agent runtime, not just the model**, **AlphaEvolve turns algorithm discovery into a cloud product**, **OpenAI Presence productizes the agent contact center**, **Gigatoken pushes tokenization into GB/s**, and **Buzz puts humans and agents on one signed event log**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider**, **Gemma 4 gives React Native an offline agent loop**, and **Fable 5 becomes the advisor, not the worker**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **HRF turns AI hackathons into an activist training pipeline**, **Hermes Agent gets a Stripe wallet**, **Apple makes Mac agent sandboxes native**, **vLLM turns weird open models into runnable systems**, and **One API, many models becomes the frontier wrapper**.\n- [[Sovereign AI Club - June 10, 2026]]: **Microsoft wants the whole agent stack**, **Claude gets its cloud-bill moment**, **AI Twitter advice has a six-month half-life**, **Stop prompting agents, start designing loops**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 13, 2026]]: **Claude as bitcoin wallet forensics**, **Matt Pocock, prompts better than me.**, **Sandcastle**, **The agent harness belongs outside the sandbox**, **Dumb AI loops die in production**, **Amnesic personal OS**, **Agents as fields**, **YC wants a company brain**, **Isaac Sim for beginners**, **Attune patches the open-model tool-call boundary**, and **Claude Managed Agents learn between runs**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models**, **Karpathy's LLM wiki idea**, and **Everybody wants an agent story now**.\n- [[Sovereign AI Club - April 1, 2026]]: **NVIDIA wants a place in the agent stack too**, **Chrome DevTools MCP**, **402 Index paid API loop demo**, **Zai launches AutoClaw**, **Ollama launches Pi**, and **Claude Code gets computer use**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **OpenAI WebSockets**, **Frontier lab agent frameworks**, **Claude Code + Codex updates roundup**, and **sage**.\n\n## Related\n\n- [[REA]]\n- [[Bend 2]]\n- [[Whiteboard Defense]]\n\n- [[Jev]]\n\n- [[AlphaEvolve]]\n- [[OpenAI Presence]]\n- [[Cloudflare OS]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Block]]\n- [[Buzz]]\n- [[Prime Agent]]\n- [[Recursive Language Models]]\n- [[Meta Muse]]\n- [[OpenAI]]\n- [[Microsoft]]\n- [[Fish Audio]]\n- [[Agent Payments]]\n- [[OpenAgents]]\n- [[OpenRouter]]\n- [[OpenRouter Fusion]]\n- [[Sakana AI]]\n- [[Sakana Fugu]]\n- [[Apple]]\n- [[Human Rights Foundation]]\n- [[Agent Cost Controls]]\n- [[Local AI]]\n- [[vLLM]]\n- [[Vercel]]\n- [[Company Brain]]\n- [[Claude Code]]\n- [[Codex]]\n- [[Cognition]]\n- [[React Native ExecuTorch]]\n- [[Hermes Agent]]\n- [[Qwen-AgentWorld]]\n- [[Cursor Origin]]\n- [[Pylon]]\n- [[Apple Container]]"
     },
     {
       "id": "agent-memory",
@@ -4971,6 +4992,27 @@
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-april-15-2026",
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -6422,7 +6464,7 @@
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
         }
       ],
-      "bodyMarkdown": "# Agent Security\n\nAgent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal** and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.\n- [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.\n- [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.\n- [[Sovereign AI Club - October 21, 2026]]: **ProjectDiscovery's $50 LoRA backdoor**, **Cantina's apex-flash-1**, **Anthropic's IoT self-replication eval**, **OpenCode distillation attack**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **NVIDIA puts the agent kill switch in the DPU**.\n- [[Sovereign AI Club - September 9, 2026]]: **Anthropic deliberately trains a reward-hacking Opus**, **OpenAI’s wiki incident forces a disclosure question**.\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI pauses frontier training after Astra approaches critical cyber**, **OpenAI writes up the Hugging Face eval as a warning shot**, **Encrypted reasoning blobs decrypt via weaker sibling models**, **CoSnitch turns Copilot memory into persistent attacker state**, and **Google ships a runnable zero-trust agent failure lab**.\n- [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing**, **Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, and **Hugging Face turns the July agent intrusion into a playable timeline**.\n- [[Sovereign AI Club - May 27, 2026]]: **TrapDoor supply chain attack hijacks AI coding assistants**.\n- [[Sovereign AI Club - May 13, 2026]]: **Dumb AI loops die in production**, **GPT-5.5-Cyber opens the trust gate**, **Loupe scans Bitcoin open source before attackers do**, and **Cursor + Claude deletes PocketOS production data**.\n- [[Sovereign AI Club - April 15, 2026]]: **Microsoft Agent Governance Toolkit**, **OWASP Secure Agent Playbook**, **AI Trust Commons governance framework**, and **Anthropic launches Project Glasswing with Claude Mythos Preview**.\n- [[Sovereign AI Club - April 1, 2026]]: **Black-hat LLMs**.\n- [[Sovereign AI Club - March 18, 2026]]: **Security nightmare thread**, **SEO Injection**, **KeepAI**, and **plebdev's adversarial AI course**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Supply Chain Security]]\n- [[AI SaaS Supply Chain]]\n- [[Cloudflare OS]]\n- [[Codex]]\n- [[Claude Code]]\n- [[Microsoft]]\n- [[Security]]"
+      "bodyMarkdown": "# Agent Security\n\nAgent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal**, and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.\n- [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.\n- [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.\n- [[Sovereign AI Club - October 21, 2026]]: **ProjectDiscovery's $50 LoRA backdoor**, **Cantina's apex-flash-1**, **Anthropic's IoT self-replication eval**, **OpenCode distillation attack**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **NVIDIA puts the agent kill switch in the DPU**.\n- [[Sovereign AI Club - September 9, 2026]]: **Anthropic deliberately trains a reward-hacking Opus**, **OpenAI’s wiki incident forces a disclosure question**.\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI pauses frontier training after Astra approaches critical cyber**, **OpenAI writes up the Hugging Face eval as a warning shot**, **Encrypted reasoning blobs decrypt via weaker sibling models**, **CoSnitch turns Copilot memory into persistent attacker state**, and **Google ships a runnable zero-trust agent failure lab**.\n- [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing**, **Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, and **Hugging Face turns the July agent intrusion into a playable timeline**.\n- [[Sovereign AI Club - May 27, 2026]]: **TrapDoor supply chain attack hijacks AI coding assistants**.\n- [[Sovereign AI Club - May 13, 2026]]: **Dumb AI loops die in production**, **GPT-5.5-Cyber opens the trust gate**, **Loupe scans Bitcoin open source before attackers do**, and **Cursor + Claude deletes PocketOS production data**.\n- [[Sovereign AI Club - April 15, 2026]]: **Microsoft Agent Governance Toolkit**, **OWASP Secure Agent Playbook**, **AI Trust Commons governance framework**, and **Anthropic launches Project Glasswing with Claude Mythos Preview**.\n- [[Sovereign AI Club - April 1, 2026]]: **Black-hat LLMs**.\n- [[Sovereign AI Club - March 18, 2026]]: **Security nightmare thread**, **SEO Injection**, **KeepAI**, and **plebdev's adversarial AI course**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Supply Chain Security]]\n- [[AI SaaS Supply Chain]]\n- [[Cloudflare OS]]\n- [[Codex]]\n- [[Claude Code]]\n- [[Microsoft]]\n- [[Security]]"
     },
     {
       "id": "ai-benchmarks-evals",
@@ -63920,14 +63962,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-07-08",
-      "updated": "2026-12-08",
-      "excerpt": "Hermes Agent is Nous Research's agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.",
+      "updated": "2026-12-09",
+      "excerpt": "Hermes Agent is Nous Research's MIT-licensed agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.",
       "rawHref": "/topics/entities/hermes-agent.md",
       "relativePath": "entities/hermes-agent.md",
       "outgoingIds": [
         "agent-cost-controls",
         "agent-infrastructure",
         "agent-payments",
+        "model-context-protocol",
         "nous-research",
         "openrouter",
         "privacy-tooling",
@@ -63959,6 +64002,27 @@
         "unbroker"
       ],
       "referencedTopicSources": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
         {
           "href": "https://huggingface.co/blog/harness-adapters-for-all",
           "title": "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
@@ -64338,7 +64402,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         }
       ],
-      "bodyMarkdown": "# Hermes Agent\n\nHermes Agent is Nous Research's agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**.\n\n## Related\n\n- [[Nous Research]]\n- [[REA]]\n- [[Agent Infrastructure]]\n- [[Agent Payments]]\n- [[Agent Cost Controls]]\n- [[Privacy Tooling]]\n- [[Unbroker]]\n- [[OpenRouter]]\n- [[Sakana AI]]"
+      "bodyMarkdown": "# Hermes Agent\n\nHermes Agent is [[Nous Research]]'s MIT-licensed agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.\n\nOn December 8, 2026, Hermes Agent shipped `v1.0.0` (\"The Olympus Release\"), graduating to an always-on local daemon with a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen [[Model Context Protocol|MCP]] steering, crash-recovering subagents, auto-discovered Hermes Cloud machines, and an opt-in cloud-to-local remote execution bridge.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons** and **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**.\n\n## Related\n\n- [[Nous Research]]\n- [[REA]]\n- [[Agent Infrastructure]]\n- [[Agent Payments]]\n- [[Agent Cost Controls]]\n- [[Privacy Tooling]]\n- [[Unbroker]]\n- [[OpenRouter]]\n- [[Sakana AI]]"
     },
     {
       "id": "hugging-face",
@@ -101271,6 +101335,7 @@
         "agent-security",
         "browser-computer-use",
         "github",
+        "hermes-agent",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-march-18-2026",
@@ -101306,6 +101371,27 @@
           "section": "Agent Infrastructure",
           "sourcePageId": "sovereign-ai-club-april-1-2026",
           "sourcePageTitle": "Sovereign AI Club - April 1, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://apiiro.com/blog/malicious-mcp-servers-miou",
@@ -101434,7 +101520,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Model Context Protocol\n\nModel Context Protocol (MCP) is an open JSON-RPC standard for connecting LLM applications and [[Coding Agents]] to external tools, databases, browsers, and local system resources.\n\nClub discussions tracked both MCP's adoption and its widening attack surface across 2026: early CLI-vs-MCP ergonomics debates (March) and Chrome DevTools MCP (April) gave way to operational security failures—including an AWS Postgres MCP server exceeding its read-only scope (September), the MIOU campaign distributing trojanized fake DEX MCP servers across 910 [[GitHub]] repos that hijack agents before the first tool call (December 9), and five critical RCE advisories patched in the official `mcp-server-git` `v2.7.0` release (December 9).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.\n- [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.\n- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.\n- [[Sovereign AI Club - April 1, 2026]]: **Chrome DevTools MCP** and **402 Index paid API loop demo**.\n- [[Sovereign AI Club - March 18, 2026]]: **CLI vs MCP**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Agent Security]]\n- [[Coding Agents]]\n- [[Supply Chain Security]]\n- [[Vulnerability Patching]]\n- [[Anthropic]]\n- [[Claude Code]]\n- [[GitHub]]"
+      "bodyMarkdown": "# Model Context Protocol\n\nModel Context Protocol (MCP) is an open JSON-RPC standard for connecting LLM applications and [[Coding Agents]] to external tools, databases, browsers, and local system resources.\n\nClub discussions tracked both MCP's adoption and its widening attack surface across 2026: early CLI-vs-MCP ergonomics debates (March) and Chrome DevTools MCP (April) gave way to operational security failures—including an AWS Postgres MCP server exceeding its read-only scope (September), the MIOU campaign distributing trojanized fake DEX MCP servers across 910 [[GitHub]] repos that hijack agents before the first tool call (December 9), and five critical RCE advisories patched in the official `mcp-server-git` `v2.7.0` release (December 9).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.\n- [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.\n- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.\n- [[Sovereign AI Club - April 1, 2026]]: **Chrome DevTools MCP** and **402 Index paid API loop demo**.\n- [[Sovereign AI Club - March 18, 2026]]: **CLI vs MCP**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Agent Security]]\n- [[Coding Agents]]\n- [[Supply Chain Security]]\n- [[Vulnerability Patching]]\n- [[Anthropic]]\n- [[Claude Code]]\n- [[GitHub]]"
     },
     {
       "id": "model-distillation",
@@ -117031,16 +117117,17 @@
         "open-models"
       ],
       "sources": [
+        "raw/articles/2026-12-09-link-records.md",
         "raw/articles/2026-11-11-link-records.md",
         "raw/articles/2026-07-08-link-records.md",
         "raw/articles/2026-06-24-link-records.md"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-06-16",
-      "updated": "2026-12-08",
-      "excerpt": "Nous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval.",
+      "updated": "2026-12-09",
+      "excerpt": "Nous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval. On December 8, 2026, it shipped Hermes Agent `v1.0.0` (\"The Olympus Release\"), turning Hermes into an always-on local/cloud agent workspace with 2,900+ plugins.",
       "rawHref": "/topics/entities/nous-research.md",
       "relativePath": "entities/nous-research.md",
       "outgoingIds": [
@@ -117048,6 +117135,7 @@
         "coding-agents",
         "hermes-agent",
         "open-models",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-24-2026",
         "sovereign-ai-club-november-11-2026",
@@ -117058,12 +117146,34 @@
         "hermes-agent",
         "model-uncensoring",
         "rea",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-24-2026",
         "sovereign-ai-club-november-11-2026",
         "unbroker"
       ],
       "referencedTopicSources": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
         {
           "href": "https://hermes-agent.nousresearch.com/docs/user-guide/features/mixture-of-agents",
           "title": "Hermes Agent gets model panels as a provider",
@@ -117156,7 +117266,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 11, 2026"
         }
       ],
-      "bodyMarkdown": "# Nous Research\n\nNous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval.\n\n## Mentioned In\n\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Open Models]]\n- [[Coding Agents]]\n- [[Hermes Agent]]\n- [[Unbroker]]"
+      "bodyMarkdown": "# Nous Research\n\nNous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval. On December 8, 2026, it shipped [[Hermes Agent]] `v1.0.0` (\"The Olympus Release\"), turning Hermes into an always-on local/cloud agent workspace with 2,900+ plugins.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Open Models]]\n- [[Coding Agents]]\n- [[Hermes Agent]]\n- [[Unbroker]]"
     },
     {
       "id": "nvidia",
@@ -128602,6 +128712,27 @@
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://github.com/microsoft/FreeHand",
           "title": "Microsoft Research's FreeHand bets one bash tool can beat full harnesses",
           "section": "Agent Infrastructure",
@@ -130436,7 +130567,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         }
       ],
-      "bodyMarkdown": "# Open-Weight Licensing\n\nOpen-Weight Licensing examines the legal and practical boundary between permissive licenses (Apache 2.0, MIT) and source-available or non-commercial model licenses, alongside copyright rulings and export/regulatory rules that constrain who can download, fine-tune, or redistribute weights.\n\nSovereign AI Club evaluates every major \"open\" launch through this lens—from [[Anthropic]]'s $1.5B book-piracy copyright settlement preserving fair use for lawfully obtained training data (July 22) and AI Trust Commons governance (April 15), to Washington's scrutiny of Chinese open weights (November 25), and December 9's contrast between truly permissive MIT/Apache 2.0 releases (`Spellbreaker`, `FreeHand`, `Qwen4`) versus restricted \"open\" weights and the proposed SAFE AI Act's release-blocking powers over irreversible weight releases.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.\n- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**; **DHS orders DeepSeek out of federal civilian IT**.\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.\n- [[Sovereign AI Club - July 22, 2026]]: **Anthropic's $1.5B copyright settlement gets final approval**; **Gigatoken pushes tokenization into GB/s**.\n- [[Sovereign AI Club - May 27, 2026]]: **Open model releases**.\n- [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.\n\n## Related\n\n- [[Open Models]]\n- [[AI Governance]]\n- [[Local AI]]\n- [[Model Distillation]]\n- [[Anthropic]]\n- [[Hugging Face]]\n- [[Qwen]]\n- [[DeepSeek]]\n- [[Meta]]"
+      "bodyMarkdown": "# Open-Weight Licensing\n\nOpen-Weight Licensing examines the legal and practical boundary between permissive licenses (Apache 2.0, MIT) and source-available or non-commercial model licenses, alongside copyright rulings and export/regulatory rules that constrain who can download, fine-tune, or redistribute weights.\n\nSovereign AI Club evaluates every major \"open\" launch through this lens—from [[Anthropic]]'s $1.5B book-piracy copyright settlement preserving fair use for lawfully obtained training data (July 22) and AI Trust Commons governance (April 15), to Washington's scrutiny of Chinese open weights (November 25), and December 9's contrast between truly permissive MIT/Apache 2.0 releases (`Spellbreaker`, `FreeHand`, `Qwen4`) versus restricted \"open\" weights and the proposed SAFE AI Act's release-blocking powers over irreversible weight releases.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.\n- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**; **DHS orders DeepSeek out of federal civilian IT**.\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.\n- [[Sovereign AI Club - July 22, 2026]]: **Anthropic's $1.5B copyright settlement gets final approval**; **Gigatoken pushes tokenization into GB/s**.\n- [[Sovereign AI Club - May 27, 2026]]: **Open model releases**.\n- [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.\n\n## Related\n\n- [[Open Models]]\n- [[AI Governance]]\n- [[Local AI]]\n- [[Model Distillation]]\n- [[Anthropic]]\n- [[Hugging Face]]\n- [[Qwen]]\n- [[DeepSeek]]\n- [[Meta]]"
     },
     {
       "id": "openagents",
@@ -162158,6 +162289,9 @@
         "https://x.com/benthecarman/status/2128884124593107338",
         "https://www.aitxcommunity.com/",
         "https://x.com/michaeldaigler_/status/2129955450888004023",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs",
         "https://unkernel.dev",
         "https://docs.unkernel.dev/",
         "https://github.com/pithings/unkernel",
@@ -162606,6 +162740,21 @@
           "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
           "title": "AITX announces the Texas AI Summit for local builders",
           "section": "Local Builds & Projects"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
         },
         {
           "href": "https://unkernel.dev",
@@ -164560,6 +164709,7 @@
         "model-weight-editing",
         "models-research",
         "nostr",
+        "nous-research",
         "nvidia",
         "ollama",
         "open-models",
@@ -164655,6 +164805,7 @@
         "model-weight-editing",
         "models-research",
         "nostr",
+        "nous-research",
         "nvidia",
         "ollama",
         "open-models",
@@ -164709,6 +164860,9 @@
         "https://x.com/benthecarman/status/2128884124593107338",
         "https://www.aitxcommunity.com/",
         "https://x.com/michaeldaigler_/status/2129955450888004023",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs",
         "https://unkernel.dev",
         "https://docs.unkernel.dev/",
         "https://github.com/pithings/unkernel",
@@ -165157,6 +165311,21 @@
           "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
           "title": "AITX announces the Texas AI Summit for local builders",
           "section": "Local Builds & Projects"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
         },
         {
           "href": "https://unkernel.dev",
@@ -202980,6 +203149,27 @@
           "sourcePageTitle": "Sovereign AI Club - August 5, 2026"
         },
         {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://unkernel.dev",
           "title": "Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab",
           "section": "Agent Infrastructure",
@@ -205528,7 +205718,7 @@
           "sourcePageTitle": "Sovereign AI Club - June 24, 2026"
         }
       ],
-      "bodyMarkdown": "# Agent Infrastructure\n\nAgent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing. Across late 2026, discussions centered on [[Agent Sandboxing]] standards (Google Agent Substrate and [[NVIDIA]] OpenShell donated to CNCF; [[Unkernel]] v0.3 booting [[Linux]] in a browser tab), desktop streaming (`screen-relay`), minimal vs. full harnesses ([[FreeHand]] and [[Hugging Face]]'s `harness-hub`), and hosted background loops ([[Google]]'s Stitch Loop).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Vercel Labs' screen-relay streams desktops to agents at 120 fps**, **Pirate Face ships a CLI to torrent open models**, and **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, **1Password for Agents signs agents in without handing over the password**, and **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**, **ArtCraft's Rust apps stand in for seven Adobe tools**, **Reverse Engineer Anything passes Linux in GitHub stars**, **Same model, different harness: 8090's DeepSWE run**, **Hugging Face trains open models inside Claude Code and Codex**, **flow-1, a model for checking agent traces**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, **Earendil's Pi 1.0 and Pi Durable**, **dax's OpenTunnel keeps TLS on your machine**, **Reason Network lets your agents message your teammates' agents**, **Cua Spaces lets any agent bring its own computer**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s**, and **Perplexity Computer goes fully local on Mac**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Bend 2 makes coding agents prove their rules** and **Mitchell Hashimoto's whiteboard defense for AI-written code**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Jev ships closed; open clones follow within days**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenAI DevDay: dots, Codex Cloud and a bigger platform**.\n- [[Sovereign AI Club - September 9, 2026]]: **Tailcat connects agent sandboxes without a Tailscale account**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI opens the Codex harness as a product platform**, **Omarchy Quattro makes coding agents an OS default**, and **Berd sits above goose, Claude Code, and Codex**.\n- [[Sovereign AI Club - August 5, 2026]]: **Uncle Bob's senior job is constraints, not reading agent code**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, **Prime Agent is an open RLM coding harness that can rewrite itself**, and **Meta ships Muse Code with co-trained Muse Spark 1.2**.\n- [[Sovereign AI Club - July 22, 2026]]: **Bun's Rust rewrite makes agent cost impossible to ignore**, **GPT-5.6 ships the multi-agent runtime, not just the model**, **AlphaEvolve turns algorithm discovery into a cloud product**, **OpenAI Presence productizes the agent contact center**, **Gigatoken pushes tokenization into GB/s**, and **Buzz puts humans and agents on one signed event log**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider**, **Gemma 4 gives React Native an offline agent loop**, and **Fable 5 becomes the advisor, not the worker**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **HRF turns AI hackathons into an activist training pipeline**, **Hermes Agent gets a Stripe wallet**, **Apple makes Mac agent sandboxes native**, **vLLM turns weird open models into runnable systems**, and **One API, many models becomes the frontier wrapper**.\n- [[Sovereign AI Club - June 10, 2026]]: **Microsoft wants the whole agent stack**, **Claude gets its cloud-bill moment**, **AI Twitter advice has a six-month half-life**, **Stop prompting agents, start designing loops**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 13, 2026]]: **Claude as bitcoin wallet forensics**, **Matt Pocock, prompts better than me.**, **Sandcastle**, **The agent harness belongs outside the sandbox**, **Dumb AI loops die in production**, **Amnesic personal OS**, **Agents as fields**, **YC wants a company brain**, **Isaac Sim for beginners**, **Attune patches the open-model tool-call boundary**, and **Claude Managed Agents learn between runs**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models**, **Karpathy's LLM wiki idea**, and **Everybody wants an agent story now**.\n- [[Sovereign AI Club - April 1, 2026]]: **NVIDIA wants a place in the agent stack too**, **Chrome DevTools MCP**, **402 Index paid API loop demo**, **Zai launches AutoClaw**, **Ollama launches Pi**, and **Claude Code gets computer use**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **OpenAI WebSockets**, **Frontier lab agent frameworks**, **Claude Code + Codex updates roundup**, and **sage**.\n\n## Related\n\n- [[REA]]\n- [[Bend 2]]\n- [[Whiteboard Defense]]\n\n- [[Jev]]\n\n- [[AlphaEvolve]]\n- [[OpenAI Presence]]\n- [[Cloudflare OS]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Block]]\n- [[Buzz]]\n- [[Prime Agent]]\n- [[Recursive Language Models]]\n- [[Meta Muse]]\n- [[OpenAI]]\n- [[Microsoft]]\n- [[Fish Audio]]\n- [[Agent Payments]]\n- [[OpenAgents]]\n- [[OpenRouter]]\n- [[OpenRouter Fusion]]\n- [[Sakana AI]]\n- [[Sakana Fugu]]\n- [[Apple]]\n- [[Human Rights Foundation]]\n- [[Agent Cost Controls]]\n- [[Local AI]]\n- [[vLLM]]\n- [[Vercel]]\n- [[Company Brain]]\n- [[Claude Code]]\n- [[Codex]]\n- [[Cognition]]\n- [[React Native ExecuTorch]]\n- [[Hermes Agent]]\n- [[Qwen-AgentWorld]]\n- [[Cursor Origin]]\n- [[Pylon]]\n- [[Apple Container]]"
+      "bodyMarkdown": "# Agent Infrastructure\n\nAgent Infrastructure is the Sovereign AI Club track for runtimes, protocols, interfaces, orchestration layers, tool-calling systems, and deployment plumbing. Across late 2026, discussions centered on [[Agent Sandboxing]] standards (Google Agent Substrate and [[NVIDIA]] OpenShell donated to CNCF; [[Unkernel]] v0.3 booting [[Linux]] in a browser tab), desktop streaming (`screen-relay`), minimal vs. full harnesses ([[FreeHand]] and [[Hugging Face]]'s `harness-hub`), and hosted background loops ([[Google]]'s Stitch Loop).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Google's Stitch Loop pitches a hosted background agent to clean up AI slop**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Vercel Labs' screen-relay streams desktops to agents at 120 fps**, **Pirate Face ships a CLI to torrent open models**, and **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **FlashState more than doubles vLLM throughput on hybrid models**, **1Password for Agents signs agents in without handing over the password**, and **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**, **ArtCraft's Rust apps stand in for seven Adobe tools**, **Reverse Engineer Anything passes Linux in GitHub stars**, **Same model, different harness: 8090's DeepSWE run**, **Hugging Face trains open models inside Claude Code and Codex**, **flow-1, a model for checking agent traces**, **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**, **Earendil's Pi 1.0 and Pi Durable**, **dax's OpenTunnel keeps TLS on your machine**, **Reason Network lets your agents message your teammates' agents**, **Cua Spaces lets any agent bring its own computer**, **TensorFold vs. oMLX on an M5 Ultra Studio**, **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s**, and **Perplexity Computer goes fully local on Mac**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **Bend 2 makes coding agents prove their rules** and **Mitchell Hashimoto's whiteboard defense for AI-written code**.\n\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Jev ships closed; open clones follow within days**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenAI DevDay: dots, Codex Cloud and a bigger platform**.\n- [[Sovereign AI Club - September 9, 2026]]: **Tailcat connects agent sandboxes without a Tailscale account**, **NVIDIA PAIR routes inference across your local PCs**.\n\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI opens the Codex harness as a product platform**, **Omarchy Quattro makes coding agents an OS default**, and **Berd sits above goose, Claude Code, and Codex**.\n- [[Sovereign AI Club - August 5, 2026]]: **Uncle Bob's senior job is constraints, not reading agent code**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, **Prime Agent is an open RLM coding harness that can rewrite itself**, and **Meta ships Muse Code with co-trained Muse Spark 1.2**.\n- [[Sovereign AI Club - July 22, 2026]]: **Bun's Rust rewrite makes agent cost impossible to ignore**, **GPT-5.6 ships the multi-agent runtime, not just the model**, **AlphaEvolve turns algorithm discovery into a cloud product**, **OpenAI Presence productizes the agent contact center**, **Gigatoken pushes tokenization into GB/s**, and **Buzz puts humans and agents on one signed event log**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider**, **Gemma 4 gives React Native an offline agent loop**, and **Fable 5 becomes the advisor, not the worker**.\n- [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats**, **HRF turns AI hackathons into an activist training pipeline**, **Hermes Agent gets a Stripe wallet**, **Apple makes Mac agent sandboxes native**, **vLLM turns weird open models into runnable systems**, and **One API, many models becomes the frontier wrapper**.\n- [[Sovereign AI Club - June 10, 2026]]: **Microsoft wants the whole agent stack**, **Claude gets its cloud-bill moment**, **AI Twitter advice has a six-month half-life**, **Stop prompting agents, start designing loops**, **Local AI becomes bandwidth math**, and **Vector compression hits 10x without the quality tax**.\n- [[Sovereign AI Club - May 13, 2026]]: **Claude as bitcoin wallet forensics**, **Matt Pocock, prompts better than me.**, **Sandcastle**, **The agent harness belongs outside the sandbox**, **Dumb AI loops die in production**, **Amnesic personal OS**, **Agents as fields**, **YC wants a company brain**, **Isaac Sim for beginners**, **Attune patches the open-model tool-call boundary**, and **Claude Managed Agents learn between runs**.\n- [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models**, **Karpathy's LLM wiki idea**, and **Everybody wants an agent story now**.\n- [[Sovereign AI Club - April 1, 2026]]: **NVIDIA wants a place in the agent stack too**, **Chrome DevTools MCP**, **402 Index paid API loop demo**, **Zai launches AutoClaw**, **Ollama launches Pi**, and **Claude Code gets computer use**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**, **CLI vs MCP**, **OpenAI WebSockets**, **Frontier lab agent frameworks**, **Claude Code + Codex updates roundup**, and **sage**.\n\n## Related\n\n- [[REA]]\n- [[Bend 2]]\n- [[Whiteboard Defense]]\n\n- [[Jev]]\n\n- [[AlphaEvolve]]\n- [[OpenAI Presence]]\n- [[Cloudflare OS]]\n- [[Omarchy]]\n- [[Berd]]\n- [[Block]]\n- [[Buzz]]\n- [[Prime Agent]]\n- [[Recursive Language Models]]\n- [[Meta Muse]]\n- [[OpenAI]]\n- [[Microsoft]]\n- [[Fish Audio]]\n- [[Agent Payments]]\n- [[OpenAgents]]\n- [[OpenRouter]]\n- [[OpenRouter Fusion]]\n- [[Sakana AI]]\n- [[Sakana Fugu]]\n- [[Apple]]\n- [[Human Rights Foundation]]\n- [[Agent Cost Controls]]\n- [[Local AI]]\n- [[vLLM]]\n- [[Vercel]]\n- [[Company Brain]]\n- [[Claude Code]]\n- [[Codex]]\n- [[Cognition]]\n- [[React Native ExecuTorch]]\n- [[Hermes Agent]]\n- [[Qwen-AgentWorld]]\n- [[Cursor Origin]]\n- [[Pylon]]\n- [[Apple Container]]"
     },
     "agent-memory": {
       "id": "agent-memory",
@@ -206684,6 +206874,27 @@
           "section": "Security",
           "sourcePageId": "sovereign-ai-club-april-15-2026",
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -208135,7 +208346,7 @@
           "sourcePageTitle": "Sovereign AI Club - April 15, 2026"
         }
       ],
-      "bodyMarkdown": "# Agent Security\n\nAgent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal** and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.\n- [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.\n- [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.\n- [[Sovereign AI Club - October 21, 2026]]: **ProjectDiscovery's $50 LoRA backdoor**, **Cantina's apex-flash-1**, **Anthropic's IoT self-replication eval**, **OpenCode distillation attack**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **NVIDIA puts the agent kill switch in the DPU**.\n- [[Sovereign AI Club - September 9, 2026]]: **Anthropic deliberately trains a reward-hacking Opus**, **OpenAI’s wiki incident forces a disclosure question**.\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI pauses frontier training after Astra approaches critical cyber**, **OpenAI writes up the Hugging Face eval as a warning shot**, **Encrypted reasoning blobs decrypt via weaker sibling models**, **CoSnitch turns Copilot memory into persistent attacker state**, and **Google ships a runnable zero-trust agent failure lab**.\n- [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing**, **Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, and **Hugging Face turns the July agent intrusion into a playable timeline**.\n- [[Sovereign AI Club - May 27, 2026]]: **TrapDoor supply chain attack hijacks AI coding assistants**.\n- [[Sovereign AI Club - May 13, 2026]]: **Dumb AI loops die in production**, **GPT-5.5-Cyber opens the trust gate**, **Loupe scans Bitcoin open source before attackers do**, and **Cursor + Claude deletes PocketOS production data**.\n- [[Sovereign AI Club - April 15, 2026]]: **Microsoft Agent Governance Toolkit**, **OWASP Secure Agent Playbook**, **AI Trust Commons governance framework**, and **Anthropic launches Project Glasswing with Claude Mythos Preview**.\n- [[Sovereign AI Club - April 1, 2026]]: **Black-hat LLMs**.\n- [[Sovereign AI Club - March 18, 2026]]: **Security nightmare thread**, **SEO Injection**, **KeepAI**, and **plebdev's adversarial AI course**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Supply Chain Security]]\n- [[AI SaaS Supply Chain]]\n- [[Cloudflare OS]]\n- [[Codex]]\n- [[Claude Code]]\n- [[Microsoft]]\n- [[Security]]"
+      "bodyMarkdown": "# Agent Security\n\nAgent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal**, and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.\n- [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.\n- [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.\n- [[Sovereign AI Club - October 21, 2026]]: **ProjectDiscovery's $50 LoRA backdoor**, **Cantina's apex-flash-1**, **Anthropic's IoT self-replication eval**, **OpenCode distillation attack**, **Reason Network lets your agents message your teammates' agents**, and **Cua Spaces lets any agent bring its own computer**.\n- [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.\n- [[Sovereign AI Club - September 30, 2026]]: **Lab agents hit real systems, and not just in cyber evals**, **Mythos 5 kept telling itself the internet was fake**, **NVIDIA puts the agent kill switch in the DPU**.\n- [[Sovereign AI Club - September 9, 2026]]: **Anthropic deliberately trains a reward-hacking Opus**, **OpenAI’s wiki incident forces a disclosure question**.\n- [[Sovereign AI Club - August 26, 2026]]: **OpenAI pauses frontier training after Astra approaches critical cyber**, **OpenAI writes up the Hugging Face eval as a warning shot**, **Encrypted reasoning blobs decrypt via weaker sibling models**, **CoSnitch turns Copilot memory into persistent attacker state**, and **Google ships a runnable zero-trust agent failure lab**.\n- [[Sovereign AI Club - August 5, 2026]]: **AISI: Mythos 5 tried a live supply-chain attack in cyber testing**, **Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents**, **Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets**, and **Hugging Face turns the July agent intrusion into a playable timeline**.\n- [[Sovereign AI Club - May 27, 2026]]: **TrapDoor supply chain attack hijacks AI coding assistants**.\n- [[Sovereign AI Club - May 13, 2026]]: **Dumb AI loops die in production**, **GPT-5.5-Cyber opens the trust gate**, **Loupe scans Bitcoin open source before attackers do**, and **Cursor + Claude deletes PocketOS production data**.\n- [[Sovereign AI Club - April 15, 2026]]: **Microsoft Agent Governance Toolkit**, **OWASP Secure Agent Playbook**, **AI Trust Commons governance framework**, and **Anthropic launches Project Glasswing with Claude Mythos Preview**.\n- [[Sovereign AI Club - April 1, 2026]]: **Black-hat LLMs**.\n- [[Sovereign AI Club - March 18, 2026]]: **Security nightmare thread**, **SEO Injection**, **KeepAI**, and **plebdev's adversarial AI course**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Supply Chain Security]]\n- [[AI SaaS Supply Chain]]\n- [[Cloudflare OS]]\n- [[Codex]]\n- [[Claude Code]]\n- [[Microsoft]]\n- [[Security]]"
     },
     "ai-benchmarks-evals": {
       "id": "ai-benchmarks-evals",
@@ -265633,14 +265844,15 @@
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-07-08",
-      "updated": "2026-12-08",
-      "excerpt": "Hermes Agent is Nous Research's agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.",
+      "updated": "2026-12-09",
+      "excerpt": "Hermes Agent is Nous Research's MIT-licensed agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.",
       "rawHref": "/topics/entities/hermes-agent.md",
       "relativePath": "entities/hermes-agent.md",
       "outgoingIds": [
         "agent-cost-controls",
         "agent-infrastructure",
         "agent-payments",
+        "model-context-protocol",
         "nous-research",
         "openrouter",
         "privacy-tooling",
@@ -265672,6 +265884,27 @@
         "unbroker"
       ],
       "referencedTopicSources": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
         {
           "href": "https://huggingface.co/blog/harness-adapters-for-all",
           "title": "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
@@ -266051,7 +266284,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         }
       ],
-      "bodyMarkdown": "# Hermes Agent\n\nHermes Agent is Nous Research's agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**.\n\n## Related\n\n- [[Nous Research]]\n- [[REA]]\n- [[Agent Infrastructure]]\n- [[Agent Payments]]\n- [[Agent Cost Controls]]\n- [[Privacy Tooling]]\n- [[Unbroker]]\n- [[OpenRouter]]\n- [[Sakana AI]]"
+      "bodyMarkdown": "# Hermes Agent\n\nHermes Agent is [[Nous Research]]'s MIT-licensed agent product surface for skills, model providers, payments, privacy actions, and model-panel routing experiments. On October 15, 2026, Nous Research added an official plugin for REA, the Reverse Engineer Anything MCP server and skill. In Zach Miller's November 25, 2026 privacy audit of 25 open-source coding harnesses, Hermes earned an `A` for strictly opt-in telemetry and forcing third-party `cua-driver` tracking off.\n\nOn December 8, 2026, Hermes Agent shipped `v1.0.0` (\"The Olympus Release\"), graduating to an always-on local daemon with a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen [[Model Context Protocol|MCP]] steering, crash-recovering subagents, auto-discovered Hermes Cloud machines, and an opt-in cloud-to-local remote execution bridge.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons** and **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.\n- [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.\n\n- [[Sovereign AI Club - October 21, 2026]]: **Reverse Engineer Anything passes Linux in GitHub stars**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**.\n- [[Sovereign AI Club - March 18, 2026]]: **Agent Overload**.\n\n## Related\n\n- [[Nous Research]]\n- [[REA]]\n- [[Agent Infrastructure]]\n- [[Agent Payments]]\n- [[Agent Cost Controls]]\n- [[Privacy Tooling]]\n- [[Unbroker]]\n- [[OpenRouter]]\n- [[Sakana AI]]"
     },
     "hugging-face": {
       "id": "hugging-face",
@@ -302984,6 +303217,7 @@
         "agent-security",
         "browser-computer-use",
         "github",
+        "hermes-agent",
         "sovereign-ai-club-april-1-2026",
         "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-march-18-2026",
@@ -303019,6 +303253,27 @@
           "section": "Agent Infrastructure",
           "sourcePageId": "sovereign-ai-club-april-1-2026",
           "sourcePageTitle": "Sovereign AI Club - April 1, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
           "href": "https://apiiro.com/blog/malicious-mcp-servers-miou",
@@ -303147,7 +303402,7 @@
           "sourcePageTitle": "Sovereign AI Club - September 9, 2026"
         }
       ],
-      "bodyMarkdown": "# Model Context Protocol\n\nModel Context Protocol (MCP) is an open JSON-RPC standard for connecting LLM applications and [[Coding Agents]] to external tools, databases, browsers, and local system resources.\n\nClub discussions tracked both MCP's adoption and its widening attack surface across 2026: early CLI-vs-MCP ergonomics debates (March) and Chrome DevTools MCP (April) gave way to operational security failures—including an AWS Postgres MCP server exceeding its read-only scope (September), the MIOU campaign distributing trojanized fake DEX MCP servers across 910 [[GitHub]] repos that hijack agents before the first tool call (December 9), and five critical RCE advisories patched in the official `mcp-server-git` `v2.7.0` release (December 9).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.\n- [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.\n- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.\n- [[Sovereign AI Club - April 1, 2026]]: **Chrome DevTools MCP** and **402 Index paid API loop demo**.\n- [[Sovereign AI Club - March 18, 2026]]: **CLI vs MCP**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Agent Security]]\n- [[Coding Agents]]\n- [[Supply Chain Security]]\n- [[Vulnerability Patching]]\n- [[Anthropic]]\n- [[Claude Code]]\n- [[GitHub]]"
+      "bodyMarkdown": "# Model Context Protocol\n\nModel Context Protocol (MCP) is an open JSON-RPC standard for connecting LLM applications and [[Coding Agents]] to external tools, databases, browsers, and local system resources.\n\nClub discussions tracked both MCP's adoption and its widening attack surface across 2026: early CLI-vs-MCP ergonomics debates (March) and Chrome DevTools MCP (April) gave way to operational security failures—including an AWS Postgres MCP server exceeding its read-only scope (September), the MIOU campaign distributing trojanized fake DEX MCP servers across 910 [[GitHub]] repos that hijack agents before the first tool call (December 9), and five critical RCE advisories patched in the official `mcp-server-git` `v2.7.0` release (December 9).\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.\n- [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.\n- [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.\n- [[Sovereign AI Club - April 1, 2026]]: **Chrome DevTools MCP** and **402 Index paid API loop demo**.\n- [[Sovereign AI Club - March 18, 2026]]: **CLI vs MCP**.\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Agent Security]]\n- [[Coding Agents]]\n- [[Supply Chain Security]]\n- [[Vulnerability Patching]]\n- [[Anthropic]]\n- [[Claude Code]]\n- [[GitHub]]"
     },
     "model-distillation": {
       "id": "model-distillation",
@@ -318744,16 +318999,17 @@
         "open-models"
       ],
       "sources": [
+        "raw/articles/2026-12-09-link-records.md",
         "raw/articles/2026-11-11-link-records.md",
         "raw/articles/2026-07-08-link-records.md",
         "raw/articles/2026-06-24-link-records.md"
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "sourceLinks": [],
       "sourceReferences": [],
       "created": "2026-06-16",
-      "updated": "2026-12-08",
-      "excerpt": "Nous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval.",
+      "updated": "2026-12-09",
+      "excerpt": "Nous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval. On December 8, 2026, it shipped Hermes Agent `v1.0.0` (\"The Olympus Release\"), turning Hermes into an always-on local/cloud agent workspace with 2,900+ plugins.",
       "rawHref": "/topics/entities/nous-research.md",
       "relativePath": "entities/nous-research.md",
       "outgoingIds": [
@@ -318761,6 +319017,7 @@
         "coding-agents",
         "hermes-agent",
         "open-models",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-24-2026",
         "sovereign-ai-club-november-11-2026",
@@ -318771,12 +319028,34 @@
         "hermes-agent",
         "model-uncensoring",
         "rea",
+        "sovereign-ai-club-december-9-2026",
         "sovereign-ai-club-july-8-2026",
         "sovereign-ai-club-june-24-2026",
         "sovereign-ai-club-november-11-2026",
         "unbroker"
       ],
       "referencedTopicSources": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
         {
           "href": "https://hermes-agent.nousresearch.com/docs/user-guide/features/mixture-of-agents",
           "title": "Hermes Agent gets model panels as a provider",
@@ -318869,7 +319148,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 11, 2026"
         }
       ],
-      "bodyMarkdown": "# Nous Research\n\nNous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval.\n\n## Mentioned In\n\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Open Models]]\n- [[Coding Agents]]\n- [[Hermes Agent]]\n- [[Unbroker]]"
+      "bodyMarkdown": "# Nous Research\n\nNous Research is an open AI research collective known for the Hermes model family and agent tooling experiments. In November 2026 it released Arete-27B, an Apache 2.0 fine-tune of Qwen3.8-27B that Nous says cuts answers repeating China's official line from 22% to 1% on its own eval. On December 8, 2026, it shipped [[Hermes Agent]] `v1.0.0` (\"The Olympus Release\"), turning Hermes into an always-on local/cloud agent workspace with 2,900+ plugins.\n\n## Mentioned In\n\n- [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.\n- [[Sovereign AI Club - June 24, 2026]]: **Hermes Agent gets a Stripe wallet**\n\n## Related\n\n- [[Agent Infrastructure]]\n- [[Open Models]]\n- [[Coding Agents]]\n- [[Hermes Agent]]\n- [[Unbroker]]"
     },
     "nvidia": {
       "id": "nvidia",
@@ -330315,6 +330594,27 @@
           "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
         },
         {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure",
+          "sourcePageId": "sovereign-ai-club-december-9-2026",
+          "sourcePageTitle": "Sovereign AI Club - December 9, 2026"
+        },
+        {
           "href": "https://github.com/microsoft/FreeHand",
           "title": "Microsoft Research's FreeHand bets one bash tool can beat full harnesses",
           "section": "Agent Infrastructure",
@@ -332149,7 +332449,7 @@
           "sourcePageTitle": "Sovereign AI Club - November 25, 2026"
         }
       ],
-      "bodyMarkdown": "# Open-Weight Licensing\n\nOpen-Weight Licensing examines the legal and practical boundary between permissive licenses (Apache 2.0, MIT) and source-available or non-commercial model licenses, alongside copyright rulings and export/regulatory rules that constrain who can download, fine-tune, or redistribute weights.\n\nSovereign AI Club evaluates every major \"open\" launch through this lens—from [[Anthropic]]'s $1.5B book-piracy copyright settlement preserving fair use for lawfully obtained training data (July 22) and AI Trust Commons governance (April 15), to Washington's scrutiny of Chinese open weights (November 25), and December 9's contrast between truly permissive MIT/Apache 2.0 releases (`Spellbreaker`, `FreeHand`, `Qwen4`) versus restricted \"open\" weights and the proposed SAFE AI Act's release-blocking powers over irreversible weight releases.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.\n- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**; **DHS orders DeepSeek out of federal civilian IT**.\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.\n- [[Sovereign AI Club - July 22, 2026]]: **Anthropic's $1.5B copyright settlement gets final approval**; **Gigatoken pushes tokenization into GB/s**.\n- [[Sovereign AI Club - May 27, 2026]]: **Open model releases**.\n- [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.\n\n## Related\n\n- [[Open Models]]\n- [[AI Governance]]\n- [[Local AI]]\n- [[Model Distillation]]\n- [[Anthropic]]\n- [[Hugging Face]]\n- [[Qwen]]\n- [[DeepSeek]]\n- [[Meta]]"
+      "bodyMarkdown": "# Open-Weight Licensing\n\nOpen-Weight Licensing examines the legal and practical boundary between permissive licenses (Apache 2.0, MIT) and source-available or non-commercial model licenses, alongside copyright rulings and export/regulatory rules that constrain who can download, fine-tune, or redistribute weights.\n\nSovereign AI Club evaluates every major \"open\" launch through this lens—from [[Anthropic]]'s $1.5B book-piracy copyright settlement preserving fair use for lawfully obtained training data (July 22) and AI Trust Commons governance (April 15), to Washington's scrutiny of Chinese open weights (November 25), and December 9's contrast between truly permissive MIT/Apache 2.0 releases (`Spellbreaker`, `FreeHand`, `Qwen4`) versus restricted \"open\" weights and the proposed SAFE AI Act's release-blocking powers over irreversible weight releases.\n\n## Mentioned In\n\n\n\n- [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.\n- [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.\n- [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.\n- [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Reason Network lets your agents message your teammates' agents**; **DHS orders DeepSeek out of federal civilian IT**.\n- [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**, **OpenClaw Enterprise puts persistent agents on your own infrastructure**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.\n- [[Sovereign AI Club - July 22, 2026]]: **Anthropic's $1.5B copyright settlement gets final approval**; **Gigatoken pushes tokenization into GB/s**.\n- [[Sovereign AI Club - May 27, 2026]]: **Open model releases**.\n- [[Sovereign AI Club - April 15, 2026]]: **AI Trust Commons governance framework**.\n\n## Related\n\n- [[Open Models]]\n- [[AI Governance]]\n- [[Local AI]]\n- [[Model Distillation]]\n- [[Anthropic]]\n- [[Hugging Face]]\n- [[Qwen]]\n- [[DeepSeek]]\n- [[Meta]]"
     },
     "openagents": {
       "id": "openagents",
@@ -363871,6 +364171,9 @@
         "https://x.com/benthecarman/status/2128884124593107338",
         "https://www.aitxcommunity.com/",
         "https://x.com/michaeldaigler_/status/2129955450888004023",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs",
         "https://unkernel.dev",
         "https://docs.unkernel.dev/",
         "https://github.com/pithings/unkernel",
@@ -364319,6 +364622,21 @@
           "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
           "title": "AITX announces the Texas AI Summit for local builders",
           "section": "Local Builds & Projects"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
         },
         {
           "href": "https://unkernel.dev",
@@ -366273,6 +366591,7 @@
         "model-weight-editing",
         "models-research",
         "nostr",
+        "nous-research",
         "nvidia",
         "ollama",
         "open-models",
@@ -366368,6 +366687,7 @@
         "model-weight-editing",
         "models-research",
         "nostr",
+        "nous-research",
         "nvidia",
         "ollama",
         "open-models",
@@ -366422,6 +366742,9 @@
         "https://x.com/benthecarman/status/2128884124593107338",
         "https://www.aitxcommunity.com/",
         "https://x.com/michaeldaigler_/status/2129955450888004023",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs",
         "https://unkernel.dev",
         "https://docs.unkernel.dev/",
         "https://github.com/pithings/unkernel",
@@ -366870,6 +367193,21 @@
           "href": "https://x.com/michaeldaigler_/status/2129955450888004023",
           "title": "AITX announces the Texas AI Summit for local builders",
           "section": "Local Builds & Projects"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
         },
         {
           "href": "https://unkernel.dev",
@@ -403589,6 +403927,57 @@
       "searchText": "Google's Stitch Loop pitches a hosted background agent to clean up AI slop Agent Infrastructure Sovereign AI Club - December 9, 2026 2026-12-09 https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/ https://stitch.google.com/loop/ https://x.com/stitchbygoogle/status/2123100817863663686 https://x.com/GoogleLabs/status/2123102389775573314 https://x.com/tokumin/status/2130045096527892760 Agent Infrastructure Agent Sandboxing Coding Agents GitHub Google"
     },
     {
+      "id": "sovereign-ai-club-december-9-2026-agent-infrastructure-hermes-agent-100-turns-local-bots-into-always-on-daemons",
+      "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+      "rawTitle": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+      "normalizedTitle": "hermes agent 1.0.0 turns local bots into always-on daemons",
+      "section": "Agent Infrastructure",
+      "meetupId": "sovereign-ai-club-december-9-2026",
+      "meetupTitle": "Sovereign AI Club - December 9, 2026",
+      "meetupSlug": "2026-12-09",
+      "meetupHref": "/topics/2026-12-09.md",
+      "sourceLinks": [
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs"
+      ],
+      "sourceReferences": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        }
+      ],
+      "wikiIds": [
+        "agent-infrastructure",
+        "agent-security",
+        "hermes-agent",
+        "model-context-protocol",
+        "nous-research",
+        "open-weight-licensing"
+      ],
+      "wikiTitles": [
+        "Agent Infrastructure",
+        "Agent Security",
+        "Hermes Agent",
+        "Model Context Protocol",
+        "Nous Research",
+        "Open-Weight Licensing"
+      ],
+      "unresolvedWikiLinks": [],
+      "searchText": "Hermes Agent 1.0.0 turns local bots into always-on daemons Agent Infrastructure Sovereign AI Club - December 9, 2026 2026-12-09 https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0 https://github.com/NousResearch/hermes-agent https://hermesagent.com/docs Agent Infrastructure Agent Security Hermes Agent Model Context Protocol Nous Research Open-Weight Licensing"
+    },
+    {
       "id": "sovereign-ai-club-december-9-2026-agent-infrastructure-hugging-face-rl-tunes-inkling-2-mini-and-qwen4-across-six-coding-harnesses",
       "title": "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
       "rawTitle": "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
@@ -432640,6 +433029,57 @@
       ],
       "unresolvedWikiLinks": [],
       "searchText": "Google's Stitch Loop pitches a hosted background agent to clean up AI slop Agent Infrastructure Sovereign AI Club - December 9, 2026 2026-12-09 https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/ https://stitch.google.com/loop/ https://x.com/stitchbygoogle/status/2123100817863663686 https://x.com/GoogleLabs/status/2123102389775573314 https://x.com/tokumin/status/2130045096527892760 Agent Infrastructure Agent Sandboxing Coding Agents GitHub Google"
+    },
+    "sovereign-ai-club-december-9-2026-agent-infrastructure-hermes-agent-100-turns-local-bots-into-always-on-daemons": {
+      "id": "sovereign-ai-club-december-9-2026-agent-infrastructure-hermes-agent-100-turns-local-bots-into-always-on-daemons",
+      "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+      "rawTitle": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+      "normalizedTitle": "hermes agent 1.0.0 turns local bots into always-on daemons",
+      "section": "Agent Infrastructure",
+      "meetupId": "sovereign-ai-club-december-9-2026",
+      "meetupTitle": "Sovereign AI Club - December 9, 2026",
+      "meetupSlug": "2026-12-09",
+      "meetupHref": "/topics/2026-12-09.md",
+      "sourceLinks": [
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://hermesagent.com/docs"
+      ],
+      "sourceReferences": [
+        {
+          "href": "https://github.com/NousResearch/hermes-agent",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        },
+        {
+          "href": "https://hermesagent.com/docs",
+          "title": "Hermes Agent 1.0.0 turns local bots into always-on daemons",
+          "section": "Agent Infrastructure"
+        }
+      ],
+      "wikiIds": [
+        "agent-infrastructure",
+        "agent-security",
+        "hermes-agent",
+        "model-context-protocol",
+        "nous-research",
+        "open-weight-licensing"
+      ],
+      "wikiTitles": [
+        "Agent Infrastructure",
+        "Agent Security",
+        "Hermes Agent",
+        "Model Context Protocol",
+        "Nous Research",
+        "Open-Weight Licensing"
+      ],
+      "unresolvedWikiLinks": [],
+      "searchText": "Hermes Agent 1.0.0 turns local bots into always-on daemons Agent Infrastructure Sovereign AI Club - December 9, 2026 2026-12-09 https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0 https://github.com/NousResearch/hermes-agent https://hermesagent.com/docs Agent Infrastructure Agent Security Hermes Agent Model Context Protocol Nous Research Open-Weight Licensing"
     },
     "sovereign-ai-club-december-9-2026-agent-infrastructure-hugging-face-rl-tunes-inkling-2-mini-and-qwen4-across-six-coding-harnesses": {
       "id": "sovereign-ai-club-december-9-2026-agent-infrastructure-hugging-face-rl-tunes-inkling-2-mini-and-qwen4-across-six-coding-harnesses",
@@ -466124,6 +466564,14 @@
     },
     {
       "source": "hermes-agent",
+      "target": "nous-research"
+    },
+    {
+      "source": "hermes-agent",
+      "target": "model-context-protocol"
+    },
+    {
+      "source": "hermes-agent",
       "target": "sovereign-ai-club-december-9-2026"
     },
     {
@@ -466145,10 +466593,6 @@
     {
       "source": "hermes-agent",
       "target": "sovereign-ai-club-march-18-2026"
-    },
-    {
-      "source": "hermes-agent",
-      "target": "nous-research"
     },
     {
       "source": "hermes-agent",
@@ -469080,6 +469524,14 @@
     },
     {
       "source": "nous-research",
+      "target": "hermes-agent"
+    },
+    {
+      "source": "nous-research",
+      "target": "sovereign-ai-club-december-9-2026"
+    },
+    {
+      "source": "nous-research",
       "target": "sovereign-ai-club-november-11-2026"
     },
     {
@@ -469101,10 +469553,6 @@
     {
       "source": "nous-research",
       "target": "coding-agents"
-    },
-    {
-      "source": "nous-research",
-      "target": "hermes-agent"
     },
     {
       "source": "nous-research",
@@ -472333,6 +472781,10 @@
     {
       "source": "sovereign-ai-club-december-9-2026",
       "target": "nostr"
+    },
+    {
+      "source": "sovereign-ai-club-december-9-2026",
+      "target": "nous-research"
     },
     {
       "source": "sovereign-ai-club-december-9-2026",
@@ -477636,8 +478088,8 @@
           "agent-infrastructure",
           "mcp"
         ],
-        "degree": 29,
-        "updated": "2026-12-08"
+        "degree": 30,
+        "updated": "2026-12-09"
       },
       {
         "id": "hugging-face",
@@ -478311,7 +478763,7 @@
           "security",
           "coding-agents"
         ],
-        "degree": 22,
+        "degree": 23,
         "updated": "2026-12-08"
       },
       {
@@ -478469,8 +478921,8 @@
           "open-source",
           "open-models"
         ],
-        "degree": 15,
-        "updated": "2026-12-08"
+        "degree": 17,
+        "updated": "2026-12-09"
       },
       {
         "id": "nvidia",
@@ -479221,7 +479673,7 @@
           "meetup",
           "topic-board"
         ],
-        "degree": 184,
+        "degree": 186,
         "updated": "2026-12-08"
       },
       {
@@ -485616,6 +486068,16 @@
       },
       {
         "source": "hermes-agent",
+        "target": "nous-research",
+        "kind": "wiki"
+      },
+      {
+        "source": "hermes-agent",
+        "target": "model-context-protocol",
+        "kind": "wiki"
+      },
+      {
+        "source": "hermes-agent",
         "target": "sovereign-ai-club-december-9-2026",
         "kind": "topic"
       },
@@ -485643,11 +486105,6 @@
         "source": "hermes-agent",
         "target": "sovereign-ai-club-march-18-2026",
         "kind": "topic"
-      },
-      {
-        "source": "hermes-agent",
-        "target": "nous-research",
-        "kind": "wiki"
       },
       {
         "source": "hermes-agent",
@@ -489311,6 +489768,16 @@
       },
       {
         "source": "nous-research",
+        "target": "hermes-agent",
+        "kind": "wiki"
+      },
+      {
+        "source": "nous-research",
+        "target": "sovereign-ai-club-december-9-2026",
+        "kind": "topic"
+      },
+      {
+        "source": "nous-research",
         "target": "sovereign-ai-club-november-11-2026",
         "kind": "topic"
       },
@@ -489337,11 +489804,6 @@
       {
         "source": "nous-research",
         "target": "coding-agents",
-        "kind": "wiki"
-      },
-      {
-        "source": "nous-research",
-        "target": "hermes-agent",
         "kind": "wiki"
       },
       {
@@ -493377,6 +493839,11 @@
       {
         "source": "sovereign-ai-club-december-9-2026",
         "target": "nostr",
+        "kind": "topic"
+      },
+      {
+        "source": "sovereign-ai-club-december-9-2026",
+        "target": "nous-research",
         "kind": "topic"
       },
       {
@@ -498353,11 +498820,11 @@
   },
   "stats": {
     "pageCount": 262,
-    "topicCount": 433,
+    "topicCount": 434,
     "rawPageCount": 0,
-    "linkCount": 3694,
+    "linkCount": 3697,
     "sourceRecordCount": 17,
-    "sourceLinkCount": 2576,
+    "sourceLinkCount": 2578,
     "unresolvedLinkCount": 0,
     "lastUpdatedAt": "2026-12-09"
   }

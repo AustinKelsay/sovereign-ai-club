@@ -37,6 +37,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 
 ## Agent Infrastructure
 
+### Hermes Agent 1.0.0 turns local bots into always-on daemons
+
+- Release: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
+- Repo: https://github.com/NousResearch/hermes-agent
+- Docs: https://hermesagent.com/docs
+
 ### Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab
 
 - Source: https://unkernel.dev
