@@ -109,6 +109,7 @@ export default function WikiGraph({
 
   // ---- derived data -------------------------------------------------------
   const nodeStore = useMemo(() => new Map(), [graph]);
+  const lastMeetupsModeRef = useRef(settings.meetups);
   const filterKey = `${settings.showOrphans}|${settings.showWikiLinks}|${settings.showTopicLinks}|${settings.meetups}`;
   const model = useMemo(
     () =>
@@ -442,7 +443,10 @@ export default function WikiGraph({
     resizeObserver.observe(container);
     resize();
 
-    const markInteracted = () => {
+    // force-graph's d3-zoom stops wheel/pointer propagation at the canvas, so listen in the
+    // capture phase; only input on the canvas itself moves the camera (not the panels).
+    const markInteracted = (event) => {
+      if (!(event.target instanceof HTMLCanvasElement)) return;
       view.interacted = true;
       view.pendingRefit = false; // the user took the camera: don't auto-fit over it when the layout settles
       window.clearTimeout(refitTimer);
@@ -450,8 +454,8 @@ export default function WikiGraph({
       // cancels a pending fit when new camera input (wheel, pan, another press) follows it.
       window.clearTimeout(focusFitTimer);
     };
-    container.addEventListener("pointerdown", markInteracted);
-    container.addEventListener("wheel", markInteracted, { passive: true });
+    container.addEventListener("pointerdown", markInteracted, { capture: true });
+    container.addEventListener("wheel", markInteracted, { capture: true, passive: true });
 
     const onMotionChange = () => {
       view.reducedMotion = reducedQuery.matches;
@@ -554,8 +558,8 @@ export default function WikiGraph({
       window.cancelAnimationFrame(positionFrame);
       resizeObserver.disconnect();
       reducedQuery.removeEventListener("change", onMotionChange);
-      container.removeEventListener("pointerdown", markInteracted);
-      container.removeEventListener("wheel", markInteracted);
+      container.removeEventListener("pointerdown", markInteracted, { capture: true });
+      container.removeEventListener("wheel", markInteracted, { capture: true });
       document.removeEventListener("keydown", onKeyDown, true);
       unsubscribeTheme();
       instance._destructor?.();
@@ -577,16 +581,17 @@ export default function WikiGraph({
     instance.graphData({ nodes: model.nodes, links: model.links });
     apiRef.current.refreshParticles?.();
     setPinnedCount(model.nodes.filter((node) => node.fx != null).length);
-    view.pendingRefit = true;
+    // Meetup mode swaps hundreds of links, so the camera follows that change once even
+    // after the user has panned. Other filter changes never move a camera the user took.
+    if (lastMeetupsModeRef.current !== settings.meetups) {
+      lastMeetupsModeRef.current = settings.meetups;
+      view.interacted = false;
+    }
+    view.pendingRefit = !view.interacted;
     apiRef.current.waitForPositions?.(() => {
       if (!view.interacted) apiRef.current.fitDefault?.(0);
     });
-  }, [model, view]);
-
-  // meetup mode swaps hundreds of links: let the camera follow once
-  useEffect(() => {
-    view.interacted = false;
-  }, [settings.meetups, view]);
+  }, [model, view, settings.meetups]);
 
   // ---- display / force settings -------------------------------------------
   const { nodeSize, arrows, linkThickness, repel, linkForce, linkDistance, center, animate } = settings;
