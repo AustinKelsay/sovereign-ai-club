@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import { WikiContextRail } from "./WikiContextRail.jsx";
 import { WikiDetail } from "./WikiDetail.jsx";
 import { WikiTopicResults, WikiTopicSpotlight } from "./WikiTopicResults.jsx";
 
@@ -565,6 +566,123 @@ Related wiki pages: [[Security]].
     expect(html).toContain("Agent topic one");
     expect(html).toContain("Agent topic two");
     expect(html).toContain("Model topic one");
+  });
+
+  it("renders Markdown comparison tables with navigable wikilinks inside cells", () => {
+    const selectedPage = buildPage({
+      id: "agent-sandbox-stacks",
+      title: "Agent Sandbox Stacks",
+      type: "comparison",
+      bodyMarkdown: `# Agent Sandbox Stacks
+
+Side-by-side comparison.
+
+| Stack | Isolation | Notes |
+| --- | --- | --- |
+| [[Apple Container|Apple microVMs]] | Lightweight VM | Local-first |
+| [[Unkernel]] | Browser WASM | Zero install |
+`,
+    });
+
+    const html = renderToStaticMarkup(
+      <WikiDetail
+        manifest={{
+          pagesById: {
+            "apple-container": { id: "apple-container", title: "Apple Container", type: "entity" },
+            unkernel: { id: "unkernel", title: "Unkernel", type: "entity" },
+          },
+        }}
+        selectedPage={selectedPage}
+        focusedWikiId="agent-sandbox-stacks"
+        onOpenRoute={() => {}}
+      />,
+    );
+
+    expect(html).toContain('class="wiki-markdown-table"');
+    expect(html).toContain("<th>Stack</th>");
+    expect(html).toContain('href="/wiki/apple-container"');
+    expect(html).toContain("Apple microVMs");
+    expect(html).toContain('href="/wiki/unkernel"');
+    expect(html).toContain("Browser WASM");
+  });
+
+  it("omits inline sidebar lists when showSideSections is false for the 3-pane reader", () => {
+    const selectedPage = buildPage({
+      id: "openai",
+      backlinkIds: ["anthropic"],
+    });
+
+    const html = renderToStaticMarkup(
+      <WikiDetail
+        manifest={{
+          pagesById: {
+            anthropic: { id: "anthropic", title: "Anthropic", type: "entity" },
+          },
+        }}
+        selectedPage={selectedPage}
+        focusedWikiId="openai"
+        onOpenRoute={() => {}}
+        showSideSections={false}
+      />,
+    );
+
+    expect(html).not.toContain("Open Markdown source");
+    expect(html).not.toContain("wiki-detail-side");
+    expect(html).toContain("wiki-detail--reader");
+  });
+});
+
+describe("WikiContextRail", () => {
+  it("renders the 1-hop local ego-graph, Full Map trigger, connected chips, and page actions", () => {
+    const selectedPage = buildPage({
+      id: "confidential-inference",
+      title: "Confidential Inference",
+      type: "concept",
+      outgoingIds: ["venice"],
+      backlinkIds: ["sovereign-ai-club-december-9-2026"],
+      rawHref: "/topics/concepts/confidential-inference.md",
+    });
+    const manifest = {
+      pagesById: {
+        "confidential-inference": selectedPage,
+        venice: { id: "venice", title: "Venice", type: "entity" },
+        "sovereign-ai-club-december-9-2026": {
+          id: "sovereign-ai-club-december-9-2026",
+          title: "Sovereign AI Club - December 9, 2026",
+          type: "meetup",
+        },
+      },
+      graph: {
+        nodes: [
+          { id: "confidential-inference", title: "Confidential Inference", type: "concept" },
+          { id: "venice", title: "Venice", type: "entity" },
+          { id: "sovereign-ai-club-december-9-2026", title: "Sovereign AI Club - December 9, 2026", type: "meetup" },
+        ],
+        links: [
+          { source: "confidential-inference", target: "venice" },
+          { source: "sovereign-ai-club-december-9-2026", target: "confidential-inference" },
+        ],
+      },
+    };
+
+    const html = renderToStaticMarkup(
+      <WikiContextRail
+        manifest={manifest}
+        selectedPage={selectedPage}
+        onSelectPage={() => {}}
+        onOpenRoute={() => {}}
+        onOpenFullMap={() => {}}
+      />,
+    );
+
+    expect(html).toContain("Local Graph (1-Hop)");
+    expect(html).toContain("Full Map ⤢");
+    expect(html).toContain("Connected Pages");
+    expect(html).toContain('href="/wiki/venice"');
+    expect(html).toContain("Meetup Appearances");
+    expect(html).toContain("Dec 9");
+    expect(html).toContain("Open .md");
+    expect(html).toContain("Copy link");
   });
 });
 

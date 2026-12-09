@@ -9,11 +9,12 @@ import {
 import RouteLink from "../../components/RouteLink.jsx";
 import ArchiveShell from "../archive/ArchiveShell.jsx";
 import { groupPagesByType } from "./wikiCatalogGroups.js";
-import { getDefaultVisibleTypes, resolveGraphFocusId, toggleVisibleType, WIKI_GRAPH_TYPE_LIST } from "./wikiGraphFilters.js";
+import { resolveGraphFocusId, toggleVisibleType, WIKI_GRAPH_TYPE_LIST } from "./wikiGraphFilters.js";
+import { WikiContextRail } from "./WikiContextRail.jsx";
 import { WikiDetail } from "./WikiDetail.jsx";
-import WikiGraphView from "./WikiGraphView.jsx";
-import { WikiGraphLegend } from "./WikiGraphLegend.jsx";
+import { WikiFullGraphModal } from "./WikiFullGraphModal.jsx";
 import { WIKI_GRAPH_TYPES } from "./wikiGraphTypes.js";
+import { getWikiTypeColor } from "./wikiLocalGraph.js";
 import { filterTopicsByExplorerState, getSelectedTopicFilterIds } from "./wikiTopicFilters.js";
 import { WikiTopicResults, WikiTopicSpotlight } from "./WikiTopicResults.jsx";
 import { filterPagesByQuery } from "./wikiSearch.js";
@@ -147,6 +148,7 @@ function WikiLoading({ onOpenRoute, error, onRetry }) {
 
 function WikiCatalogItem({ page, selected, onOpenRoute }) {
   const metric = getCatalogMetric(page);
+  const dotColor = getWikiTypeColor(page.type);
 
   return (
     <RouteLink
@@ -154,8 +156,14 @@ function WikiCatalogItem({ page, selected, onOpenRoute }) {
       onOpenRoute={onOpenRoute}
       className={`wiki-catalog-item ${selected ? "wiki-catalog-item--selected" : ""}`}
       aria-label={`Open ${page.title} wiki page`}
+      title={page.title}
     >
       <span className="wiki-catalog-item-copy">
+        <span
+          className="wiki-catalog-item-dot"
+          style={{ backgroundColor: dotColor }}
+          aria-hidden="true"
+        />
         <strong>{page.title}</strong>
       </span>
       {metric ? (
@@ -164,7 +172,6 @@ function WikiCatalogItem({ page, selected, onOpenRoute }) {
           aria-label={`${metric.count} ${metric.label}`}
         >
           <strong>{metric.count}</strong>
-          <small>{metric.label}</small>
         </span>
       ) : null}
     </RouteLink>
@@ -252,6 +259,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   const [sort, setSort] = useState(initial.sort);
   const [visibleTypes, setVisibleTypes] = useState(initial.visibleTypes);
   const [selectedId, setSelectedId] = useState(focusedWikiId ?? null);
+  const [isFullGraphOpen, setIsFullGraphOpen] = useState(false);
   const lastSyncedSearchRef = useRef(search);
   const searchInputRef = useRef(null);
   const pages = manifest?.pages ?? [];
@@ -419,19 +427,40 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   const selectedPageId = selectedPage?.id ?? selectedId;
   const graphSelectedId = resolveGraphFocusId(selectedPage, manifest.pagesById, visibleTypes);
 
+  const pageCount = pages.length;
+  const linkCount = manifest.graph?.links?.length ?? 0;
+
   return (
     <ArchiveShell onOpenRoute={onOpenRoute} shellClassName="shell--wiki" activePath="/wiki">
       <main id="main-content" tabIndex={-1} className="wiki-shell">
-        <section className="wiki-hero">
-          <h2>LLM Wiki</h2>
-          <p>
-            Meetup topics, the sources behind them, and the entities and concepts that keep
-            coming back.
-          </p>
+        <section className="wiki-topbar-strip" aria-label="Wiki overview and actions">
+          <div className="wiki-topbar-identity">
+            <h2>LLM Wiki</h2>
+            {selectedPage ? (
+              <span className="wiki-topbar-crumb" title={selectedPage.title}>
+                / {selectedPage.id}
+              </span>
+            ) : null}
+            <span className="wiki-topbar-stats">
+              {pageCount.toLocaleString()} pages · {linkCount.toLocaleString()} links
+            </span>
+          </div>
+          <div className="wiki-topbar-actions">
+            <button
+              type="button"
+              className="wiki-topbar-btn wiki-topbar-btn--accent"
+              onClick={() => setIsFullGraphOpen(true)}
+            >
+              Full Map ⤢
+            </button>
+            <button type="button" className="wiki-topbar-btn" onClick={handleSurprise}>
+              Surprise
+            </button>
+          </div>
         </section>
 
         <section className="wiki-workspace">
-          <div className="wiki-catalog">
+          <aside className="wiki-catalog" aria-label="Wiki catalog">
             <div className="wiki-controls">
               <label className="wiki-search">
                 <span className="sr-only">Search wiki</span>
@@ -439,9 +468,10 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
                   ref={searchInputRef}
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Search pages (press /)"
+                  placeholder={`Search ${pageCount} pages…`}
                   type="search"
                 />
+                <kbd className="wiki-search-kbd" aria-hidden="true">/</kbd>
               </label>
               <div className="wiki-select-row">
                 <label>
@@ -474,6 +504,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
                 </button>
               ) : null}
             </div>
+
             {shouldShowTopicResults ? (
               <WikiTopicSpotlight
                 topics={filteredTopics}
@@ -504,22 +535,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
                 )}
               </div>
             </div>
-          </div>
-
-          <section className="wiki-graph-panel" aria-label="Wiki graph">
-            <div className="wiki-panel-heading">
-              <WikiGraphLegend visibleTypes={visibleTypes} onToggle={handleToggleType} />
-              <button type="button" className="wiki-surprise" onClick={handleSurprise}>
-                Surprise
-              </button>
-            </div>
-            <WikiGraphView
-              graph={manifest.graph}
-              selectedId={graphSelectedId}
-              onSelectPage={selectPage}
-              visibleTypes={visibleTypes}
-            />
-          </section>
+          </aside>
 
           <div className="wiki-detail-stack">
             {shouldShowTopicResults ? (
@@ -538,9 +554,30 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
               onTagClick={(tag) => setTagFilter(tag)}
               onTopicFilterClick={filterTopicsForPage}
               activeTag={tagFilter}
+              showSideSections={false}
             />
           </div>
+
+          <WikiContextRail
+            manifest={manifest}
+            selectedPage={selectedPage}
+            onSelectPage={selectPage}
+            onOpenRoute={onOpenRoute}
+            onOpenFullMap={() => setIsFullGraphOpen(true)}
+          />
         </section>
+
+        <WikiFullGraphModal
+          open={isFullGraphOpen}
+          onClose={() => setIsFullGraphOpen(false)}
+          graph={manifest.graph}
+          selectedId={graphSelectedId}
+          selectedPageTitle={selectedPage?.title ?? ""}
+          visibleTypes={visibleTypes}
+          onToggleType={handleToggleType}
+          onSelectPage={selectPage}
+          onSurprise={handleSurprise}
+        />
       </main>
     </ArchiveShell>
   );

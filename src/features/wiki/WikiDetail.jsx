@@ -231,7 +231,7 @@ function SourceFilters({ filters, options, onFilterChange }) {
   );
 }
 
-function CopyLinkButton({ page }) {
+export function CopyLinkButton({ page }) {
   const [copied, setCopied] = useState(false);
 
   if (!page) {
@@ -284,6 +284,7 @@ export function WikiDetail({
   onTagClick,
   onTopicFilterClick,
   activeTag = null,
+  showSideSections = true,
 }) {
   const [sourceFilters, setSourceFilters] = useState({
     provenance: "",
@@ -343,46 +344,59 @@ export function WikiDetail({
     selectedPage.excerpt || "No excerpt is available yet."
   );
 
+  const typeBadgeLabel =
+    selectedPage.type !== "meetup" && meetupBacklinks.length > 0
+      ? `${getPageTypeLabel(selectedPage.type)} · ${pluralize(meetupBacklinks.length, "meetup")}`
+      : getPageTypeLabel(selectedPage.type);
+
   return (
-    <aside className="wiki-detail">
-      <div className="wiki-detail-summary">
-        <h2>{selectedPage.title}</h2>
-        {summary ? <p className="wiki-detail-copy">{summary}</p> : null}
+    <article className={`wiki-detail ${showSideSections ? "" : "wiki-detail--reader"}`}>
+      <header className="wiki-detail-summary">
+        <div className="wiki-detail-heading-row">
+          <h2>{selectedPage.title}</h2>
+          <span className={`wiki-type-badge wiki-type-badge--${selectedPage.type}`}>
+            {typeBadgeLabel}
+          </span>
+        </div>
         {updatedLabel ? (
           <p className="wiki-detail-freshness" aria-label={`Last updated ${updatedLabel}`}>
             Updated {updatedLabel}
           </p>
         ) : null}
+      </header>
+
+      <div className="wiki-detail-meta-bar">
+        <div className="wiki-tags" aria-label={`${selectedPage.title} tags`}>
+          {selectedPage.tags.map((tag) =>
+            onTagClick ? (
+              <button
+                key={tag}
+                type="button"
+                className={`wiki-tag wiki-tag--clickable ${tag === activeTag ? "wiki-tag--active" : ""}`}
+                onClick={() => onTagClick(tag)}
+              >
+                {tag}
+              </button>
+            ) : (
+              <span key={tag} className="wiki-tag">
+                {tag}
+              </span>
+            ),
+          )}
+        </div>
+
+        {onTopicFilterClick && ["entity", "concept"].includes(selectedPage.type) ? (
+          <button
+            type="button"
+            className="wiki-source-link wiki-topic-filter-button wiki-detail-topic-filter"
+            onClick={() => onTopicFilterClick(selectedPage)}
+          >
+            Show matching Topics
+          </button>
+        ) : null}
       </div>
 
-      <div className="wiki-tags" aria-label={`${selectedPage.title} tags`}>
-        {selectedPage.tags.map((tag) =>
-          onTagClick ? (
-            <button
-              key={tag}
-              type="button"
-              className={`wiki-tag wiki-tag--clickable ${tag === activeTag ? "wiki-tag--active" : ""}`}
-              onClick={() => onTagClick(tag)}
-            >
-              {tag}
-            </button>
-          ) : (
-            <span key={tag} className="wiki-tag">
-              {tag}
-            </span>
-          ),
-        )}
-      </div>
-
-      {onTopicFilterClick && ["entity", "concept"].includes(selectedPage.type) ? (
-        <button
-          type="button"
-          className="wiki-source-link wiki-topic-filter-button wiki-detail-topic-filter"
-          onClick={() => onTopicFilterClick(selectedPage)}
-        >
-          Show matching Topics
-        </button>
-      ) : null}
+      {summary ? <p className="wiki-detail-copy">{summary}</p> : null}
 
       <WikiMarkdownBody
         markdown={selectedPage.bodyMarkdown}
@@ -391,6 +405,16 @@ export function WikiDetail({
         onOpenRoute={onOpenRoute}
         omitLeadParagraph={Boolean(leadParagraph)}
       />
+
+      {!showSideSections && !bodyListsMentions && meetupBacklinks.length > 0 ? (
+        <PageLinkList
+          title="Mentioned In"
+          pages={meetupBacklinks}
+          emptyLabel=""
+          onOpenRoute={onOpenRoute}
+          className="wiki-detail-section--mentioned"
+        />
+      ) : null}
 
       <SourceReferenceList
         items={filteredSourceItems}
@@ -403,52 +427,54 @@ export function WikiDetail({
         }
       />
 
-      <div className="wiki-detail-side">
-        {!bodyListsMentions && meetupBacklinks.length > 0 ? (
-          <PageLinkList
-            title="Mentioned In"
-            pages={meetupBacklinks}
-            emptyLabel=""
-            onOpenRoute={onOpenRoute}
-            className="wiki-detail-section--mentioned"
-          />
-        ) : null}
-        {hasBody ? (
-          <PageLinkList
-            title="Backlinks"
-            pages={backlinkPages}
-            emptyLabel="No backlinks yet."
-            onOpenRoute={onOpenRoute}
-            className="wiki-detail-section--backlinks"
-          />
-        ) : (
-          <PageLinkList
-            title="Connected Pages"
-            pages={connectedPages}
-            emptyLabel="No connected pages yet."
-            onOpenRoute={onOpenRoute}
-            className="wiki-detail-section--backlinks"
-          />
-        )}
+      {showSideSections ? (
+        <div className="wiki-detail-side">
+          {!bodyListsMentions && meetupBacklinks.length > 0 ? (
+            <PageLinkList
+              title="Mentioned In"
+              pages={meetupBacklinks}
+              emptyLabel=""
+              onOpenRoute={onOpenRoute}
+              className="wiki-detail-section--mentioned"
+            />
+          ) : null}
+          {hasBody ? (
+            <PageLinkList
+              title="Backlinks"
+              pages={backlinkPages}
+              emptyLabel="No backlinks yet."
+              onOpenRoute={onOpenRoute}
+              className="wiki-detail-section--backlinks"
+            />
+          ) : (
+            <PageLinkList
+              title="Connected Pages"
+              pages={connectedPages}
+              emptyLabel="No connected pages yet."
+              onOpenRoute={onOpenRoute}
+              className="wiki-detail-section--backlinks"
+            />
+          )}
 
-        {selectedPage.unresolvedLinks.length > 0 ? (
-          <section className="wiki-detail-section wiki-detail-section--unresolved">
-            <h3>Unresolved</h3>
-            <div className="wiki-tags wiki-tags--quiet">
-              {selectedPage.unresolvedLinks.map((link) => (
-                <span key={link}>{link}</span>
-              ))}
-            </div>
-          </section>
-        ) : null}
+          {selectedPage.unresolvedLinks.length > 0 ? (
+            <section className="wiki-detail-section wiki-detail-section--unresolved">
+              <h3>Unresolved</h3>
+              <div className="wiki-tags wiki-tags--quiet">
+                {selectedPage.unresolvedLinks.map((link) => (
+                  <span key={link}>{link}</span>
+                ))}
+              </div>
+            </section>
+          ) : null}
 
-        <div className="wiki-detail-actions">
-          <a className="wiki-source-link wiki-detail-action" href={selectedPage.rawHref}>
-            Open Markdown source
-          </a>
-          <CopyLinkButton page={selectedPage} />
+          <div className="wiki-detail-actions">
+            <a className="wiki-source-link wiki-detail-action" href={selectedPage.rawHref}>
+              Open Markdown source
+            </a>
+            <CopyLinkButton page={selectedPage} />
+          </div>
         </div>
-      </div>
-    </aside>
+      ) : null}
+    </article>
   );
 }

@@ -87,6 +87,42 @@ function isTitleHeading(text, pageTitle, blocks) {
     (heading === "sovereign ai club" || heading === title.slice(meetupPrefix.length));
 }
 
+const TABLE_DIVIDER_ROW = /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/;
+
+function splitTableRow(line) {
+  const trimmed = line.trim().replace(/^\|/, "").replace(/\|$/, "");
+  const cells = [];
+  let current = "";
+  let inWikiLink = false;
+
+  for (let i = 0; i < trimmed.length; i += 1) {
+    const ch = trimmed[i];
+    const next = trimmed[i + 1];
+    if (ch === "[" && next === "[") {
+      inWikiLink = true;
+      current += "[[";
+      i += 1;
+    } else if (ch === "]" && next === "]" && inWikiLink) {
+      inWikiLink = false;
+      current += "]]";
+      i += 1;
+    } else if (ch === "|" && !inWikiLink) {
+      cells.push(current.trim());
+      current = "";
+    } else {
+      current += ch;
+    }
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
+function isTableStart(lines, index) {
+  const headerLine = lines[index]?.trim() ?? "";
+  const dividerLine = lines[index + 1]?.trim() ?? "";
+  return headerLine.includes("|") && TABLE_DIVIDER_ROW.test(dividerLine);
+}
+
 function parseMarkdownBlocks(markdown, pageTitle) {
   const lines = markdown.split("\n");
   const blocks = [];
@@ -111,6 +147,22 @@ function parseMarkdownBlocks(markdown, pageTitle) {
       continue;
     }
 
+    if (isTableStart(lines, index)) {
+      const headers = splitTableRow(lines[index]);
+      index += 2;
+      const rows = [];
+      while (index < lines.length) {
+        const rowLine = lines[index].trim();
+        if (!rowLine || !rowLine.includes("|")) {
+          break;
+        }
+        rows.push(splitTableRow(rowLine));
+        index += 1;
+      }
+      blocks.push({ type: "table", headers, rows });
+      continue;
+    }
+
     const listItem = line.match(/^([-*+]\s+|\d+\.\s+)(.+)$/);
     if (listItem) {
       const ordered = /^\d/.test(listItem[1]);
@@ -131,7 +183,12 @@ function parseMarkdownBlocks(markdown, pageTitle) {
     index += 1;
     while (index < lines.length) {
       const next = lines[index].trim();
-      if (!next || /^(#{1,6})\s+/.test(next) || /^([-*+]\s+|\d+\.\s+)/.test(next)) {
+      if (
+        !next ||
+        /^(#{1,6})\s+/.test(next) ||
+        /^([-*+]\s+|\d+\.\s+)/.test(next) ||
+        isTableStart(lines, index)
+      ) {
         break;
       }
       paragraph.push(next);
@@ -216,6 +273,35 @@ export function WikiMarkdownBody({
               `h${block.level}`,
               { key: `heading-${index}` },
               renderInline(block.text, onOpenRoute, pagesById),
+            );
+          }
+
+          if (block.type === "table") {
+            return (
+              <div key={`table-${index}`} className="wiki-markdown-table-wrap">
+                <table className="wiki-markdown-table">
+                  <thead>
+                    <tr>
+                      {block.headers.map((header, headerIndex) => (
+                        <th key={`${headerIndex}-${header}`}>
+                          {renderInline(header, onOpenRoute, pagesById)}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {block.rows.map((row, rowIndex) => (
+                      <tr key={`row-${rowIndex}`}>
+                        {block.headers.map((_, cellIndex) => (
+                          <td key={`cell-${rowIndex}-${cellIndex}`}>
+                            {renderInline(row[cellIndex] ?? "", onOpenRoute, pagesById)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             );
           }
 

@@ -115,7 +115,13 @@ function focusNeighborhood(instance, selectedId, neighborIds, visibleTypes, dura
  * Renders the wiki force graph with Focus / All / Full screen controls.
  * @param {{ graph: { nodes: object[], links: object[] }, selectedId: string | null, onSelectPage: (id: string) => void, visibleTypes?: Set<string> }} props
  */
-export default function WikiGraph({ graph, selectedId, onSelectPage, visibleTypes = getDefaultVisibleTypes() }) {
+export default function WikiGraph({
+  graph,
+  selectedId,
+  onSelectPage,
+  visibleTypes = getDefaultVisibleTypes(),
+  embeddedInModal = false,
+}) {
   const frameRef = useRef(null);
   const containerRef = useRef(null);
   const graphRef = useRef(null);
@@ -334,6 +340,7 @@ export default function WikiGraph({ graph, selectedId, onSelectPage, visibleType
   const frameClassName = [
     "wiki-graph-frame",
     isFullscreen ? "wiki-graph-frame--fullscreen" : "",
+    embeddedInModal ? "wiki-graph-frame--modal" : "",
   ].filter(Boolean).join(" ");
 
   return (
@@ -369,14 +376,16 @@ export default function WikiGraph({ graph, selectedId, onSelectPage, visibleType
           >
             All
           </button>
-          <button
-            type="button"
-            aria-label={isFullscreen ? "Close fullscreen graph" : "Open fullscreen graph"}
-            aria-pressed={isFullscreen}
-            onClick={() => setIsFullscreen((current) => !current)}
-          >
-            {isFullscreen ? "Close" : "Full screen"}
-          </button>
+          {!embeddedInModal ? (
+            <button
+              type="button"
+              aria-label={isFullscreen ? "Close fullscreen graph" : "Open fullscreen graph"}
+              aria-pressed={isFullscreen}
+              onClick={() => setIsFullscreen((current) => !current)}
+            >
+              {isFullscreen ? "Close" : "Full screen"}
+            </button>
+          ) : null}
         </div>
       </div>
       <div ref={containerRef} className="wiki-graph-canvas" role="img" aria-label="Wiki link graph" />
