@@ -488,6 +488,14 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/RepThomasMassie/status/2129941016354709886
 - Post: https://x.com/AndrewCurran_/status/2130728704242491826
 
+### Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance
+
+- Source: https://www.banking.senate.gov/download/huang-testimony-12-3-26
+- Source: https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview
+- Source: https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/
+- Article: https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments
+- Article: https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview
+
 ### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
 
 - Source: https://www.anthropic.com/news/donate-public-first-action
