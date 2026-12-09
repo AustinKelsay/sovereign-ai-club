@@ -793,7 +793,8 @@
   gap: 0.4rem;
 }
 
-.release-roundup-pager-btn {
+.release-roundup-pager-btn,
+.release-roundup-view-toggle {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -811,12 +812,18 @@
   transition: color 140ms ease, border-color 140ms ease, background 140ms ease;
 }
 
-.release-roundup-pager-btn:hover {
+.release-roundup-view-toggle {
+  margin-left: auto;
+}
+
+.release-roundup-pager-btn:hover,
+.release-roundup-view-toggle:hover {
   color: var(--text);
   border-color: var(--line-strong);
 }
 
-.release-roundup-pager-btn[aria-current="page"] {
+.release-roundup-pager-btn[aria-current="page"],
+.release-roundup-view-toggle[aria-pressed="true"] {
   color: var(--t-accent, var(--accent));
   border-color: color-mix(in srgb, var(--t-accent, var(--accent)) 55%, transparent);
   background: color-mix(in srgb, var(--t-accent, var(--accent)) 10%, transparent);

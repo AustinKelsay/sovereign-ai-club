@@ -779,6 +779,28 @@ export function getReleaseRoundupPages(media) {
   return pages;
 }
 
+function getReleaseRoundupAllSections(media) {
+  const sections = [];
+
+  for (const kind of ["embeds", "videos", "images", "links"]) {
+    const entries = media?.[kind] ?? [];
+    if (!entries.length) {
+      continue;
+    }
+
+    sections.push({
+      id: `${kind}-all`,
+      kind,
+      label: RELEASE_ROUNDUP_LABELS[kind],
+      start: 0,
+      total: entries.length,
+      entries,
+    });
+  }
+
+  return sections;
+}
+
 function formatRoundupRange(page) {
   if (page.total <= page.entries.length) {
     return String(page.total);
@@ -831,7 +853,13 @@ function ReleaseRoundupSection({ page, showRange }) {
   );
 }
 
-export function TopicMedia({ item, roundupPage, onSelectRoundupPage }) {
+export function TopicMedia({
+  item,
+  roundupPage,
+  roundupShowAll = false,
+  onSelectRoundupPage,
+  onToggleRoundupShowAll,
+}) {
   if (!item) {
     return null;
   }
@@ -868,14 +896,18 @@ export function TopicMedia({ item, roundupPage, onSelectRoundupPage }) {
   if (item.releaseRoundup) {
     const pages = getReleaseRoundupPages(media);
     const hasPage = Number.isInteger(roundupPage) && pages.length > 0;
-    const visiblePages = hasPage
-      ? [pages[Math.min(Math.max(roundupPage, 0), pages.length - 1)]]
-      : pages;
-    const activeIndex = hasPage ? pages.indexOf(visiblePages[0]) : -1;
+    const isShowingAll = Boolean(roundupShowAll) && pages.length > 1;
+    const visiblePages = isShowingAll
+      ? getReleaseRoundupAllSections(media)
+      : hasPage
+        ? [pages[Math.min(Math.max(roundupPage, 0), pages.length - 1)]]
+        : getReleaseRoundupAllSections(media);
+    const activeIndex = hasPage && !isShowingAll ? pages.indexOf(visiblePages[0]) : -1;
+    const totalEntries = pages.reduce((sum, page) => sum + page.entries.length, 0);
 
     return (
       <div className="release-roundup">
-        {hasPage && pages.length > 1 ? (
+        {(hasPage || isShowingAll) && pages.length > 1 ? (
           <nav className="release-roundup-pager" aria-label="Roundup pages">
             {pages.map((page, index) => (
               <button
@@ -889,10 +921,21 @@ export function TopicMedia({ item, roundupPage, onSelectRoundupPage }) {
                 <span className="release-roundup-pager-range">{formatRoundupRange(page)}</span>
               </button>
             ))}
+            {onToggleRoundupShowAll ? (
+              <button
+                type="button"
+                className="release-roundup-view-toggle"
+                aria-pressed={isShowingAll}
+                onClick={onToggleRoundupShowAll}
+              >
+                <span className="release-roundup-pager-label">Show all</span>
+                <span className="release-roundup-pager-range">{totalEntries}</span>
+              </button>
+            ) : null}
           </nav>
         ) : null}
         {visiblePages.map((page) => (
-          <ReleaseRoundupSection key={page.id} page={page} showRange={hasPage} />
+          <ReleaseRoundupSection key={page.id} page={page} showRange={hasPage && !isShowingAll} />
         ))}
       </div>
     );

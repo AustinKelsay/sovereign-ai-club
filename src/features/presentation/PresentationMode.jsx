@@ -7,7 +7,14 @@ import { getPresentationItemMedia, getReleaseRoundupPages, TopicMedia } from "./
 import RelatedWikiSpine, { RELATED_SPINE_ID, RelatedWikiTrigger } from "./RelatedWikiSpine.jsx";
 import { findRelatedPastTopics } from "./relatedWikiTopics.js";
 
-function PresentationSlide({ slide, isFinale, roundupPage, onSelectRoundupPage }) {
+function PresentationSlide({
+  slide,
+  isFinale,
+  roundupPage,
+  roundupShowAll,
+  onSelectRoundupPage,
+  onToggleRoundupShowAll,
+}) {
   const trackSlug = slide.type === "meetup-intro"
     ? "local-builds"
     : slide.type.startsWith("community")
@@ -99,7 +106,9 @@ function PresentationSlide({ slide, isFinale, roundupPage, onSelectRoundupPage }
       <TopicMedia
         item={slide.item}
         roundupPage={isReleaseRoundup ? roundupPage : undefined}
+        roundupShowAll={isReleaseRoundup ? roundupShowAll : false}
         onSelectRoundupPage={onSelectRoundupPage}
+        onToggleRoundupShowAll={isReleaseRoundup ? onToggleRoundupShowAll : undefined}
       />
     </div>
   );
@@ -172,18 +181,29 @@ export default function PresentationMode({
     return Math.max(getReleaseRoundupPages(getPresentationItemMedia(slide.item)).length, 1);
   }, [slide]);
   const [roundupPage, setRoundupPage] = useState(0);
+  const [roundupShowAll, setRoundupShowAll] = useState(false);
   const enterRoundupAtEndRef = useRef(false);
   const stageRef = useRef(null);
 
   // Stepping back into a roundup lands on its last page, like a paged deck.
   useEffect(() => {
     setRoundupPage(enterRoundupAtEndRef.current ? roundupPageCount - 1 : 0);
+    setRoundupShowAll(false);
     enterRoundupAtEndRef.current = false;
   }, [currentIndex, meetup?.id, roundupPageCount]);
 
   useEffect(() => {
     stageRef.current?.scrollTo?.({ top: 0 });
-  }, [roundupPage]);
+  }, [roundupPage, roundupShowAll]);
+
+  const handleSelectRoundupPage = (index) => {
+    setRoundupShowAll(false);
+    setRoundupPage(index);
+  };
+
+  const handleToggleRoundupShowAll = () => {
+    setRoundupShowAll((showAll) => !showAll);
+  };
 
   const handleModalEscape = () => {
     if (isRelatedOpen) {
@@ -204,8 +224,8 @@ export default function PresentationMode({
     slide?.isLastInTrack &&
     slide.trackIndex === slide.trackTotal - 1;
 
-  const isLastPage = roundupPage >= roundupPageCount - 1;
-  const isFirstPage = roundupPage <= 0;
+  const isLastPage = roundupShowAll || roundupPage >= roundupPageCount - 1;
+  const isFirstPage = roundupShowAll || roundupPage <= 0;
   const isFirst = currentIndex === 0 && isFirstPage;
   const isLast = currentIndex === slides.length - 1 && isLastPage;
 
@@ -282,7 +302,7 @@ export default function PresentationMode({
       const twitterWidgetRefreshTimeout = setTimeout(() => window.twttr.widgets.load(), 50);
       return () => clearTimeout(twitterWidgetRefreshTimeout);
     }
-  }, [currentIndex, roundupPage]);
+  }, [currentIndex, roundupPage, roundupShowAll]);
 
   if (!slide) return null;
 
@@ -293,7 +313,11 @@ export default function PresentationMode({
       ? `${meetup.date} › ${COMMUNITY_SLOT_LABEL}`
       : `${meetup.date} › ${slide.track.title}`;
 
-  const roundupPageLabel = roundupPageCount > 1 ? ` · page ${roundupPage + 1}/${roundupPageCount}` : "";
+  const roundupPageLabel = roundupPageCount > 1
+    ? roundupShowAll
+      ? " · all"
+      : ` · page ${roundupPage + 1}/${roundupPageCount}`
+    : "";
   const slideLabel = slide.type === "meetup-intro"
     ? "Welcome"
     : slide.type === "topic"
@@ -353,7 +377,9 @@ export default function PresentationMode({
             slide={slide}
             isFinale={isFinale}
             roundupPage={roundupPage}
-            onSelectRoundupPage={setRoundupPage}
+            roundupShowAll={roundupShowAll}
+            onSelectRoundupPage={handleSelectRoundupPage}
+            onToggleRoundupShowAll={handleToggleRoundupShowAll}
           />
         </div>
 

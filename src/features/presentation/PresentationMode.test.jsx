@@ -2,7 +2,12 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import PresentationMode from "./PresentationMode.jsx";
 import RelatedWikiSpine, { RelatedWikiTrigger } from "./RelatedWikiSpine.jsx";
-import { getPresentationItemMedia, getReleaseRoundupPages, RELEASE_ROUNDUP_PAGE_SIZES } from "./content.jsx";
+import {
+  getPresentationItemMedia,
+  getReleaseRoundupPages,
+  RELEASE_ROUNDUP_PAGE_SIZES,
+  TopicMedia,
+} from "./content.jsx";
 import { buildSlides } from "./slides.js";
 import { meetups } from "../../data.js";
 import { findRelatedPastTopics } from "./relatedWikiTopics.js";
@@ -182,15 +187,37 @@ describe("release roundup paging", () => {
     }
   });
 
-  it("renders only the first page with a pager and a page counter", () => {
+  it("renders only the first page with a pager, Show all toggle, and a page counter", () => {
     const html = renderToStaticMarkup(
       <PresentationMode meetup={meetup} currentIndex={roundupIndex} onNavigate={() => {}} onExit={() => {}} />,
     );
 
     expect(html).toContain('class="release-roundup-pager"');
+    expect(html).toContain('class="release-roundup-view-toggle"');
+    expect(html).toContain("Show all");
     expect(html).toContain(`page 1/${pages.length}`);
     expect(html.match(/class="twitter-tweet"/g)?.length ?? 0).toBeLessThanOrEqual(RELEASE_ROUNDUP_PAGE_SIZES.embeds);
     expect(html.match(/release-roundup-pager-btn/g)).toHaveLength(pages.length);
+  });
+
+  it("renders every roundup section in one long scroll when roundupShowAll is enabled", () => {
+    const media = getPresentationItemMedia(roundupItem);
+    const html = renderToStaticMarkup(
+      <TopicMedia
+        item={roundupItem}
+        roundupPage={0}
+        roundupShowAll
+        onSelectRoundupPage={() => {}}
+        onToggleRoundupShowAll={() => {}}
+      />,
+    );
+
+    expect(html).toContain('class="release-roundup-view-toggle"');
+    expect(html).toContain('aria-pressed="true"');
+    expect(html.match(/class="twitter-tweet"/g)?.length ?? 0).toBe(media.embeds.length);
+    expect(html.match(/class="link-card(?: |")(?!-)/g)?.length ?? 0).toBe(media.links.length);
+    expect(html.match(/release-roundup-section--embeds/g)).toHaveLength(media.embeds.length ? 1 : 0);
+    expect(html.match(/release-roundup-section--links/g)).toHaveLength(media.links.length ? 1 : 0);
   });
 
   it("returns an empty page list for empty media", () => {
