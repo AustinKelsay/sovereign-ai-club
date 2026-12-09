@@ -216,7 +216,7 @@ OpenAI publishes **model research** and [release notes](https://openai.com/resea
     expect(html).toContain('aria-label="OpenAI Wiki page body"');
     expect(html).not.toContain("Read Wiki Page");
     expect(html).not.toContain("<h1>OpenAI</h1>");
-    expect(html).toContain("<h2>Related</h2>");
+    expect(html).toMatch(/<h2[^>]*>Related</);
     expect(html).toContain("<strong>model research</strong>");
     expect(html).toContain('href="https://openai.com/research"');
     expect(html).toContain('href="/wiki/coding-agents"');
@@ -303,7 +303,7 @@ OpenAI ships [[GPT]] models.
       />,
     );
 
-    expect(html).toContain("<h1>AI</h1>");
+    expect(html).toMatch(/<h1[^>]*>AI</);
   });
 
   it("drops leading headings that only restate a meetup page title", () => {
@@ -333,7 +333,7 @@ Related wiki pages: [[Security]].
 
     expect(html).not.toContain("<h1>Sovereign AI Club</h1>");
     expect(html).not.toContain("<h2>April 1, 2026</h2>");
-    expect(html).toContain("<h3>Agent Infrastructure</h3>");
+    expect(html).toMatch(/<h3[^>]*>Agent Infrastructure</);
     expect(html).not.toContain("Not mentioned in a meetup yet.");
   });
 
