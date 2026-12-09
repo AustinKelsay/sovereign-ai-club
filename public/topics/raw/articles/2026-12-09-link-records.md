@@ -199,6 +199,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Post: https://x.com/viviencheng__/status/2125631050319831474
 - Post: https://x.com/iamtrask/status/2127188237059834201
 - Post: https://x.com/YujiaZheng9/status/2130338030690922632
+- Post: https://x.com/SethBurkart/status/2130560866575847567
 - Post: https://x.com/frnscoz/status/2128611792213647690
 - Post: https://x.com/JohnsonThomasMD/status/2127544221343293805
 - Post: https://x.com/ViC305/status/2126393935207800885
