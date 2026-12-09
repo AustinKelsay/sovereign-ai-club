@@ -14,7 +14,7 @@ NVIDIA is a recurring Sovereign AI Club entity for compute strategy, AI factory 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**, **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**, and **Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**, **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**, and **Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**; **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations**.
 - [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.

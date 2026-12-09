@@ -223,11 +223,19 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://gocheckyourself.org/open-problems/poincare/gcy-audit/
 - Post: https://x.com/danintheory/status/2129019545725829150
 
-### Lumine 2 beats full AAA games from raw pixels on a single RTX 5090
+### Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090
 
 - Paper: https://arxiv.org/abs/2612.02332
 - Source: https://www.lumine2-ai.org/
+- Source: https://huggingface.co/LumineResearch/Lumine2
+- Repo: https://github.com/LumineResearch/Lumine2
+- Source: https://github.com/LumineResearch/Lumine2/issues/4
+- Source: https://github.com/LumineResearch/Lumine2/issues/42
+- Source: https://github.com/LumineResearch/Lumine2/issues/48
+- Repo: https://github.com/DeSinc/Lumine2
 - Post: https://x.com/WeihaoTan64/status/2127980313880223900
+- Post: https://x.com/WeihaoTan64/status/2127990957438333173
+- Post: https://x.com/WeihaoTan64/status/2127987675756130396
 
 ### Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo
 

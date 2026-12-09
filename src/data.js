@@ -403,16 +403,24 @@ export const meetups = [
             notes: "Two independent Lean 4 builds verified by MIT's Drew Sutherland & GCY using only standard axioms (propext, Classical.choice, Quot.sound): OpenAI (2,545 modules, SU(2)^4) and Anthropic/Alpöge (6,421 modules, SU(2)^2×U(1)^2). Follows Alpöge's Nov 25 Lean Riemann Hypothesis proof—AI math is now passing kernel verification faster than human topologists can read it.",
           },
           {
-            title: "Lumine 2 beats full AAA games from raw pixels on a single RTX 5090",
-            description: "Nanyang Technological University's Weihao Tan and team published Lumine 2, an open generalist pixel-to-mouse/keyboard agent trained on 10,000+ gameplay hours across 134 games that runs in real time alongside the game on one consumer NVIDIA RTX 5090. In the authors' runs it finished Cyberpunk 2077 in 23.7 hours, Spider-Man 2 in ~23 hours, and the unseen Phantom Liberty expansion—and the paper pledges open weights, gameplay data, training recipe, and serving engine.",
+            title: "Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090",
+            description: "Nanyang Technological University's Weihao Tan and team shipped Lumine 2—Apache 2.0 weights on Qwen3.5-9B, an English-tuned checkpoint, 8,788 hours of gameplay data, and the serving engine/client (missing only the reasoning-training data, #4)—a screen-to-keyboard/mouse agent that finished the main storylines of Cyberpunk 2077 (23.7h), Spider-Man 2 (~23h), and Phantom Liberty on easy difficulty. The catch sits in the evaluation setup: those full AAA runs used a remote NVIDIA H100 inference server while the game ran on an RTX 3060, the single-GPU test was a separate speed benchmark on a 24 GB RTX 5090 D v2 alongside Genshin Impact (136 ms actions, 330–450 ms reasoning), and per-game prompts supply key bindings and objectives that testers say it leans on heavily—with early community runs stumbling on unseen Warframe (#42) and Pokémon FireRed (#48).",
             href: "https://arxiv.org/abs/2612.02332",
             linkPair: [
               "https://www.lumine2-ai.org/",
+              "https://huggingface.co/LumineResearch/Lumine2",
+              "https://github.com/LumineResearch/Lumine2",
+              "https://github.com/LumineResearch/Lumine2/issues/4",
+              "https://github.com/LumineResearch/Lumine2/issues/42",
+              "https://github.com/LumineResearch/Lumine2/issues/48",
+              "https://github.com/DeSinc/Lumine2",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/WeihaoTan64/status/2127980313880223900" },
+              { type: "tweet", href: "https://x.com/WeihaoTan64/status/2127990957438333173" },
+              { type: "tweet", href: "https://x.com/WeihaoTan64/status/2127987675756130396" },
             ],
-            notes: "Uses Sliding-And-Sawtooth Hybrid (SASH) two-timescale memory (24-second recent + multi-minute episodic) so the agent and game share one RTX 5090. Authors' Cyberpunk run was on easy, Corpo path, one ending—and they identify multimodal memory and in-context learning, not low-level control, as the remaining bottleneck.",
+            notes: "Evaluation caveats: Phantom Liberty resumed an existing save, a human installed some cyberware, and the run logged 76 deaths (43 from game bugs); Warframe (#42) showed reasoning-action mismatch and Dec 9 Pokémon FireRed (#48) passed navigation in 1 of 9 trials (once idling 370 steps). Local hardware & safety: official repo (~1.85k stars, experimental Linux/ROCm) wants 16 GB VRAM (24 GB rec), DeSinc's quantized fork fits 12 GB GPUs, and the paper explicitly warns the agent sends OS-level keyboard/mouse input that can hit other apps—recommending a VM or dedicated machine. Uses SASH two-timescale memory (24s recent + episodic). Room questions: if the full runs used a remote H100, what does \"runs on one gaming PC\" actually prove for local AI—and if it leans on per-game prompts and quest markers, is it learning to play or following the game's own guidance?",
           },
           {
             title: "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",

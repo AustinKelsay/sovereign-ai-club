@@ -11,12 +11,12 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 Local Hardware covers the physical silicon and memory-bandwidth economics that make running capable models off-cloud practical—spanning Apple Silicon laptops, desktop workstations like [[DGX Spark]], consumer NVIDIA/AMD GPUs, NVMe SSD expert streaming, and sovereign rack accelerators.
 
-Across 2026 meetups, hardware bottlenecks shaped nearly every [[Local AI]] discussion: MacBook Pro M5 Max inference (March 18), memory-bandwidth math (June 10), expert-cache inference on consumer rigs (July 22), [[AirLLM]] and [[TurboFieldfare]] squeezing 26B–125B models onto hobbyist RAM/VRAM (August), [[Intel]] Crescent Island 160GB cards and [[Groq]]/Rubin inference splits (September 9), [[Ben Carman]] running 309B `MiMo-V2.6-Flash` on a single [[DGX Spark]] (September 30), specialized home-inference recipes (October 21), Lastbook offline survival hardware (November 25), and December 9's SSD MoE streaming (`llama.cpp` PR `#33698`, [[Magnitude]], MiniMax MFlashKV) and Lumine 2 playing AAA games on a single RTX 5090.
+Across 2026 meetups, hardware bottlenecks shaped nearly every [[Local AI]] discussion: MacBook Pro M5 Max inference (March 18), memory-bandwidth math (June 10), expert-cache inference on consumer rigs (July 22), [[AirLLM]] and [[TurboFieldfare]] squeezing 26B–125B models onto hobbyist RAM/VRAM (August), [[Intel]] Crescent Island 160GB cards and [[Groq]]/Rubin inference splits (September 9), [[Ben Carman]] running 309B `MiMo-V2.6-Flash` on a single [[DGX Spark]] (September 30), specialized home-inference recipes (October 21), Lastbook offline survival hardware (November 25), and December 9's SSD MoE streaming (`llama.cpp` PR `#33698`, [[Magnitude]], MiniMax MFlashKV) and Lumine 2 running alongside games on a single 24 GB RTX 5090 D v2 (with community 12 GB quantization).
 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs** and **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs** and **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**.
 - [[Sovereign AI Club - November 25, 2026]]: **Lastbook packs an offline survival library with local LLM chat**; **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.
