@@ -1,0 +1,732 @@
+/* ================= WIKI LAYOUT SYSTEM =================
+   Loaded LAST among the wiki styles. Owns the responsive structure of the Wiki
+   view: shell width, workspace columns, the catalog drawer / phone sheets, the
+   tablet Article | Graph switch, type scale, touch targets and focus rings.
+
+   Layout modes follow the workspace's own width (container queries on
+   .wiki-workspace-frame), mirrored in src/features/wiki/useWikiLayout.js:
+     wide   >= 1500px  catalog | reader | rail
+     mid    1000-1500  reader | rail      (catalog = slide-over drawer)
+     tablet 700-1000   reader or rail      (Article | Graph & links switch)
+     phone  < 700      reader only         (Browse sheet + bottom Context sheet)
+
+   Selectors here are prefixed with `.shell--wiki` where they must beat
+   component stylesheets that are imported later by their components. */
+
+/* ---- Tokens: type scale, tap size, rings ---- */
+.shell--wiki {
+  --wiki-fs-chrome: 0.75rem; /* 12px: smallest UI chrome (labels, badges, kbd) */
+  --wiki-fs-control: 0.8125rem; /* 13px: buttons, chips, inputs on desktop */
+  --wiki-fs-body: 0.875rem; /* 14px: reader body and list rows */
+  --wiki-fs-title: clamp(1.4rem, 1.1rem + 1vw, 2rem);
+  --wiki-tap: 2.75rem; /* 44px minimum touch target */
+  --wiki-ring: 2px solid var(--focus-ring, var(--accent));
+  --wiki-pane-w: 24rem;
+  --wiki-measure: 46rem;
+}
+
+/* ---- Shell: wider cap for the three-pane workspace ---- */
+.shell--wiki {
+  width: min(2200px, calc(100% - 3rem));
+}
+
+/* Opaque, always-on-top site header so scrolled content never bleeds through. */
+.shell--wiki .topbar {
+  background: var(--panel-strong);
+  backdrop-filter: none;
+  z-index: 30;
+}
+
+/* ---- Workspace frame (the query container) and columns ---- */
+.wiki-workspace-frame {
+  container: wiki-workspace / inline-size;
+  min-width: 0;
+}
+
+.wiki-workspace {
+  --wiki-col-catalog: clamp(16rem, 17cqw, 19.5rem);
+  --wiki-col-rail: clamp(19rem, 22cqw, 25rem);
+  --wiki-edge: var(--line);
+  grid-template-columns:
+    var(--wiki-col-catalog)
+    minmax(0, 1fr)
+    var(--wiki-col-rail);
+  min-height: 0;
+  /* One continuous backdrop per column, so a short pane never shows a seam. */
+  background:
+    linear-gradient(
+      90deg,
+      var(--bg-alt) 0 calc(var(--wiki-col-catalog) - 1px),
+      var(--wiki-edge) calc(var(--wiki-col-catalog) - 1px) var(--wiki-col-catalog),
+      var(--bg) var(--wiki-col-catalog) calc(100% - var(--wiki-col-rail)),
+      var(--wiki-edge) calc(100% - var(--wiki-col-rail)) calc(100% - var(--wiki-col-rail) + 1px),
+      var(--surface-panel-quiet) calc(100% - var(--wiki-col-rail) + 1px) 100%
+    );
+}
+
+.wiki-workspace .wiki-catalog {
+  border-right: 0;
+  background: transparent;
+}
+
+.wiki-workspace .wiki-context-rail {
+  border-left: 0;
+  background: transparent;
+}
+
+.wiki-detail-stack {
+  padding: 1.35rem clamp(1rem, 3cqw, 2.75rem) 2.25rem;
+  background: transparent;
+}
+
+.wiki-detail-stack[hidden] {
+  display: none;
+}
+
+/* Reader measure: content is centred in its column at roughly 80ch, so there
+   is no dead band on one side of the text however wide the pane gets. */
+.wiki-detail-stack > * {
+  width: 100%;
+  max-width: var(--wiki-measure);
+  margin-inline: auto;
+}
+
+.wiki-detail-stack .wiki-markdown-body,
+.wiki-detail-stack .wiki-detail-copy {
+  max-width: none;
+}
+
+.wiki-detail-stack .wiki-detail h2 {
+  font-size: var(--wiki-fs-title);
+  overflow-wrap: anywhere;
+}
+
+/* mid: reader + sticky rail; the catalog is a drawer (not in the grid) */
+@container wiki-workspace (min-width: 1500px) {
+  .wiki-detail-stack .wiki-markdown-body p,
+  .wiki-detail-stack .wiki-markdown-body li {
+    font-size: 0.92rem;
+  }
+}
+
+@container wiki-workspace (max-width: 1499.98px) {
+  .wiki-workspace {
+    --wiki-col-catalog: 0px;
+    --wiki-col-rail: clamp(18.5rem, 28cqw, 23rem);
+    grid-template-columns: minmax(0, 1fr) var(--wiki-col-rail);
+    background: linear-gradient(
+      90deg,
+      var(--bg) 0 calc(100% - var(--wiki-col-rail)),
+      var(--wiki-edge) calc(100% - var(--wiki-col-rail)) calc(100% - var(--wiki-col-rail) + 1px),
+      var(--surface-panel-quiet) calc(100% - var(--wiki-col-rail) + 1px) 100%
+    );
+  }
+
+  .wiki-detail-stack {
+    --wiki-measure: 42rem;
+  }
+}
+
+/* tablet: one column; the rail is the "Graph & links" view of the same page */
+@container wiki-workspace (max-width: 999.98px) {
+  .wiki-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    background: var(--bg);
+  }
+
+  .wiki-workspace .wiki-context-rail {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding: 1rem clamp(1rem, 3cqw, 2rem) 2rem;
+    background: var(--surface-panel-quiet);
+  }
+
+  .wiki-detail-stack {
+    --wiki-measure: 46rem;
+  }
+}
+
+/* wide tablets: graph beside the link lists instead of a screen-tall graph */
+@container wiki-workspace (min-width: 860px) and (max-width: 999.98px) {
+  .wiki-workspace .wiki-context-rail {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 0.95rem 1.5rem;
+  }
+
+  .wiki-workspace .wiki-context-rail > :first-child {
+    grid-row: 1 / span 12;
+  }
+
+  .wiki-workspace .wiki-context-rail > :not(:first-child) {
+    grid-column: 2;
+  }
+
+  .wiki-workspace .wiki-context-rail > .wiki-rail-actions {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}
+
+/* ultra-wide readers get a little more measure and size, never a wider line */
+@container wiki-workspace (min-width: 1900px) {
+  .wiki-detail-stack {
+    --wiki-measure: 52rem;
+  }
+
+  .wiki-detail-stack .wiki-markdown-body p,
+  .wiki-detail-stack .wiki-markdown-body li {
+    font-size: 1rem;
+  }
+}
+
+/* ---- Tablet: Article | Graph & links switch ---- */
+.wiki-view-tabs {
+  position: sticky;
+  top: var(--wiki-sticky-top, 0.75rem);
+  z-index: 6;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+  padding: 0.5rem clamp(1rem, 3cqw, 2rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-alt);
+}
+
+.wiki-view-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: var(--wiki-tap);
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--wiki-fs-control);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-view-tab[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+  color: var(--accent);
+}
+
+.wiki-view-tab-count {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+/* ---- Catalog inside a drawer / sheet ---- */
+.wiki-catalog[data-in-drawer="true"] {
+  position: static;
+  flex: 1 1 auto;
+  height: auto;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  padding: 0.8rem;
+}
+
+/* Filters disclosure (phone Browse sheet) */
+.wiki-filters-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: var(--wiki-tap);
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--text-sub);
+  font: inherit;
+  font-size: var(--wiki-fs-control);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-filter-body {
+  display: grid;
+  gap: 0.48rem;
+}
+
+.wiki-filter-body[hidden] {
+  display: none;
+}
+
+/* ---- Pane layer: slide-over drawer, full-height sheet, bottom sheet ---- */
+.wiki-pane-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  visibility: hidden;
+  pointer-events: none;
+  outline: none;
+  transition: visibility 0s linear 240ms;
+}
+
+.wiki-pane-layer[data-open="true"] {
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+
+.wiki-pane-scrim {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: color-mix(in srgb, #000 62%, transparent);
+  opacity: 0;
+  cursor: default;
+  transition: opacity 220ms ease;
+}
+
+.wiki-pane-layer[data-open="true"] .wiki-pane-scrim {
+  opacity: 1;
+}
+
+.wiki-pane-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--panel-strong);
+  box-shadow: var(--shadow);
+  transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.wiki-pane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex: 0 0 auto;
+  padding: 0.4rem 0.6rem 0.4rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.wiki-pane-title {
+  color: var(--accent);
+  font-size: var(--wiki-fs-control);
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.wiki-pane-close {
+  min-height: 2.25rem;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: var(--surface-panel-quiet);
+  color: var(--text-sub);
+  font: inherit;
+  font-size: var(--wiki-fs-control);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-pane-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* left drawer */
+.wiki-pane-layer--left .wiki-pane-panel {
+  width: min(var(--wiki-pane-w), calc(100vw - 2.5rem));
+  height: 100vh;
+  height: 100dvh;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  border-right: 1px solid var(--line-strong);
+  transform: translateX(-100%);
+}
+
+/* full-height phone sheet */
+.wiki-pane-layer--full .wiki-pane-panel {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+  transform: translateY(100%);
+}
+
+/* bottom sheet */
+.wiki-pane-layer--bottom {
+  align-items: flex-end;
+}
+
+.wiki-pane-layer--bottom .wiki-pane-panel {
+  width: 100%;
+  max-height: 88vh;
+  max-height: 88dvh;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  border: 1px solid var(--line-strong);
+  border-bottom: 0;
+  border-radius: var(--radius) var(--radius) 0 0;
+  transform: translateY(100%);
+}
+
+.wiki-pane-layer--bottom .wiki-pane-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.wiki-pane-layer--bottom .wiki-context-rail {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  padding: 0.85rem 0.9rem 1.25rem;
+}
+
+.wiki-pane-layer[data-open="true"] .wiki-pane-panel {
+  transform: none;
+}
+
+/* ---- Phone: compact header, bottom Context bar ---- */
+.wiki-context-bar {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 40;
+  padding: 0.45rem 0.6rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+  padding-inline: max(0.6rem, env(safe-area-inset-left, 0px)) max(0.6rem, env(safe-area-inset-right, 0px));
+  border-top: 1px solid var(--line-strong);
+  background: var(--panel-strong);
+  box-shadow: 0 -0.5rem 1.25rem color-mix(in srgb, #000 35%, transparent);
+}
+
+.wiki-context-bar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: var(--wiki-tap);
+  padding: 0.3rem 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent);
+  border-radius: var(--radius-inner);
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+  color: var(--accent);
+  font: inherit;
+  font-size: var(--wiki-fs-control);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-context-bar-count {
+  color: var(--text-sub);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 715px) {
+  .shell--wiki {
+    width: min(100% - 1rem, 100%);
+    padding-top: 0.5rem;
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* One-row site header: lockup + scrolling nav; the ASCII wordmark is too tall. */
+  .shell--wiki .topbar {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+    padding: 0.2rem 0.4rem 0.2rem 0.65rem;
+  }
+
+  .shell--wiki .topbar-left {
+    flex: 0 0 auto;
+  }
+
+  .shell--wiki .sovereign-wordmark-ascii {
+    display: none;
+  }
+
+  .shell--wiki .sovereign-wordmark {
+    gap: 0;
+  }
+
+  .shell--wiki .sovereign-wordmark-lockup {
+    margin: 0;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .shell--wiki .topbar-right {
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0.1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .shell--wiki .topbar-right::-webkit-scrollbar {
+    display: none;
+  }
+
+  .shell--wiki .topbar-link {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--wiki-tap);
+    padding-inline: 0.5rem;
+    font-size: var(--wiki-fs-chrome);
+    white-space: nowrap;
+  }
+
+  /* Wiki strip: one row of four equal actions; title lives in the article. */
+  .wiki-shell {
+    gap: 0.4rem;
+    padding-top: 0;
+  }
+
+  .wiki-topbar-strip {
+    padding: 0.4rem;
+    gap: 0.4rem;
+  }
+
+  .wiki-topbar-identity {
+    display: none;
+  }
+
+  .wiki-topbar-actions {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 0.35rem;
+  }
+
+  .wiki-topbar-btn {
+    min-height: var(--wiki-tap);
+    padding-inline: 0.3rem;
+    font-size: var(--wiki-fs-chrome);
+    letter-spacing: 0.04em;
+  }
+
+  .wiki-topbar-btn--switcher kbd {
+    display: none;
+  }
+
+  .wiki-detail-stack {
+    padding: 0.9rem 0.85rem 1.5rem;
+  }
+
+  .wiki-search input,
+  .wiki-select-row select,
+  .wiki-source-filter select {
+    min-height: var(--wiki-tap);
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .wiki-btn-long {
+    display: none;
+  }
+}
+
+/* Reader tweaks that depend on the viewport rather than the pane */
+.shell--wiki .wiki-markdown-body :is(h2, h3, h4, h5, h6) {
+  scroll-margin-top: calc(var(--wiki-sticky-top, 5.5rem) + 0.5rem);
+}
+
+/* ---- Focus rings: 2px, always visible, never clipped by a scroll pane ---- */
+.shell--wiki :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: var(--wiki-ring);
+  outline-offset: 2px;
+}
+
+.shell--wiki :is(
+    .wiki-catalog-item,
+    .wiki-index-section-toggle,
+    .wiki-index-tab,
+    .wiki-tag-chip,
+    .wiki-search input,
+    .wiki-rail-chip,
+    .wiki-rail-related-link,
+    .wiki-relation-link
+  ):focus-visible {
+  outline-offset: -2px;
+}
+
+/* ---- Touch: 44px targets wherever the primary pointer is a finger ---- */
+@media (pointer: coarse) {
+  .shell--wiki :is(
+      .wiki-topbar-btn,
+      .wiki-index-tab,
+      .wiki-tag-chip,
+      .wiki-tag-pane-toggle,
+      .wiki-tag--clickable,
+      .wiki-clear-filters,
+      .wiki-rail-toggle,
+      .wiki-rail-chip,
+      .wiki-rail-related-link,
+      .wiki-source-link,
+      .wiki-catalog-item,
+      .wiki-index-section-toggle,
+      .wiki-topic-hits-link,
+      .wiki-topic-more-btn,
+      .wiki-topic-chip,
+      .wiki-topic-source,
+      .wiki-lg-seg-btn,
+      .wiki-lg-mini,
+      .wiki-ego-expand,
+      .wiki-lg-chip,
+      .wiki-timeline-jump-chip,
+      .wiki-timeline-link,
+      .wiki-backlink,
+      .wiki-pane-close,
+      .wiki-switcher-item
+    ) {
+    min-height: var(--wiki-tap);
+  }
+
+  .shell--wiki :is(.wiki-trail-btn) {
+    width: var(--wiki-tap);
+    height: var(--wiki-tap);
+  }
+
+  .shell--wiki :is(.wiki-search input, .wiki-select-row select, .wiki-source-filter select, .wiki-tag-pane-filter) {
+    min-height: var(--wiki-tap);
+  }
+
+  .shell--wiki .wiki-rail-chips,
+  .shell--wiki .wiki-tag-chips,
+  .shell--wiki .wiki-index-tabs {
+    gap: 0.45rem;
+  }
+
+  .shell--wiki .wiki-catalog-group-list {
+    gap: 0.2rem;
+  }
+
+  .shell--wiki .wiki-index-tab {
+    padding-inline: 0.7rem;
+  }
+}
+
+/* ---- Reduced motion: panes appear without sliding ---- */
+@media (prefers-reduced-motion: reduce) {
+  .wiki-pane-layer,
+  .wiki-pane-scrim,
+  .wiki-pane-panel {
+    transition: none;
+  }
+}
+
+/* ---- Type scale: nothing in the chrome renders below 12px ----
+   (selectors that were authored at 9-11px; each is lifted to --wiki-fs-chrome) */
+.shell--wiki .wiki-modal-close,
+.shell--wiki .wiki-graph-modal-hint,
+.shell--wiki .wiki-surprise,
+.shell--wiki .wiki-graph-legend-item,
+.shell--wiki .wiki-graph-fit-controls button,
+.shell--wiki .wiki-graph-segmented-label,
+.shell--wiki .wiki-graph-segmented-option,
+.shell--wiki .wiki-graph-settings-toggle,
+.shell--wiki .wiki-graph-settings-panel,
+.shell--wiki .wiki-graph-settings-head,
+.shell--wiki .wiki-graph-link-button,
+.shell--wiki .wiki-graph-section > summary,
+.shell--wiki .wiki-graph-tooltip,
+.shell--wiki .wiki-graph-tooltip span,
+.shell--wiki .wiki-lg-seg-label,
+.shell--wiki .wiki-lg-seg-btn,
+.shell--wiki .wiki-lg-mini,
+.shell--wiki .wiki-ego-expand,
+.shell--wiki .wiki-lg-status-text,
+.shell--wiki .wiki-lg-chip,
+.shell--wiki .wiki-topbar-btn--switcher kbd,
+.shell--wiki .wiki-switcher-group,
+.shell--wiki .wiki-switcher-type,
+.shell--wiki .wiki-switcher-footer,
+.shell--wiki .wiki-search-note,
+.shell--wiki .wiki-catalog-snippet,
+.shell--wiki .wiki-catalog-group-chevron,
+.shell--wiki .wiki-tag-pane-label,
+.shell--wiki .wiki-tag-pane-toggle,
+.shell--wiki .wiki-tag-pane-filter,
+.shell--wiki .wiki-tag-chip,
+.shell--wiki .wiki-tag-chip small,
+.shell--wiki .wiki-tag-empty,
+.shell--wiki .wiki-topic-hits-link,
+.shell--wiki .wiki-topic-more,
+.shell--wiki .wiki-topic-more-btn,
+.shell--wiki .wiki-detail-meetup-count,
+.shell--wiki .wiki-timeline-summary,
+.shell--wiki .wiki-timeline-jump-chip,
+.shell--wiki .wiki-timeline-count,
+.shell--wiki .wiki-timeline-link,
+.shell--wiki .wiki-timeline-track,
+.shell--wiki .wiki-timeline-source,
+.shell--wiki .wiki-backlinks-count,
+.shell--wiki .wiki-backlink-source small,
+.shell--wiki .wiki-backlink-listed,
+.shell--wiki .wiki-backlinks-group > summary,
+.shell--wiki .wiki-source-topic-meetup,
+.shell--wiki .wiki-source-row-host,
+.shell--wiki .wiki-source-row-arrow,
+.shell--wiki .wiki-rail-subheading,
+.shell--wiki .wiki-rail-related-link,
+.shell--wiki .wiki-rail-related-link small,
+.shell--wiki .wiki-hover-card-counts,
+.shell--wiki .wiki-topbar-stats,
+.shell--wiki .wiki-topbar-btn,
+.shell--wiki .wiki-search-kbd,
+.shell--wiki .wiki-select-row select,
+.shell--wiki .wiki-index-tab,
+.shell--wiki .wiki-index-tab strong,
+.shell--wiki .wiki-catalog-group-label,
+.shell--wiki .wiki-catalog-group-count,
+.shell--wiki .wiki-catalog-counts,
+.shell--wiki .wiki-type-badge,
+.shell--wiki .wiki-detail-freshness,
+.shell--wiki .wiki-tags span,
+.shell--wiki .wiki-tags .wiki-tag,
+.shell--wiki .wiki-tag--clickable,
+.shell--wiki .wiki-markdown-table th,
+.shell--wiki .wiki-rail-label,
+.shell--wiki .wiki-rail-meta,
+.shell--wiki .wiki-rail-chip,
+.shell--wiki .wiki-rail-toggle,
+.shell--wiki .wiki-rail-actions .wiki-source-link,
+.shell--wiki .wiki-topic-result-meta,
+.shell--wiki .wiki-topic-chip,
+.shell--wiki .wiki-topic-source,
+.shell--wiki .wiki-topic-chip small,
+.shell--wiki .wiki-clear-filters,
+.shell--wiki .wiki-source-heading small,
+.shell--wiki .wiki-source-filter span,
+.shell--wiki .wiki-source-filter select,
+.shell--wiki .wiki-source-group-title,
+.shell--wiki .wiki-source-reference-copy small,
+.shell--wiki .wiki-relation-link small,
+.shell--wiki .wiki-source-link
+ {
+  font-size: var(--wiki-fs-chrome);
+}

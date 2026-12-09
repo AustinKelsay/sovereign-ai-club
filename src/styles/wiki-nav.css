@@ -507,14 +507,6 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* Phones keep the article near the top: tags fold away with the page list
-   unless a tag filter is active (then its clear chip stays reachable). */
-@media (max-width: 760px) {
-  .wiki-catalog[data-mobile-open="false"] .wiki-tag-pane:not(:has(.wiki-tag-chip--active)) {
-    display: none;
-  }
-}
-
 /* ---- Topic hits pointer (left pane) and Topic results paging (center) ---- */
 .wiki-topic-hits-link {
   display: flex;

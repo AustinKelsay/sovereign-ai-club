@@ -15,6 +15,7 @@ import { WikiDetail } from "./WikiDetail.jsx";
 import { WikiFullGraphModal } from "./WikiFullGraphModal.jsx";
 import { WikiHistoryTrail } from "./WikiHistoryTrail.jsx";
 import { HighlightedText, HighlightSegments } from "./WikiHighlight.jsx";
+import { WikiPaneDrawer } from "./WikiPaneDrawer.jsx";
 import { WikiQuickSwitcher } from "./WikiQuickSwitcher.jsx";
 import { WikiTagPane } from "./WikiTagPane.jsx";
 import { WIKI_GRAPH_TYPES } from "./wikiGraphTypes.js";
@@ -35,6 +36,7 @@ import { buildTagCounts, getTypeDuplicateTags } from "./wikiTags.js";
 import { filterTopicsByExplorerState, getSelectedTopicFilterIds } from "./wikiTopicFilters.js";
 import { TOPIC_RESULTS_ID, WikiTopicHitsLink, WikiTopicResults } from "./WikiTopicResults.jsx";
 import { pickRandomPage } from "./wikiSurprise.js";
+import { useWikiLayout } from "./useWikiLayout.js";
 
 const TYPE_LABEL_OVERRIDES = {
   meetup: "Meetups",
@@ -258,9 +260,15 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   const [selectedId, setSelectedId] = useState(focusedWikiId ?? null);
   const [isFullGraphOpen, setIsFullGraphOpen] = useState(false);
   const [isSwitcherOpen, setIsSwitcherOpen] = useState(false);
-  // Phones only: the page list collapses under the search box so the article
-  // stays near the top. Desktop CSS ignores this flag.
-  const [isMobileBrowserOpen, setIsMobileBrowserOpen] = useState(false);
+  // Below the "wide" layout the catalog is a slide-over drawer (a full-height
+  // sheet on phones) and, on phones, the rail is a bottom sheet.
+  const [mode, workspaceRef] = useWikiLayout();
+  const [isCatalogOpen, setIsCatalogOpen] = useState(false);
+  const [isContextOpen, setIsContextOpen] = useState(false);
+  const [isContextMounted, setIsContextMounted] = useState(false);
+  const [contextTab, setContextTab] = useState("article");
+  const [isFiltersOpen, setIsFiltersOpen] = useState(false);
+  const pendingSearchFocusRef = useRef(false);
   const [collapseOverrides, setCollapseOverrides] = useState({});
   const [tabStopId, setTabStopId] = useState(null);
   const [visits, setVisits] = useState([]);
@@ -276,8 +284,36 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
 
   useEffect(() => {
     setSelectedId(focusedWikiId ?? null);
-    setIsMobileBrowserOpen(false);
+    setIsCatalogOpen(false);
+    setIsContextOpen(false);
+    setContextTab("article");
   }, [focusedWikiId]);
+
+  useEffect(() => {
+    // Leaving a layout mode drops any sheet that only exists in it.
+    setIsCatalogOpen(false);
+    setIsContextOpen(false);
+    if (mode !== "tablet") setContextTab("article");
+  }, [mode]);
+
+  useEffect(() => {
+    // Keep the sheet's contents mounted through its slide-out, then release the graph.
+    if (isContextOpen) {
+      setIsContextMounted(true);
+      return undefined;
+    }
+    const timer = setTimeout(() => setIsContextMounted(false), 280);
+    return () => clearTimeout(timer);
+  }, [isContextOpen]);
+
+  useEffect(() => {
+    // After the drawer opens (and its focus trap has run), land in the search field.
+    if (isCatalogOpen && pendingSearchFocusRef.current) {
+      pendingSearchFocusRef.current = false;
+      searchInputRef.current?.focus();
+      searchInputRef.current?.select();
+    }
+  }, [isCatalogOpen]);
 
   useEffect(() => {
     setVisits(readHistory(getSessionStorage()));
@@ -439,17 +475,26 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   }, [pages, selectedId, onOpenRoute]);
 
   const jumpToTopicResults = useCallback(() => {
-    const target = document.getElementById(TOPIC_RESULTS_ID);
-    if (target) {
-      target.scrollIntoView({ block: "start" });
-      target.focus({ preventScroll: true });
+    const scrollToResults = () => {
+      const target = document.getElementById(TOPIC_RESULTS_ID);
+      if (target) {
+        target.scrollIntoView({ block: "start" });
+        target.focus({ preventScroll: true });
+      }
+    };
+    // Results live in the article; a catalog drawer or the Graph tab would be covering them.
+    setContextTab("article");
+    if (isCatalogOpen) {
+      setIsCatalogOpen(false);
+      setTimeout(scrollToResults, 60);
+    } else {
+      setTimeout(scrollToResults, 0);
     }
-  }, []);
+  }, [isCatalogOpen]);
 
   const searchTopicsFromSwitcher = useCallback((text) => {
     pendingJumpRef.current = true;
     setQuery(text);
-    setIsMobileBrowserOpen(true);
   }, []);
 
   useEffect(() => {
@@ -489,14 +534,19 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
         !isTypingTarget(document.activeElement)
       ) {
         event.preventDefault();
-        searchInputRef.current?.focus();
-        searchInputRef.current?.select();
+        if (mode === "wide") {
+          searchInputRef.current?.focus();
+          searchInputRef.current?.select();
+        } else {
+          pendingSearchFocusRef.current = true;
+          setIsCatalogOpen(true);
+        }
       }
     };
 
     document.addEventListener("keydown", handler);
     return () => document.removeEventListener("keydown", handler);
-  }, [query, typeFilter, tagFilter, activeTopicFilterIds, clearFilters, isSwitcherOpen]);
+  }, [query, typeFilter, tagFilter, activeTopicFilterIds, clearFilters, isSwitcherOpen, mode]);
 
   const getCatalogStops = () => [...(catalogListRef.current?.querySelectorAll("[data-catalog-stop]") ?? [])];
 
@@ -580,9 +630,142 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
       ? selectedPageId
       : (openGroups[0]?.pages[0]?.id ?? null);
 
+  const isWide = mode === "wide";
+  const isTablet = mode === "tablet";
+  const isPhone = mode === "phone";
+  const closeCatalog = () => setIsCatalogOpen(false);
+  const closeContext = () => setIsContextOpen(false);
+  const connectedIds = new Set(
+    [...(selectedPage?.outgoingIds ?? []), ...(selectedPage?.backlinkIds ?? [])].filter(
+      (id) => id !== selectedPage?.id && manifest.pagesById[id],
+    ),
+  );
+  const connectedCount = connectedIds.size;
+  const activeFilterCount = tagFilter !== ALL ? 1 : 0;
+  // Phones tuck tags and sort behind a disclosure; elsewhere they are always shown.
+  const filtersCollapsed = isPhone && !isFiltersOpen;
+  const articleHidden = isTablet && contextTab === "context";
+  const railInline = !isPhone && (!isTablet || contextTab === "context");
+
+  const catalogPane = (
+    <aside
+      ref={catalogRef}
+      className="wiki-catalog"
+      aria-label="Wiki catalog"
+      data-in-drawer={isWide ? "false" : "true"}
+    >
+      <div className="wiki-controls">
+        <label className="wiki-search">
+          <span className="sr-only">Search wiki</span>
+          <input
+            ref={searchInputRef}
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            onKeyDown={handleSearchKeyDown}
+            placeholder={`Search ${pageCount} pages…`}
+            type="search"
+          />
+          <kbd className="wiki-search-kbd" aria-hidden="true">/</kbd>
+        </label>
+        {searchResult.fuzzy ? (
+          <p className="wiki-search-note" role="status">
+            No exact matches. Showing close spellings.
+          </p>
+        ) : null}
+        {isPhone ? (
+          <button
+            type="button"
+            className="wiki-filters-toggle"
+            aria-expanded={isFiltersOpen ? "true" : "false"}
+            aria-controls="wiki-filter-body"
+            onClick={() => setIsFiltersOpen((open) => !open)}
+          >
+            <span>Filters{activeFilterCount ? ` · ${activeFilterCount}` : ""}</span>
+            <span aria-hidden="true">{isFiltersOpen ? "▴" : "▾"}</span>
+          </button>
+        ) : null}
+        <div className="wiki-filter-body" id="wiki-filter-body" hidden={filtersCollapsed}>
+          <WikiTagPane tagCounts={tagCounts} activeTag={tagFilter} onSelectTag={setTagFilter} />
+          <div className="wiki-select-row">
+            <label>
+              <span className="sr-only">Sort catalog</span>
+              <select value={activeSort} onChange={(event) => setSort(event.target.value)}>
+                {WIKI_SORT_OPTIONS.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+        </div>
+        {hasActiveFilters ? (
+          <button
+            type="button"
+            className="wiki-clear-filters"
+            onClick={clearFilters}
+          >
+            Clear filters
+          </button>
+        ) : null}
+      </div>
+
+      {shouldShowTopicResults ? (
+        <WikiTopicHitsLink count={filteredTopics.length} onJump={jumpToTopicResults} />
+      ) : null}
+
+      <div className="wiki-index-browser" id="wiki-index-browser">
+        <WikiIndexTabs
+          tabs={catalogTabs}
+          activeTab={activeTypeTab}
+          counts={tabCounts}
+          onSelectType={setTypeFilter}
+        />
+        <div
+          className="wiki-catalog-list"
+          aria-label="Wiki pages"
+          ref={catalogListRef}
+          onKeyDown={handleCatalogKeyDown}
+        >
+          {groupedPages.length > 0 ? (
+            groupedPages.map((group) => (
+              <WikiCatalogSection
+                key={group.type}
+                group={group}
+                collapsed={isGroupCollapsed(group.type)}
+                onToggle={toggleGroup}
+                selectedPageId={selectedPageId}
+                tabStopId={effectiveTabStopId}
+                sort={activeSort}
+                query={query}
+                onFocusItem={setTabStopId}
+                onOpenRoute={onOpenRoute}
+              />
+            ))
+          ) : (
+            <p className="wiki-empty-copy">No wiki pages match those filters.</p>
+          )}
+          <p className="sr-only" role="status" aria-live="polite">
+            {navAnnouncement}
+          </p>
+        </div>
+      </div>
+    </aside>
+  );
+
+  const contextRail = (
+    <WikiContextRail
+      manifest={manifest}
+      selectedPage={selectedPage}
+      onSelectPage={selectPage}
+      onOpenRoute={onOpenRoute}
+      onOpenFullMap={() => setIsFullGraphOpen(true)}
+    />
+  );
+
   return (
     <ArchiveShell onOpenRoute={onOpenRoute} shellClassName="shell--wiki" activePath="/wiki">
-      <main id="main-content" tabIndex={-1} className="wiki-shell">
+      <main id="main-content" tabIndex={-1} className="wiki-shell" data-layout={mode}>
         <section className="wiki-topbar-strip" aria-label="Wiki overview and actions">
           <div className="wiki-topbar-identity">
             <h2>LLM Wiki</h2>
@@ -600,6 +783,19 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
             </span>
           </div>
           <div className="wiki-topbar-actions">
+            {isWide ? null : (
+              <button
+                type="button"
+                className="wiki-topbar-btn wiki-topbar-btn--browse"
+                onClick={() => setIsCatalogOpen(true)}
+                aria-haspopup="dialog"
+                aria-expanded={isCatalogOpen ? "true" : "false"}
+                aria-controls="wiki-catalog-layer"
+                title="Browse and search all pages ( / )"
+              >
+                Browse
+              </button>
+            )}
             <button
               type="button"
               className="wiki-topbar-btn wiki-topbar-btn--switcher"
@@ -615,8 +811,9 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
               type="button"
               className="wiki-topbar-btn wiki-topbar-btn--accent"
               onClick={() => setIsFullGraphOpen(true)}
+              aria-label="Open full map"
             >
-              Full Map ⤢
+              <span className="wiki-btn-long">Full&nbsp;</span>Map ⤢
             </button>
             <button type="button" className="wiki-topbar-btn" onClick={handleSurprise}>
               Surprise
@@ -624,139 +821,94 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
           </div>
         </section>
 
-        <section className="wiki-workspace">
-          <aside
-            ref={catalogRef}
-            className="wiki-catalog"
-            aria-label="Wiki catalog"
-            data-mobile-open={isMobileBrowserOpen ? "true" : "false"}
-          >
-            <div className="wiki-controls">
-              <label className="wiki-search">
-                <span className="sr-only">Search wiki</span>
-                <input
-                  ref={searchInputRef}
-                  value={query}
-                  onChange={(event) => {
-                    setQuery(event.target.value);
-                    setIsMobileBrowserOpen(true);
-                  }}
-                  onKeyDown={handleSearchKeyDown}
-                  placeholder={`Search ${pageCount} pages…`}
-                  type="search"
-                />
-                <kbd className="wiki-search-kbd" aria-hidden="true">/</kbd>
-              </label>
-              {searchResult.fuzzy ? (
-                <p className="wiki-search-note" role="status">
-                  No exact matches. Showing close spellings.
-                </p>
-              ) : null}
-              <WikiTagPane tagCounts={tagCounts} activeTag={tagFilter} onSelectTag={setTagFilter} />
-              <div className="wiki-select-row">
-                <label>
-                  <span className="sr-only">Sort catalog</span>
-                  <select value={activeSort} onChange={(event) => setSort(event.target.value)}>
-                    {WIKI_SORT_OPTIONS.map((option) => (
-                      <option key={option.value} value={option.value}>
-                        {option.label}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              </div>
-              <button
-                type="button"
-                className="wiki-mobile-browse-toggle"
-                aria-expanded={isMobileBrowserOpen ? "true" : "false"}
-                aria-controls="wiki-index-browser"
-                onClick={() => setIsMobileBrowserOpen((open) => !open)}
-              >
-                {isMobileBrowserOpen ? "Hide page list" : `Browse ${searchedPages.length.toLocaleString()} pages`}
-                <span aria-hidden="true">{isMobileBrowserOpen ? "▴" : "▾"}</span>
-              </button>
-              {hasActiveFilters ? (
+        <div className="wiki-workspace-frame">
+          <section ref={workspaceRef} className="wiki-workspace" data-layout={mode} data-tab={contextTab}>
+            {isTablet ? (
+              <div className="wiki-view-tabs" role="group" aria-label="Page view">
                 <button
                   type="button"
-                  className="wiki-clear-filters"
-                  onClick={clearFilters}
+                  className="wiki-view-tab"
+                  aria-pressed={contextTab === "article" ? "true" : "false"}
+                  onClick={() => setContextTab("article")}
                 >
-                  Clear filters
+                  Article
                 </button>
-              ) : null}
-            </div>
-
-            {shouldShowTopicResults ? (
-              <WikiTopicHitsLink count={filteredTopics.length} onJump={jumpToTopicResults} />
-            ) : null}
-
-            <div className="wiki-index-browser" id="wiki-index-browser">
-              <WikiIndexTabs
-                tabs={catalogTabs}
-                activeTab={activeTypeTab}
-                counts={tabCounts}
-                onSelectType={setTypeFilter}
-              />
-              <div
-                className="wiki-catalog-list"
-                aria-label="Wiki pages"
-                ref={catalogListRef}
-                onKeyDown={handleCatalogKeyDown}
-              >
-                {groupedPages.length > 0 ? (
-                  groupedPages.map((group) => (
-                    <WikiCatalogSection
-                      key={group.type}
-                      group={group}
-                      collapsed={isGroupCollapsed(group.type)}
-                      onToggle={toggleGroup}
-                      selectedPageId={selectedPageId}
-                      tabStopId={effectiveTabStopId}
-                      sort={activeSort}
-                      query={query}
-                      onFocusItem={setTabStopId}
-                      onOpenRoute={onOpenRoute}
-                    />
-                  ))
-                ) : (
-                  <p className="wiki-empty-copy">No wiki pages match those filters.</p>
-                )}
-                <p className="sr-only" role="status" aria-live="polite">
-                  {navAnnouncement}
-                </p>
+                <button
+                  type="button"
+                  className="wiki-view-tab"
+                  aria-pressed={contextTab === "context" ? "true" : "false"}
+                  onClick={() => setContextTab("context")}
+                >
+                  Graph &amp; links <span className="wiki-view-tab-count">{connectedCount}</span>
+                </button>
               </div>
-            </div>
-          </aside>
-
-          <div className="wiki-detail-stack">
-            {shouldShowTopicResults ? (
-              <WikiTopicResults
-                topics={filteredTopics}
-                pagesById={manifest.pagesById}
-                activeFilterIds={activeTopicFilterIds}
-                onOpenRoute={onOpenRoute}
-              />
             ) : null}
-            <WikiDetail
-              manifest={manifest}
-              selectedPage={selectedPage}
-              focusedWikiId={focusedWikiId}
-              onOpenRoute={onOpenRoute}
-              onTagClick={(tag) => setTagFilter(tag)}
-              onTopicFilterClick={filterTopicsForPage}
-              activeTag={tagFilter}
-              showSideSections={false}
-            />
-          </div>
 
-          <WikiContextRail
-            manifest={manifest}
-            selectedPage={selectedPage}
-            onSelectPage={selectPage}
-            onOpenRoute={onOpenRoute}
-            onOpenFullMap={() => setIsFullGraphOpen(true)}
-          />
-        </section>
+            {isWide ? catalogPane : null}
+
+            <div className="wiki-detail-stack" hidden={articleHidden}>
+              {shouldShowTopicResults ? (
+                <WikiTopicResults
+                  topics={filteredTopics}
+                  pagesById={manifest.pagesById}
+                  activeFilterIds={activeTopicFilterIds}
+                  onOpenRoute={onOpenRoute}
+                />
+              ) : null}
+              <WikiDetail
+                manifest={manifest}
+                selectedPage={selectedPage}
+                focusedWikiId={focusedWikiId}
+                onOpenRoute={onOpenRoute}
+                onTagClick={(tag) => setTagFilter(tag)}
+                onTopicFilterClick={filterTopicsForPage}
+                activeTag={tagFilter}
+                showSideSections={false}
+              />
+            </div>
+
+            {railInline ? contextRail : null}
+          </section>
+        </div>
+
+        {isWide ? null : (
+          <WikiPaneDrawer
+            id="wiki-catalog-layer"
+            open={isCatalogOpen}
+            onClose={closeCatalog}
+            label="Browse pages"
+            side={isPhone ? "full" : "left"}
+          >
+            {catalogPane}
+          </WikiPaneDrawer>
+        )}
+
+        {isPhone ? (
+          <>
+            <div className="wiki-context-bar">
+              <button
+                type="button"
+                className="wiki-context-bar-btn"
+                onClick={() => setIsContextOpen(true)}
+                aria-haspopup="dialog"
+                aria-expanded={isContextOpen ? "true" : "false"}
+                aria-controls="wiki-context-layer"
+              >
+                <span>Graph &amp; links</span>
+                <span className="wiki-context-bar-count">{connectedCount} links ▴</span>
+              </button>
+            </div>
+            <WikiPaneDrawer
+              id="wiki-context-layer"
+              open={isContextOpen}
+              onClose={closeContext}
+              label="Graph & links"
+              side="bottom"
+            >
+              {isContextMounted ? contextRail : null}
+            </WikiPaneDrawer>
+          </>
+        ) : null}
 
         <WikiFullGraphModal
           open={isFullGraphOpen}

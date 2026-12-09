@@ -753,33 +753,69 @@ describe("WikiTopicResults", () => {
   });
 });
 
-describe("WikiExplorer mobile catalog", () => {
-  it("renders search before the article and folds the page list behind a toggle", async () => {
+describe("WikiExplorer layout modes", () => {
+  async function renderAtWidth(innerWidth) {
     const { default: WikiExplorer } = await import("./WikiExplorer.jsx");
-    const page = buildPage({ bodyMarkdown: "# OpenAI\n\nBody copy." });
+    const page = buildPage({ bodyMarkdown: "# OpenAI\n\nBody copy.", outgoingIds: ["open-models"] });
+    const other = buildPage({ id: "open-models", title: "Open Models", type: "concept" });
     const manifest = {
-      pages: [page],
-      pagesById: { [page.id]: page },
+      pages: [page, other],
+      pagesById: { [page.id]: page, [other.id]: other },
       graph: { nodes: [], links: [] },
       topics: [],
     };
     const originalWindow = globalThis.window;
-    globalThis.window = { location: { pathname: "/wiki/openai", search: "" } };
-
+    globalThis.window = { innerWidth, location: { pathname: "/wiki/openai", search: "" } };
     try {
-      const html = renderToStaticMarkup(
+      return renderToStaticMarkup(
         <WikiExplorer manifest={manifest} focusedWikiId="openai" onOpenRoute={() => {}} />,
       );
-
-      expect(html.indexOf('class="wiki-search"')).toBeLessThan(html.indexOf('class="wiki-detail-stack"'));
-      expect(html).toContain('data-mobile-open="false"');
-      expect(html).toMatch(/class="wiki-mobile-browse-toggle"[^>]*aria-expanded="false"/);
-      expect(html).toContain('aria-controls="wiki-index-browser"');
-      expect(html).toContain('id="wiki-index-browser"');
-      expect(html).toMatch(/aria-current="page"[^>]*href="\/wiki"/);
     } finally {
       globalThis.window = originalWindow;
     }
+  }
+
+  it("phones get a Browse sheet, a bottom Context bar and an inert, closed catalog", async () => {
+    const html = await renderAtWidth(390);
+
+    expect(html).toContain('data-layout="phone"');
+    expect(html).toMatch(/class="wiki-pane-layer wiki-pane-layer--full"[^>]*data-open="false"/);
+    expect(html).toContain('id="wiki-catalog-layer"');
+    expect(html).toContain("wiki-topbar-btn--browse");
+    expect(html).toContain('class="wiki-context-bar"');
+    expect(html).toContain("1 links");
+    expect(html).toMatch(/class="wiki-filters-toggle"[^>]*aria-expanded="false"/);
+    expect(html).toContain('id="wiki-index-browser"');
+    expect(html).not.toContain("data-mobile-open");
+    expect(html).toMatch(/aria-current="page"[^>]*href="\/wiki"/);
+  });
+
+  it("tablets keep the rail behind an Article | Graph & links switch", async () => {
+    const html = await renderAtWidth(820);
+
+    expect(html).toContain('data-layout="tablet"');
+    expect(html).toContain('class="wiki-view-tabs"');
+    expect(html).toMatch(/class="wiki-view-tab"[^>]*aria-pressed="true"[^>]*>Article/);
+    expect(html).not.toContain('class="wiki-context-rail"');
+    expect(html).toContain("wiki-pane-layer--left");
+  });
+
+  it("mid widths keep the rail beside the reader and move the catalog to a drawer", async () => {
+    const html = await renderAtWidth(1280);
+
+    expect(html).toContain('data-layout="mid"');
+    expect(html).toContain('class="wiki-context-rail"');
+    expect(html).toContain("wiki-pane-layer--left");
+    expect(html).toContain("wiki-topbar-btn--browse");
+  });
+
+  it("wide screens render the catalog inline with no drawer", async () => {
+    const html = await renderAtWidth(1920);
+
+    expect(html).toContain('data-layout="wide"');
+    expect(html).toContain('data-in-drawer="false"');
+    expect(html).not.toContain("wiki-pane-layer");
+    expect(html.indexOf('class="wiki-search"')).toBeLessThan(html.indexOf('class="wiki-detail-stack"'));
   });
 });
 
