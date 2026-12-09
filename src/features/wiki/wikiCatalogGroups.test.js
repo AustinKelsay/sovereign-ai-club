@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { getGroupOrder, groupPagesByType } from "./wikiCatalogGroups.js";
+import {
+  CATALOG_MORE_TAB,
+  getCatalogTabs,
+  getGroupOrder,
+  groupPagesByType,
+  pageMatchesCatalogTab,
+} from "./wikiCatalogGroups.js";
 
 function page(type, id) {
   return { id, type, title: `${id}` };
@@ -56,5 +62,31 @@ describe("wikiCatalogGroups", () => {
 
     expect(groups.map((group) => group.type)).toEqual(["entity", "query", "meetup"]);
     expect(groups[0].pages.map((p) => p.id)).toEqual(["cursor", "spacex"]);
+  });
+});
+
+describe("getCatalogTabs", () => {
+  const pages = [
+    ...["summary", "summary", "entity", "entity", "meetup", "meetup", "concept", "concept"].map((type) => ({ type })),
+    { type: "comparison" },
+    { type: "query" },
+  ];
+
+  it("orders tabs like the catalog sections and folds single-page types into More", () => {
+    const { tabs, folded } = getCatalogTabs(pages);
+    expect(tabs).toEqual(["meetup", "entity", "concept", "summary", "more"]);
+    expect([...folded].sort()).toEqual(["comparison", "query"]);
+  });
+
+  it("omits More when nothing is folded", () => {
+    expect(getCatalogTabs([{ type: "entity" }, { type: "entity" }]).tabs).toEqual(["entity"]);
+  });
+
+  it("matches pages to tabs", () => {
+    const folded = new Set(["query"]);
+    expect(pageMatchesCatalogTab({ type: "query" }, CATALOG_MORE_TAB, folded)).toBe(true);
+    expect(pageMatchesCatalogTab({ type: "entity" }, CATALOG_MORE_TAB, folded)).toBe(false);
+    expect(pageMatchesCatalogTab({ type: "entity" }, "all", folded)).toBe(true);
+    expect(pageMatchesCatalogTab({ type: "entity" }, "entity", folded)).toBe(true);
   });
 });

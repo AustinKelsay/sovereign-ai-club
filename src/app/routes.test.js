@@ -153,6 +153,11 @@ describe("wiki explorer URL state", () => {
     });
   });
 
+  it("round-trips the A-Z sort key", () => {
+    expect(buildWikiExplorerSearch({ sort: "az" })).toBe("?sort=az");
+    expect(parseWikiExplorerSearch("?sort=az").sort).toBe("az");
+  });
+
   it("ignores invalid sort values and unknown query params", () => {
     const parsed = parseWikiExplorerSearch("?q=&type=&sort=banana&unknown=yes");
 

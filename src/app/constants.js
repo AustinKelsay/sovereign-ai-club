@@ -36,6 +36,7 @@ export const WIKI_EXPLORER_SORT_DEFAULT = "title";
 export const WIKI_EXPLORER_SORT_KEYS = new Set([
   "title",
   "updated",
+  "az",
   "connections",
   "sources",
 ]);
