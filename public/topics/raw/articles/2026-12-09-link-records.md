@@ -191,6 +191,7 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Repo: https://github.com/weightspacelabs/theta
 - Post: https://x.com/WeightSpaceLabs/status/2130286280332505465
 - Post: https://x.com/BorisAKnyazev/status/2130312481075577097
+- Post: https://x.com/HassamAbdulGani/status/2130421783606296865
 
 ### OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof
 

@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Add Hassam Gani's 3Blue1Brown-style Theta explainer video post to Dec 9 board
+
+- Joined Hassam Gani's Dec 8 post (`x.com/HassamAbdulGani/status/2130421783606296865`, 95s Opus 5.5 3Blue1Brown-style explainer video) to **Weight Space Labs ships Theta to read and write model weights** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
+
 ## [2026-12-08] update | Add Dario Amodei's Dec 8 post endorsing California ASSURE Act (AB 1) and Keeping Human Control of AI Act (SB 27) to Dec 9 SAFE AI Act slide
 
 - Joined Dario Amodei's Dec 8 post (`x.com/DarioAmodei/status/2130409054237298715`, 429K views) together with California AG Rob Bonta's official press release and Assemblymember Rebecca Bauer-Kahan's ASSURE Act page to **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
