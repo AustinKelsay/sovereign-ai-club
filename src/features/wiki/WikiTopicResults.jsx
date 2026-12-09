@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { buildMeetupPath, buildWikiPath } from "../../app/routes.js";
 import RouteLink from "../../components/RouteLink.jsx";
 
@@ -31,59 +32,22 @@ function TopicSourceLink({ href }) {
   );
 }
 
-function TopicPagePills({ topic, pagesById, limit = 3 }) {
-  const pages = (topic.wikiIds ?? []).map((id) => pagesById[id]).filter(Boolean).slice(0, limit);
+export const TOPIC_RESULTS_ID = "wiki-topic-results";
+export const TOPIC_PAGE_SIZE = 20;
 
-  if (pages.length === 0) {
-    return null;
-  }
-
+/**
+ * Left-pane pointer to the Topic results in the center column. The results
+ * themselves render once, in WikiTopicResults.
+ */
+export function WikiTopicHitsLink({ count, onJump }) {
   return (
-    <span className="wiki-topic-hit-pills" aria-label={`${topic.title} wiki pages`}>
-      {pages.map((page) => (
-        <span key={page.id} className="wiki-topic-hit-pill">
-          {page.title}
-        </span>
-      ))}
-    </span>
-  );
-}
-
-export function WikiTopicSpotlight({
-  topics,
-  pagesById,
-  onOpenRoute,
-  limit = 5,
-}) {
-  const visibleTopics = topics.slice(0, limit);
-
-  return (
-    <section className="wiki-topic-spotlight" aria-label="Matching past Topics">
-      <div className="wiki-topic-spotlight-heading">
-        <span>Topic hits</span>
-        <strong>{topics.length}</strong>
-      </div>
-      {visibleTopics.length > 0 ? (
-        <div className="wiki-topic-hit-list">
-          {visibleTopics.map((topic) => (
-            <RouteLink
-              key={topic.id}
-              to={buildMeetupPath(topic.meetupSlug)}
-              onOpenRoute={onOpenRoute}
-              className="wiki-topic-hit"
-            >
-              <span className="wiki-topic-hit-copy">
-                <strong>{topic.title}</strong>
-                <small>{topic.meetupTitle} · {topic.section}</small>
-              </span>
-              <TopicPagePills topic={topic} pagesById={pagesById} />
-            </RouteLink>
-          ))}
-        </div>
-      ) : (
-        <p className="wiki-empty-copy">No past Topics match yet.</p>
-      )}
-    </section>
+    <button type="button" className="wiki-topic-hits-link" onClick={onJump}>
+      <span>
+        <strong>{count.toLocaleString()}</strong> Topic hit{count === 1 ? "" : "s"}
+      </span>
+      <span aria-hidden="true">View ↗</span>
+      <span className="sr-only">Jump to Topic results</span>
+    </button>
   );
 }
 
@@ -94,9 +58,18 @@ export function WikiTopicResults({
   onOpenRoute,
 }) {
   const activePages = activeFilterIds.map((id) => pagesById[id]).filter(Boolean);
+  const [shown, setShown] = useState(TOPIC_PAGE_SIZE);
+
+  // A new query or filter starts the list over at the first page.
+  useEffect(() => {
+    setShown(TOPIC_PAGE_SIZE);
+  }, [topics]);
+
+  const visibleTopics = topics.slice(0, shown);
+  const remaining = topics.length - visibleTopics.length;
 
   return (
-    <section className="wiki-topic-results" aria-label="Topic Results">
+    <section className="wiki-topic-results" id={TOPIC_RESULTS_ID} tabIndex={-1} aria-label="Topic Results">
       <div className="wiki-topic-results-heading">
         <div>
           <p className="eyebrow">Topic Results</p>
@@ -113,7 +86,7 @@ export function WikiTopicResults({
 
       {topics.length > 0 ? (
         <div className="wiki-topic-result-list">
-          {topics.map((topic) => (
+          {visibleTopics.map((topic) => (
             <article key={topic.id} className="wiki-topic-result">
               <div className="wiki-topic-result-main">
                 <p className="wiki-topic-result-meta">
@@ -139,6 +112,16 @@ export function WikiTopicResults({
               </div>
             </article>
           ))}
+          {remaining > 0 ? (
+            <div className="wiki-topic-more">
+              <span role="status">
+                Showing {visibleTopics.length} of {topics.length}
+              </span>
+              <button type="button" className="wiki-topic-more-btn" onClick={() => setShown((count) => count + TOPIC_PAGE_SIZE)}>
+                Show {Math.min(TOPIC_PAGE_SIZE, remaining)} more
+              </button>
+            </div>
+          ) : null}
         </div>
       ) : (
         <p className="wiki-empty-copy">No past Topics match those filters yet.</p>

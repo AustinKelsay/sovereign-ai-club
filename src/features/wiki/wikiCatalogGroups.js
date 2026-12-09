@@ -38,6 +38,44 @@ function getFirstMatchOrder(pages, knownTypes) {
   return ordered;
 }
 
+/** Pseudo type tab that folds together page types with a single page each. */
+export const CATALOG_MORE_TAB = "more";
+
+/**
+ * Types too small to earn their own tab (one page each, e.g. Comparisons and
+ * Queries) are folded under a shared "More" tab. Section order matches the
+ * catalog groups, so tabs and headings read the same way.
+ * @param {Array<{ type: string }>} pages every page, unfiltered
+ * @returns {{ tabs: string[], folded: Set<string> }} tabs exclude the "All" tab
+ */
+export function getCatalogTabs(pages) {
+  const counts = new Map();
+  for (const page of pages) {
+    counts.set(page.type, (counts.get(page.type) ?? 0) + 1);
+  }
+
+  const ordered = getGroupOrder(new Set(counts.keys())).filter((type) => counts.has(type));
+  const folded = new Set(ordered.filter((type) => counts.get(type) <= 1));
+  const tabs = ordered.filter((type) => !folded.has(type));
+
+  if (folded.size > 0) {
+    tabs.push(CATALOG_MORE_TAB);
+  }
+
+  return { tabs, folded };
+}
+
+/** Whether a page belongs under a type tab, including the folded "More" tab. */
+export function pageMatchesCatalogTab(page, tab, folded, allTab = "all") {
+  if (tab === allTab) {
+    return true;
+  }
+  if (tab === CATALOG_MORE_TAB) {
+    return folded.has(page.type);
+  }
+  return page.type === tab;
+}
+
 export function groupPagesByType(pages, knownTypes, { preserveFirstMatchOrder = false } = {}) {
   const observedTypes = new Set(pages.map((page) => page.type));
   const combined =
