@@ -148,6 +148,35 @@ describe("buildLocalGraphModel", () => {
     expect(forward.source).toBe("ent-1");
   });
 
+  it("enforces the depth-2 node cap and keeps capped-out direct neighbors out of depth 2", () => {
+    const parents = Array.from({ length: 16 }, (_, i) => page(`parent-${i}`, "entity"));
+    const kids = parents.flatMap((parent, i) =>
+      Array.from({ length: 3 }, (_, k) => page(`kid-${i}-${k}`, "entity")),
+    );
+    const extra = page("extra-direct", "entity");
+    const bigPages = [page("center", "concept"), ...parents, ...kids, extra];
+    const bigLinks = [
+      ...parents.map((p) => ({ source: "center", target: p.id, kind: "wiki" })),
+      { source: "center", target: extra.id, kind: "wiki" },
+      ...parents.flatMap((p, i) =>
+        [0, 1, 2].map((k) => ({ source: p.id, target: `kid-${i}-${k}`, kind: "wiki" })),
+      ),
+      ...parents.map((p) => ({ source: p.id, target: extra.id, kind: "wiki" })),
+    ];
+    const bigWorld = makeWorld(bigLinks, bigPages);
+    const model = buildLocalGraphModel({
+      ...bigWorld,
+      centerPage: bigWorld.pagesById.center,
+      settings: { depth: 2 },
+    });
+    expect(model.nodes.length).toBe(MAX_LOCAL_GRAPH_NODES_DEPTH_2);
+    const directIds = new Set([...parents, extra].map((entry) => entry.id));
+    const hop2 = model.nodes.filter((node) => node.role === "hop2");
+    expect(model.nodes.filter((node) => node.role === "neighbor")).toHaveLength(16);
+    expect(hop2).toHaveLength(MAX_LOCAL_GRAPH_NODES_DEPTH_2 - 17);
+    expect(hop2.some((node) => directIds.has(node.id))).toBe(false);
+  });
+
   it("never expands through hubs with more than 60 links at depth 2", () => {
     const hubLinks = Array.from({ length: 70 }, (_, i) => ({ source: "ent-0", target: `bulk-${i}`, kind: "wiki" }));
     const bulk = Array.from({ length: 70 }, (_, i) => page(`bulk-${i}`, "entity"));
@@ -221,6 +250,17 @@ describe("helpers", () => {
     if (placed.has("b")) {
       expect(placed.get("a")).not.toEqual(placed.get("b"));
     }
+  });
+
+  it("avoids obstacle dots that are not label candidates", () => {
+    const items = [{ id: "a", x: 50, y: 50, r: 5, text: "Alpha", forced: false }];
+    const base = placeLabels(items, { fontSize: 10 }).get("a");
+    expect(base.anchor).toBe("start");
+    // an unlabeled node dot sitting where the right-hand label would go
+    const obstacles = [...items, { id: "z", x: 70, y: 50, r: 5 }];
+    const moved = placeLabels(items, { fontSize: 10, obstacles }).get("a");
+    expect(moved).toBeDefined();
+    expect(moved.anchor).not.toBe("start");
   });
 });
 

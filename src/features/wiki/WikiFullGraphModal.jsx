@@ -17,6 +17,7 @@ export function WikiFullGraphModal({
   graph,
   selectedId,
   selectedPageTitle,
+  readerPageId,
   visibleTypes,
   onToggleType,
   onSelectPage,
@@ -32,6 +33,7 @@ export function WikiFullGraphModal({
       graph={graph}
       selectedId={selectedId}
       selectedPageTitle={selectedPageTitle}
+      readerPageId={readerPageId}
       visibleTypes={visibleTypes}
       onToggleType={onToggleType}
       onSelectPage={onSelectPage}
@@ -45,6 +47,7 @@ function WikiFullGraphModalBody({
   graph,
   selectedId,
   selectedPageTitle,
+  readerPageId,
   visibleTypes,
   onToggleType,
   onSelectPage,
@@ -54,20 +57,24 @@ function WikiFullGraphModalBody({
   const [focusedId, setFocusedId] = useState(selectedId ?? null);
   useModalFocus(dialogRef, true, onClose);
 
+  // `selectedId` is the map's (possibly fallback) focus; `readerPageId` is the page open in the Reader.
+  const readerId = readerPageId ?? selectedId;
   const focusedNode = focusedId ? graph.nodes.find((node) => node.id === focusedId) : null;
   const focusedTitle =
-    focusedId && focusedId === selectedId && selectedPageTitle
+    focusedId && focusedId === readerId && selectedPageTitle
       ? selectedPageTitle
-      : (focusedNode?.label ?? selectedPageTitle ?? "");
+      : focusedId
+        ? (focusedNode?.label ?? "")
+        : (selectedPageTitle ?? "");
 
   const openPage = useCallback(
     (id) => {
-      if (id && id !== selectedId) {
+      if (id && id !== readerId) {
         onSelectPage(id);
       }
       onClose();
     },
-    [onClose, onSelectPage, selectedId],
+    [onClose, onSelectPage, readerId],
   );
 
   return (
