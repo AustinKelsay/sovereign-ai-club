@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Add breaking Dec 9 bipartisan TRACE Act (open-weight KYC on Hugging Face & GitHub) to Dec 9 Big Tech Moves lead slide
+
+- Added Reps. Josh Gottheimer and John Moolenaar's December 9 **TRACE Act** (`gottheimer.house.gov` press release, Semafor exclusive, and Conner Brown's `@Conner_Brown` post `2130777672460505514`) to **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.
+
 ## [2026-12-09] update | Retitle and fact-check Lumine 2 (H100 eval vs 5090 D v2 test, shipped Apache 2.0 release, community issues & 12 GB fork)
 
 - Retitled **Lumine 2 beats full AAA games from raw pixels on a single RTX 5090** to **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and 5 reciprocal wiki pages (`local-ai.md`, `models-research.md`, `local-hardware.md`, `browser-and-computer-use.md`, `nvidia.md`), separating the remote H100 AAA runs from the 24 GB RTX 5090 D v2 speed test, updating the shipped Apache 2.0 release (`LumineResearch/Lumine2`), and adding `@WeihaoTan64` posts, issues `#4`/`#42`/`#48`, `DeSinc/Lumine2` 12 GB fork, OS-input VM warning, and room questions.

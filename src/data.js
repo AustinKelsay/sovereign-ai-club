@@ -757,14 +757,17 @@ export const meetups = [
         items: [
           {
             title: "Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC",
-            description: "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement (and later admitted on X he \"didn't actually read\" Anthropic's leaked framework), OpenAI pitched limits on superintelligence relative to humans, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights. As Coin Center's Peter Van Valkenburgh, Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees flagged, Microsoft literally praises FATF as the model for gating AI access—making \"AI safety\" explicit Know-Your-Customer surveillance across cloud compute.",
+            description: "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement (and later admitted on X he \"didn't actually read\" Anthropic's leaked framework), OpenAI pitched limits on superintelligence relative to humans, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights. Less than 24 hours later on December 9, Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the bipartisan TRACE Act—directing Commerce to require KYC identity verification on open-source hosts like Hugging Face and GitHub for uploads and downloads of covered foreign-adversary or high-capability AI models (up to $50,000 platform fines and $10,000 user penalties)—validating warnings from Coin Center's Peter Van Valkenburgh, Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees about Microsoft praising FATF as the template for AI access.",
             href: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
             linkPair: [
               "https://openai.com/index/people-must-remain-in-control-of-the-future/",
               "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
               "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+              "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+              "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/Conner_Brown/status/2130777672460505514" },
               { type: "tweet", href: "https://x.com/satyanadella/status/2130308889682063790" },
               { type: "tweet", href: "https://x.com/BradSmi/status/2130306102617309485" },
               { type: "tweet", href: "https://x.com/valkenburgh/status/2130700715685466444" },
@@ -778,7 +781,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/OpenAI/status/2127474840118702200" },
               { type: "tweet", href: "https://x.com/gdb/status/2127474022829216009" },
             ],
-            notes: "Microsoft's 65-page white paper models KYC on post-9/11 bank rules targeting frontier compute/chips, bio/cyber access, and repeat abusers—Brad Smith pitched it to Reuters/CNBC as putting guardrails around open weights. Dario's 4.6M-view Dec 7 reply admitted Anthropic's leaked framework was \"too broad on preemption\" and he hadn't read it. Note Maple AI CTO Anthony Ronning's blunt pushback right beside Encode AI's support.",
+            notes: "Breaking Dec 9 (Semafor + Gottheimer release): the bipartisan TRACE Act (Reps. Josh Gottheimer & John Moolenaar—the same China Select Chair from the Jensen Huang hearing) would require Hugging Face, GitHub, and open-source hosts to KYC-register users uploading or downloading models tied to China/Iran/North Korea or Commerce-set size/capability thresholds ($50k platform / $10k user fines). Pairs directly with Microsoft's 65-page Dec 8 white paper praising FATF/post-9/11 bank rules as guardrails around open weights. Dario's 4.6M-view Dec 7 reply admitted Anthropic's leaked framework was \"too broad on preemption\" and he hadn't read it. Note Maple AI CTO Anthony Ronning's blunt pushback right beside Encode AI's support.",
             topStory: true,
           },
           {

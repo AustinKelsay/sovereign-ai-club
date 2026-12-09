@@ -465,6 +465,9 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Blog: https://openai.com/index/people-must-remain-in-control-of-the-future/
 - Blog: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 - Article: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
+- Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+- Article: https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use
+- Post: https://x.com/Conner_Brown/status/2130777672460505514
 - Post: https://x.com/satyanadella/status/2130308889682063790
 - Post: https://x.com/BradSmi/status/2130306102617309485
 - Post: https://x.com/valkenburgh/status/2130700715685466444
