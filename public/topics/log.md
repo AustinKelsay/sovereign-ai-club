@@ -6,6 +6,7 @@
 
 - Updated **Microsoft Research's FreeHand bets one bash tool can beat full harnesses** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and `entities/freehand.md`: revised cost savings to 45% (`$3.34` vs `$6.13` TB4, `$4.51` vs `$15.33` OSWorld), fixed `#270` wording (`ff5_public_reconstruction` task banning Kenneth French archives), added OSWorld baseline critique (`@ERROR_193`, unverified), added Paweł Huryn's Bug Hunt Bench + Terminal-Bench 2.1 runs (`@PawelHuryn`), and linked `#203`, `#457` (`v0.1.5`), `#230`, and PR `#231`.
 - Updated **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** with the December 9 multi-effort `harness-hub/Qwen4-35B-A3B-pi-adapted` model soup (`74.5%` vs `68.6%` SWE-bench Pro avg@3 at `low` vs base `high`, `2–13%` token savings, within-noise caveat, contamination audit) and TRL `AsyncGRPO` docs.
+- Sharpened **Weight Space Labs ships Theta to read and write model weights** and **Plato's Key and Ridge grafting bridge models without gradients** `Previously On…` spine by removing them from `concepts/inference-optimization.md` and adding Nov 25's **Claude writes every weight of a tiny looped maze solver** to `concepts/mechanistic-interpretability.md`, promoting Nov 25's maze solver and Nov 11's Weight Space Programming topic (`Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer`) to the top two slots.
 
 ## [2026-12-09] update | Remove Google Stitch Loop from Dec 9 Agent Infrastructure track
 

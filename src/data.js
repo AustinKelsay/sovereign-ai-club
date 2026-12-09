@@ -385,7 +385,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/BorisAKnyazev/status/2130312481075577097" },
               { type: "tweet", href: "https://x.com/HassamAbdulGani/status/2130421783606296865" },
             ],
-            notes: "Founded by Damian Borth (U. St. Gallen) and Boris Knyazev (~3.5×10^21 FLOPs, ~2x GPT-2, loss still falling; pip install wsl-theta). Self-reported numbers so far: held-out CIFAR-10 ResNet-18 reconstructs 84.4% vs 86.3% original, ResNet-50 67.4% vs 76.3%, ViT-S 30.6% vs 79.4%; 2.8x fewer steps is vs untuned Adam (tuned Adam is 5,804 vs 2,822)—no independent replication yet. Hassam Gani's 95s Opus 5.5 3Blue1Brown-style explainer video is embedded for a quick visual walkthrough.",
+            notes: "Callback to Nov 11's Weight Space Programming (MIT CSAIL / RikiyaT using GPT-6 Astra to edit 0.016% of Qwen3.5-0.8B) and Nov 25's hand-written looped maze solver—now both right at the top of Previously On. Founded by Damian Borth (U. St. Gallen) and Boris Knyazev (~3.5×10^21 FLOPs, ~2x GPT-2, loss still falling; pip install wsl-theta). Self-reported numbers so far: held-out CIFAR-10 ResNet-18 reconstructs 84.4% vs 86.3% original, ResNet-50 67.4% vs 76.3%, ViT-S 30.6% vs 79.4%; 2.8x fewer steps is vs untuned Adam (tuned Adam is 5,804 vs 2,822)—no independent replication yet. Hassam Gani's 95s Opus 5.5 3Blue1Brown-style explainer video is embedded for a quick visual walkthrough.",
           },
           {
             title: "OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof",

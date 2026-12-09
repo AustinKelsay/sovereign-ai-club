@@ -1,10 +1,10 @@
 ---
 title: Mechanistic Interpretability
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 type: concept
 tags: [concept, models-research, interpretability, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Mechanistic Interpretability
@@ -16,6 +16,7 @@ Across 2026 meetups, club discussions linked circuit analysis directly to weight
 ## Mentioned In
 
 - [[Sovereign AI Club - December 9, 2026]]: **Plato's Key and Ridge grafting bridge models without gradients** and **Weight Space Labs ships Theta to read and write model weights**.
+- [[Sovereign AI Club - November 25, 2026]]: **Claude writes every weight of a tiny looped maze solver**.
 - [[Sovereign AI Club - November 11, 2026]]: **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**.
 - [[Sovereign AI Club - October 21, 2026]]: **Reading neural nets: Goodfire's clean neurons and Cheng Lou's Handwired**.
 - [[Sovereign AI Club - July 8, 2026]]: **Claude gets a consciousness-adjacent workspace**.

@@ -1,7 +1,7 @@
 ---
 title: Inference Optimization
 created: 2026-06-24
-updated: 2026-12-08
+updated: 2026-12-09
 type: concept
 tags: [concept, models-research, agent-infrastructure, local-ai]
 sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
@@ -11,11 +11,11 @@ sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-
 
 Inference Optimization covers the practical work of making AI systems cheaper, faster, smaller, and runnable: memory bandwidth, KV-cache compression, quantization, speculative decoding, serving runtimes, and custom inference hardware.
 
-In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A3B]]—spanning [[Magnitude]] NVFP4 SSD expert streaming, [[Unsloth]] auto-SSD Engram offload, phone flash streaming in 6 GB RAM, and [[MiniMax]]'s MIT-licensed MFlashKV NVMe KV-cache engine—while gradient-free weight-space methods (Stanford's Plato's Key, UIUC `ikey`, Ridge grafting, and Weight Space Labs' Theta) explored reusing representations across models without retraining.
+In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A3B]]—spanning [[Magnitude]] NVFP4 SSD expert streaming, [[Unsloth]] auto-SSD Engram offload, phone flash streaming in 6 GB RAM, and [[MiniMax]]'s MIT-licensed MFlashKV NVMe KV-cache engine.
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Weight Space Labs ships Theta to read and write model weights**.
+- [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Baseten and Magnitude push open-model speed from opposite ends**, **Ramp Labs translates hidden states across models to skip re-prefill**, and **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**.
 - [[Sovereign AI Club - November 11, 2026]]: **FlashState more than doubles vLLM throughput on hybrid models** and **Latent Sparse Attention: cheaper attention at 10 million tokens**.
 
