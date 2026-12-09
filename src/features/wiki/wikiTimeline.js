@@ -103,8 +103,10 @@ export function getMeetupSlug(manifest, page) {
  * `wikiIds` include the page, grouped by Meetup, newest first.
  * @param {object} manifest
  * @param {string} pageId
+ * @param {string[]} [linkedMeetupIds] Meetup pages that link here without a Topic tagging
+ *   this page; they join the timeline as link-only entries with no Topics.
  */
-export function buildMeetupTimeline(manifest, pageId) {
+export function buildMeetupTimeline(manifest, pageId, linkedMeetupIds = []) {
   const topics = getTopicIndex(manifest).byWikiId.get(pageId) ?? [];
   const groups = new Map();
 
@@ -141,6 +143,22 @@ export function buildMeetupTimeline(manifest, pageId) {
       title: topic.title,
       section: topic.section || "",
       sources: orderSourcesByDistinctLabel(sources, (source) => source.label),
+    });
+  }
+
+  for (const meetupId of linkedMeetupIds) {
+    const meetup = manifest?.pagesById?.[meetupId];
+    if (!meetup || groups.has(meetupId)) continue;
+    const slug = getMeetupSlug(manifest, meetup) ?? "";
+    groups.set(meetupId, {
+      meetupId,
+      meetupTitle: meetup.title ?? meetupId,
+      slug,
+      dateLabel: slug ? formatMeetupDate(slug, { year: true }) : (meetup.title ?? meetupId),
+      shortDateLabel: slug ? formatMeetupDate(slug, { year: false }) : (meetup.title ?? meetupId),
+      boardPath: slug ? buildMeetupPath(slug) : null,
+      wikiPath: buildWikiPath(meetupId),
+      topics: [],
     });
   }
 

@@ -768,3 +768,16 @@
   color: var(--text);
   text-decoration: underline;
 }
+
+/* Touch targets (--wiki-tap is defined in wiki-layout.css) */
+@media (pointer: coarse) {
+  .wiki-source-row,
+  .wiki-more-toggle {
+    min-height: var(--wiki-tap);
+    align-items: center;
+  }
+
+  .wiki-more-toggle {
+    display: inline-flex;
+  }
+}

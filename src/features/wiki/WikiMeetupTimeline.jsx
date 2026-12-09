@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import RouteLink from "../../components/RouteLink.jsx";
 
 const INITIAL_OPEN_COUNT = 3;
@@ -51,16 +51,11 @@ function TopicSources({ sources }) {
  * Vertical Meetup timeline for an entity/concept page. Replaces the authored
  * "Mentioned In" list: each Meetup (newest first) links to its board and wiki page and
  * lists the Topics (title, Track) that tag this page with compact source links.
- * @param {{ groups: ReturnType<import("./wikiTimeline.js").buildMeetupTimeline>, pageId: string, pagesById: object, onOpenRoute: Function }} props
+ * @param {{ groups: ReturnType<import("./wikiTimeline.js").buildMeetupTimeline>, pagesById: object, onOpenRoute: Function }} props
  */
-export function WikiMeetupTimeline({ groups, pageId, pagesById, onOpenRoute }) {
+export function WikiMeetupTimeline({ groups, pagesById, onOpenRoute }) {
+  // The caller keys this component by page id, so state initializes per page.
   const [openIds, setOpenIds] = useState(() => getInitialOpen(groups));
-
-  useEffect(() => {
-    setOpenIds(getInitialOpen(groups));
-    // Reset only when the page changes; groups are derived from it.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pageId]);
 
   const topicCount = groups.reduce((total, group) => total + group.topics.length, 0);
   const allOpen = openIds.size === groups.length;
@@ -143,7 +138,7 @@ export function WikiMeetupTimeline({ groups, pageId, pagesById, onOpenRoute }) {
                 >
                   <span className="wiki-timeline-chevron" aria-hidden="true" />
                   <span className="wiki-timeline-date">{group.dateLabel}</span>
-                  <span className="wiki-timeline-count">{pluralize(group.topics.length, "Topic")}</span>
+                  <span className="wiki-timeline-count">{group.topics.length > 0 ? pluralize(group.topics.length, "Topic") : "Linked"}</span>
                 </button>
                 <span className="wiki-timeline-links">
                   {group.boardPath ? (

@@ -123,7 +123,7 @@ export function filterWikiSourceItems(items, filters = {}) {
 
 /**
  * Groups source rows by Topic title so a title appears once above its links, and drops
- * links whose href repeats inside the same Topic. Rows without a Topic of their own
+ * links whose href and title repeat inside the same Topic. Rows without a Topic of their own
  * (direct links, Meetup-level links) come back in one untitled group.
  * @param {ReturnType<typeof buildWikiSourceItems>} items
  * @returns {{ key: string, title: string | null, meetup: string | null, items: object[] }[]}
@@ -147,8 +147,10 @@ export function groupWikiSourceItemsByTopic(items) {
       groups.set(key, group);
     }
 
-    if (group.hrefs.has(item.href)) continue;
-    group.hrefs.add(item.href);
+    // Distinct titles that share a URL stay separate rows; only exact repeats collapse.
+    const itemKey = `${item.href}\u0000${item.title ?? ""}`;
+    if (group.hrefs.has(itemKey)) continue;
+    group.hrefs.add(itemKey);
     group.items.push(item);
   }
 

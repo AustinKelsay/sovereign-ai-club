@@ -18,8 +18,8 @@ function pluralize(count, singular) {
 /**
  * One shared hover / focus preview card for every `a[data-wiki-preview="<page id>"]` in the
  * document: body wikilinks, rail chips, and related-page links. It opens after a short
- * delay, stays inside the viewport, closes on Escape / pointer leave / scroll, and never
- * runs on touch devices (taps keep navigating).
+ * delay, stays inside the viewport, closes on Escape / pointer leave / scroll, and pointer
+ * hover never runs on touch devices (taps keep navigating).
  * @param {{ manifest: object }} props
  */
 export function WikiHoverPreview({ manifest }) {
@@ -31,7 +31,7 @@ export function WikiHoverPreview({ manifest }) {
   manifestRef.current = manifest;
 
   useEffect(() => {
-    if (typeof window === "undefined" || !window.matchMedia?.(FINE_POINTER_QUERY).matches) {
+    if (typeof window === "undefined") {
       return undefined;
     }
 
@@ -91,7 +91,11 @@ export function WikiHoverPreview({ manifest }) {
 
     const findAnchor = (target) => (target instanceof Element ? target.closest(LINK_SELECTOR) : null);
 
+    // Pointer handlers stay off on touch-first devices; keyboard focus previews still work.
+    const hasFinePointer = () => Boolean(window.matchMedia?.(FINE_POINTER_QUERY).matches);
+
     const onPointerOver = (event) => {
+      if (!hasFinePointer()) return;
       if (event.pointerType && event.pointerType !== "mouse" && event.pointerType !== "pen") return;
       const anchor = findAnchor(event.target);
       if (anchor) {
@@ -102,6 +106,7 @@ export function WikiHoverPreview({ manifest }) {
     };
 
     const onPointerOut = (event) => {
+      if (!hasFinePointer()) return;
       const leaving = findAnchor(event.target) ?? (event.target instanceof Element ? event.target.closest(`#${POPOVER_ID}`) : null);
       if (!leaving) return;
       const next = event.relatedTarget;
@@ -133,7 +138,9 @@ export function WikiHoverPreview({ manifest }) {
     document.addEventListener("pointerout", onPointerOut);
     document.addEventListener("focusin", onFocusIn);
     document.addEventListener("focusout", onFocusOut);
-    document.addEventListener("keydown", onKeyDown);
+    // Capture phase: runs before bubble-phase Escape handlers (e.g. the explorer's
+    // clear-filters), which skip events that are already defaultPrevented.
+    document.addEventListener("keydown", onKeyDown, true);
     window.addEventListener("scroll", hide, true);
     window.addEventListener("resize", hide);
 
@@ -142,7 +149,7 @@ export function WikiHoverPreview({ manifest }) {
       document.removeEventListener("pointerout", onPointerOut);
       document.removeEventListener("focusin", onFocusIn);
       document.removeEventListener("focusout", onFocusOut);
-      document.removeEventListener("keydown", onKeyDown);
+      document.removeEventListener("keydown", onKeyDown, true);
       window.removeEventListener("scroll", hide, true);
       window.removeEventListener("resize", hide);
       anchorRef.current?.removeAttribute("aria-describedby");

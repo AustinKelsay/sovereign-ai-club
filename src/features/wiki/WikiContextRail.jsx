@@ -153,12 +153,14 @@ export function WikiContextRail({
           <span className="wiki-rail-meta">{connectedCount}</span>
         </div>
         <ChipGroup
+          key={`links-to-${selectedPage.id}`}
           label="Links to"
           pages={linksTo}
           emptyLabel="This page links to no other entity or concept."
           onOpenRoute={onOpenRoute}
         />
         <ChipGroup
+          key={`linked-from-${selectedPage.id}`}
           label="Linked from"
           pages={linkedFrom}
           emptyLabel="No entity or concept links here yet."

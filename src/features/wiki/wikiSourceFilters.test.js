@@ -4,6 +4,7 @@ import {
   buildWikiSourceItems,
   filterWikiSourceItems,
   getWikiSourceShortLabel,
+  groupWikiSourceItemsByTopic,
   orderSourcesByDistinctLabel,
 } from "./wikiSourceFilters.js";
 
@@ -64,5 +65,17 @@ describe("getWikiSourceShortLabel", () => {
     const items = ["a.com/1", "a.com/2", "b.com/1"].map((href) => ({ href: `https://${href}` }));
     const ordered = orderSourcesByDistinctLabel(items, (item) => getWikiSourceShortLabel(item.href));
     expect(ordered.map((item) => item.href)).toEqual(["https://a.com/1", "https://b.com/1", "https://a.com/2"]);
+  });
+});
+
+describe("groupWikiSourceItemsByTopic", () => {
+  it("keeps distinct titles that share a URL and drops exact repeats", () => {
+    const groups = groupWikiSourceItemsByTopic([
+      { href: "https://a.com/x", title: "First title" },
+      { href: "https://a.com/x", title: "Second title" },
+      { href: "https://a.com/x", title: "Second title" },
+    ]);
+    expect(groups).toHaveLength(1);
+    expect(groups[0].items.map((item) => item.title)).toEqual(["First title", "Second title"]);
   });
 });

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { buildMeetupPath, buildWikiPath } from "../../app/routes.js";
+import { buildMeetupPath, buildWikiPath, WIKI_EXPLORER_TYPE_ALL } from "../../app/routes.js";
 import RouteLink from "../../components/RouteLink.jsx";
 import { WikiBacklinksPanel } from "./WikiBacklinksPanel.jsx";
 import { WikiHoverPreview } from "./WikiHoverPreview.jsx";
@@ -108,6 +108,16 @@ function groupSourcesBySection(items) {
   });
 }
 
+/** Number of source rows actually rendered once Topic groups drop exact repeats. */
+function countRenderedSources(items) {
+  return groupSourcesBySection(items).reduce(
+    (total, [, sectionItems]) =>
+      total +
+      groupWikiSourceItemsByTopic(sectionItems).reduce((sum, group) => sum + group.items.length, 0),
+    0,
+  );
+}
+
 function getSectionLabel(section) {
   if (section === "source") {
     return "Direct sources";
@@ -154,7 +164,7 @@ function SourceRows({ items, inTopic = false, limit }) {
   return (
     <div className="wiki-source-rows">
       {visible.map((item) => (
-        <SourceRow key={item.href} item={item} inTopic={inTopic} />
+        <SourceRow key={`${item.href}\u0000${item.title ?? ""}`} item={item} inTopic={inTopic} />
       ))}
       {hidden > 0 ? (
         <button
@@ -222,6 +232,7 @@ function SourceFilterSelect({ label, value, options, onChange }) {
 
 function SourceReferenceList({
   items,
+  allItems,
   allItemsCount,
   emptyLabel,
   filters,
@@ -230,10 +241,12 @@ function SourceReferenceList({
   defaultOpen = true,
 }) {
   const grouped = groupSourcesBySection(items);
+  const renderedCount = countRenderedSources(items);
+  const totalCount = allItems ? countRenderedSources(allItems) : allItemsCount;
   const countLabel =
-    items.length === allItemsCount
-      ? pluralize(items.length, "source")
-      : `${items.length} of ${allItemsCount} sources`;
+    renderedCount === totalCount
+      ? pluralize(renderedCount, "source")
+      : `${renderedCount} of ${totalCount} sources`;
 
   return (
     <details className="wiki-detail-section wiki-detail-section--sources" open={defaultOpen}>
@@ -379,9 +392,16 @@ export function WikiDetail({
     [sourceItems, sourceFilters],
   );
   const isTopicPage = selectedPage ? ["entity", "concept"].includes(selectedPage.type) : false;
+  const meetupBacklinkIds = useMemo(
+    () =>
+      (selectedPage?.backlinkIds ?? []).filter(
+        (id) => manifest.pagesById?.[id]?.type === "meetup",
+      ),
+    [manifest, selectedPage],
+  );
   const timelineGroups = useMemo(
-    () => (selectedPage && isTopicPage ? buildMeetupTimeline(manifest, selectedPage.id) : []),
-    [manifest, selectedPage, isTopicPage],
+    () => (selectedPage && isTopicPage ? buildMeetupTimeline(manifest, selectedPage.id, meetupBacklinkIds) : []),
+    [manifest, selectedPage, isTopicPage, meetupBacklinkIds],
   );
 
   if (!selectedPage) {
@@ -405,7 +425,7 @@ export function WikiDetail({
   // "Mentioned In" and "Related" sections; show each once rather than in both the
   // header/sidebar and the body.
   const leadParagraph = getWikiLeadParagraph(selectedPage.bodyMarkdown, selectedPage.title);
-  const bodyListsMentions = hasWikiHeading(selectedPage.bodyMarkdown, "Mentioned In");
+  const bodyListsMentions = hasWikiHeading(selectedPage.bodyMarkdown, "Mentioned In", 2);
   // Pages without an authored body (meetup boards, queries, source records) get one
   // merged "Connected Pages" list instead of near-identical outgoing and backlink lists.
   const connectedPages = hasBody
@@ -422,8 +442,8 @@ export function WikiDetail({
   const hasTimeline = timelineGroups.length > 0;
   const timeline = hasTimeline ? (
     <WikiMeetupTimeline
+      key={selectedPage.id}
       groups={timelineGroups}
-      pageId={selectedPage.id}
       pagesById={manifest.pagesById}
       onOpenRoute={onOpenRoute}
     />
@@ -479,7 +499,7 @@ export function WikiDetail({
                     ? `Clear the “${tag}” tag filter in the page list`
                     : `Filter the page list by the “${tag}” tag`
                 }
-                onClick={() => onTagClick(tag)}
+                onClick={() => onTagClick(tag === activeTag ? WIKI_EXPLORER_TYPE_ALL : tag)}
               >
                 {tag}
               </button>
@@ -538,6 +558,7 @@ export function WikiDetail({
       <SourceReferenceList
         key={selectedPage.id}
         items={filteredSourceItems}
+        allItems={sourceItems}
         allItemsCount={sourceItems.length}
         emptyLabel="No sources captured yet."
         filters={sourceFilters}
