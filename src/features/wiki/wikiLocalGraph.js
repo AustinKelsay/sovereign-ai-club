@@ -14,6 +14,7 @@ export const DEFAULT_LOCAL_GRAPH_SETTINGS = Object.freeze({
   depth: 1,
   linkKind: "all",
   direction: "both",
+  neighborLinks: true,
 });
 
 const MEETUP_TITLE_PREFIX = /^sovereign ai club\s*[-–—]\s*/i;
@@ -83,6 +84,7 @@ export function sanitizeLocalGraphSettings(raw) {
     depth: value.depth === 2 ? 2 : 1,
     linkKind: ["all", "wiki", "topic"].includes(value.linkKind) ? value.linkKind : "all",
     direction: ["both", "out", "in"].includes(value.direction) ? value.direction : "both",
+    neighborLinks: value.neighborLinks !== false,
   };
 }
 
@@ -240,10 +242,10 @@ export function rankLocalNeighbors({
 }
 
 function nodeRadius(relevance, role) {
-  if (role === "center") return 9;
-  if (role === "group") return 8;
-  if (role === "hop2") return 3.2 + 1.8 * relevance;
-  return 4 + 4 * relevance;
+  if (role === "center") return 10;
+  if (role === "group") return 9;
+  if (role === "hop2") return 3.8 + 2 * relevance;
+  return 4.8 + 4.4 * relevance;
 }
 
 /**
@@ -359,7 +361,7 @@ export function buildLocalGraphModel({
       role: "meetup",
       label: formatLocalGraphLabel(entry.page.title, "meetup", 12),
       color: getWikiTypeColor("meetup"),
-      radius: 3.6 + 1.4 * (entry.score / maxScore),
+      radius: 4.2 + 1.6 * (entry.score / maxScore),
       relevance: entry.score / maxScore,
       rank: 40 + index,
       hop: 1,

@@ -1,5 +1,5 @@
 import { buildMeetupPath, buildWikiPath } from "../../app/routes.js";
-import { getWikiSourceLinkLabel } from "./wikiSourceFilters.js";
+import { getWikiSourceShortLabel, orderSourcesByDistinctLabel } from "./wikiSourceFilters.js";
 
 const MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
@@ -98,10 +98,6 @@ export function getMeetupSlug(manifest, page) {
   return topics?.[0]?.meetupSlug ?? getMeetupSlugFromTitle(page?.title);
 }
 
-function compactHostLabel(href) {
-  return getWikiSourceLinkLabel(href).replace(/^www\./, "").replace(/\/$/, "");
-}
-
 /**
  * Builds the vertical Meetup timeline for an entity/concept page: Topics whose
  * `wikiIds` include the page, grouped by Meetup, newest first.
@@ -137,14 +133,14 @@ export function buildMeetupTimeline(manifest, pageId) {
     for (const href of topic.sourceLinks ?? []) {
       if (!href || seen.has(href)) continue;
       seen.add(href);
-      sources.push({ href, label: compactHostLabel(href) });
+      sources.push({ href, label: getWikiSourceShortLabel(href) });
     }
 
     group.topics.push({
       id: topic.id,
       title: topic.title,
       section: topic.section || "",
-      sources,
+      sources: orderSourcesByDistinctLabel(sources, (source) => source.label),
     });
   }
 

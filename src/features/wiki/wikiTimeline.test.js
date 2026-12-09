@@ -68,8 +68,8 @@ describe("buildMeetupTimeline", () => {
     expect(timeline[0].topics.map((topic) => topic.title)).toEqual(["Late", "Late 2"]);
     expect(timeline[0].boardPath).toBe("/meetups/2026-12-09");
     expect(timeline[1].topics[0].sources).toEqual([
-      { href: "https://www.example.com/a", label: "example.com/a" },
-      { href: "https://x.com/y/status/1", label: "x.com/y/status/1" },
+      { href: "https://www.example.com/a", label: "example.com" },
+      { href: "https://x.com/y/status/1", label: "x.com/@y" },
     ]);
   });
 

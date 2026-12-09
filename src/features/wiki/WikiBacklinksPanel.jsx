@@ -19,6 +19,31 @@ function Highlighted({ text, term }) {
   );
 }
 
+const BACKLINK_PREVIEW_LIMIT = 8;
+
+/** Caps a long list at BACKLINK_PREVIEW_LIMIT rows with a "+N more" toggle. */
+function CappedList({ items, render }) {
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? items : items.slice(0, BACKLINK_PREVIEW_LIMIT);
+  const hidden = items.length - BACKLINK_PREVIEW_LIMIT;
+
+  return (
+    <>
+      <ul className="wiki-backlinks-list">{visible.map(render)}</ul>
+      {hidden > 0 ? (
+        <button
+          type="button"
+          className="wiki-more-toggle"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((current) => !current)}
+        >
+          {expanded ? "Show fewer" : `+${hidden} more`}
+        </button>
+      ) : null}
+    </>
+  );
+}
+
 function SourcePageLink({ page, onOpenRoute }) {
   return (
     <RouteLink
@@ -52,16 +77,17 @@ function UnlinkedMentions({ manifest, page, onOpenRoute }) {
       </summary>
       {results ? (
         results.length > 0 ? (
-          <ul className="wiki-backlinks-list">
-            {results.map(({ page: source, snippet }) => (
+          <CappedList
+            items={results}
+            render={({ page: source, snippet }) => (
               <li key={source.id} className="wiki-backlink">
                 <SourcePageLink page={source} onOpenRoute={onOpenRoute} />
                 <p className="wiki-backlink-snippet">
                   <Highlighted text={snippet} term={page.title} />
                 </p>
               </li>
-            ))}
-          </ul>
+            )}
+          />
         ) : (
           <p className="wiki-empty-copy">No other pages mention this title in plain text.</p>
         )
@@ -89,8 +115,9 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
       </div>
 
       {withSnippets.length > 0 ? (
-        <ul className="wiki-backlinks-list">
-          {withSnippets.map(({ page: source, snippets }) => (
+        <CappedList
+          items={withSnippets}
+          render={({ page: source, snippets }) => (
             <li key={source.id} className="wiki-backlink">
               <SourcePageLink page={source} onOpenRoute={onOpenRoute} />
               {snippets.map((snippet) => (
@@ -99,8 +126,8 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
                 </p>
               ))}
             </li>
-          ))}
-        </ul>
+          )}
+        />
       ) : null}
 
       {listedOnly.length > 0 ? (
@@ -128,8 +155,9 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
             <span>From Meetups</span>
             <span className="wiki-backlinks-count">{linked.meetups.length}</span>
           </summary>
-          <ul className="wiki-backlinks-list">
-            {linked.meetups.map(({ page: meetup, topics }) => (
+          <CappedList
+            items={linked.meetups}
+            render={({ page: meetup, topics }) => (
               <li key={meetup.id} className="wiki-backlink">
                 <SourcePageLink page={meetup} onOpenRoute={onOpenRoute} />
                 {topics.map((topic) => (
@@ -139,8 +167,8 @@ export function WikiBacklinksPanel({ manifest, page, onOpenRoute }) {
                   </p>
                 ))}
               </li>
-            ))}
-          </ul>
+            )}
+          />
         </details>
       ) : null}
 

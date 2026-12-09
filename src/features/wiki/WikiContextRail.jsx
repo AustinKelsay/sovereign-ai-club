@@ -10,7 +10,7 @@ import { buildRelatedPages } from "./wikiRelated.js";
 import { getMeetupSlugFromTitle } from "./wikiTimeline.js";
 
 const INITIAL_CHIP_LIMIT = 10;
-const INITIAL_MEETUP_LIMIT = 8;
+const INITIAL_MEETUP_LIMIT = 4;
 
 function dedupePages(pages) {
   const seen = new Set();
@@ -203,34 +203,29 @@ export function WikiContextRail({
             <span className="wiki-rail-label">Meetup Appearances</span>
             <span className="wiki-rail-meta">{meetupLinks.length}</span>
           </div>
-          <div className="wiki-rail-chips">
+          <p className="wiki-rail-dateline">
             {visibleMeetups.map((page) => (
               <RouteLink
                 key={page.id}
                 to={buildWikiPath(page.id)}
                 onOpenRoute={onOpenRoute}
-                className="wiki-rail-chip wiki-rail-chip--meetup"
+                className="wiki-rail-date"
                 title={page.title}
               >
-                <span
-                  className="wiki-rail-chip-dot"
-                  style={{ backgroundColor: getWikiTypeColor("meetup") }}
-                  aria-hidden="true"
-                />
-                <span>{shortMeetupTitleDate(page.title, { year: showMeetupYear })}</span>
+                {shortMeetupTitleDate(page.title, { year: showMeetupYear })}
               </RouteLink>
             ))}
-          </div>
-          {meetupLinks.length > INITIAL_MEETUP_LIMIT ? (
-            <button
-              type="button"
-              className="wiki-rail-toggle"
-              aria-expanded={showAllMeetups}
-              onClick={() => setShowAllMeetups((current) => !current)}
-            >
-              {showAllMeetups ? "Show fewer" : `Show all ${meetupLinks.length} meetups`}
-            </button>
-          ) : null}
+            {meetupLinks.length > INITIAL_MEETUP_LIMIT ? (
+              <button
+                type="button"
+                className="wiki-more-toggle"
+                aria-expanded={showAllMeetups}
+                onClick={() => setShowAllMeetups((current) => !current)}
+              >
+                {showAllMeetups ? "Show fewer" : `+${meetupLinks.length - INITIAL_MEETUP_LIMIT} more`}
+              </button>
+            ) : null}
+          </p>
         </section>
       ) : null}
 
