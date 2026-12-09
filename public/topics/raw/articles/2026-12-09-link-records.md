@@ -495,6 +495,12 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Source: https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/
 - Article: https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments
 - Article: https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview
+- Post: https://x.com/cspan/status/2128512482973036839
+- Post: https://x.com/ChinaSelect/status/2129025538693960016
+- Post: https://x.com/HouseForeignGOP/status/2129014438791348254
+- Post: https://x.com/HouseIntel/status/2128253859340406946
+- Post: https://x.com/CSETGeorgetown/status/2128180400249819148
+- Post: https://x.com/jimsciutto/status/2129014095294697905
 
 ### Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures
 

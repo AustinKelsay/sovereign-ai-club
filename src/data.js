@@ -823,7 +823,7 @@ export const meetups = [
           },
           {
             title: "Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance",
-            description: "Follow-up to November 25's reinstatement: in a December 3 Senate Banking grilling—two days after a House interview whose transcript logged 200+ \"don't know\" or \"can't recall\" answers—NVIDIA CEO Jensen Huang conceded computers with NVIDIA GPUs are being smuggled to China while pitching \"Fleet Intelligence\" chip tracking. Lawmakers from both parties aren't buying it: Congress is pushing the AI Overwatch and Chip Security Acts toward the NDAA and called Huang into a classified House Intelligence Committee hearing on December 10.",
+            description: "Follow-up to November 25's reinstatement: in a December 3 Senate Banking grilling—two days after a House interview whose transcript logged 260 \"I do not recall\" (138) or \"I don't know\" (122) answers—NVIDIA CEO Jensen Huang conceded computers with NVIDIA GPUs are being smuggled to China while pitching \"Fleet Intelligence\" chip tracking. Lawmakers from both parties aren't buying it: Congress is pushing the AI Overwatch and Chip Security Acts toward the NDAA and called Huang into a classified House Intelligence Committee hearing on December 10.",
             href: "https://www.banking.senate.gov/download/huang-testimony-12-3-26",
             linkPair: [
               "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
@@ -831,8 +831,15 @@ export const meetups = [
               "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
               "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
             ],
-            embeds: [],
-            notes: "Senate Banking (Sens. Tim Scott & Elizabeth Warren) grilled Huang for 3+ hours on Megaspeed / Alice Huang and past Mellanox concessions to Beijing; Huang testified \"Regretfully, I do believe that computers are being smuggled with our chips in it\" while denying NVIDIA authorized diversion. Watch the sovereignty angle: chip-tracking mandates (Chip Security Act / NVIDIA Fleet Intelligence) pair directly with Microsoft's cloud KYC pitch—and Commerce Secretary Howard Lutnick is next up before Senate Banking.",
+            embeds: [
+              { type: "tweet", href: "https://x.com/cspan/status/2128512482973036839" },
+              { type: "tweet", href: "https://x.com/ChinaSelect/status/2129025538693960016" },
+              { type: "tweet", href: "https://x.com/HouseForeignGOP/status/2129014438791348254" },
+              { type: "tweet", href: "https://x.com/HouseIntel/status/2128253859340406946" },
+              { type: "tweet", href: "https://x.com/CSETGeorgetown/status/2128180400249819148" },
+              { type: "tweet", href: "https://x.com/jimsciutto/status/2129014095294697905" },
+            ],
+            notes: "Senate Banking (Sens. Tim Scott & Elizabeth Warren) grilled Huang for 3+ hours on Megaspeed / Alice Huang and past Mellanox concessions to Beijing; the C-SPAN clip has the full admission (\"Regretfully, I do believe that computers are being smuggled with our chips in it\"). The Dec 1 House transcript logged 138 \"I do not recall\" + 122 \"I don't know\" answers (260 total). Watch the sovereignty angle: chip-tracking mandates (Chip Security Act / NVIDIA Fleet Intelligence) pair directly with Microsoft's cloud KYC pitch—and CSET flags that verifying who remotely uses compute is even harder than tracking chips. Commerce Secretary Howard Lutnick is next up before Senate Banking.",
             topStory: true,
           },
           {

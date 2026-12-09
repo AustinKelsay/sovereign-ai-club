@@ -4,7 +4,7 @@
 
 ## [2026-12-09] update | Add Jensen Huang congressional hearings & chip-tracking topic to Dec 9 Big Tech Moves track
 
-- Added **Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance** (`banking.senate.gov/download/huang-testimony-12-3-26`, House CCP/Foreign Affairs Dec 4 transcript press release, HPSCI Dec 10 classified hearing notice, and PBS News fact-check + interview transcript coverage) to `Big Tech Moves` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `entities/nvidia.md`, `concepts/compute-strategy.md`, `concepts/ai-governance.md`, and `concepts/big-tech-moves.md`.
+- Added **Jensen Huang admits chip smuggling to Congress as chip-tracking bills advance** (`banking.senate.gov/download/huang-testimony-12-3-26`, House CCP/Foreign Affairs Dec 4 transcript press release, HPSCI Dec 10 classified hearing notice, PBS News fact-check + interview transcript coverage, and 6 verified X embeds from `@cspan`, `@ChinaSelect`, `@HouseForeignGOP`, `@HouseIntel`, `@CSETGeorgetown`, and `@jimsciutto`) to `Big Tech Moves` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `entities/nvidia.md`, `concepts/compute-strategy.md`, `concepts/ai-governance.md`, and `concepts/big-tech-moves.md`.
 
 ## [2026-12-09] update | Add Hermes Agent 1.0.0 ("The Olympus Release") lead topic to Dec 9 Agent Infrastructure track
 
