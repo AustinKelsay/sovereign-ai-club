@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Refresh FreeHand (Dec 8 45% cost revision, Huryn tests, issues #203/#230/#231/#457) and HF Dec 9 multi-effort Qwen4 Pi adapter
+
+- Updated **Microsoft Research's FreeHand bets one bash tool can beat full harnesses** across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, and `entities/freehand.md`: revised cost savings to 45% (`$3.34` vs `$6.13` TB4, `$4.51` vs `$15.33` OSWorld), fixed `#270` wording (`ff5_public_reconstruction` task banning Kenneth French archives), added OSWorld baseline critique (`@ERROR_193`, unverified), added Paweł Huryn's Bug Hunt Bench + Terminal-Bench 2.1 runs (`@PawelHuryn`), and linked `#203`, `#457` (`v0.1.5`), `#230`, and PR `#231`.
+- Updated **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** with the December 9 multi-effort `harness-hub/Qwen4-35B-A3B-pi-adapted` model soup (`74.5%` vs `68.6%` SWE-bench Pro avg@3 at `low` vs base `high`, `2–13%` token savings, within-noise caveat, contamination audit) and TRL `AsyncGRPO` docs.
+
 ## [2026-12-09] update | Remove Google Stitch Loop from Dec 9 Agent Infrastructure track
 
 - Removed **Google's Stitch Loop pitches a hosted background agent to clean up AI slop** from `Agent Infrastructure` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `concepts/agent-infrastructure.md`, `concepts/coding-agents.md`, `concepts/agent-sandboxing.md`, `entities/github.md`, and `entities/google.md`.

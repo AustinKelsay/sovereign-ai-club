@@ -70,6 +70,8 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Blog: https://huggingface.co/blog/harness-adapters-for-all
 - Source: https://huggingface.co/harness-hub
 - Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+- Source: https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted
+- Docs: https://huggingface.co/docs/trl/main/en/async_grpo_trainer
 - Source: https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
 - Source: https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-GGUF
 - Source: https://huggingface.co/harness-hub/Inkling-2-Mini-hermes-adapted
@@ -89,6 +91,13 @@ Event listings and Topic sources for [[Sovereign AI Club - December 9, 2026]]. T
 - Paper: https://arxiv.org/abs/2612.02442
 - Source: https://microsoft.github.io/FreeHand/
 - Source: https://github.com/microsoft/FreeHand/issues/270
+- Source: https://github.com/microsoft/FreeHand/issues/203
+- Source: https://github.com/microsoft/FreeHand/issues/457
+- Source: https://github.com/microsoft/FreeHand/issues/230
+- Source: https://github.com/microsoft/FreeHand/pull/231
+- Post: https://x.com/PawelHuryn/status/2129898380646027420
+- Post: https://x.com/PawelHuryn/status/2129674613613277467
+- Post: https://x.com/ERROR_193/status/2130736607368188205
 
 ## Models & Research
 
