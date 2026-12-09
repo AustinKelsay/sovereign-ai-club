@@ -1,15 +1,9 @@
 import { useEffect, useState } from "react";
 import { buildMeetupPath, buildWikiPath } from "../../app/routes.js";
 import RouteLink from "../../components/RouteLink.jsx";
+import { getWikiSourceShortLabel, orderSourcesByDistinctLabel } from "./wikiSourceFilters.js";
 
-function getSourceLinkLabel(href) {
-  try {
-    const url = new URL(href);
-    return `${url.hostname}${url.pathname === "/" ? "" : url.pathname}`;
-  } catch {
-    return href;
-  }
-}
+const TOPIC_SOURCE_PREVIEW_LIMIT = 3;
 
 function getPageTypeLabel(type) {
   return type.replace(/-/g, " ");
@@ -26,9 +20,37 @@ function TopicWikiChip({ page, onOpenRoute }) {
 
 function TopicSourceLink({ href }) {
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="wiki-topic-source">
-      {getSourceLinkLabel(href)}
+    <a href={href} target="_blank" rel="noopener noreferrer" className="wiki-topic-source" title={href}>
+      {getWikiSourceShortLabel(href)}
     </a>
+  );
+}
+
+/** Source links for one Topic: the first few distinct domains, the rest behind "+N more". */
+function TopicSourceList({ title, links }) {
+  const [expanded, setExpanded] = useState(false);
+  const ordered = orderSourcesByDistinctLabel(links, getWikiSourceShortLabel);
+  const hiddenCount = Math.max(0, ordered.length - TOPIC_SOURCE_PREVIEW_LIMIT);
+  const visible = expanded ? ordered : ordered.slice(0, TOPIC_SOURCE_PREVIEW_LIMIT);
+
+  if (ordered.length === 0) return null;
+
+  return (
+    <div className="wiki-topic-source-list" aria-label={`${title} source links`}>
+      {visible.map((href, index) => (
+        <TopicSourceLink key={`${href}-${index}`} href={href} />
+      ))}
+      {hiddenCount > 0 ? (
+        <button
+          type="button"
+          className="wiki-topic-source-more"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((current) => !current)}
+        >
+          {expanded ? "Show fewer" : `+${hiddenCount} more`}
+        </button>
+      ) : null}
+    </div>
   );
 }
 
@@ -105,11 +127,7 @@ export function WikiTopicResults({
                 })}
               </div>
 
-              <div className="wiki-topic-source-list" aria-label={`${topic.title} source links`}>
-                {(topic.sourceLinks ?? []).map((href, index) => (
-                  <TopicSourceLink key={`${href}-${index}`} href={href} />
-                ))}
-              </div>
+              <TopicSourceList title={topic.title} links={topic.sourceLinks ?? []} />
             </article>
           ))}
           {remaining > 0 ? (

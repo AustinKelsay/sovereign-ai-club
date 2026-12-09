@@ -606,3 +606,22 @@
     backdrop-filter: none;
   }
 }
+
+/* "+N more" toggle for Topic result source links. */
+.wiki-topic-source-more {
+  padding: 0.12rem 0.4rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.wiki-topic-source-more:hover,
+.wiki-topic-source-more:focus-visible {
+  border-style: solid;
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}

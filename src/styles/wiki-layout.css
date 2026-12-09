@@ -96,7 +96,9 @@
   max-width: none;
 }
 
-.wiki-detail-stack .wiki-detail h2 {
+/* Page title only — body `##` headings keep their compact section style. */
+.wiki-detail-stack .wiki-detail-heading-row > h2,
+.wiki-detail-stack .wiki-detail--missing > h2 {
   font-size: var(--wiki-fs-title);
   overflow-wrap: anywhere;
 }
@@ -482,6 +484,10 @@
     gap: 0.1rem;
     overflow-x: auto;
     scrollbar-width: none;
+    /* Fade the trailing edge so the hidden scrollbar still reads as "more links". */
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.75rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 1.75rem), transparent);
+    padding-right: 1.25rem;
   }
 
   .shell--wiki .topbar-right::-webkit-scrollbar {
