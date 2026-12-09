@@ -113,10 +113,6 @@ export const meetups = [
       {
         id: "local-builds-projects",
         title: "Local Builds & Projects",
-        outro: {
-          title: "What are you running or shipping locally right now?",
-          body: "Which local model, harness, or uncensoring trick actually stuck in your daily workflow this month—and what still pushes you back to the cloud?",
-        },
         items: [
           {
             title: "Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals",
@@ -152,10 +148,6 @@ export const meetups = [
       {
         id: "agent-infrastructure",
         title: "Agent Infrastructure",
-        outro: {
-          title: "Heavy harnesses, RL adapters, or one raw bash tool?",
-          body: "As models get stronger, are custom agent harnesses becoming a moat—or technical debt that a thin sandboxed loop replaces?",
-        },
         items: [
           {
             title: "Hermes Agent 1.0.0 turns local bots into always-on daemons",
@@ -239,10 +231,6 @@ export const meetups = [
       {
         id: "models-research",
         title: "Models & Research",
-        outro: {
-          title: "Where is the real local-AI bottleneck now?",
-          body: "With Apache 2.0 3B–35B models and SSD offloading landing every two weeks, is hardware memory, tooling, or evaluation trust holding local setups back?",
-        },
         items: [
           {
             title: "Closed model releases",
@@ -455,10 +443,6 @@ export const meetups = [
       {
         id: "security",
         title: "Security",
-        outro: {
-          title: "What's your real trust boundary for AI today?",
-          body: "Between broken ZDR wrappers, trojanized GGUFs/MCPs, and CI/cloud breaches, what do you actually verify yourself versus take on faith?",
-        },
         items: [
           {
             title: "Venice AI caught routing \"self-hosted\" private traffic through third parties",
@@ -752,10 +736,6 @@ export const meetups = [
       {
         id: "big-tech-moves",
         title: "Big Tech Moves",
-        outro: {
-          title: "Can open weights win the second Crypto War?",
-          body: "If frontier labs get federal 10^25 FLOP caps and FATF-style cloud KYC, what practical tools keep local and uncensored AI out of reach?",
-        },
         items: [
           {
             title: "Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC",
@@ -939,10 +919,6 @@ export const meetups = [
       {
         id: "local-builds-projects",
         title: "Local Builds & Projects",
-        outro: {
-          title: "What are you running or shipping locally right now?",
-          body: "Which local model, harness, or uncensoring trick actually stuck in your daily workflow this month—and what still pushes you back to the cloud?",
-        },
         items: [
           {
             title: "Ben Carman uncensors Inkling 2 Mini without breaking tool calling",
@@ -978,10 +954,6 @@ export const meetups = [
       {
         id: "agent-infrastructure",
         title: "Agent Infrastructure",
-        outro: {
-          title: "Heavy harnesses, RL adapters, or one raw bash tool?",
-          body: "As models get stronger, are custom agent harnesses becoming a moat—or technical debt that a thin sandboxed loop replaces?",
-        },
         items: [
           {
             title: "Vercel ships a shared message board for agent swarms",
@@ -1088,10 +1060,6 @@ export const meetups = [
       {
         id: "models-research",
         title: "Models & Research",
-        outro: {
-          title: "Where is the real local-AI bottleneck now?",
-          body: "With Apache 2.0 3B–35B models and SSD offloading landing every two weeks, is hardware memory, tooling, or evaluation trust holding local setups back?",
-        },
         items: [
           {
             title: "Closed model releases",
@@ -1568,10 +1536,6 @@ export const meetups = [
       {
         id: "big-tech-moves",
         title: "Big Tech Moves",
-        outro: {
-          title: "Can open weights win the second Crypto War?",
-          body: "If frontier labs get federal 10^25 FLOP caps and FATF-style cloud KYC, what practical tools keep local and uncensored AI out of reach?",
-        },
         items: [
           {
             title: "NVIDIA's board reinstates Jensen Huang eleven days after he resigned",

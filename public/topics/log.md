@@ -5,6 +5,7 @@
 ## [2026-12-09] update | Remove Google Stitch Loop from Dec 9 Agent Infrastructure track
 
 - Removed **Google's Stitch Loop pitches a hosted background agent to clean up AI slop** from `Agent Infrastructure` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, `concepts/agent-infrastructure.md`, `concepts/coding-agents.md`, `concepts/agent-sandboxing.md`, `entities/github.md`, and `entities/google.md`.
+- Removed the track `outro` discussion-prompt slides from December 9 (and accidental duplicates on November 25) in `src/data.js`.
 
 ## [2026-12-09] update | Add Jensen Huang congressional hearings & chip-tracking topic to Dec 9 Big Tech Moves track
 
