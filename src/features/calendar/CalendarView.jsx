@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import RouteLink from "../../components/RouteLink.jsx";
 import ReminderSignup from "./ReminderSignup.jsx";
 import {
@@ -32,6 +32,21 @@ function getEntryStatus(entry) {
   return new Date(entry.event.endAt).getTime() < Date.now() ? "past" : "scheduled";
 }
 
+/**
+ * RSVP/registration listings for an event (Luma, Meetup.com, …). The Signal
+ * group link already lives in the header and footer, so it is left out here.
+ * @param {{ listings?: Array<{ label: string, href: string }> }} event
+ */
+export function getRegistrationLinks(event) {
+  return (event?.listings ?? []).filter((listing) => !/signal/i.test(listing.label));
+}
+
+function prefersReducedMotion() {
+  return typeof window !== "undefined" &&
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
 function CalendarEventDetail({ entry, onOpenRoute }) {
   if (!entry) {
     return (
@@ -46,6 +61,7 @@ function CalendarEventDetail({ entry, onOpenRoute }) {
 
   const { event } = entry;
   const status = getEntryStatus(entry);
+  const registrationLinks = status === "past" ? [] : getRegistrationLinks(event);
   const meetupAriaLabel = `Open meetup page for ${event.title} on ${formatEventDate(event)}`;
 
   return (
@@ -62,6 +78,17 @@ function CalendarEventDetail({ entry, onOpenRoute }) {
         </span>
       </div>
       <div className="calendar-event-actions">
+        {registrationLinks.map((listing) => (
+          <a
+            key={listing.href}
+            className="calendar-event-rsvp"
+            href={listing.href}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {listing.label}
+          </a>
+        ))}
         {status === "past" ? null : (
           <>
             <a href={buildGoogleCalendarUrl({ event })} target="_blank" rel="noreferrer">
@@ -117,7 +144,11 @@ function CalendarGrid({ cells, selectedDateKey, visibleMonth, onSelectDate }) {
             <span className="calendar-day-number">{cell.dayNumber}</span>
             {hasEntries ? (
               <span
-                className={`calendar-day-event calendar-day-event--${primaryEntry.kind}`}
+                className={[
+                  "calendar-day-event",
+                  `calendar-day-event--${primaryEntry.kind}`,
+                  statusLabel === "past" ? "calendar-day-event--past" : "",
+                ].filter(Boolean).join(" ")}
                 aria-label={statusAriaLabel}
               >
                 {statusLabel}
@@ -145,6 +176,16 @@ export default function CalendarView({ calendarEntries, nextMeetup, onClose, onO
     [calendarEntries, timeZone, visibleMonth],
   );
   const selectedEntry = entriesByDate.get(selectedDateKey)?.[0] ?? null;
+  const detailRef = useRef(null);
+
+  // On phones the detail card sits below the grid; bring it into view on tap.
+  const selectDate = (dateKey) => {
+    setSelectedDateKey(dateKey);
+    detailRef.current?.scrollIntoView?.({
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
+      block: "nearest",
+    });
+  };
 
   const moveToMonth = (monthKey) => {
     const firstEntryInMonth = calendarEntries.find(
@@ -191,13 +232,19 @@ export default function CalendarView({ calendarEntries, nextMeetup, onClose, onO
                 </button>
               </div>
             </div>
-            <CalendarEventDetail entry={selectedEntry} onOpenRoute={onOpenRoute} />
+            <div className="calendar-event-slot" ref={detailRef} aria-live="polite">
+              <CalendarEventDetail entry={selectedEntry} onOpenRoute={onOpenRoute} />
+            </div>
             <CalendarGrid
               cells={monthCells}
               selectedDateKey={selectedDateKey}
               visibleMonth={visibleMonth}
-              onSelectDate={setSelectedDateKey}
+              onSelectDate={selectDate}
             />
+            <p className="calendar-legend" aria-hidden="true">
+              <span className="calendar-legend-item calendar-legend-item--authored">scheduled</span>
+              <span className="calendar-legend-item calendar-legend-item--generated">tentative</span>
+            </p>
           </section>
 
         </div>

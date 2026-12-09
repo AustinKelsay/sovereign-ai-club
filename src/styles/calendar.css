@@ -536,6 +536,46 @@
   background: color-mix(in srgb, var(--warning) 10%, transparent);
 }
 
+.calendar-day-event--past {
+  color: var(--muted);
+  border-color: var(--line);
+  background: transparent;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.calendar-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.calendar-legend-item::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.calendar-legend-item--authored::before {
+  background: var(--accent);
+}
+
+.calendar-legend-item--generated::before {
+  background: var(--warning);
+}
+
 .calendar-list {
   display: grid;
   gap: 1.1rem;
@@ -553,9 +593,11 @@
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 2%, transparent);
 }
 
+/* Actions (RSVP + calendar + meetup page) stack under the copy: a side
+   column of six buttons would crush the description at any width. */
 .calendar-event-card--selected,
 .calendar-event-card--empty {
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .calendar-event-card--empty {
@@ -648,7 +690,7 @@
 
 .calendar-event-actions {
   align-content: flex-start;
-  justify-content: flex-end;
+  justify-content: flex-start;
 }
 
 .calendar-event-actions a {
@@ -667,6 +709,19 @@
   text-transform: uppercase;
 }
 
+/* The first registration link (Luma) is the primary action; it alone is filled. */
+.calendar-event-actions a.calendar-event-rsvp:first-child {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.calendar-event-actions a.calendar-event-rsvp:first-child:hover {
+  background: color-mix(in srgb, var(--accent) 86%, var(--text));
+  border-color: color-mix(in srgb, var(--accent) 86%, var(--text));
+}
+
 .calendar-event-actions a:hover {
   transform: translateY(-1px);
   background: color-mix(in srgb, var(--accent) 10%, transparent);
@@ -675,17 +730,6 @@
 
 .calendar-event-actions a:active {
   transform: scale(0.96);
-}
-
-@media (max-width: 960px) {
-  .calendar-event-card--selected,
-  .calendar-event-card--empty {
-    grid-template-columns: 1fr;
-  }
-
-  .calendar-event-actions {
-    justify-content: flex-start;
-  }
 }
 
 @media (max-width: 720px) {
@@ -721,12 +765,45 @@
     padding: 0.4rem;
   }
 
+  /* Text badges are illegible at phone widths; show a status dot (the legend
+     and the detail card carry the words, aria-label carries them for AT). */
   .calendar-day-event {
-    max-width: 100%;
-    min-height: 1.05rem;
-    padding: 0 0.18rem;
-    font-size: 0.4rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    width: 0.55rem;
+    height: 0.55rem;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background: currentColor;
+    font-size: 0;
+  }
+
+  .calendar-day-event--past {
+    background: var(--muted);
+    opacity: 0.6;
+  }
+
+  /* Selected-day details follow the grid so a tap updates content in view. */
+  .calendar-month-panel {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .calendar-event-slot {
+    order: 2;
+    margin-top: 0.75rem;
+    scroll-margin-bottom: 1rem;
+  }
+
+  .calendar-legend {
+    order: 1;
+  }
+
+  .calendar-event-slot .calendar-event-card {
+    margin-bottom: 0;
+  }
+
+  .calendar-event-actions a {
+    flex: 1 1 100%;
   }
 }

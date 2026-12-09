@@ -2,6 +2,7 @@
  * Shared wordmark, navigation, and footer for the archive and Wiki Explorer.
  */
 import {
+  CALENDAR_PATH,
   LINK_SUBMISSION_PATH,
   OFFICIAL_SIGNAL_GROUP_URL,
   SHOWCASE_SUBMISSION_PATH,
@@ -9,6 +10,25 @@ import {
 } from "../../app/constants.js";
 import RouteLink from "../../components/RouteLink.jsx";
 import SovereignWordmark from "../brand/SovereignWordmark.jsx";
+
+/** Internal destinations in the shared header, in display order. */
+export const NAV_LINKS = [
+  { to: WIKI_PATH_PREFIX, label: "Wiki" },
+  { to: LINK_SUBMISSION_PATH, label: "Links" },
+  { to: SHOWCASE_SUBMISSION_PATH, label: "Showcase" },
+  { to: CALENDAR_PATH, label: "Calendar" },
+];
+
+/**
+ * True when `activePath` is the nav destination or one of its sub-routes
+ * (so every `/wiki/<slug>` page keeps the Wiki link marked current).
+ * @param {string | undefined} activePath
+ * @param {string} to
+ */
+export function isActiveNavPath(activePath, to) {
+  if (!activePath) return false;
+  return activePath === to || activePath.startsWith(`${to}/`);
+}
 
 /**
  * Renders the shared archive shell.
@@ -26,19 +46,17 @@ export default function ArchiveShell({ children, onOpenRoute, shellClassName = "
           </RouteLink>
         </div>
         <nav className="topbar-right" aria-label="Main navigation">
-          <RouteLink to={WIKI_PATH_PREFIX} onOpenRoute={onOpenRoute} className="topbar-link"
-            aria-current={activePath === WIKI_PATH_PREFIX ? "page" : undefined}>
-            Wiki
-          </RouteLink>
-          <RouteLink to={LINK_SUBMISSION_PATH} onOpenRoute={onOpenRoute} className="topbar-link">
-            Links
-          </RouteLink>
-          <RouteLink to={SHOWCASE_SUBMISSION_PATH} onOpenRoute={onOpenRoute} className="topbar-link">
-            Showcase
-          </RouteLink>
-          <RouteLink to="/calendar" onOpenRoute={onOpenRoute} className="calendar-open-btn">
-            Calendar
-          </RouteLink>
+          {NAV_LINKS.map(({ to, label }) => (
+            <RouteLink
+              key={to}
+              to={to}
+              onOpenRoute={onOpenRoute}
+              className="topbar-link"
+              aria-current={isActiveNavPath(activePath, to) ? "page" : undefined}
+            >
+              {label}
+            </RouteLink>
+          ))}
           <a href={OFFICIAL_SIGNAL_GROUP_URL} className="topbar-link" target="_blank" rel="noreferrer"
             aria-label="Join the official public Signal group">
             Signal group

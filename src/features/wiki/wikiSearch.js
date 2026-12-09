@@ -1,3 +1,35 @@
+const bodyTextCache = new WeakMap();
+
+/**
+ * Plain, lowercase article prose for full-text search: drops frontmatter-free
+ * Markdown syntax, keeps wikilink aliases and link text, drops bare URLs.
+ * Cached per page object because search re-runs on every keystroke.
+ * @param {{ bodyMarkdown?: string }} page
+ */
+export function getPageBodyText(page) {
+  if (!page?.bodyMarkdown) {
+    return "";
+  }
+
+  const cached = bodyTextCache.get(page);
+  if (cached !== undefined) {
+    return cached;
+  }
+
+  const text = page.bodyMarkdown
+    .replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2")
+    .replace(/\[\[([^\]]+)\]\]/g, "$1")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/[#*_`>|~]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+
+  bodyTextCache.set(page, text);
+  return text;
+}
+
 function getOutgoingTitles(page, pagesById) {
   if (!page.outgoingIds?.length) {
     return "";
@@ -60,6 +92,7 @@ function getPageSearchHaystack(page, pagesById) {
     getReferencedSourceTitles(page),
     getSourceLinkHrefs(page),
     getSourceReferenceContext(page),
+    getPageBodyText(page),
   ]
     .filter(Boolean)
     .join(" ")
@@ -140,6 +173,13 @@ function scorePageSearch(page, normalizedQuery, pagesById) {
     phrase: 120,
     allTokens: 50,
     token: 14,
+  });
+
+  // Body prose is the broadest signal, so it ranks below every structured field.
+  score += scoreTextField(getPageBodyText(page), tokens, normalizedQuery, {
+    phrase: 60,
+    allTokens: 24,
+    token: 6,
   });
 
   if (page.type === "summary") {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildPageSearchHaystack, filterPagesByQuery, matchesPageSearch } from "./wikiSearch.js";
+import { buildPageSearchHaystack, filterPagesByQuery, getPageBodyText, matchesPageSearch } from "./wikiSearch.js";
 
 function page(overrides) {
   return {
@@ -191,5 +191,41 @@ describe("wikiSearch", () => {
       "cursor",
       "compute-strategy",
     ]);
+  });
+
+  it("matches terms that only appear in the article body", () => {
+    const page = {
+      id: "entities/venice",
+      title: "Venice",
+      excerpt: "Private inference provider.",
+      bodyMarkdown: "# Venice\n\nVenice moved its private tier to **partner infrastructure** in late 2026.",
+    };
+
+    expect(matchesPageSearch(page, "partner infrastructure", {})).toBe(true);
+    expect(filterPagesByQuery([page], "partner infrastructure", {})).toEqual([page]);
+  });
+
+  it("ranks title and excerpt hits above body-only hits", () => {
+    const bodyOnly = {
+      id: "a",
+      title: "Alpha",
+      excerpt: "Unrelated.",
+      bodyMarkdown: "Mentions sandboxing in passing.",
+    };
+    const titled = { id: "b", title: "Agent Sandboxing", excerpt: "Isolation for agents." };
+
+    expect(filterPagesByQuery([bodyOnly, titled], "sandboxing", {})).toEqual([titled, bodyOnly]);
+  });
+
+  it("strips markdown syntax and urls but keeps wikilink aliases and link text", () => {
+    const text = getPageBodyText({
+      bodyMarkdown: "See [[entities/openai|OpenAI]] and [the post](https://example.com/x) via https://raw.example.com/y | `code`",
+    });
+
+    expect(text).toContain("openai");
+    expect(text).toContain("the post");
+    expect(text).not.toContain("example.com");
+    expect(text).not.toContain("[[");
+    expect(getPageBodyText({})).toBe("");
   });
 });

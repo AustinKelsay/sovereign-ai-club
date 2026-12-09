@@ -1449,6 +1449,32 @@
   text-transform: uppercase;
 }
 
+/* Phone-only disclosure for the catalog list (see the 760px breakpoint). */
+.wiki-mobile-browse-toggle {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  background: transparent;
+  color: var(--text-sub);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.wiki-mobile-browse-toggle:hover,
+.wiki-mobile-browse-toggle:focus-visible {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
 .wiki-clear-filters {
   align-self: flex-start;
   padding: 0.2rem 0.5rem;
@@ -1741,30 +1767,6 @@
     width: min(100% - 1rem, 100%);
   }
 
-  .shell--wiki .topbar {
-    gap: 0.85rem;
-    padding: 0.85rem;
-  }
-
-  .shell--wiki .topbar-left {
-    flex-direction: row;
-    align-items: center;
-  }
-
-  .shell--wiki .topbar-right {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem 0.8rem;
-  }
-
-  .shell--wiki .topbar-link,
-  .shell--wiki .calendar-open-btn {
-    width: auto;
-    min-height: 2.5rem;
-    padding: 0;
-    font-size: 0.66rem;
-  }
-
   .wiki-topbar-strip {
     padding: 0.7rem 0.85rem;
   }
@@ -1786,14 +1788,26 @@
     border-bottom: 1px solid var(--line);
   }
 
+  /* Search sits above the article on phones; the page list folds away
+     until the reader types or taps "Browse", and closes on navigation. */
   .wiki-catalog {
-    order: 3;
+    order: 0;
     position: static;
     height: auto;
     max-height: none;
     min-height: 0;
     grid-row: auto;
     border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .wiki-mobile-browse-toggle {
+    display: inline-flex;
+  }
+
+  .wiki-catalog[data-mobile-open="false"] .wiki-index-browser,
+  .wiki-catalog[data-mobile-open="false"] .wiki-topic-spotlight {
+    display: none;
   }
 
   .wiki-index-browser {

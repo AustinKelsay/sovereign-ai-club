@@ -502,6 +502,9 @@
 }
 
 .topic {
+  /* Track-tinted highlight; falls back to the global accent outside a track. */
+  --topic-accent: var(--t-accent, var(--accent));
+  --topic-accent-dim: var(--t-dim, var(--accent-dim));
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -511,7 +514,6 @@
   border-radius: var(--radius-inner);
   border-left: 2px solid transparent;
   background: var(--surface-panel-quiet);
-  cursor: pointer;
   transition:
     background 160ms ease,
     border-color 160ms ease,
@@ -519,47 +521,50 @@
   scroll-margin-top: 6rem;
 }
 
-.topic:hover {
-  background: color-mix(in srgb, var(--accent) 3%, transparent);
-  border-left-color: var(--accent-dim);
+/* Only the clickable title/description area lights the card up, so the
+   chips and links in .topic-extra never look like part of one big button. */
+.topic--interactive:has(.topic-main--interactive:hover) {
+  background: color-mix(in srgb, var(--topic-accent) 4%, transparent);
+  border-left-color: var(--topic-accent-dim);
   box-shadow: var(--shadow-soft);
 }
 
+.topic--interactive:has(.topic-main--interactive:hover) h4 {
+  color: var(--topic-accent);
+}
+
 .track--static .topic--top-story {
-  border-left-color: var(--t-accent, var(--accent));
+  border-left-color: var(--topic-accent);
   background:
-    linear-gradient(90deg, color-mix(in srgb, var(--accent) 12%, transparent), color-mix(in srgb, var(--accent) 3.5%, transparent) 42%, transparent),
+    linear-gradient(90deg, color-mix(in srgb, var(--topic-accent) 12%, transparent), color-mix(in srgb, var(--topic-accent) 3.5%, transparent) 42%, transparent),
     var(--surface-panel-quiet);
   box-shadow:
-    inset 0 0 0 1px color-mix(in srgb, var(--accent) 8%, transparent),
+    inset 0 0 0 1px color-mix(in srgb, var(--topic-accent) 8%, transparent),
     var(--shadow-soft);
 }
 
-.track--static .topic--top-story:hover {
+.track--static .topic--top-story.topic--interactive:has(.topic-main--interactive:hover) {
   background:
-    linear-gradient(90deg, color-mix(in srgb, var(--accent) 16%, transparent), color-mix(in srgb, var(--accent) 5%, transparent) 42%, transparent),
+    linear-gradient(90deg, color-mix(in srgb, var(--topic-accent) 16%, transparent), color-mix(in srgb, var(--topic-accent) 5%, transparent) 42%, transparent),
     var(--surface-panel-quiet);
-  border-left-color: var(--accent);
+  border-left-color: var(--topic-accent);
   box-shadow:
-    inset 0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent),
+    inset 0 0 0 1px color-mix(in srgb, var(--topic-accent) 12%, transparent),
     var(--shadow);
 }
 
-.topic--interactive:focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 3px;
-  background: color-mix(in srgb, var(--accent) 4%, transparent);
-  border-left-color: var(--accent);
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 14%, transparent);
+.topic--interactive:has(.topic-main--interactive:focus-visible) {
+  background: color-mix(in srgb, var(--topic-accent) 4%, transparent);
+  border-left-color: var(--topic-accent);
 }
 
-.track--static .topic--top-story.topic--interactive:focus-visible {
+.track--static .topic--top-story.topic--interactive:has(.topic-main--interactive:focus-visible) {
   background:
-    linear-gradient(90deg, color-mix(in srgb, var(--accent) 18%, transparent), color-mix(in srgb, var(--accent) 6%, transparent) 42%, transparent),
+    linear-gradient(90deg, color-mix(in srgb, var(--topic-accent) 18%, transparent), color-mix(in srgb, var(--topic-accent) 6%, transparent) 42%, transparent),
     var(--surface-panel-quiet);
   box-shadow:
-    inset 0 0 0 1px color-mix(in srgb, var(--accent) 14%, transparent),
-    0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+    inset 0 0 0 1px color-mix(in srgb, var(--topic-accent) 14%, transparent),
+    0 0 0 2px color-mix(in srgb, var(--topic-accent) 18%, transparent);
 }
 
 .topic-main {
@@ -575,7 +580,11 @@
 .topic-main--interactive:focus-visible {
   outline: 2px solid var(--focus-ring);
   outline-offset: 3px;
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 16%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--topic-accent, var(--accent)) 16%, transparent);
+}
+
+.topic-main--interactive h4 {
+  transition: color 140ms ease;
 }
 
 .track h4 {
@@ -739,8 +748,8 @@
 .topic-notes {
   margin: 0.45rem 0 0;
   padding: 0.4rem 0.6rem;
-  border-left: 2px solid var(--accent-dim);
-  background: color-mix(in srgb, var(--accent) 4%, transparent);
+  border-left: 2px solid var(--t-dim, var(--accent-dim));
+  background: color-mix(in srgb, var(--t-accent, var(--accent)) 4%, transparent);
   border-radius: 0 var(--radius-inner) var(--radius-inner) 0;
   color: var(--text-sub);
   font-size: 0.75rem;
@@ -932,26 +941,33 @@
   }
 
   .topbar,
-  .topbar-left,
   .footer {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .topbar {
+    gap: 0.6rem;
+    padding: 0.85rem;
   }
 
   .sovereign-wordmark-ascii {
     font-size: 0.22rem;
   }
 
+  /* One wrapping row of compact nav links on every route (archive, meetup, wiki). */
   .topbar-right {
+    display: flex;
+    flex-wrap: wrap;
     width: 100%;
+    gap: 0.2rem 1rem;
   }
 
+  .topbar-link,
   .calendar-open-btn {
-    width: 100%;
-  }
-
-  .topbar-link {
-    width: 100%;
+    width: auto;
+    padding: 0;
+    font-size: 0.66rem;
   }
 
   .reminder-form {

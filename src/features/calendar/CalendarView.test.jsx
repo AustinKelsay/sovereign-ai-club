@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import CalendarView from "./CalendarView.jsx";
+import CalendarView, { getRegistrationLinks } from "./CalendarView.jsx";
 
 const originalWindow = globalThis.window;
 
@@ -28,14 +28,14 @@ const entry = {
   event,
 };
 
-function renderCalendar() {
+function renderCalendar(entries = [entry]) {
   globalThis.window = {
     location: { href: "https://sovereignai.club/calendar" },
   };
 
   return renderToStaticMarkup(
     <CalendarView
-      calendarEntries={[entry]}
+      calendarEntries={entries}
       nextMeetup={{ event }}
       onClose={() => {}}
       onOpenRoute={() => {}}
@@ -66,5 +66,36 @@ describe("CalendarView", () => {
     expect(html).toContain('aria-label="2026-09-09, past meetup"');
     expect(html).not.toContain("download ICS");
     expect(html).toContain("open meetup page");
+  });
+
+  it("surfaces RSVP listings on upcoming scheduled meetups, minus the Signal group", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-09-01T12:00:00-05:00"));
+    const listings = [
+      { label: "Register on Luma", href: "https://luma.com/example" },
+      { label: "Official public Signal group", href: "https://signal.group/example" },
+    ];
+    const html = renderCalendar([{ ...entry, event: { ...event, listings } }]);
+
+    expect(html).toContain("Register on Luma");
+    expect(html).toContain('class="calendar-event-rsvp"');
+    expect(html).not.toContain("https://signal.group/example");
+    expect(html).toContain('class="calendar-legend"');
+    expect(html).toContain('aria-live="polite"');
+  });
+
+  it("hides RSVP listings once a meetup has ended", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-09-10T12:00:00-05:00"));
+    const listings = [{ label: "Register on Luma", href: "https://luma.com/example" }];
+    const html = renderCalendar([{ ...entry, event: { ...event, listings } }]);
+
+    expect(html).not.toContain("Register on Luma");
+    expect(html).toContain("calendar-day-event--past");
+  });
+
+  it("filters registration links defensively", () => {
+    expect(getRegistrationLinks(undefined)).toEqual([]);
+    expect(getRegistrationLinks({})).toEqual([]);
   });
 });

@@ -1,7 +1,10 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import PresentationMode from "./PresentationMode.jsx";
-import RelatedWikiSpine from "./RelatedWikiSpine.jsx";
+import RelatedWikiSpine, { RelatedWikiTrigger } from "./RelatedWikiSpine.jsx";
+import { getPresentationItemMedia, getReleaseRoundupPages, RELEASE_ROUNDUP_PAGE_SIZES } from "./content.jsx";
+import { buildSlides } from "./slides.js";
+import { meetups } from "../../data.js";
 import { findRelatedPastTopics } from "./relatedWikiTopics.js";
 
 const sampleMeetup = {
@@ -130,5 +133,68 @@ describe("PresentationMode RelatedWikiSpine integration", () => {
     expect(html).toContain('target="_blank"');
     expect(html).toContain('data-track="platform"');
     expect(html).toContain('data-track="security"');
+  });
+});
+
+describe("Previously On trigger", () => {
+  it("lives in the top bar and reports its expanded state instead of unmounting", () => {
+    const html = renderToStaticMarkup(
+      <PresentationMode
+        meetup={sampleMeetup}
+        currentIndex={1}
+        wikiManifest={sampleManifest}
+        onNavigate={() => {}}
+        onExit={() => {}}
+      />,
+    );
+    const topbar = html.slice(html.indexOf('class="pres-topbar"'), html.indexOf('class="pres-content'));
+
+    expect(topbar).toContain("Previously on (2)");
+    expect(html).not.toContain("pres-related-anchor");
+  });
+
+  it("keeps aria-expanded truthful while the docked panel is open", () => {
+    const open = renderToStaticMarkup(<RelatedWikiTrigger count={3} isOpen onToggle={() => {}} />);
+    const closed = renderToStaticMarkup(<RelatedWikiTrigger count={3} isOpen={false} onToggle={() => {}} />);
+
+    expect(open).toContain('aria-expanded="true"');
+    expect(open).toContain('aria-controls="pres-related-spine"');
+    expect(closed).toContain('aria-expanded="false"');
+    expect(renderToStaticMarkup(<RelatedWikiTrigger count={0} isOpen={false} />)).toBe("");
+  });
+});
+
+describe("release roundup paging", () => {
+  const meetup = meetups[0];
+  const slides = buildSlides(meetup);
+  const roundupIndex = slides.findIndex((slide) => slide.type === "topic" && slide.item.releaseRoundup);
+  const roundupItem = slides[roundupIndex].item;
+  const pages = getReleaseRoundupPages(getPresentationItemMedia(roundupItem));
+
+  it("splits every roundup into projector-sized pages without dropping items", () => {
+    const media = getPresentationItemMedia(roundupItem);
+    const total = media.embeds.length + media.videos.length + media.images.length + media.links.length;
+
+    expect(pages.length).toBeGreaterThan(1);
+    expect(pages.reduce((sum, page) => sum + page.entries.length, 0)).toBe(total);
+    for (const page of pages) {
+      expect(page.entries.length).toBeLessThanOrEqual(RELEASE_ROUNDUP_PAGE_SIZES[page.kind]);
+    }
+  });
+
+  it("renders only the first page with a pager and a page counter", () => {
+    const html = renderToStaticMarkup(
+      <PresentationMode meetup={meetup} currentIndex={roundupIndex} onNavigate={() => {}} onExit={() => {}} />,
+    );
+
+    expect(html).toContain('class="release-roundup-pager"');
+    expect(html).toContain(`page 1/${pages.length}`);
+    expect(html.match(/class="twitter-tweet"/g)?.length ?? 0).toBeLessThanOrEqual(RELEASE_ROUNDUP_PAGE_SIZES.embeds);
+    expect(html.match(/release-roundup-pager-btn/g)).toHaveLength(pages.length);
+  });
+
+  it("returns an empty page list for empty media", () => {
+    expect(getReleaseRoundupPages({ embeds: [], videos: [], images: [], links: [] })).toEqual([]);
+    expect(getReleaseRoundupPages(undefined)).toEqual([]);
   });
 });

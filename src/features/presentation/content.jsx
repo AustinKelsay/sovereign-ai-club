@@ -741,7 +741,97 @@ function TopicMediaPairItem({ media }) {
  * @param {{ item: object }} props
  * @param {object} props.item Meetup Data topic item
  */
-export function TopicMedia({ item }) {
+/** Items per presenter page for each roundup section; sized for a 16:9 projector. */
+export const RELEASE_ROUNDUP_PAGE_SIZES = { embeds: 4, videos: 2, images: 4, links: 12 };
+
+const RELEASE_ROUNDUP_LABELS = {
+  embeds: "Launch posts",
+  videos: "Videos",
+  images: "Images",
+  links: "Sources & artifacts",
+};
+
+/**
+ * Splits a roundup's media into projector-sized pages, in display order
+ * (launch posts, videos, images, sources). Each page knows its section total
+ * so the presenter can show "5–8 of 12".
+ * @param {{ embeds: any[], videos: any[], images: any[], links: string[] }} media
+ */
+export function getReleaseRoundupPages(media) {
+  const pages = [];
+
+  for (const kind of ["embeds", "videos", "images", "links"]) {
+    const entries = media?.[kind] ?? [];
+    const size = RELEASE_ROUNDUP_PAGE_SIZES[kind];
+
+    for (let start = 0; start < entries.length; start += size) {
+      pages.push({
+        id: `${kind}-${start}`,
+        kind,
+        label: RELEASE_ROUNDUP_LABELS[kind],
+        start,
+        total: entries.length,
+        entries: entries.slice(start, start + size),
+      });
+    }
+  }
+
+  return pages;
+}
+
+function formatRoundupRange(page) {
+  if (page.total <= page.entries.length) {
+    return String(page.total);
+  }
+
+  const end = page.start + page.entries.length;
+  return `${page.start + 1}–${end}/${page.total}`;
+}
+
+function ReleaseRoundupSection({ page, showRange }) {
+  const { kind, entries } = page;
+
+  return (
+    <section className={`release-roundup-section release-roundup-section--${kind}`}>
+      <div className="release-roundup-heading">
+        <span className="release-roundup-label">{page.label}</span>
+        <span className="release-roundup-count">
+          {showRange ? formatRoundupRange(page) : page.total}
+        </span>
+      </div>
+      {kind === "embeds" ? (
+        <div className="topic-media-stack topic-media-stack--embeds">
+          {entries.map((embed) => (
+            <TopicEmbed key={embed.href} embed={embed} />
+          ))}
+        </div>
+      ) : null}
+      {kind === "videos" ? (
+        <div className="topic-media-stack topic-media-stack--videos">
+          {entries.map((video) => (
+            <VideoEmbed key={video.href ?? video.embedHref ?? video.src} video={video} />
+          ))}
+        </div>
+      ) : null}
+      {kind === "images" ? (
+        <div className="topic-media-stack topic-media-stack--images">
+          {entries.map((image) => (
+            <TopicImage key={image.href ?? image.src} image={image} />
+          ))}
+        </div>
+      ) : null}
+      {kind === "links" ? (
+        <div className="link-pair link-pair--roundup">
+          {entries.map((href) => (
+            <LinkCard key={href} href={href} />
+          ))}
+        </div>
+      ) : null}
+    </section>
+  );
+}
+
+export function TopicMedia({ item, roundupPage, onSelectRoundupPage }) {
   if (!item) {
     return null;
   }
@@ -776,60 +866,34 @@ export function TopicMedia({ item }) {
   const media = getPresentationItemMedia(item);
 
   if (item.releaseRoundup) {
+    const pages = getReleaseRoundupPages(media);
+    const hasPage = Number.isInteger(roundupPage) && pages.length > 0;
+    const visiblePages = hasPage
+      ? [pages[Math.min(Math.max(roundupPage, 0), pages.length - 1)]]
+      : pages;
+    const activeIndex = hasPage ? pages.indexOf(visiblePages[0]) : -1;
+
     return (
       <div className="release-roundup">
-        {media.embeds.length ? (
-          <section className="release-roundup-section">
-            <div className="release-roundup-heading">
-              <span className="release-roundup-label">Launch posts</span>
-              <span className="release-roundup-count">{media.embeds.length}</span>
-            </div>
-            <div className="topic-media-stack topic-media-stack--embeds">
-              {media.embeds.map((embed) => (
-                <TopicEmbed key={embed.href} embed={embed} />
-              ))}
-            </div>
-          </section>
+        {hasPage && pages.length > 1 ? (
+          <nav className="release-roundup-pager" aria-label="Roundup pages">
+            {pages.map((page, index) => (
+              <button
+                key={page.id}
+                type="button"
+                className="release-roundup-pager-btn"
+                aria-current={index === activeIndex ? "page" : undefined}
+                onClick={() => onSelectRoundupPage?.(index)}
+              >
+                <span className="release-roundup-pager-label">{page.label}</span>
+                <span className="release-roundup-pager-range">{formatRoundupRange(page)}</span>
+              </button>
+            ))}
+          </nav>
         ) : null}
-        {media.videos.length ? (
-          <section className="release-roundup-section">
-            <div className="release-roundup-heading">
-              <span className="release-roundup-label">Videos</span>
-              <span className="release-roundup-count">{media.videos.length}</span>
-            </div>
-            <div className="topic-media-stack topic-media-stack--videos">
-              {media.videos.map((video) => (
-                <VideoEmbed key={video.href ?? video.embedHref ?? video.src} video={video} />
-              ))}
-            </div>
-          </section>
-        ) : null}
-        {media.images.length ? (
-          <section className="release-roundup-section">
-            <div className="release-roundup-heading">
-              <span className="release-roundup-label">Images</span>
-              <span className="release-roundup-count">{media.images.length}</span>
-            </div>
-            <div className="topic-media-stack topic-media-stack--images">
-              {media.images.map((image) => (
-                <TopicImage key={image.href ?? image.src} image={image} />
-              ))}
-            </div>
-          </section>
-        ) : null}
-        {media.links.length ? (
-          <section className="release-roundup-section">
-            <div className="release-roundup-heading">
-              <span className="release-roundup-label">Sources &amp; artifacts</span>
-              <span className="release-roundup-count">{media.links.length}</span>
-            </div>
-            <div className="link-pair link-pair--roundup">
-              {media.links.map((href) => (
-                <LinkCard key={href} href={href} />
-              ))}
-            </div>
-          </section>
-        ) : null}
+        {visiblePages.map((page) => (
+          <ReleaseRoundupSection key={page.id} page={page} showRange={hasPage} />
+        ))}
       </div>
     );
   }

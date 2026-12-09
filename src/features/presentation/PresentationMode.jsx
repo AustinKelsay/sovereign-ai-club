@@ -3,11 +3,11 @@ import { COMMUNITY_SLOT_LABEL, TRACK_CATEGORY } from "../../app/constants.js";
 import { useModalFocus } from "../../lib/useModalFocus.js";
 import SovereignWallpaper from "../brand/SovereignWallpaper.jsx";
 import { buildSlides } from "./slides.js";
-import { TopicMedia } from "./content.jsx";
-import RelatedWikiSpine from "./RelatedWikiSpine.jsx";
+import { getPresentationItemMedia, getReleaseRoundupPages, TopicMedia } from "./content.jsx";
+import RelatedWikiSpine, { RELATED_SPINE_ID, RelatedWikiTrigger } from "./RelatedWikiSpine.jsx";
 import { findRelatedPastTopics } from "./relatedWikiTopics.js";
 
-function PresentationSlide({ slide, isFinale }) {
+function PresentationSlide({ slide, isFinale, roundupPage, onSelectRoundupPage }) {
   const trackSlug = slide.type === "meetup-intro"
     ? "local-builds"
     : slide.type.startsWith("community")
@@ -96,7 +96,11 @@ function PresentationSlide({ slide, isFinale }) {
       {(slide.item.presentationNotes ?? slide.item.notes) ? (
         <p className="pres-notes">{slide.item.presentationNotes ?? slide.item.notes}</p>
       ) : null}
-      <TopicMedia item={slide.item} />
+      <TopicMedia
+        item={slide.item}
+        roundupPage={isReleaseRoundup ? roundupPage : undefined}
+        onSelectRoundupPage={onSelectRoundupPage}
+      />
     </div>
   );
 }
@@ -133,7 +137,26 @@ export default function PresentationMode({
   const touchStartRef = useRef(null);
   const overlayRef = useRef(null);
   const [isRelatedOpen, setIsRelatedOpen] = useState(false);
+  const relatedTriggerRef = useRef(null);
   const slide = slides[currentIndex];
+
+  /** Closes the spine; hands focus back to the trigger if it was inside the panel. */
+  const closeRelated = ({ restoreFocus = false } = {}) => {
+    const panel = typeof document !== "undefined" ? document.getElementById(RELATED_SPINE_ID) : null;
+    const focusWasInside = Boolean(panel?.contains(document.activeElement));
+    setIsRelatedOpen(false);
+    if (restoreFocus || focusWasInside) {
+      relatedTriggerRef.current?.focus();
+    }
+  };
+
+  const toggleRelated = () => {
+    if (isRelatedOpen) {
+      closeRelated();
+    } else {
+      setIsRelatedOpen(true);
+    }
+  };
 
   const relatedPast = useMemo(
     () => findRelatedPastTopics(wikiManifest, meetup, slide, { limit: 5 }),
@@ -144,9 +167,27 @@ export default function PresentationMode({
     setIsRelatedOpen(false);
   }, [currentIndex, meetup?.id]);
 
+  const roundupPageCount = useMemo(() => {
+    if (slide?.type !== "topic" || !slide.item.releaseRoundup) return 1;
+    return Math.max(getReleaseRoundupPages(getPresentationItemMedia(slide.item)).length, 1);
+  }, [slide]);
+  const [roundupPage, setRoundupPage] = useState(0);
+  const enterRoundupAtEndRef = useRef(false);
+  const stageRef = useRef(null);
+
+  // Stepping back into a roundup lands on its last page, like a paged deck.
+  useEffect(() => {
+    setRoundupPage(enterRoundupAtEndRef.current ? roundupPageCount - 1 : 0);
+    enterRoundupAtEndRef.current = false;
+  }, [currentIndex, meetup?.id, roundupPageCount]);
+
+  useEffect(() => {
+    stageRef.current?.scrollTo?.({ top: 0 });
+  }, [roundupPage]);
+
   const handleModalEscape = () => {
     if (isRelatedOpen) {
-      setIsRelatedOpen(false);
+      closeRelated();
       return;
     }
 
@@ -163,17 +204,25 @@ export default function PresentationMode({
     slide?.isLastInTrack &&
     slide.trackIndex === slide.trackTotal - 1;
 
-  const isFirst = currentIndex === 0;
-  const isLast = currentIndex === slides.length - 1;
+  const isLastPage = roundupPage >= roundupPageCount - 1;
+  const isFirstPage = roundupPage <= 0;
+  const isFirst = currentIndex === 0 && isFirstPage;
+  const isLast = currentIndex === slides.length - 1 && isLastPage;
 
+  // Release roundups page through their catalog before leaving the slide.
   const goNext = () => {
-    if (!isLast) {
+    if (!isLastPage) {
+      setRoundupPage((page) => page + 1);
+    } else if (currentIndex < slides.length - 1) {
       onNavigate(currentIndex + 1);
     }
   };
 
   const goPrev = () => {
-    if (!isFirst) {
+    if (!isFirstPage) {
+      setRoundupPage((page) => page - 1);
+    } else if (currentIndex > 0) {
+      enterRoundupAtEndRef.current = true;
       onNavigate(currentIndex - 1);
     }
   };
@@ -220,20 +269,20 @@ export default function PresentationMode({
         goPrev();
       } else if ((event.key === "r" || event.key === "R") && relatedPast.items.length > 0) {
         event.preventDefault();
-        setIsRelatedOpen((open) => !open);
+        toggleRelated();
       }
     };
 
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [currentIndex, isFirst, isLast, onExit, onNavigate, relatedPast.items.length]);
+  }, [currentIndex, isFirst, isLast, isFirstPage, isLastPage, isRelatedOpen, onExit, onNavigate, relatedPast.items.length]);
 
   useEffect(() => {
     if (window.twttr?.widgets?.load) {
       const twitterWidgetRefreshTimeout = setTimeout(() => window.twttr.widgets.load(), 50);
       return () => clearTimeout(twitterWidgetRefreshTimeout);
     }
-  }, [currentIndex]);
+  }, [currentIndex, roundupPage]);
 
   if (!slide) return null;
 
@@ -244,10 +293,11 @@ export default function PresentationMode({
       ? `${meetup.date} › ${COMMUNITY_SLOT_LABEL}`
       : `${meetup.date} › ${slide.track.title}`;
 
+  const roundupPageLabel = roundupPageCount > 1 ? ` · page ${roundupPage + 1}/${roundupPageCount}` : "";
   const slideLabel = slide.type === "meetup-intro"
     ? "Welcome"
     : slide.type === "topic"
-      ? `Topic ${slide.itemIndex + 1} of ${slide.itemTotal}`
+      ? `Topic ${slide.itemIndex + 1} of ${slide.itemTotal}${roundupPageLabel}`
       : slide.type === "community-topic"
         ? `${COMMUNITY_SLOT_LABEL} ${slide.itemIndex + 1} of ${slide.itemTotal}`
         : slide.type === "community-title"
@@ -270,13 +320,19 @@ export default function PresentationMode({
       <div className="pres-topbar">
         <span className="pres-breadcrumb">{breadcrumb}</span>
         <div className="pres-topbar-actions">
+          <RelatedWikiTrigger
+            count={relatedPast.items.length}
+            isOpen={isRelatedOpen}
+            onToggle={toggleRelated}
+            triggerRef={relatedTriggerRef}
+          />
           <button className="pres-exit-btn" onClick={onExit}>
             esc exit
           </button>
         </div>
       </div>
 
-      <div className="pres-content">
+      <div className={`pres-content${isRelatedOpen && relatedPast.items.length ? " has-related-dock" : ""}`}>
         <button
           className="pres-nav pres-nav--prev"
           onClick={goPrev}
@@ -289,12 +345,15 @@ export default function PresentationMode({
         <div
           className={`pres-stage${isReleaseRoundup ? " pres-stage--release-roundup" : ""}`}
           key={currentIndex}
+          ref={stageRef}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
           <PresentationSlide
             slide={slide}
             isFinale={isFinale}
+            roundupPage={roundupPage}
+            onSelectRoundupPage={setRoundupPage}
           />
         </div>
 
@@ -302,8 +361,7 @@ export default function PresentationMode({
           items={relatedPast.items}
           meetupCount={relatedPast.meetupCount}
           isOpen={isRelatedOpen}
-          onToggle={() => setIsRelatedOpen((open) => !open)}
-          onClose={() => setIsRelatedOpen(false)}
+          onClose={() => closeRelated({ restoreFocus: true })}
         />
 
         <button

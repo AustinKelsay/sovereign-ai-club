@@ -260,12 +260,16 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
   const [visibleTypes, setVisibleTypes] = useState(initial.visibleTypes);
   const [selectedId, setSelectedId] = useState(focusedWikiId ?? null);
   const [isFullGraphOpen, setIsFullGraphOpen] = useState(false);
+  // Phones only: the page list collapses under the search box so the article
+  // stays near the top. Desktop CSS ignores this flag.
+  const [isMobileBrowserOpen, setIsMobileBrowserOpen] = useState(false);
   const lastSyncedSearchRef = useRef(search);
   const searchInputRef = useRef(null);
   const pages = manifest?.pages ?? [];
 
   useEffect(() => {
     setSelectedId(focusedWikiId ?? null);
+    setIsMobileBrowserOpen(false);
   }, [focusedWikiId]);
 
   useEffect(() => {
@@ -460,14 +464,21 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
         </section>
 
         <section className="wiki-workspace">
-          <aside className="wiki-catalog" aria-label="Wiki catalog">
+          <aside
+            className="wiki-catalog"
+            aria-label="Wiki catalog"
+            data-mobile-open={isMobileBrowserOpen ? "true" : "false"}
+          >
             <div className="wiki-controls">
               <label className="wiki-search">
                 <span className="sr-only">Search wiki</span>
                 <input
                   ref={searchInputRef}
                   value={query}
-                  onChange={(event) => setQuery(event.target.value)}
+                  onChange={(event) => {
+                    setQuery(event.target.value);
+                    setIsMobileBrowserOpen(true);
+                  }}
                   placeholder={`Search ${pageCount} pages…`}
                   type="search"
                 />
@@ -494,6 +505,16 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
                   </select>
                 </label>
               </div>
+              <button
+                type="button"
+                className="wiki-mobile-browse-toggle"
+                aria-expanded={isMobileBrowserOpen ? "true" : "false"}
+                aria-controls="wiki-index-browser"
+                onClick={() => setIsMobileBrowserOpen((open) => !open)}
+              >
+                {isMobileBrowserOpen ? "Hide page list" : `Browse ${searchedPages.length.toLocaleString()} pages`}
+                <span aria-hidden="true">{isMobileBrowserOpen ? "▴" : "▾"}</span>
+              </button>
               {hasActiveFilters ? (
                 <button
                   type="button"
@@ -513,7 +534,7 @@ export default function WikiExplorer({ manifest, error, onRetry, focusedWikiId, 
               />
             ) : null}
 
-            <div className="wiki-index-browser">
+            <div className="wiki-index-browser" id="wiki-index-browser">
               <WikiIndexTabs
                 pageTypes={pageTypes}
                 activeType={typeFilter}

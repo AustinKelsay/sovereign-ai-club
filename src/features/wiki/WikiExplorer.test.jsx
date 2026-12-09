@@ -759,3 +759,33 @@ describe("WikiTopicResults", () => {
     expect(html).toContain("siliconangle.com");
   });
 });
+
+describe("WikiExplorer mobile catalog", () => {
+  it("renders search before the article and folds the page list behind a toggle", async () => {
+    const { default: WikiExplorer } = await import("./WikiExplorer.jsx");
+    const page = buildPage({ bodyMarkdown: "# OpenAI\n\nBody copy." });
+    const manifest = {
+      pages: [page],
+      pagesById: { [page.id]: page },
+      graph: { nodes: [], links: [] },
+      topics: [],
+    };
+    const originalWindow = globalThis.window;
+    globalThis.window = { location: { pathname: "/wiki/openai", search: "" } };
+
+    try {
+      const html = renderToStaticMarkup(
+        <WikiExplorer manifest={manifest} focusedWikiId="openai" onOpenRoute={() => {}} />,
+      );
+
+      expect(html.indexOf('class="wiki-search"')).toBeLessThan(html.indexOf('class="wiki-detail-stack"'));
+      expect(html).toContain('data-mobile-open="false"');
+      expect(html).toMatch(/class="wiki-mobile-browse-toggle"[^>]*aria-expanded="false"/);
+      expect(html).toContain('aria-controls="wiki-index-browser"');
+      expect(html).toContain('id="wiki-index-browser"');
+      expect(html).toMatch(/aria-current="page"[^>]*href="\/wiki"/);
+    } finally {
+      globalThis.window = originalWindow;
+    }
+  });
+});
