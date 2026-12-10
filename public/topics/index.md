@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-08 | Total pages: 262
+> Last updated: 2026-12-09 | Total pages: 261
 
 ## Meetups
 
@@ -175,7 +175,6 @@
 - [[REA]]
 - [[React Native ExecuTorch]]
 - [[Reason Network]]
-- [[Routstr]]
 - [[Rust]]
 - [[Sakana AI]]
 - [[Sakana Fugu]]

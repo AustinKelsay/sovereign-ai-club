@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-09] update | Remove editorial Routstr Community Slot entry from Dec 9
+
+- Removed **Routstr: pay-per-request AI inference in sats over Nostr and Cashu** from `Community Slot` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, deleted `entities/routstr.md`, updated `index.md` (`Total pages: 261`), and cleaned reciprocal `Mentioned In` entries on `agent-payments.md`, `nostr.md`, `openclaw.md`, `bitcoin.md`, `claude-code.md`, `openai.md`, `opencode.md`, and `pi.md`.
+
 ## [2026-12-09] update | Add breaking Dec 9 bipartisan TRACE Act (open-weight KYC on Hugging Face & GitHub) to Dec 9 Big Tech Moves lead slide
 
 - Added Reps. Josh Gottheimer and John Moolenaar's December 9 **TRACE Act** (`gottheimer.house.gov` press release, Semafor exclusive, and Conner Brown's `@Conner_Brown` post `2130777672460505514`) to **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC** across `2026-12-09.md`, `src/data.js`, and `raw/articles/2026-12-09-link-records.md`.

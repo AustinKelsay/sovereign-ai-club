@@ -79,20 +79,6 @@ export const meetups = [
         notes: "Live presentation by Ben Carman (~15 min, planned for the dedicated 7:05 slot—or earlier if Ben prefers—after introducing Spellbreaker up front in Local Builds) walking through Spellbreaker's architecture, head-to-head Qwen4-35B-A3B benchmarks against 8 public uncensored builds (including Heretic and Obliteratus), and ReasonParity/VoiceParity evals.",
       },
       {
-        title: "Routstr: pay-per-request AI inference in sats over Nostr and Cashu",
-        description: "Local daemon routstrd discovers open AI inference nodes over Nostr and pays per request with Lightning or Cashu e-cash tokens (where the Cashu token is the API key) behind an OpenAI-compatible endpoint wired for Claude Code, OpenCode, OpenClaw, and Pi—a clean agent-payments counterweight to the cloud-KYC push if anyone wants to demo or test it live.",
-        chip: "showcase",
-        href: "https://routstr.com/routstrd",
-        linkPair: [
-          "https://github.com/Routstr/routstrd",
-          "https://routstr.com/blog/introducing-routstrd",
-        ],
-        embeds: [
-          { type: "tweet", href: "https://x.com/routstrai/status/2126503573412302989" },
-        ],
-        notes: "Dec 7–8 commits on main added `routstrd image` and automatic 42-min provider top-up sweeps; two Routstr nodes have also been serving E2EE Tinfoil models over Nostr + Cashu. Great prompt for Bitcoin Park Austin right after the Microsoft cloud-KYC discussion.",
-      },
-      {
         title: "Community Slot",
         description: "Bring a project, prototype, repo, or short demo to show the room.",
         chip: "showcase",
@@ -107,7 +93,7 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Tonight: Ben Carman presents Spellbreaker live + open Community Slot.",
       ],
-      hostNote: "5:30 Welcome · 5:35 Local Builds (intro Spellbreaker) · 5:45 Agent Infrastructure · 6:00 Models & Research · 6:25 Security (5 top-story anchors, skim rest) · 6:50 Big Tech Moves · 7:05 Ben Carman: Spellbreaker live demo (or earlier if Ben prefers) · 7:20 Routstr & Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · 5:35 Local Builds (intro Spellbreaker) · 5:45 Agent Infrastructure · 6:00 Models & Research · 6:25 Security (5 top-story anchors, skim rest) · 6:50 Big Tech Moves · 7:05 Ben Carman: Spellbreaker live demo (or earlier if Ben prefers) · 7:20 Community Slot · 7:30 Wrap-up",
     },
     tracks: [
       {
@@ -908,7 +894,7 @@ export const meetups = [
                 href: "https://x.com/gladstein/status/2130461539228594462",
               },
             },
-            notes: "Follow-up to June 24 & Sept 30 HRF coverage: Gladstein runs a local Hermes agent on Qwen4/Inkling Mini (128 GB MacBook Pro), cites Maple and Tinfoil for TEE privacy, and describes HRF replacing SaaS tools like Salesforce with local \"org brain\" wikis (building hrf.org/ai via voice notes alone). Clean capstone bridge into Ben's Spellbreaker demo and Routstr in Community Slot.",
+            notes: "Follow-up to June 24 & Sept 30 HRF coverage: Gladstein runs a local Hermes agent on Qwen4/Inkling Mini (128 GB MacBook Pro), cites Maple and Tinfoil for TEE privacy, and describes HRF replacing SaaS tools like Salesforce with local \"org brain\" wikis (building hrf.org/ai via voice notes alone). Clean capstone bridge into Ben's Spellbreaker demo and Community Slot.",
           },
         ],
       },
