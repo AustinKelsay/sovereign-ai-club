@@ -208,6 +208,7 @@ The track for major company moves, hardware launches, ecosystem shifts, acquisit
 - A **Submission** can become a **Topic** or **Showcase** through **Curation**.
 - **Curation** can rewrite, combine, reframe, order, or move submitted material.
 - **Curation** orders **Tracks** and **Topics** by intended discussion flow.
+- **Topic** descriptions are short bullet lists (one idea per bullet, ending on the turn), not paragraphs.
 - **Curation** orders **Showcases** by organizer or in-room choice.
 - **Reminders** are sent only for actual planned **Meetups**, not tentative **Meetup Slots**.
 - A **Topic Board** has one **Community Slot** after its standard **Tracks**.

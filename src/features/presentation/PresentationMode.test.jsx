@@ -225,3 +225,33 @@ describe("release roundup paging", () => {
     expect(getReleaseRoundupPages(undefined)).toEqual([]);
   });
 });
+
+describe("bulleted Topic descriptions", () => {
+  it("renders description points as a list on the slide and a paragraph for one point", async () => {
+    const { Topic, TopicDescription } = await import("./content.jsx");
+    const listHtml = renderToStaticMarkup(
+      <TopicDescription className="pres-topic-desc" description={["First point.", "The catch."]} />,
+    );
+    expect(listHtml).toBe('<ul class="topic-points pres-topic-desc"><li>First point.</li><li>The catch.</li></ul>');
+    expect(renderToStaticMarkup(<TopicDescription description={["Only one."]} />)).toBe("<p>Only one.</p>");
+    expect(renderToStaticMarkup(<TopicDescription description="Legacy." />)).toBe("<p>Legacy.</p>");
+
+    const card = renderToStaticMarkup(
+      <Topic item={{ title: "T", description: ["A.", "B."] }} id="t" onActivate={() => {}} />,
+    );
+    expect(card).toContain('<ul class="topic-points"><li>A.</li><li>B.</li></ul>');
+  });
+
+  it("stores every meetup Topic and Showcase description as bullet points", () => {
+    for (const meetup of meetups) {
+      const items = [...meetup.tracks.flatMap((track) => track.items), ...(meetup.showcases ?? [])];
+      for (const item of items) {
+        expect(Array.isArray(item.description), `${meetup.slug}: ${item.title}`).toBe(true);
+        expect(item.description.length).toBeGreaterThan(0);
+        for (const point of item.description) {
+          expect(point).not.toMatch(/\[\[|`/);
+        }
+      }
+    }
+  });
+});

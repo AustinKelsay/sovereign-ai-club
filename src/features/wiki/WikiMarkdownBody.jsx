@@ -155,7 +155,7 @@ function indentWidth(whitespace) {
 /**
  * Parses a (possibly nested) list starting at `start`. Nesting follows indentation; an
  * indented non-marker line continues the previous item.
- * @returns {{ ordered: boolean, items: { text: string, children: object[] }[], nextIndex: number }}
+ * @returns {{ ordered: boolean, items: { text: string, children: object[], trailing?: string }[], nextIndex: number }}
  */
 function parseList(lines, start) {
   const first = lines[start].match(LIST_LINE);
@@ -175,7 +175,20 @@ function parseList(lines, start) {
         !/^\s*(#{1,6}\s|\|)/.test(raw) &&
         !isTableStart(lines, index)
       ) {
-        lastItem.text += ` ${raw.trim()}`;
+        // Attach to the deepest item this line is indented under: a line at or
+        // left of a nested list's markers belongs to that list's parent item
+        // (e.g. a Topic's "Source:" lines after its bullet points).
+        const lineIndent = indentWidth(raw.match(/^\s*/)[0]);
+        let level = stack.length - 1;
+        while (level > 0 && lineIndent <= stack[level].indent) {
+          level -= 1;
+        }
+        const target = level === stack.length - 1 ? lastItem : stack[level + 1].parentItem;
+        if (target.children.length > 0) {
+          target.trailing = target.trailing ? `${target.trailing} ${raw.trim()}` : raw.trim();
+        } else {
+          target.text += ` ${raw.trim()}`;
+        }
         index += 1;
         continue;
       }
@@ -222,6 +235,11 @@ function renderList(list, key, onOpenRoute, pagesById) {
           {item.children.map((child, childIndex) =>
             renderList(child, `child-${childIndex}`, onOpenRoute, pagesById),
           )}
+          {item.trailing ? (
+            <div className="wiki-list-trailing">
+              {renderInline(item.trailing, onOpenRoute, pagesById)}
+            </div>
+          ) : null}
         </li>
       ))}
     </List>

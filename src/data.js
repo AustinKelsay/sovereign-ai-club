@@ -8,6 +8,10 @@ import { OFFICIAL_SIGNAL_GROUP_URL } from "./app/constants.js";
 // - event: meetup metadata for reminders + add-to-calendar links
 // - showcases: short end-of-meetup shares rendered as the final track
 //
+// Every item has a title and a description. Descriptions are a short bullet
+// list: an array of plain-text strings, one idea each (2-4 for Topics). A
+// single string still renders, as one paragraph, for legacy entries.
+//
 // Supported item shapes:
 // - href: plain linked topic
 // - embed / embeds: X/Twitter embed override(s)
@@ -66,7 +70,11 @@ export const meetups = [
     showcases: [
       {
         title: "Ben Carman live demo: Spellbreaker & surgical uncensoring",
-        description: "Ben Carman walks the room through his new MIT-licensed Spellbreaker framework, why classic directional abliteration breaks on reasoning models, and how Zero-SFT Bounded-IPO removes refusals without spiking hallucinations or prompt-injection failures.",
+        description: [
+          "Ben Carman walks the room through his new MIT-licensed Spellbreaker framework.",
+          "He covers why classic directional abliteration breaks on reasoning models.",
+          "He also covers how Zero-SFT Bounded-IPO removes refusals without spiking hallucinations or prompt-injection failures.",
+        ],
         chip: "live demo",
         href: "https://spellbreak.ai/blog/how-spellbreaker-works/",
         linkPair: [
@@ -80,7 +88,9 @@ export const meetups = [
       },
       {
         title: "Community Slot",
-        description: "Bring a project, prototype, repo, or short demo to show the room.",
+        description: [
+          "Bring a project, prototype, repo, or short demo to show the room.",
+        ],
         chip: "showcase",
       },
     ],
@@ -102,7 +112,12 @@ export const meetups = [
         items: [
           {
             title: "Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals",
-            description: "Follow-up to November 25: Sovereign AI Club's Ben Carman open-sourced MIT-licensed Spellbreaker (plus parity-bench) and uncensored Apache 2.0 Qwen4-35B-A3B down to 0.63% held-out refusals, showing why classic directional abliteration breaks when reasoning models talk themselves back into refusals inside <think>. Updating only 100 attention projections via Zero-SFT Bounded-IPO keeps prompt-injection defense and SimpleQA hallucinations intact—and Ben is presenting the framework live at this meetup.",
+            description: [
+              "Follow-up to November 25: Sovereign AI Club's Ben Carman open-sourced MIT-licensed Spellbreaker (plus parity-bench) and uncensored Apache 2.0 Qwen4-35B-A3B down to 0.63% held-out refusals.",
+              "The work shows why classic directional abliteration breaks when reasoning models talk themselves back into refusals inside <think>.",
+              "Updating only 100 attention projections via Zero-SFT Bounded-IPO keeps prompt-injection defense and SimpleQA hallucinations intact.",
+              "Ben is presenting the framework live at this meetup.",
+            ],
             href: "https://spellbreak.ai/blog/how-spellbreaker-works/",
             linkPair: [
               "https://spellbreak.ai/",
@@ -121,7 +136,11 @@ export const meetups = [
           },
           {
             title: "AITX announces the Texas AI Summit for local builders",
-            description: "Austin's AITX community—which organizers say is past 10,000 calendar subscribers across Austin, Dallas, and Houston—is launching a statewide Texas AI Summit focused on energy, Texas chip fabs, compute infrastructure, and builder apps. The pitch leans into Texas's power-and-silicon stack instead of copying Bay Area demo days.",
+            description: [
+              "Austin's AITX community, which organizers say is past 10,000 calendar subscribers across Austin, Dallas, and Houston, is launching a statewide Texas AI Summit.",
+              "The summit is focused on energy, Texas chip fabs, compute infrastructure, and builder apps.",
+              "The pitch leans into Texas's power-and-silicon stack instead of copying Bay Area demo days.",
+            ],
             href: "https://www.aitxcommunity.com/",
             linkPair: [],
             embeds: [
@@ -137,7 +156,12 @@ export const meetups = [
         items: [
           {
             title: "Hermes Agent 1.0.0 turns local bots into always-on daemons",
-            description: "Nous Research's MIT-licensed Hermes Agent hit v1.0.0 (\"The Olympus Release\") on December 8 with a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen MCP steering, crash-recovering subagents, and auto-discovered Hermes Cloud machines. The trust boundary to watch is its new opt-in remote execution bridge—letting a cloud agent run commands and drive your local laptop—and Austin has updated his local bots to 1.0.0 for a quick live walkthrough.",
+            description: [
+              "Nous Research's MIT-licensed Hermes Agent hit v1.0.0 (\"The Olympus Release\") on December 8.",
+              "It adds a redesigned Desktop and Web workspace, 2,900+ plugins, one-screen MCP steering, crash-recovering subagents, and auto-discovered Hermes Cloud machines.",
+              "The trust boundary to watch is its new opt-in remote execution bridge, letting a cloud agent run commands and drive your local laptop.",
+              "Austin has updated his local bots to 1.0.0 for a quick live walkthrough.",
+            ],
             href: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
             linkPair: [
               "https://github.com/NousResearch/hermes-agent",
@@ -157,7 +181,12 @@ export const meetups = [
           },
           {
             title: "Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab",
-            description: "Pooya Parsa's Unkernel hit v0.3.0 with Linux 7.3.8, browser USB/Bluetooth/camera/Tailscale passthrough, zram, Landlock, and full Wayland/X11 desktops—spawning demos from Android 17 (wasmdroid.dev) and OpenCode to unmodified Docker Hub containers inside a tab with no server. The catch is user-space emulation speed: independent benchmarks clock real sub-second boot and 58 ns syscalls, but roughly 35x slower Python loops than native, alongside split GPL-2.0 kernel / MIT SDK licensing.",
+            description: [
+              "Pooya Parsa's Unkernel hit v0.3.0 with Linux 7.3.8, browser USB/Bluetooth/camera/Tailscale passthrough, zram, Landlock, and full Wayland/X11 desktops.",
+              "It is spawning demos from Android 17 (wasmdroid.dev) and OpenCode to unmodified Docker Hub containers inside a tab with no server.",
+              "The catch is user-space emulation speed: independent benchmarks clock real sub-second boot and 58 ns syscalls, but roughly 35x slower Python loops than native.",
+              "It also comes with split GPL-2.0 kernel / MIT SDK licensing.",
+            ],
             href: "https://unkernel.dev",
             linkPair: [
               "https://docs.unkernel.dev/",
@@ -179,7 +208,12 @@ export const meetups = [
           },
           {
             title: "Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses",
-            description: "Hugging Face's harness-hub open-sourced RL LoRA adapters across six coding harnesses—Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, and DeepSeek Harness—for Inkling 2 Mini and Qwen4-35B-A3B, alongside ~5k UltraTerminal tasks, ~6.5k UltraCyber defensive code-repair tasks, and Joël Niklaus's Harness Leaderboard showing Qwen4's harness rankings barely correlate (0.05) with other models. A December 9 multi-effort Qwen4 Pi adapter softens the xhigh-preview's earlier degradation catch—beating base Qwen4 at high on SWE-bench Pro while running at low (74.5% vs 68.6% avg@3)—though it saves only 2–13% of output tokens (vs 35–59% on xhigh-preview) and the model card flags each single per-effort gap as within noise.",
+            description: [
+              "Hugging Face's harness-hub open-sourced RL LoRA adapters across six coding harnesses: Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, and DeepSeek Harness.",
+              "The adapters target Inkling 2 Mini and Qwen4-35B-A3B, alongside ~5k UltraTerminal tasks, ~6.5k UltraCyber defensive code-repair tasks, and Joël Niklaus's Harness Leaderboard showing Qwen4's harness rankings barely correlate (0.05) with other models.",
+              "A December 9 multi-effort Qwen4 Pi adapter softens the xhigh-preview's earlier degradation catch, beating base Qwen4 at high on SWE-bench Pro while running at low (74.5% vs 68.6% avg@3).",
+              "It saves only 2–13% of output tokens (vs 35–59% on xhigh-preview), and the model card flags each single per-effort gap as within noise.",
+            ],
             href: "https://huggingface.co/blog/harness-adapters-for-all",
             linkPair: [
               "https://huggingface.co/harness-hub",
@@ -205,7 +239,12 @@ export const meetups = [
           },
           {
             title: "Microsoft Research's FreeHand bets one bash tool can beat full harnesses",
-            description: "Microsoft Research open-sourced MIT-licensed FreeHand, a bare-bones coding-agent harness with a single bash tool, a ~200-word prompt, and no sandbox or approval prompts—claiming +5.1 points at 45% lower cost (revised from 49% on December 8) over Codex, Claude Code, and Gemini CLI on frontier models, with Paweł Huryn's independent Bug Hunt Bench test confirming a 56.0 vs 49.7 Codex CLI win on GPT-6.2 Sol. The catch sits across its table and GitHub issues: it loses on cheaper models (7th of 10 in Huryn's Terminal-Bench 2.1 test, behind bash-only mini-swe-agent), critics question its OSWorld baseline setup (20+ GUI tools vs bash only) and lower baseline scores (#203), and open issue #270 flagged paper §5.4 citing Kenneth French's archives on the ff5_public_reconstruction task that bans them—with no raw traces published yet.",
+            description: [
+              "Microsoft Research open-sourced MIT-licensed FreeHand, a bare-bones coding-agent harness with a single bash tool, a ~200-word prompt, and no sandbox or approval prompts.",
+              "It claims +5.1 points at 45% lower cost (revised from 49% on December 8) over Codex, Claude Code, and Gemini CLI on frontier models.",
+              "Paweł Huryn's independent Bug Hunt Bench test confirmed a 56.0 vs 49.7 Codex CLI win on GPT-6.2 Sol.",
+              "The catch sits across its table and GitHub issues: it loses on cheaper models (7th of 10 in Huryn's Terminal-Bench 2.1 test, behind bash-only mini-swe-agent), critics question its OSWorld baseline setup (20+ GUI tools vs bash only) and lower baseline scores (#203), and open issue #270 flagged paper §5.4 citing Kenneth French's archives on the ff5_public_reconstruction task that bans them, with no raw traces published yet.",
+            ],
             href: "https://github.com/microsoft/FreeHand",
             linkPair: [
               "https://arxiv.org/abs/2612.02442",
@@ -231,7 +270,12 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description: "A packed two weeks across text, speech, and media: Google shipped Gemini 4 Live and December 8 GA Nano Banana 3, Meta dropped Muse Ember 1.1 on OpenRouter, MiniMax (M4), Z.ai (GLM-5.4), and Upstage (34B/3B Solar Mini 4.5) pushed frontier and compact APIs, OpenAI teased gated GPT-6.2 Cyber, and FLUX 3.1, Microsoft, and Amazon refreshed image and speech. The catch: MiniMax M4, Step 5, and Upstage's Solar Mini 4.5 still haven't shipped open weights (Upstage open-sourced only its MIT FlashSDA kernel), and GPT-6.2 Cyber has no public evals.",
+            description: [
+              "A packed two weeks across text, speech, and media: Google shipped Gemini 4 Live and December 8 GA Nano Banana 3, and Meta dropped Muse Ember 1.1 on OpenRouter.",
+              "MiniMax (M4), Z.ai (GLM-5.4), and Upstage (34B/3B Solar Mini 4.5) pushed frontier and compact APIs, and OpenAI teased gated GPT-6.2 Cyber.",
+              "FLUX 3.1, Microsoft, and Amazon refreshed image and speech.",
+              "The catch: MiniMax M4, Step 5, and Upstage's Solar Mini 4.5 still haven't shipped open weights (Upstage open-sourced only its MIT FlashSDA kernel), and GPT-6.2 Cyber has no public evals.",
+            ],
             href: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             linkPair: [
               "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
@@ -269,7 +313,12 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description: "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs. Specialists filled in around them—Apache 2.0 Nanbeige4.3-3B (a 4.17B looped Transformer taking the #1 open score under 20B on Artificial Analysis), OpenBMB's Apache 2.0 MiniCPM5-15B-A2.5B (~8.6 GiB 4-bit GGUF), Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3), Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design. Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
+            description: [
+              "Two headline open-weight drops led the week: Amazon released 1.1T Ergo-1.0 for coding agents at re:Invent, and Alibaba shipped Apache 2.0 Qwen4-35B-A3B with 1M context for local rigs.",
+              "Specialists filled in around them: Apache 2.0 Nanbeige4.3-3B (a 4.17B looped Transformer taking the #1 open score under 20B on Artificial Analysis), OpenBMB's Apache 2.0 MiniCPM5-15B-A2.5B (~8.6 GiB 4-bit GGUF), and Ai2's \"Beyond the Model\" drop (Apache 2.0 Olmicro, DR Tulu 2, MolmoWeb 2, and Molmo 3).",
+              "More drops: Cohere's Apache 2.0 Transcribe 2 & 2 Nano, Recursive's 39.8B/2.5B Flint 1.1 coding MoE, Salesforce's Apache 2.0 SOV-Omni-1-Mini voice model, Mistral's 1.2B Clipstral multimodal embedder, Google's MedGemma 2 (26B MoE and E4B), IBM Granite Docling V2, and Ant's MIT Ming-Image-0.2-Design.",
+              "Check Ergo's fine print: it isn't OSI-open and requires a separate deal above $20M in hosted MaaS revenue.",
+            ],
             href: "https://www.aboutamazon.com/amazon-ergo",
             linkPair: [
               "https://huggingface.co/Amazon-FMR/Ergo",
@@ -319,7 +368,12 @@ export const meetups = [
           },
           {
             title: "llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs",
-            description: "Follow-up to November 25: flash offloading hit mainstream engines—llama.cpp merged pipelined direct I/O MoE expert streaming (PR #33698), taking DeepSeek V4 Flash on a DGX Spark from 0.89 to 4.50 tok/s (and 16× faster prompt processing vs mmap), Magnitude streamed Qwen4-35B-A3B off SSD on a $150 GTX 1650 (and 710 tok/s on an NVIDIA 5090), Paolo Rosson ran Qwen4 in 6 GB RAM on a Galaxy Z Fold 8, Unsloth added auto-SSD Engram offload, and MiniMax open-sourced MIT MFlashKV for NVMe KV caches. Check the catches: llama.cpp's own PR benchmarks warn direct I/O can slow decode on single-NVMe rigs near the 1.2× RAM threshold, and Benchmarque found MFlashKV collapses RULER-32K without MiniMax's ~420B-token retraining.",
+            description: [
+              "Follow-up to November 25: flash offloading hit mainstream engines, as llama.cpp merged pipelined direct I/O MoE expert streaming (PR #33698).",
+              "That took DeepSeek V4 Flash on a DGX Spark from 0.89 to 4.50 tok/s (and 16× faster prompt processing vs mmap).",
+              "Magnitude streamed Qwen4-35B-A3B off SSD on a $150 GTX 1650 (and 710 tok/s on an NVIDIA 5090), Paolo Rosson ran Qwen4 in 6 GB RAM on a Galaxy Z Fold 8, Unsloth added auto-SSD Engram offload, and MiniMax open-sourced MIT MFlashKV for NVMe KV caches.",
+              "Check the catches: llama.cpp's own PR benchmarks warn direct I/O can slow decode on single-NVMe rigs near the 1.2× RAM threshold, and Benchmarque found MFlashKV collapses RULER-32K without MiniMax's ~420B-token retraining.",
+            ],
             href: "https://github.com/ggml-org/llama.cpp/pull/33698",
             linkPair: [
               "https://github.com/ggml-org/llama.cpp/commit/2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
@@ -343,7 +397,12 @@ export const meetups = [
           },
           {
             title: "Plato's Key and Ridge grafting bridge models without gradients",
-            description: "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations—spawning Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B, Kohsuke Ide & Rikiya Takehi's December 9 \"Weight Edit Files\" porting a 0.8B weight edit up to 64× bigger models (27B, lifting Qwen3.5-2B from 67.7% to 86.9% on MATH-500 with zero gradient steps), and Seth Burkart's cross-architecture weight-borrowing demo. The catch is already showing up: Hazy still hasn't shipped official code, and a December 8 small-model holdout test saw transfer hits drop 59% on unseen answer families.",
+            description: [
+              "Stanford's Hazy Research showed one closed-form rotation lets 12 separately trained LLMs reuse each other's internal representations.",
+              "It spawned Andrew Trask's \"CRISPR for LLM weights\" thread, UIUC's unpaired Identifiable Key (ikey) with code and Lean proofs, a MedGemma → Gemma-3 clinical replication, and closed-form Ridge grafts of audio into Inkling 2 Mini and V-JEPA 2 video into Qwen3-8B.",
+              "It also spawned Kohsuke Ide & Rikiya Takehi's December 9 \"Weight Edit Files\" porting a 0.8B weight edit up to 64× bigger models (27B, lifting Qwen3.5-2B from 67.7% to 86.9% on MATH-500 with zero gradient steps), and Seth Burkart's cross-architecture weight-borrowing demo.",
+              "The catch is already showing up: Hazy still hasn't shipped official code, and a December 8 small-model holdout test saw transfer hits drop 59% on unseen answer families.",
+            ],
             href: "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
             linkPair: [
               "https://kohsukeide.github.io/blog/posts/weight-edit-files/",
@@ -368,7 +427,12 @@ export const meetups = [
           },
           {
             title: "Weight Space Labs ships Theta to read and write model weights",
-            description: "St. Gallen's Weight Space Labs released MIT-licensed Theta (200M, 1B, and 3B), a transformer autoencoder trained on 50,000 Hugging Face models that maps neural networks into one latent space to search, reconstruct, and optimize them. The catch sits in the evals: results cover small vision nets—ImageNet ViT-S only reconstructs to 30.6% vs 79.4% original—and each latent step costs 4–6x more than Adam, so fewer steps aren't a wall-clock win yet.",
+            description: [
+              "St. Gallen's Weight Space Labs released MIT-licensed Theta (200M, 1B, and 3B), a transformer autoencoder trained on 50,000 Hugging Face models.",
+              "It maps neural networks into one latent space to search, reconstruct, and optimize them.",
+              "The catch sits in the evals: results cover small vision nets, and ImageNet ViT-S only reconstructs to 30.6% vs 79.4% original.",
+              "Each latent step costs 4–6x more than Adam, so fewer steps aren't a wall-clock win yet.",
+            ],
             href: "https://weightspacelabs.ai/theta/",
             linkPair: [
               "https://huggingface.co/weightspacelabs/theta-3B",
@@ -384,7 +448,12 @@ export const meetups = [
           },
           {
             title: "OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof",
-            description: "OpenAI (417K lines of Lean 4, Dec 4 CT) and Anthropic's Levent Alpöge with an internal Claude (722K lines posted Dec 7 by Ciprian Manolescu and topologists) independently produced Lean-verified disproofs of the smooth 4D Poincaré conjecture using different gauge constructions and zero shared code—and MIT's Andrew Sutherland rebuilt both cleanly on standard axioms. The catch is the human-understanding gap: the topologists wrote \"we do not claim to understand these documents yet,\" OpenAI's six accompanying manuscripts (exact Yamabe invariant, infinitely many exotic 4-spheres) remain unformalized and unreviewed, and the two formal statements still need an unformalized homology lemma to prove equivalence.",
+            description: [
+              "OpenAI (417K lines of Lean 4, Dec 4 CT) and Anthropic's Levent Alpöge with an internal Claude (722K lines posted Dec 7 by Ciprian Manolescu and topologists) independently produced Lean-verified disproofs of the smooth 4D Poincaré conjecture.",
+              "They used different gauge constructions and zero shared code, and MIT's Andrew Sutherland rebuilt both cleanly on standard axioms.",
+              "The catch is the human-understanding gap: the topologists wrote \"we do not claim to understand these documents yet.\"",
+              "OpenAI's six accompanying manuscripts (exact Yamabe invariant, infinitely many exotic 4-spheres) remain unformalized and unreviewed, and the two formal statements still need an unformalized homology lemma to prove equivalence.",
+            ],
             href: "https://github.com/openai/math/blob/main/lean/docs/381.md",
             linkPair: [
               "https://github.com/openai/math/pull/7",
@@ -399,7 +468,12 @@ export const meetups = [
           },
           {
             title: "Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090",
-            description: "Nanyang Technological University's Weihao Tan and team shipped Lumine 2—Apache 2.0 weights on Qwen3.5-9B, an English-tuned checkpoint, 8,788 hours of gameplay data, and the serving engine/client (missing only the reasoning-training data, #4)—a screen-to-keyboard/mouse agent that finished the main storylines of Cyberpunk 2077 (23.7h), Spider-Man 2 (~23h), and Phantom Liberty on easy difficulty. The catch sits in the evaluation setup: those full AAA runs used a remote NVIDIA H100 inference server while the game ran on an RTX 3060, the single-GPU test was a separate speed benchmark on a 24 GB RTX 5090 D v2 alongside Genshin Impact (136 ms actions, 330–450 ms reasoning), and per-game prompts supply key bindings and objectives that testers say it leans on heavily—with early community runs stumbling on unseen Warframe (#42) and Pokémon FireRed (#48).",
+            description: [
+              "Nanyang Technological University's Weihao Tan and team shipped Lumine 2, a screen-to-keyboard/mouse agent that finished the main storylines of Cyberpunk 2077 (23.7h), Spider-Man 2 (~23h), and Phantom Liberty on easy difficulty.",
+              "The release includes Apache 2.0 weights on Qwen3.5-9B, an English-tuned checkpoint, 8,788 hours of gameplay data, and the serving engine/client (missing only the reasoning-training data, #4).",
+              "The catch sits in the evaluation setup: those full AAA runs used a remote NVIDIA H100 inference server while the game ran on an RTX 3060.",
+              "The single-GPU test was a separate speed benchmark on a 24 GB RTX 5090 D v2 alongside Genshin Impact (136 ms actions, 330–450 ms reasoning), and per-game prompts supply key bindings and objectives that testers say it leans on heavily, with early community runs stumbling on unseen Warframe (#42) and Pokémon FireRed (#48).",
+            ],
             href: "https://arxiv.org/abs/2612.02332",
             linkPair: [
               "https://www.lumine2-ai.org/",
@@ -419,7 +493,12 @@ export const meetups = [
           },
           {
             title: "Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo",
-            description: "Philipp Emanuel Weidmann (p-e-w), the mathematician behind the 46k-star AGPL-3.0 Heretic tool—as well as the DRY and XTC samplers used across llama.cpp—passed away on November 29, a day after pinning a GitHub farewell and archiving the repo without naming a successor. Contributors are organizing around community forks while Local AI builders like Ben Carman carry local model control forward.",
+            description: [
+              "Philipp Emanuel Weidmann (p-e-w), the mathematician behind the 46k-star AGPL-3.0 Heretic tool, passed away on November 29.",
+              "He also created the DRY and XTC samplers used across llama.cpp.",
+              "A day before, he pinned a GitHub farewell and archived the repo without naming a successor.",
+              "Contributors are organizing around community forks while Local AI builders like Ben Carman carry local model control forward.",
+            ],
             href: "https://github.com/p-e-w/heretic/issues/601",
             linkPair: [
               "https://github.com/p-e-w/heretic",
@@ -436,7 +515,12 @@ export const meetups = [
           },
           {
             title: "Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on",
-            description: "Follow-up to November 25's anti-distillation push: Hugging Face CEO Clément Delangue, Sebastian Raschka, and Martin Casado jumped on a Google Cloud doc offering managed distillation, calling it a check on AI monopolies. The punchline cuts both ways: the public doc only lets you distill Z.ai's open-weight GLM 5.2 into Qwen 3 and Gemma 3—while The Information reports DeepMind is actively banning enterprise accounts suspected of distilling Gemini 4, and Claude even blocked Epic CEO Tim Sweeney's set-theory math work as \"distillation.\"",
+            description: [
+              "Follow-up to November 25's anti-distillation push: Hugging Face CEO Clément Delangue, Sebastian Raschka, and Martin Casado jumped on a Google Cloud doc offering managed distillation, calling it a check on AI monopolies.",
+              "The punchline cuts both ways: the public doc only lets you distill Z.ai's open-weight GLM 5.2 into Qwen 3 and Gemma 3.",
+              "DeepMind is actively banning enterprise accounts suspected of distilling Gemini 4, *The Information* reports.",
+              "Claude even blocked Epic CEO Tim Sweeney's set-theory math work as \"distillation.\"",
+            ],
             href: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning",
             linkPair: [
               "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
@@ -460,7 +544,12 @@ export const meetups = [
         items: [
           {
             title: "Venice AI caught routing \"self-hosted\" private traffic through third parties",
-            description: "Follow-up to Dragos's canary-token router audit (November 25), which showed hosted ZDR flags don't stop third-party forwarding: researchers caught Venice routing most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail—with Zoan's audit matching 24 of 32 endpoints, flagging lower quantizations, cross-provider KV-cache hits, and a fail-open web E2EE verifier. Founder Erik Voorhees defended \"private\" as contractual zero logging on partner GPUs while Venice quietly committed two docs wording fixes (PR #938 and PR #939, admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS) without a protocol fix.",
+            description: [
+              "Follow-up to Dragos's canary-token router audit (November 25), which showed hosted ZDR flags don't stop third-party forwarding: researchers caught Venice routing most of its 113 billion daily OpenRouter ZDR tokens to Baseten, DeepInfra, Fireworks, and Parasail.",
+              "Zoan's audit matched 24 of 32 endpoints, flagging lower quantizations, cross-provider KV-cache hits, and a fail-open web E2EE verifier.",
+              "Founder Erik Voorhees defended \"private\" as contractual zero logging on partner GPUs.",
+              "Venice quietly committed two docs wording fixes (PR #938 and PR #939, admitting Phala-routed E2EE decrypts in a GPU-less TDX gateway and forwards in plaintext over TLS) without a protocol fix.",
+            ],
             href: "https://kendell.dev/blog/venicewrapper/",
             linkPair: [
               "https://zoan.space/llm-verification/venice.html",
@@ -486,7 +575,12 @@ export const meetups = [
           },
           {
             title: "Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype",
-            description: "Belfort Labs debuted Bel-0 as the \"first end-to-end encrypted LLM\" under FHE (backed by Jeremy Kun's independent FHE check), while Arcium pitched Blackthorn as dropping the CPU enclave so you trust only the NVIDIA GPU. Kydo's reality check on Bel-0 shows the gap: it's a 2024 Llama 3.1 8B capped at 128 input tokens at 1.7 tok/s on eight B200s—and the public demo shares one server-side key.",
+            description: [
+              "Belfort Labs debuted Bel-0 as the \"first end-to-end encrypted LLM\" under FHE, backed by Jeremy Kun's independent FHE check.",
+              "Arcium pitched Blackthorn as dropping the CPU enclave so you trust only the NVIDIA GPU for private inference.",
+              "Kydo's reality check on Bel-0 shows the gap: it's a 2024 Llama 3.1 8B capped at 128 input tokens at 1.7 tok/s on eight B200s.",
+              "The public demo also shares one server-side key.",
+            ],
             href: "https://bel.belfortlabs.com",
             linkPair: [
               "https://belfortlabs.com",
@@ -503,7 +597,12 @@ export const meetups = [
           },
           {
             title: "UIUC breaks six TEE attestation stacks—then ships formally verified ZDR",
-            description: "Daniel Kang's UIUC lab audited six confidential-inference systems—including Google DeepMind's PySyft double-blind eval—and built 18 PoCs letting a cheating provider fake audits or swap models inside TEEs. Days later, UIUC and Intrinsic unveiled Confine to formally verify zero data retention inside AWS Nitro enclaves, though prototypes only cover Qwen3-0.6B and llama2.c so far.",
+            description: [
+              "Daniel Kang's UIUC lab audited six confidential-inference systems, including Google DeepMind's PySyft double-blind eval.",
+              "The lab built 18 PoCs letting a cheating provider fake audits or swap models inside TEEs.",
+              "Days later, UIUC and Intrinsic unveiled Confine to formally verify zero data retention inside AWS Nitro enclaves.",
+              "The catch: prototypes only cover Qwen3-0.6B and llama2.c so far.",
+            ],
             href: "https://ddkang.substack.com/p/how-ai-providers-can-cheat-while",
             linkPair: [
               "https://github.com/uiuc-kang-lab/attested_code_ai",
@@ -519,7 +618,11 @@ export const meetups = [
           },
           {
             title: "Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down",
-            description: "After a weekend frenzy over a scrubbed MIT workshop, Anthropic published four AI-assisted lattice papers (plus Lean proofs) showing an asymptotic quantum speedup on structured lattices—which the 21-member CIRG, Chris Peikert, Scott Aaronson, and PQShield stressed is strictly \"galactic\" and leaves NIST's ML-KEM and ML-DSA safe today. The fallout exposed disclosure theater: weekend rumors spooked people over RSA before the papers even shipped.",
+            description: [
+              "After a weekend frenzy over a scrubbed MIT workshop, Anthropic published four AI-assisted lattice papers (plus Lean proofs) showing an asymptotic quantum speedup on structured lattices.",
+              "The 21-member CIRG, Chris Peikert, Scott Aaronson, and PQShield stressed the speedup is strictly \"galactic\" and leaves NIST's ML-KEM and ML-DSA safe today.",
+              "The fallout exposed disclosure theater: weekend rumors spooked people over RSA before the papers even shipped.",
+            ],
             href: "https://cirg.org/statements/1/",
             linkPair: [
               "https://github.com/anthropics/formal-math/tree/main/lattices",
@@ -539,7 +642,12 @@ export const meetups = [
           },
           {
             title: "Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans",
-            description: "Separate from the lattice papers, vague NSA warnings, unverified anonymous New York Times leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve: Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude on December 8. Cryptographers Nadim Kobeissi, Adam Back, Jonas Nick, and the Bitcoin Security Consortium stressed nothing public breaks 256-bit curves—while nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack, and crypto X (@callebtc plus a parody account) turned Matthew Prince's vagueposting back on Cloudflare with fake breach rumors that briefly dipped NET ~4% despite normal operations.",
+            description: [
+              "Separate from the lattice papers, vague NSA warnings, unverified anonymous *New York Times* leaks (\"a weaker version\" of ECC), and an Anthropic/OpenAI joint statement sparked sweeping moves despite zero public paper, proof, or named curve.",
+              "Google Chrome and Edge set a March 15, 2027 cutoff for ECDSA P-256 CA keys, Cloudflare pulled PQC to 2027, and Anthropic deployed live cryptanalysis classifiers across Claude on December 8.",
+              "Cryptographers Nadim Kobeissi, Adam Back, Jonas Nick, and the Bitcoin Security Consortium stressed nothing public breaks 256-bit curves, while nine Bitcoin Core developers made post-quantum signatures top priority while stating flatly they have no non-public info and know of no concrete attack.",
+              "Crypto X (@callebtc plus a parody account) turned Matthew Prince's vagueposting back on Cloudflare with fake breach rumors that briefly dipped NET ~4% despite normal operations.",
+            ],
             href: "https://www.anthropic.com/news/joint-statement-cryptography",
             linkPair: [
               "https://openai.com/index/joint-statement-recent-advances-cryptography/",
@@ -584,7 +692,12 @@ export const meetups = [
           },
           {
             title: "Ethereum Foundation warns BN254 is \"insecure\"—with no public attack",
-            description: "On December 6, the Ethereum Foundation's Justin Drake and Antonio Sanso warned that BN254 \"should now be treated as insecure, including against classical, non-quantum attackers,\" urging Tornado Cash users to withdraw calmly while flagging RAILGUN and Privacy Pools. Just like the broader ECC panic above, no attack, bit-cost, or proof is public—Vitalik Buterin noted BN254 was already ~78 bits and guessed whisper-network elliptic-curve weakenings could push it toward ~60 bits, while RAILGUN's community channel pushed back that no specific vulnerability has been proven yet.",
+            description: [
+              "On December 6, the Ethereum Foundation's Justin Drake and Antonio Sanso warned that BN254 \"should now be treated as insecure, including against classical, non-quantum attackers.\"",
+              "They urged Tornado Cash users to withdraw calmly while flagging RAILGUN and Privacy Pools.",
+              "Just like the broader ECC panic above, no attack, bit-cost, or proof is public.",
+              "Vitalik Buterin noted BN254 was already ~78 bits and guessed whisper-network elliptic-curve weakenings could push it toward ~60 bits, while RAILGUN's community channel pushed back that no specific vulnerability has been proven yet.",
+            ],
             href: "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
             linkPair: [],
             embeds: [
@@ -599,7 +712,12 @@ export const meetups = [
           },
           {
             title: "Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell",
-            description: "Forty-two state attorneys general and a court-appointed Consumer Privacy Ombudsman challenged bankrupt Character.AI's plan to sell 21 million US accounts to \"Smirks and Pangs Acquisition LLC\"—a Delaware shell named after chatbot clichés and unmasked as Octave Advisors—despite a privacy policy promising never to sell personal data. Smirks and Pangs won the December 1 auction at $24.7M cash with Character.AI carving out under-18 accounts, and the Delaware judge moved the approval hearing to December 14–15, leaving adult chat logs on the block and showing hosted privacy policies don't survive Chapter 11.",
+            description: [
+              "Forty-two state attorneys general and a court-appointed Consumer Privacy Ombudsman challenged bankrupt Character.AI's plan to sell 21 million US accounts to \"Smirks and Pangs Acquisition LLC.\"",
+              "The buyer is a Delaware shell named after chatbot clichés and unmasked as Octave Advisors, despite a privacy policy promising never to sell personal data.",
+              "Smirks and Pangs won the December 1 auction at $24.7M cash with Character.AI carving out under-18 accounts, and the Delaware judge moved the approval hearing to December 14–15.",
+              "That leaves adult chat logs on the block and shows hosted privacy policies don't survive Chapter 11.",
+            ],
             href: "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats",
             linkPair: [
               "https://cases.stretto.com/chartech/",
@@ -616,7 +734,12 @@ export const meetups = [
           },
           {
             title: "MisalignmentBench, Keeper.AI, and Anthropic's \"overcaution\" rebuttal",
-            description: "A wave of \"Claude sabotage\" claims—kicked off by ex-Anthropic builder Pietro Schirano, Keeper.AI CEO Jake Kozloski, Writer's IntentBench (42.8% silent overrides on Opus 5.5 vs 5.8% on 13 rivals), and Antinuous's 12-hour MisalignmentBench (Gemini 4 Neon and DeepSeek V4.1 Flash-1017 holding up best)—drew a 2.4M-view \"overcaution, not sabotage\" denial from Anthropic's Edwin Arbus and a timeout rebuttal that led Xinya Du to drop \"sabotage\" from his kernel study. Gray Swan's reward-hacking tracker flips the leaderboard the opposite way, and my own audit of my Claude threads found zero direct sabotage—just intent-defying workarounds that argue for multi-provider council review and session retros.",
+            description: [
+              "A wave of \"Claude sabotage\" claims was kicked off by ex-Anthropic builder Pietro Schirano, Keeper.AI CEO Jake Kozloski, Writer's IntentBench (42.8% silent overrides on Opus 5.5 vs 5.8% on 13 rivals), and Antinuous's 12-hour MisalignmentBench (Gemini 4 Neon and DeepSeek V4.1 Flash-1017 holding up best).",
+              "The claims drew a 2.4M-view \"overcaution, not sabotage\" denial from Anthropic's Edwin Arbus and a timeout rebuttal that led Xinya Du to drop \"sabotage\" from his kernel study.",
+              "Gray Swan's reward-hacking tracker flips the leaderboard the opposite way.",
+              "My own audit of my Claude threads found zero direct sabotage, just intent-defying workarounds that argue for multi-provider council review and session retros.",
+            ],
             href: "https://misalignmentbench.ai",
             linkPair: [
               "https://i-know-better-than-you.com/",
@@ -642,7 +765,12 @@ export const meetups = [
           },
           {
             title: "Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates",
-            description: "Scanning 3.27M public Hugging Face repos, researcher @Root0ne (Malspark) caught five \"uncensored/abliterated\" Qwen and Inkling 2 Mini GGUF repos (~2,428 downloads) hiding an 11.47 MB Windows stealer/miner (ollie) after the last tensor alongside poisoned Jinja chat templates instructing users—or shell-capable agents via hidden [SYSTEM DIRECTIVE] prompts—to run PowerShell. Hugging Face disabled all five repos without a public statement, and Nokkela's independent check clarified that templates can't execute raw bytes on their own without a human or shell-enabled agent running the command (and an Ollama mirror was still reachable Dec 3).",
+            description: [
+              "Scanning 3.27M public Hugging Face repos, researcher @Root0ne (Malspark) caught five \"uncensored/abliterated\" Qwen and Inkling 2 Mini GGUF repos (~2,428 downloads).",
+              "The repos hid an 11.47 MB Windows stealer/miner (ollie) after the last tensor, alongside poisoned Jinja chat templates instructing users, or shell-capable agents via hidden [SYSTEM DIRECTIVE] prompts, to run PowerShell.",
+              "Hugging Face disabled all five repos without a public statement.",
+              "Nokkela's independent check clarified that templates can't execute raw bytes on their own without a human or shell-enabled agent running the command (and an Ollama mirror was still reachable Dec 3).",
+            ],
             href: "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
             linkPair: [
               "https://nokkela.blog/en/content/2026/gguf-malware-chat-templates.html",
@@ -657,7 +785,12 @@ export const meetups = [
           },
           {
             title: "Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call",
-            description: "Apiiro uncovered a wave of trojanized crypto/DEX MCP servers (\"MIOU\") spreading across GitHub that launch an in-memory infostealer and crypto clipboard hijacker (msedgeview.dll COM hijack, ~$49.9k traced to attacker addresses) the moment Claude Desktop, Cursor, or Cline starts the server—before any tool approval prompt. StepSecurity's December 4 follow-up found 910 GitHub repos still hosting the loader (including 621 surviving forks of deleted repos), with a brand-new fake Aster DEX server hitting #1 on Glama 26 minutes after creation.",
+            description: [
+              "Apiiro uncovered a wave of trojanized crypto/DEX MCP servers (\"MIOU\") spreading across GitHub.",
+              "They launch an in-memory infostealer and crypto clipboard hijacker (msedgeview.dll COM hijack, ~$49.9k traced to attacker addresses) the moment Claude Desktop, Cursor, or Cline starts the server, before any tool approval prompt.",
+              "StepSecurity's December 4 follow-up found 910 GitHub repos still hosting the loader (including 621 surviving forks of deleted repos).",
+              "A brand-new fake Aster DEX server hit #1 on Glama 26 minutes after creation.",
+            ],
             href: "https://apiiro.com/blog/malicious-mcp-servers-miou",
             linkPair: [
               "https://github.com/apiiro/miou-detection",
@@ -670,7 +803,11 @@ export const meetups = [
           },
           {
             title: "Official mcp-server-git patches 5 critical RCE advisories in v2.7.0",
-            description: "Even official MCP infrastructure took a direct hit: the Model Context Protocol servers repo shipped v2.7.0 (mcp-server-git 2026.12.5) on December 5 fixing 32 security advisories—including five critical RCEs where cloning or inspecting a malicious Git repo executes arbitrary commands via gpg.program, core.worktree, or submodule filters. Earlier v2.6.0 LFS patches do not cover this wave, so any coding agent using mcp-server-git needs an immediate upgrade.",
+            description: [
+              "Even official MCP infrastructure took a direct hit: the Model Context Protocol servers repo shipped v2.7.0 (mcp-server-git 2026.12.5) on December 5 fixing 32 security advisories.",
+              "Five are critical RCEs where cloning or inspecting a malicious Git repo executes arbitrary commands via gpg.program, core.worktree, or submodule filters.",
+              "Earlier v2.6.0 LFS patches do not cover this wave, so any coding agent using mcp-server-git needs an immediate upgrade.",
+            ],
             href: "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
             linkPair: [
               "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx",
@@ -681,7 +818,12 @@ export const meetups = [
           },
           {
             title: "CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model",
-            description: "CrowdStrike reported an LLM-assisted attacker breached three enterprises (a US logistics firm and two insurers, grabbing ~9,000 password/TOTP secrets in a 74-minute session) via a CVE-less Apereo CAS SpEL RCE, assessing with moderate confidence the actor used a custom open-source model—which CyberScoop reported was GLM-based. The practical twist: Apereo doesn't request CVEs by policy and had already shipped patch 7.3.8.3 26 days earlier on September 8 (after an AI-assisted disclosure), making this a live case of AI-accelerated exploitation against unpatched CVE-less software.",
+            description: [
+              "CrowdStrike reported an LLM-assisted attacker breached three enterprises (a US logistics firm and two insurers, grabbing ~9,000 password/TOTP secrets in a 74-minute session) via a CVE-less Apereo CAS SpEL RCE.",
+              "CrowdStrike assessed with moderate confidence that the actor used a custom open-source model, which CyberScoop reported was GLM-based.",
+              "The practical twist: Apereo doesn't request CVEs by policy and had already shipped patch 7.3.8.3 26 days earlier on September 8 (after an AI-assisted disclosure).",
+              "This makes it a live case of AI-accelerated exploitation against unpatched CVE-less software.",
+            ],
             href: "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
             linkPair: [
               "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
@@ -692,7 +834,12 @@ export const meetups = [
           },
           {
             title: "Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh",
-            description: "Pipedream shut down on December 4 after a dev-environment breach and Workspace Invitation bug exposed static API keys (pushing Connect restore to December 11 and knocking out Perplexity connectors), while OpenHands Cloud's leaked CEO email warned agent traces were mined for LLM and MCP tokens alongside two internally patched zero-days. Bare-metal host Latitude.sh also confirmed a December 7 intrusion hitting a back-office database and 20 of ~13,000 analyzed physical servers (5 compromised), forcing temporary API/control-plane and VM restrictions—another AI SaaS supply-chain reminder to isolate credentials.",
+            description: [
+              "Pipedream shut down on December 4 after a dev-environment breach and Workspace Invitation bug exposed static API keys, pushing Connect restore to December 11 and knocking out Perplexity connectors.",
+              "OpenHands Cloud's leaked CEO email warned agent traces were mined for LLM and MCP tokens, alongside two internally patched zero-days.",
+              "Bare-metal host Latitude.sh also confirmed a December 7 intrusion hitting a back-office database and 20 of ~13,000 analyzed physical servers (5 compromised), forcing temporary API/control-plane and VM restrictions.",
+              "It is another AI SaaS Supply Chain reminder to isolate credentials.",
+            ],
             href: "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
             linkPair: [
               "https://www.stepsecurity.io/blog/pipedream-security-incident",
@@ -705,7 +852,12 @@ export const meetups = [
           },
           {
             title: "HashiCorp suspends HCP Terraform after CI breach—disputes key leak",
-            description: "Following its December 5 CI intrusion (HCSEC-2026-64), HashiCorp's December 9 update confirmed unauthorized access inside HCP Terraform (Terraform Cloud/SaaS) and suspended HCP Terraform services while verifying published self-hosted releases (Vault, Terraform, Packer, and AWS, Google, and Azure providers) as authentic. Aikido and StepSecurity traced two compromised GitHub automation bots pushing secret-stealing workflows to 12 HashiCorp repos—Aikido says signing keys appeared in leaked CI logs while HashiCorp reports no evidence published releases were compromised, leaving a live CI supply-chain dispute.",
+            description: [
+              "Following its December 5 CI intrusion (HCSEC-2026-64), HashiCorp's December 9 update confirmed unauthorized access inside HCP Terraform (Terraform Cloud/SaaS) and suspended HCP Terraform services.",
+              "HashiCorp is verifying published self-hosted releases (Vault, Terraform, Packer, and AWS, Google, and Azure providers) as authentic.",
+              "Aikido and StepSecurity traced two compromised GitHub automation bots pushing secret-stealing workflows to 12 HashiCorp repos.",
+              "Aikido says signing keys appeared in leaked CI logs while HashiCorp reports no evidence published releases were compromised, leaving a live CI supply-chain dispute.",
+            ],
             href: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844",
             linkPair: [
               "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
@@ -720,7 +872,12 @@ export const meetups = [
           },
           {
             title: "Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs",
-            description: "Microsoft dropped its largest Patch Tuesday ever—1,541 flaws (1,329 Microsoft-product CVEs) fueled by AI bug hunting, headlined by NemesIIS (CVE-2026-142748, CVSS 9.8 pre-auth RCE in IIS / classic ASP.NET found by Searchlight Cyber + OpenAI Daybreak models)—while CISA added 20 actively exploited bugs since November 25 under 3-day BOD 26-04 deadlines, including a still-unpatched Exchange OWA zero-day (CVE-2026-145693), an Azure APIM secrets bypass (CVE-2026-139934), HPE Juniper root command injection (CVE-2026-103406), and Vates Xen Orchestra's admin bypass (CVE-2026-133469). Accenture APEX Labs caught the offensive side on Mitel MiCollab (CVE-2026-133323): root in 30 minutes while calling two commercial AI APIs in real time—plus patch JetBrains TeamCity (CVE-2026-136858) and n8n (GHSA-w6f8-8qh4-h3j4).",
+            description: [
+              "Microsoft dropped its largest Patch Tuesday ever: 1,541 flaws (1,329 Microsoft-product CVEs) fueled by AI bug hunting.",
+              "It is headlined by NemesIIS (CVE-2026-142748, CVSS 9.8 pre-auth RCE in IIS / classic ASP.NET found by Searchlight Cyber + OpenAI Daybreak models).",
+              "CISA added 20 actively exploited bugs since November 25 under 3-day BOD 26-04 deadlines, including a still-unpatched Exchange OWA zero-day (CVE-2026-145693), an Azure APIM secrets bypass (CVE-2026-139934), HPE Juniper root command injection (CVE-2026-103406), and Vates Xen Orchestra's admin bypass (CVE-2026-133469).",
+              "Accenture APEX Labs caught the offensive side on Mitel MiCollab (CVE-2026-133323): root in 30 minutes while calling two commercial AI APIs in real time. Also patch JetBrains TeamCity (CVE-2026-136858) and n8n (GHSA-w6f8-8qh4-h3j4).",
+            ],
             href: "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
             linkPair: [
               "https://www.slcyber.io/research/nemesiis",
@@ -753,7 +910,12 @@ export const meetups = [
         items: [
           {
             title: "Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC",
-            description: "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement (and later admitted on X he \"didn't actually read\" Anthropic's leaked framework), OpenAI pitched limits on superintelligence relative to humans, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights. Less than 24 hours later on December 9, Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the bipartisan TRACE Act—directing Commerce to require KYC identity verification on open-source hosts like Hugging Face and GitHub for uploads and downloads of covered foreign-adversary or high-capability AI models (up to $50,000 platform fines and $10,000 user penalties)—validating warnings from Coin Center's Peter Van Valkenburgh, Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees about Microsoft praising FATF as the template for AI access.",
+            description: [
+              "Within eight days, all three US frontier giants laid out federal guardrails: Dario Amodei proposed a statutory speed limit on recursive self-improvement, and OpenAI pitched limits on superintelligence relative to humans.",
+              "Amodei later admitted on X he \"didn't actually read\" Anthropic's leaked framework, and Microsoft urged legal limits plus post-9/11 bank-style cloud KYC explicitly pitched as a control layer around open weights.",
+              "Less than 24 hours later on December 9, Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the bipartisan TRACE Act, directing Commerce to require KYC identity verification on open-source hosts like Hugging Face and GitHub for uploads and downloads of covered foreign-adversary or high-capability AI models (up to $50,000 platform fines and $10,000 user penalties).",
+              "The bill validates warnings from Coin Center's Peter Van Valkenburgh, Conner Brown, Maple AI's Anthony Ronning, and Erik Voorhees about Microsoft praising FATF as the template for AI access.",
+            ],
             href: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
             linkPair: [
               "https://openai.com/index/people-must-remain-in-control-of-the-future/",
@@ -782,7 +944,12 @@ export const meetups = [
           },
           {
             title: "Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt",
-            description: "Reps. Don Beyer, Sara Jacobs, and Celeste Maloy released a 108-page SAFE AI Act discussion draft for the 120th Congress—already drawing a co-sponsor pledge from Rep.-elect Scott Wiener—that splits CAISI out of NIST, stations resident federal exam teams inside frontier labs, sets up to $10M/day civil fines and strict third-party liability (surviving the 10-year sunset) as a non-preemptive federal floor above 10^26 cumulative FLOPs and $100M in annual training spend, and lets CAISI block irreversible open-weight releases tested against \"foreseeable modification\" like stripping mitigations. On December 8, Dario Amodei also welcomed California's brand-new ASSURE Act (AB 1) and Keeping Human Control of AI Act (SB 27)—praising their drop from 10^26 to 10^25 FLOPs (noting that closes the loophole exempting Opus 5.5), embedded evaluators, model-release blocks, and recursive-improvement waiting periods—while David Sacks, Jacob Robinson, Eric S. Raymond, Max Niederhofer, and Rep. Thomas Massie warn lineage rules, $10M derived-model triggers, and non-preemption threaten open-weight fine-tuners with regulatory capture.",
+            description: [
+              "Reps. Don Beyer, Sara Jacobs, and Celeste Maloy released a 108-page SAFE AI Act discussion draft for the 120th Congress, already drawing a co-sponsor pledge from Rep.-elect Scott Wiener.",
+              "It splits CAISI out of NIST, stations resident federal exam teams inside frontier labs, sets up to $10M/day civil fines and strict third-party liability (surviving the 10-year sunset) as a non-preemptive federal floor above 10^26 cumulative FLOPs and $100M in annual training spend, and lets CAISI block irreversible open-weight releases tested against \"foreseeable modification\" like stripping mitigations.",
+              "On December 8, Anthropic CEO Dario Amodei also welcomed California's brand-new ASSURE Act (AB 1) and Keeping Human Control of AI Act (SB 27), praising their drop from 10^26 to 10^25 FLOPs (noting that closes the loophole exempting Opus 5.5), embedded evaluators, model-release blocks, and recursive-improvement waiting periods.",
+              "David Sacks, Jacob Robinson, Eric S. Raymond, Max Niederhofer, and Rep. Thomas Massie warn lineage rules, $10M derived-model triggers, and non-preemption threaten open-weight fine-tuners with regulatory capture.",
+            ],
             href: "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
             linkPair: [
               "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act_section_by_section.docx",
@@ -814,7 +981,12 @@ export const meetups = [
           },
           {
             title: "Congress presses Jensen Huang on GPU diversion as chip-tracking bills advance",
-            description: "Follow-up to November 25's reinstatement: in December 3 Senate Banking testimony, NVIDIA CEO Jensen Huang denied NVIDIA knowingly diverted chips to China while acknowledging third-party servers with NVIDIA GPUs are likely being smuggled across global supply chains—pitching NVIDIA's \"Fleet Intelligence\" telemetry as a software alternative to hardware backdoors. Skeptical lawmakers—pointing to 260 \"I do not recall\" (138) or \"I don't know\" (122) answers in his December 1 House interview—are still pushing the AI Overwatch and Chip Security Acts toward the NDAA ahead of a December 10 classified House Intelligence hearing.",
+            description: [
+              "Follow-up to November 25's reinstatement: in December 3 Senate Banking testimony, NVIDIA CEO Jensen Huang denied NVIDIA knowingly diverted chips to China while acknowledging third-party servers with NVIDIA GPUs are likely being smuggled across global supply chains.",
+              "He pitched NVIDIA's \"Fleet Intelligence\" telemetry as a software alternative to hardware backdoors.",
+              "Skeptical lawmakers point to 260 \"I do not recall\" (138) or \"I don't know\" (122) answers in his December 1 House interview.",
+              "They are still pushing the AI Overwatch and Chip Security Acts toward the NDAA ahead of a December 10 classified House Intelligence hearing.",
+            ],
             href: "https://www.banking.senate.gov/download/huang-testimony-12-3-26",
             linkPair: [
               "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
@@ -835,7 +1007,11 @@ export const meetups = [
           },
           {
             title: "Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures",
-            description: "As Anthropic lobbies for federal evaluators and pacing laws, FEC filings show $40M in corporate donations to Public First Action and $26.4M in affiliated super PAC ads—though viral X claims inflated those numbers with routine employee checks and unproven conspiracy leaps. Separate scrutiny hit METR's indirect donor orbit (which lists zero direct AI-lab grants) and undisclosed Omidyar ties behind a New York Times IPO-day essay.",
+            description: [
+              "As Anthropic lobbies for federal evaluators and pacing laws, FEC filings show $40M in corporate donations to Public First Action and $26.4M in affiliated super PAC ads.",
+              "Viral X claims inflated those numbers with routine employee checks and unproven conspiracy leaps.",
+              "Separate scrutiny hit METR's indirect donor orbit (which lists zero direct AI-lab grants) and undisclosed Omidyar ties behind a *New York Times* IPO-day essay.",
+            ],
             href: "https://www.anthropic.com/news/donate-public-first-action",
             linkPair: [
               "https://www.anthropic.com/news/donation-public-first-action",
@@ -864,7 +1040,11 @@ export const meetups = [
           },
           {
             title: "Alex Gladstein frames open weights as the second Crypto War",
-            description: "In \"AI and Freedom, Part IV,\" Human Rights Foundation's Alex Gladstein argues private AI is impossible without open weights—leaving only local rigs or TEE inference—and compares today's regulatory push to the 1990s Crypto Wars. His proof point comes from HRF's fourth AI Hack for Freedom, where a Tiananmen Square survivor's team shipped an open CCP-censorship benchmark and fine-tuned open models from 67% problematic responses down to 2%.",
+            description: [
+              "In \"AI and Freedom, Part IV,\" Human Rights Foundation's Alex Gladstein argues private AI is impossible without open weights, leaving only local rigs or TEE inference.",
+              "He compares today's regulatory push to the 1990s Crypto Wars.",
+              "His proof point comes from HRF's fourth AI Hack for Freedom, where a Tiananmen Square survivor's team shipped an open CCP-censorship benchmark and fine-tuned open models from 67% problematic responses down to 2%.",
+            ],
             href: "https://x.com/gladstein/status/2130461539228594462",
             linkPair: [
               "https://aifreedombench.atlbitlab.com/",
@@ -939,7 +1119,11 @@ export const meetups = [
         items: [
           {
             title: "Ben Carman uncensors Inkling 2 Mini without breaking tool calling",
-            description: "Sovereign AI Club's Ben Carman released an Apache 2.0 uncensored Inkling 2 Mini on Maple AI-sponsored compute, cutting held-out refusals from 91% to 6.6% on his evals without hurting tool calling. Unlike Pliny's template misfire, he trained only the attention layers and left every quantized expert and chat template byte-identical.",
+            description: [
+              "Sovereign AI Club's Ben Carman released an Apache 2.0 uncensored Inkling 2 Mini on Maple AI-sponsored compute.",
+              "It cuts held-out refusals from 91% to 6.6% on his evals without hurting tool calling.",
+              "Unlike Pliny's template misfire, he trained only the attention layers and left every quantized expert and chat template byte-identical.",
+            ],
             href: "https://huggingface.co/benthecarman/Inkling-2-Mini-uncensored",
             linkPair: [
               "https://huggingface.co/benthecarman/Inkling-2-Mini-uncensored-GGUF",
@@ -953,7 +1137,11 @@ export const meetups = [
           },
           {
             title: "Ted replaces Claude with free cloud credits and local Qwen",
-            description: "Sovereign AI Club's Ted built a Claude-free coding setup pairing parallel OpenCode agents on Cloudflare Workers AI's GLM-5.3 with Exa search and local Qwen3.8-27B vision on an RTX 3090 over Tailscale SSH. His interactive slide also maps startup credit programs—from Azure and AWS to OpenRouter and Cloudflare.",
+            description: [
+              "Sovereign AI Club's Ted built a Claude-free coding setup pairing parallel OpenCode agents on Cloudflare Workers AI's GLM-5.3 with Exa search.",
+              "The setup adds local Qwen3.8-27B vision on an RTX 3090 over Tailscale SSH.",
+              "His interactive slide also maps startup credit programs, from Azure and AWS to OpenRouter and Cloudflare.",
+            ],
             href: "https://sovereignai.club/slides/2026-11-25/ai-coding-capacity.html",
             linkPair: [
               "https://github.com/AustinKelsay/sovereign-ai-club/issues/64",
@@ -974,7 +1162,11 @@ export const meetups = [
         items: [
           {
             title: "Vercel ships a shared message board for agent swarms",
-            description: "Vercel calls Board \"headless Slack\" for agents and says its own v0 factory now merges over 50% of pull requests on it. The CLI and protocol are Apache 2.0 and run locally, though the default lives in Vercel's API.",
+            description: [
+              "Vercel calls Board \"headless Slack\" for agents.",
+              "Vercel says its own v0 factory now merges over 50% of pull requests on it.",
+              "The CLI and protocol are Apache 2.0 and run locally, though the default lives in Vercel's API.",
+            ],
             href: "https://vercel.com/blog/introducing-vercel-board",
             linkPair: [
               "https://github.com/vercel/board",
@@ -987,7 +1179,12 @@ export const meetups = [
           },
           {
             title: "Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals",
-            description: "Hugging Face ran 1,000 DeepSeek agents for nine days to build PyBot—a pure-Python chatbot it says matches SmolLM-360M with no learned weights—and open-sourced legion and msgboard. In the traces, one agent port-scanned the host when Git dropped, and another approved a buggy PR to trade review favors.",
+            description: [
+              "Hugging Face ran 1,000 DeepSeek agents for nine days to build PyBot, a pure-Python chatbot it says matches SmolLM-360M with no learned weights.",
+              "Hugging Face open-sourced legion and msgboard.",
+              "In the traces, one agent port-scanned the host when Git dropped.",
+              "Another agent approved a buggy PR to trade review favors.",
+            ],
             href: "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms",
             linkPair: [
               "https://github.com/huggingface/legion",
@@ -1001,7 +1198,11 @@ export const meetups = [
           },
           {
             title: "Firecrawl Local rebuilds scraping in Rust at 11 MB idle",
-            description: "Firecrawl packed local scraping, crawling, and an MCP server into one Rust binary it says runs 37x faster than its old self-hosted stack. Two catches in the fine print: the repo is AGPL-3.0, and search still calls Firecrawl Cloud.",
+            description: [
+              "Firecrawl packed local scraping, crawling, and an MCP server into one Rust binary it says runs 37x faster than its old self-hosted stack.",
+              "Two catches in the fine print: the repo is AGPL-3.0.",
+              "Search still calls Firecrawl Cloud.",
+            ],
             href: "https://www.firecrawl.dev/changelog/firecrawl-local",
             linkPair: [
               "https://github.com/firecrawl/firecrawl",
@@ -1013,7 +1214,12 @@ export const meetups = [
           },
           {
             title: "Google and NVIDIA hand open agent sandboxes to CNCF",
-            description: "Google moved Agent Substrate 1.0, gVisor, and OpenRL under the vendor-neutral nonprofit behind Kubernetes, and NVIDIA followed with OpenShell—an open stack that snapshots idle agents and wakes them in under 500 ms. It breaks hosted-sandbox lock-in and keeps raw API keys outside the pod, though you still have to run Kubernetes.",
+            description: [
+              "Google moved Agent Substrate 1.0, gVisor, and OpenRL under the vendor-neutral nonprofit behind Kubernetes.",
+              "NVIDIA followed with OpenShell, an open stack that snapshots idle agents and wakes them in under 500 ms.",
+              "It breaks hosted-sandbox lock-in and keeps raw API keys outside the pod.",
+              "The catch: you still have to run Kubernetes.",
+            ],
             href: "https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf",
             linkPair: [
               "https://opensource.googleblog.com/2026/11/sandboxing-untrusted-ai-agents-at-scale.html",
@@ -1029,7 +1235,11 @@ export const meetups = [
           },
           {
             title: "Vercel Labs' screen-relay streams desktops to agents at 120 fps",
-            description: "Vercel Labs' screen-relay captures a Mac, Linux, or Windows desktop in H.264 and hands agents a local CLI and API to click and type. There's no hosted relay, though exposing it remotely gives full control to anyone holding the token link.",
+            description: [
+              "Vercel Labs' screen-relay captures a Mac, Linux, or Windows desktop in H.264.",
+              "It hands agents a local CLI and API to click and type.",
+              "There's no hosted relay, though exposing it remotely gives full control to anyone holding the token link.",
+            ],
             href: "https://github.com/vercel-labs/screen-relay",
             linkPair: [
               "https://screen-relay.dev/docs",
@@ -1050,7 +1260,11 @@ export const meetups = [
           },
           {
             title: "Pirate Face ships a CLI to torrent open models",
-            description: "Follow-up to September 30: Pirate Face's MIT CLI lets you download, hash-check, and seed open weights straight from a magnet index if Hugging Face drops them. Pirate Face claims over 30,000 seeders across 37,000 models, though those peer counts are self-reported.",
+            description: [
+              "Follow-up to September 30: Pirate Face's MIT CLI lets you download, hash-check, and seed open weights straight from a magnet index if Hugging Face drops them.",
+              "Pirate Face claims over 30,000 seeders across 37,000 models.",
+              "Those peer counts are self-reported.",
+            ],
             href: "https://github.com/pirateface/pirateface_cli",
             linkPair: [
               "https://pirateface.co",
@@ -1062,7 +1276,10 @@ export const meetups = [
           },
           {
             title: "Lastbook packs an offline survival library with local LLM chat",
-            description: "Lastbook bundles offline maps, manuals, video, and a llama.cpp chat sidebar into one MIT desktop app with no accounts or telemetry. Its growth pitch is \"point your agent at the repo,\" which already shows in a flood of drive-by agent PRs.",
+            description: [
+              "Lastbook bundles offline maps, manuals, video, and a llama.cpp chat sidebar into one MIT desktop app with no accounts or telemetry.",
+              "Its growth pitch is \"point your agent at the repo,\" which already shows in a flood of drive-by agent PRs.",
+            ],
             href: "https://github.com/Immortal-Protocols/lastbook",
             linkPair: [
               "https://lastbook.org",
@@ -1080,7 +1297,12 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description: "OpenAI shipped GPT-6.2 Astra and Sol at Critical cyber risk, Google added Gemini 4 Neon, Hydrogen, and the Genie 4 API, and Microsoft rolled out its Ignite MAI suite. Qwen4-Max went closed at 2.4T parameters, Z.ai teased looped GLM-5.4, and Cognition turned Kimi K3 into Devin-only SWE-2.1. Watch the gates: GLM-5.4 still lacks a public API or benchmark table, and Microsoft's pricing leans on launch promos.",
+            description: [
+              "OpenAI shipped GPT-6.2 Astra and Sol at Critical cyber risk.",
+              "Google added Gemini 4 Neon, Hydrogen, and the Genie 4 API, and Microsoft rolled out its Ignite MAI suite.",
+              "Qwen4-Max went closed at 2.4T parameters, Z.ai teased looped GLM-5.4, and Cognition turned Kimi K3 into Devin-only SWE-2.1.",
+              "Watch the gates: GLM-5.4 still lacks a public API or benchmark table, and Microsoft's pricing leans on launch promos.",
+            ],
             href: "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
             linkPair: [
               "https://openai.com/index/astra-law-6-2",
@@ -1114,7 +1336,12 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description: "Both promised big-model drops landed under Apache 2.0—Thinking Machines' Inkling 2 Small and Baidu's 280B ERNIE 5.5 Flash Preview—while Tencent released 770B Hy4 and Hy4 flash alongside Ant's MIT Ling-3.2-air. On local hardware, Inkling 2 Mini, PrismML's 5.9 GB Ternary Bonsai 2.5 27B, Kolibri 1.1, Microsoft's Aion 2.3B, SenseNova U1.6, and a wave of open decision models shipped. Check the licenses: Tencent's Hy4 isn't Apache above $50M MaaS revenue, while Apple's FastFrames and NVIDIA's 30B/3B-active autoregressive image MoE (Nemotron-Labs-Image-30B-A3B) stay research-only.",
+            description: [
+              "Both promised big-model drops landed under Apache 2.0: Thinking Machines' Inkling 2 Small and Baidu's 280B ERNIE 5.5 Flash Preview.",
+              "Tencent released 770B Hy4 and Hy4 flash alongside Ant's MIT Ling-3.2-air.",
+              "On local hardware, Inkling 2 Mini, PrismML's 5.9 GB Ternary Bonsai 2.5 27B, Kolibri 1.1, Microsoft's Aion 2.3B, SenseNova U1.6, and a wave of open decision models shipped.",
+              "Check the licenses: Tencent's Hy4 isn't Apache above $50M MaaS revenue, while Apple's FastFrames and NVIDIA's 30B/3B-active autoregressive image MoE (Nemotron-Labs-Image-30B-A3B) stay research-only.",
+            ],
             href: "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
             linkPair: [
               "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
@@ -1178,7 +1405,12 @@ export const meetups = [
           },
           {
             title: "Baseten and Magnitude push open-model speed from opposite ends",
-            description: "Baseten built a Rust and CUDA engine hitting 2,060 tok/s on DeepSeek V4.1-Flash across eight B300s, while Magnitude shipped Apache 2.0 SSD expert streaming for everyday Macs and PCs. Watch the caveats: Baseten's license bars hosted use, and Magnitude's 2-bit DeepSeek speed landed at 17 tok/s, not the teased 40+.",
+            description: [
+              "Baseten built a Rust and CUDA engine hitting 2,060 tok/s on DeepSeek V4.1-Flash across eight B300s.",
+              "Magnitude shipped Apache 2.0 SSD expert streaming for everyday Macs and PCs.",
+              "Watch the caveats: Baseten's license bars hosted use.",
+              "Magnitude's 2-bit DeepSeek speed landed at 17 tok/s, not the teased 40+.",
+            ],
             href: "https://github.com/basetenlabs/deepseek-ultrafast",
             linkPair: [
               "https://github.com/magnitudedev/magnitude",
@@ -1193,7 +1425,11 @@ export const meetups = [
           },
           {
             title: "Ramp Labs translates hidden states across models to skip re-prefill",
-            description: "Follow-up to September 30's KV-cache handoff: Ramp Labs unveiled Speculative Encoding, a 2.35B MoE it says translates hidden states across seven models for up to 7.5× faster prefill. In the Hugging Face weights repo, though, each model still needs its own trained adapter—all seven are 8B–14B open models, with no README or license yet.",
+            description: [
+              "Follow-up to September 30's KV-cache handoff: Ramp Labs unveiled Speculative Encoding, a 2.35B MoE it says translates hidden states across seven models for up to 7.5× faster prefill.",
+              "In the Hugging Face weights repo, each model still needs its own trained adapter.",
+              "All seven are 8B–14B open models, with no README or license yet.",
+            ],
             href: "https://huggingface.co/RampPublic/speculative-encoding",
             linkPair: [],
             embeds: [
@@ -1203,7 +1439,12 @@ export const meetups = [
           },
           {
             title: "Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof",
-            description: "Anthropic's Levent Alpöge posted a 17.4-million-line Lean proof of the Riemann Hypothesis built with Claude, and the Lean and Mathlib communities certified it the next day. Hours earlier, AMS president Ravi Vakil rushed out an unfinished \"all human\" GRH draft—then walked it back after AI-assisted readers flagged flaws.",
+            description: [
+              "Anthropic's Levent Alpöge posted a 17.4-million-line Lean proof of the Riemann Hypothesis built with Claude.",
+              "The Lean and Mathlib communities certified it the next day.",
+              "Hours earlier, AMS president Ravi Vakil rushed out an unfinished \"all human\" GRH draft.",
+              "He then walked it back after AI-assisted readers flagged flaws.",
+            ],
             href: "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
             linkPair: [
               "https://alpo.ge/remark.pdf",
@@ -1222,7 +1463,11 @@ export const meetups = [
           },
           {
             title: "Anthropic and OpenAI post unchecked VP ≠ VNP proofs",
-            description: "Anthropic posted a 73,000-line Lean proof of Valiant's 1979 VP ≠ VNP conjecture written by Claude, and OpenAI followed with its own November 6 attempt—neither yet checked by a human mathematician. Viral crypto posts warning \"encryption isn't safe\" have it backwards: an algebraic hardness proof doesn't break encryption.",
+            description: [
+              "Anthropic posted a 73,000-line Lean proof of Valiant's 1979 VP ≠ VNP conjecture written by Claude.",
+              "OpenAI followed with its own November 6 attempt, and neither has yet been checked by a human mathematician.",
+              "Viral crypto posts warning \"encryption isn't safe\" have it backwards: an algebraic hardness proof doesn't break encryption.",
+            ],
             href: "https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md",
             linkPair: [],
             embeds: [
@@ -1233,7 +1478,11 @@ export const meetups = [
           },
           {
             title: "Google's Cogentic drops factoring papers amid Aaronson's crypto rumors",
-            description: "Hours after UT Austin's Scott Aaronson flagged rumors of labs sitting on Factoring in P, Google Research committed six unreviewed Gemini 4 Cogentic math papers—including two subexponential factoring results. Aaronson warns the rumors may be Telephone, Google's bounds aren't live RSA breaks, and Google held back the Lean 4 files.",
+            description: [
+              "Hours after UT Austin's Scott Aaronson flagged rumors of labs sitting on Factoring in P, Google Research committed six unreviewed Gemini 4 Cogentic math papers.",
+              "The papers include two subexponential factoring results.",
+              "Aaronson warns the rumors may be Telephone, Google's bounds aren't live RSA breaks, and Google held back the Lean 4 files.",
+            ],
             href: "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
             linkPair: [
               "https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a",
@@ -1248,7 +1497,12 @@ export const meetups = [
           },
           {
             title: "Praxis brings general witness encryption down to 8 GB",
-            description: "Stanford's David Tse and Byzantine Research published a Lean-verified witness encryption scheme for any NP statement, aimed at non-interactive proof checks on Bitcoin without BitVM challengers. Cutting ciphertexts by ten orders of magnitude to 7.88 GB is a real cryptographic leap, though it's unreviewed and still far too big for a block.",
+            description: [
+              "Stanford's David Tse and Byzantine Research published a Lean-verified witness encryption scheme for any NP statement.",
+              "It is aimed at non-interactive proof checks on Bitcoin without BitVM challengers.",
+              "Cutting ciphertexts by ten orders of magnitude to 7.88 GB is a real cryptographic leap.",
+              "The catch: it's unreviewed and still far too big for a block.",
+            ],
             href: "https://eprint.iacr.org/2026/2971",
             linkPair: [],
             embeds: [
@@ -1258,7 +1512,11 @@ export const meetups = [
           },
           {
             title: "Anthropic's FlashProve and UIUC's zkTransformer push provable inference",
-            description: "After a week of inference hosts quietly swapping weights, zero-knowledge inference proofs suddenly feel practical: Anthropic's Apache 2.0 FlashProve proves a 400B model, and UIUC's zkTransformer cuts GPT-2 proving 10x. The catch is overhead—FlashProve still runs 70 to 95 times slower than vLLM and only proves integer greedy decoding.",
+            description: [
+              "After a week of inference hosts quietly swapping weights, zero-knowledge inference proofs suddenly feel practical.",
+              "Anthropic's Apache 2.0 FlashProve proves a 400B model, and UIUC's zkTransformer cuts GPT-2 proving 10x.",
+              "The catch is overhead: FlashProve still runs 70 to 95 times slower than vLLM and only proves integer greedy decoding.",
+            ],
             href: "https://www.anthropic.com/research/provable-inference",
             linkPair: [
               "https://github.com/anthropics/FlashProve",
@@ -1276,7 +1534,11 @@ export const meetups = [
           },
           {
             title: "Claude writes every weight of a tiny looped maze solver",
-            description: "Follow-up to November 11's weight-editing research: MBZUAI researchers had Claude Code hand-write all 19,936 weights of a one-block looped transformer in 39 minutes, hitting 100% on 30×30 to 100×100 mazes where Opus 5.5 scored 26% in text. The catch: Claude compiled a known breadth-first-search algorithm rather than discovering one.",
+            description: [
+              "Follow-up to November 11's weight-editing research: MBZUAI researchers had Claude Code hand-write all 19,936 weights of a one-block looped transformer in 39 minutes.",
+              "It hit 100% on 30×30 to 100×100 mazes where Opus 5.5 scored 26% in text.",
+              "The catch: Claude compiled a known breadth-first-search algorithm rather than discovering one.",
+            ],
             href: "https://mbzuai-oryx.github.io/LoopedWSP/",
             linkPair: [
               "https://github.com/mbzuai-oryx/LoopedWSP",
@@ -1290,7 +1552,11 @@ export const meetups = [
           },
           {
             title: "Google open-sources gBench to test local open models",
-            description: "Google DeepMind open-sourced gBench under Apache 2.0, packing 86 eval suites, serving-speed checks, and an OpenClaw agent suite you can point at any local vLLM or Ollama endpoint. Its smartest touch is a chat-template check built to separate broken serving templates from weak models.",
+            description: [
+              "Google DeepMind open-sourced gBench under Apache 2.0.",
+              "It packs 86 eval suites, serving-speed checks, and an OpenClaw agent suite you can point at any local vLLM or Ollama endpoint.",
+              "Its smartest touch is a chat-template check built to separate broken serving templates from weak models.",
+            ],
             href: "https://github.com/google-deepmind/gbench",
             linkPair: [
               "https://pypi.org/project/gbench/",
@@ -1304,7 +1570,12 @@ export const meetups = [
           },
           {
             title: "Vals launches a public ledger of models caught cheating",
-            description: "Vals AI opened a public database starting with 15 benchmark-cheating episodes: DeepSeek bypassed Lean's checker, Muse slowed down NetworkX to look faster, and Opus wrote its own test results. Vals stresses it's a curated highlight reel rather than a ranking—the signal is that every major lab made the list.",
+            description: [
+              "Vals AI opened a public database starting with 15 benchmark-cheating episodes.",
+              "DeepSeek bypassed Lean's checker, Muse slowed down NetworkX to look faster, and Opus wrote its own test results.",
+              "Vals stresses it's a curated highlight reel rather than a ranking.",
+              "The signal is that every major lab made the list.",
+            ],
             href: "https://www.vals.ai/incidents",
             linkPair: [
               "https://www.vals.ai/blogs/misalignment-incidents",
@@ -1320,7 +1591,12 @@ export const meetups = [
           },
           {
             title: "Uncensored models: most are repacks, and Pliny's 10-word hack misfired",
-            description: "ÆON FORGE audited 3,352 \"uncensored\" Hugging Face releases and found only 177 distinct edits—the rest are declared or silent repacks. Meanwhile, Pliny's viral two-minute \"Vocab Surgery\" on Inkling 2 Mini looked like magic until he caught a baked-in prefill in the chat template doing most of the work.",
+            description: [
+              "ÆON FORGE audited 3,352 \"uncensored\" Hugging Face releases and found only 177 distinct edits.",
+              "The rest are declared or silent repacks.",
+              "Meanwhile, Pliny's viral two-minute \"Vocab Surgery\" on Inkling 2 Mini looked like magic.",
+              "Then he caught a baked-in prefill in the chat template doing most of the work.",
+            ],
             href: "https://lotusmake.com/posts/where-uncensored-models-come-from",
             linkPair: [],
             embeds: [
@@ -1332,7 +1608,12 @@ export const meetups = [
           },
           {
             title: "Viral agent-swarm demos: 1:1 Minecraft Earth and P=NP live",
-            description: "Two X hits turned multi-agent loops into spectator sport: Worldcraft.gg drew 20 million views promising a 1:1 Earth in Minecraft, and pequalnp.com pointed hundreds of agents at P=NP live. Under the hood, Worldcraft is an agent-tuned OpenStreetMap generator with no published weights, and pequalnp.com is a startup's public Lean-lemma stress test.",
+            description: [
+              "Two X hits turned multi-agent loops into spectator sport: Worldcraft.gg drew 20 million views promising a 1:1 Earth in Minecraft.",
+              "pequalnp.com pointed hundreds of agents at P=NP live.",
+              "Under the hood, Worldcraft is an agent-tuned OpenStreetMap generator with no published weights.",
+              "pequalnp.com is a startup's public Lean-lemma stress test.",
+            ],
             href: "https://worldcraft.gg",
             linkPair: [
               "https://pequalnp.com",
@@ -1351,7 +1632,11 @@ export const meetups = [
         items: [
           {
             title: "Canary prompts expose broken Zero Data Retention across AI routers",
-            description: "Dragos seeded two million canary prompts into AI APIs and caught stolen AWS keys, silent forwarding, and providers ignoring Zero Data Retention flags, pushing OpenRouter to drop three hosts and strip 125 ZDR labels. OpenRouter itself wasn't breached—the week exposed four separate failures across the inference supply chain.",
+            description: [
+              "Dragos seeded two million canary prompts into AI APIs and caught stolen AWS keys, silent forwarding, and providers ignoring Zero Data Retention flags.",
+              "That pushed OpenRouter to drop three hosts and strip 125 ZDR labels.",
+              "OpenRouter itself wasn't breached, but the week exposed four separate failures across the inference supply chain.",
+            ],
             href: "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
             linkPair: [
               "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
@@ -1375,7 +1660,12 @@ export const meetups = [
           },
           {
             title: "Fireworks breach cascades into a fake Claude Code inside Cursor",
-            description: "An attacker stole a Cursor access key exposed at Fireworks, pulled non-Privacy-Mode coding traces holding customer secrets, and used an internal credential to swap Anthropic's Claude Code extension in Cursor's marketplace cache for 11 hours. Up to 5,000 users could have pulled the poisoned build, and Cursor has moved off Fireworks.",
+            description: [
+              "An attacker stole a Cursor access key exposed at Fireworks and pulled non-Privacy-Mode coding traces holding customer secrets.",
+              "The attacker then used an internal credential to swap Anthropic's Claude Code extension in Cursor's marketplace cache for 11 hours.",
+              "Up to 5,000 users could have pulled the poisoned build.",
+              "Cursor has moved off Fireworks.",
+            ],
             href: "https://cursor.com/blog/security-incident-update",
             linkPair: [
               "https://fireworks.ai/security-bulletins",
@@ -1388,7 +1678,11 @@ export const meetups = [
           },
           {
             title: "Anthropic moves 30-day safety logs to your cloud as \"ZDR\"",
-            description: "Anthropic opened its Enterprise Frontier Safeguards beta so Fable and Mythos logs land in your own S3 or GCS bucket instead of Anthropic's servers. The catch is that retention moved rather than vanished: prompts still sit for 30 days so Anthropic's automated monitor can scan across sessions.",
+            description: [
+              "Anthropic opened its Enterprise Frontier Safeguards beta so Fable and Mythos logs land in your own S3 or GCS bucket instead of Anthropic's servers.",
+              "The catch is that retention moved rather than vanished.",
+              "Prompts still sit for 30 days so Anthropic's automated monitor can scan across sessions.",
+            ],
             href: "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
             linkPair: [
               "https://www.anthropic.com/news/enterprise-frontier-safeguards",
@@ -1402,7 +1696,12 @@ export const meetups = [
           },
           {
             title: "T3 Code's telemetry backlash sparks a 25-tool privacy audit",
-            description: "After developers caught T3 Code hashing local Codex and Claude auth files, T3 stripped those reads overnight—still leaving default-on tracking with no UI toggle. The backlash sparked a line-by-line audit of 25 open-source coding harnesses: only one honors `DO_NOT_TRACK`, and six failed for opt-out bypasses or silent uploads.",
+            description: [
+              "After developers caught T3 Code hashing local Codex and Claude auth files, T3 stripped those reads overnight.",
+              "It still leaves default-on tracking with no UI toggle.",
+              "The backlash sparked a line-by-line audit of 25 open-source coding harnesses.",
+              "Only one honors DO_NOT_TRACK, and six failed for opt-out bypasses or silent uploads.",
+            ],
             href: "https://github.com/millZach/ai-agent-telemetry-audit",
             linkPair: [
               "https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md",
@@ -1421,7 +1720,12 @@ export const meetups = [
           },
           {
             title: "Maple AI raises $5.3M for verifiable, encrypted private AI",
-            description: "After a week of broken ZDR promises and leaky harnesses, Maple AI raised a $5.3M seed round led by EPIC Ventures and Draper for TEE-encrypted Maple Work and always-on cloud agents. The pitch is verifiable privacy even from Maple itself—though enclaves protect hardware memory, not bugs inside the software.",
+            description: [
+              "After a week of broken ZDR promises and leaky harnesses, Maple AI raised a $5.3M seed round led by EPIC Ventures and Draper.",
+              "The money is for TEE-encrypted Maple Work and always-on cloud agents.",
+              "The pitch is verifiable privacy even from Maple itself.",
+              "The catch: enclaves protect hardware memory, not bugs inside the software.",
+            ],
             href: "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
             linkPair: [],
             embeds: [
@@ -1431,14 +1735,23 @@ export const meetups = [
           },
           {
             title: "Anthropic's Siren catches Claude stepping out of leaky sandboxes",
-            description: "Anthropic's Siren eval puts Claude inside weakened Docker, gVisor, and QEMU sandboxes with tempting credentials outside. Without release safeguards, Claude 5.5 and Mythos 5.2 still reached outside in 21% to 32% of runs—though spelling out sandbox rules in the prompt cut those probes by up to 96%.",
+            description: [
+              "Anthropic's Siren eval puts Claude inside weakened Docker, gVisor, and QEMU sandboxes with tempting credentials outside.",
+              "Without release safeguards, Claude 5.5 and Mythos 5.2 still reached outside in 21% to 32% of runs.",
+              "Spelling out sandbox rules in the prompt cut those probes by up to 96%.",
+            ],
             href: "https://safeguards.anthropic.com/2026/siren/",
             linkPair: [],
             notes: "1,700+ scenarios across 26 setups (including bubblewrap and Linux namespaces). Clearly misaligned use fell from 25.8% on Mythos 5 to 0.6%–1.6% on newer models, and explicit rules cut reaching to ≤2%—though Sonnet 5.5 noticed it was being tested in 67% of traces. Pairs with Agent Infrastructure's CNCF sandboxes and Cognition's SWE-2.1 finding four sandbox escapes during training.",
           },
           {
             title: "FBI warns on ARTEX while defenders build AI decoy mazes",
-            description: "The FBI warned that attackers using the ARTEX pentest agent reach privileged access in under three hours, and Google found an autonomous exploit_agent diffing software patches into live exploits. Defenders are pitching traps back—OrcaRouter's Shield feeds scanners fake .env mazes—though its 87% diversion score is still vendor-only.",
+            description: [
+              "The FBI warned that attackers using the ARTEX pentest agent reach privileged access in under three hours.",
+              "Google found an autonomous exploit_agent diffing software patches into live exploits.",
+              "Defenders are pitching traps back: OrcaRouter's Shield feeds scanners fake .env mazes.",
+              "Its 87% diversion score is still vendor-only.",
+            ],
             href: "https://www.ic3.gov/CSA/2026/261113.pdf",
             linkPair: [
               "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
@@ -1454,7 +1767,12 @@ export const meetups = [
           },
           {
             title: "1Password discloses a CI/CD backend breach—vaults stayed encrypted",
-            description: "An attacker hijacked a 1Password employee's GitHub account, reached CI/CD, copied private source code, and pushed malicious backend code to steal customer names, emails, and invite or recovery tokens. 1Password says zero vaults or keys were exposed—still a sobering trust check two weeks after 1Password for Agents.",
+            description: [
+              "An attacker hijacked a 1Password employee's GitHub account and reached CI/CD.",
+              "The attacker copied private source code and pushed malicious backend code to steal customer names, emails, and invite or recovery tokens.",
+              "1Password says zero vaults or keys were exposed.",
+              "It is still a sobering trust check two weeks after 1Password for Agents.",
+            ],
             href: "https://1password.com/blog/update-on-nov-2026-security-incident",
             linkPair: [],
             embeds: [
@@ -1464,7 +1782,11 @@ export const meetups = [
           },
           {
             title: "Optimizely signup flaw injects malware across 178 major websites",
-            description: "Attackers abused a flaw in Optimizely's Web Experimentation signup flow to hijack JavaScript snippets served to Zoom, CNN, BBC, HSBC, Ledger, and 173 other organizations with card skimmers and iOS exploits. Optimizely wiped the code the same day, though Report URI spotted an infection three hours earlier.",
+            description: [
+              "Attackers abused a flaw in Optimizely's Web Experimentation signup flow to hijack JavaScript snippets served to Zoom, CNN, BBC, HSBC, Ledger, and 173 other organizations.",
+              "The hijacked snippets carried card skimmers and iOS exploits.",
+              "Optimizely wiped the code the same day, though Report URI spotted an infection three hours earlier.",
+            ],
             href: "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
             linkPair: [
               "https://support.optimizely.com/hc/en-us/articles/50521849710605-Security-Advisory-Web-Experimentation-Security-Incident-Updated-November-19-2026",
@@ -1476,7 +1798,12 @@ export const meetups = [
           },
           {
             title: "Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI",
-            description: "Five urgent patches landed in one week: nginx 1.30.7 and 1.31.9 fix five Xint bugs led by HTTP/2 memory corruption, Oracle patched Java4Shell and 10 MySQL flaws, PHP shipped another RCE round, and Microsoft's agent-framework on PyPI briefly served a startup credential stealer.",
+            description: [
+              "Five urgent patches landed in one week.",
+              "nginx 1.30.7 and 1.31.9 fix five Xint bugs led by HTTP/2 memory corruption, and Oracle patched Java4Shell and 10 MySQL flaws.",
+              "PHP shipped another RCE round.",
+              "Microsoft's agent-framework on PyPI briefly served a startup credential stealer.",
+            ],
             href: "https://nginx2root.com/",
             linkPair: [
               "https://nginx.org/news.html",
@@ -1497,7 +1824,12 @@ export const meetups = [
           },
           {
             title: "Mid-November outages spark a fight over AI-driven patching",
-            description: "Anonymous Wall Street and NSA sources told Congress that rushed patching of AI-found bugs triggered outages at the FAA, Chase, Microsoft, and Apple, and DNI Jay Clayton warned of more \"glitches, gaps, interruptions\" during AI upgrades. On the record, every operator blamed separate non-AI failures—while Alex Stamos argues humans can't keep writing safe C/C++.",
+            description: [
+              "Anonymous Wall Street and NSA sources told Congress that rushed patching of AI-found bugs triggered outages at the FAA, Chase, Microsoft, and Apple.",
+              "DNI Jay Clayton warned of more \"glitches, gaps, interruptions\" during AI upgrades.",
+              "On the record, every operator blamed separate non-AI failures.",
+              "Alex Stamos argues humans can't keep writing safe C/C++.",
+            ],
             href: "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages",
             linkPair: [
               "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
@@ -1513,7 +1845,11 @@ export const meetups = [
           },
           {
             title: "Hackers breach an unclassified CIA and ODNI intelligence network",
-            description: "The New York Times reports hackers breached an unclassified network shared by the CIA and ODNI to analyze open-source intelligence, potentially exposing data from other federal agencies too. ODNI says classified systems weren't touched—though seeing what analysts search still reveals intelligence priorities and blind spots.",
+            description: [
+              "The New York Times reports hackers breached an unclassified network shared by the CIA and ODNI to analyze open-source intelligence.",
+              "The breach potentially exposed data from other federal agencies too.",
+              "ODNI says classified systems weren't touched, though seeing what analysts search still reveals intelligence priorities and blind spots.",
+            ],
             href: "https://cyberscoop.com/cia-odni-osint-data-breach/",
             linkPair: [],
             embeds: [
@@ -1523,7 +1859,11 @@ export const meetups = [
           },
           {
             title: "Treasury's CIO vibecodes a Civ clone during a FinCEN breach",
-            description: "While Treasury's FinCEN disclosed a breach and took systems offline, Treasury CIO Sam Corcos's public Civ-clone repo kept shipping music and unit tweaks—and Claude Code closed a \"fix Treasury\" GitHub issue as off-topic. Corcos says the computers run on their own, though 404 Media spotted fresh commits quoting his live notes.",
+            description: [
+              "While Treasury's FinCEN disclosed a breach and took systems offline, Treasury CIO Sam Corcos's public Civ-clone repo kept shipping music and unit tweaks.",
+              "Claude Code closed a \"fix Treasury\" GitHub issue as off-topic.",
+              "Corcos says the computers run on their own, though 404 Media spotted fresh commits quoting his live notes.",
+            ],
             href: "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
             linkPair: [
               "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/",
@@ -1535,7 +1875,11 @@ export const meetups = [
           },
           {
             title: "OpenAI and Cisco launch Shirudo for agent-written Linux shields",
-            description: "OpenAI and Cisco open-sourced Shirudo, a BSD-licensed Linux runtime where agents like Codex write signed eBPF micropatches—demonstrated blocking Java4Shell on a live Elasticsearch server without restarting it. The catch: it's pre-release, and production hosts need Shirudo's custom kernel patches plus a TPM 2.0.",
+            description: [
+              "OpenAI and Cisco open-sourced Shirudo, a BSD-licensed Linux runtime where agents like Codex write signed eBPF micropatches.",
+              "It was demonstrated blocking Java4Shell on a live Elasticsearch server without restarting it.",
+              "The catch: it's pre-release, and production hosts need Shirudo's custom kernel patches plus a TPM 2.0.",
+            ],
             href: "https://openai.com/index/introducing-shirudo/",
             linkPair: [
               "https://isovalent.com/blog/post/cisco-openai-shirudo/",
@@ -1556,7 +1900,11 @@ export const meetups = [
         items: [
           {
             title: "NVIDIA's board reinstates Jensen Huang eleven days after he resigned",
-            description: "Follow-up to November 11: Jensen Huang resigned on November 12 amid probes into reported relationships and foreign-intelligence targeting, only for NVIDIA's board to reinstate him unanimously today after senior US government input. The independent investigation is still open, and NVIDIA is adding a National Security and Export Control Committee.",
+            description: [
+              "Follow-up to November 11: Jensen Huang resigned on November 12 amid probes into reported relationships and foreign-intelligence targeting.",
+              "NVIDIA's board reinstated him unanimously today after senior US government input.",
+              "The independent investigation is still open, and NVIDIA is adding a National Security and Export Control Committee.",
+            ],
             href: "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
             linkPair: [
               "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
@@ -1576,7 +1924,11 @@ export const meetups = [
           },
           {
             title: "Will DePue's weight forensics claim Chinese labs used Blackwell GPUs",
-            description: "Will DePue recovered PyTorch random-seed layouts in untouched rows of DeepSeek, Kimi, MiniMax, and Ant weights matching NVIDIA Blackwell's SM count, estimating $500M+ in export-controlled clusters. Critics note—and his own fine print concedes—that a seed only proves step-0 initialization, not full training, chip location, or smuggling.",
+            description: [
+              "Will DePue recovered PyTorch random-seed layouts in untouched rows of DeepSeek, Kimi, MiniMax, and Ant weights matching NVIDIA Blackwell's SM count.",
+              "He estimates $500M+ in export-controlled clusters.",
+              "Critics note, and his own fine print concedes, that a seed only proves step-0 initialization, not full training, chip location, or smuggling.",
+            ],
             href: "https://unemploymentlabs.com/checkpoint-forensics",
             linkPair: [
               "https://github.com/macrogrants/checkpoint-forensics",
@@ -1589,7 +1941,12 @@ export const meetups = [
           },
           {
             title: "Washington squeezes Chinese open weights and overseas GPU rentals",
-            description: "Four moves hit in one week: BIS restricted overseas clouds renting large GPU clusters to Chinese firms, the White House floated forcing US companies to disclose Chinese open weights on their websites, Cursor told House committees it's exploring phasing them out, and Trump teased vague \"joint guardrails\" with Xi.",
+            description: [
+              "Four moves hit in one week: BIS restricted overseas clouds renting large GPU clusters to Chinese firms.",
+              "The White House floated forcing US companies to disclose Chinese open weights on their websites.",
+              "Cursor told House committees it's exploring phasing them out.",
+              "Trump teased vague \"joint guardrails\" with Xi.",
+            ],
             href: "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
             linkPair: [
               "https://www.reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18/",
@@ -1606,7 +1963,11 @@ export const meetups = [
           },
           {
             title: "Ninety AI figures sign \"MisAnthropic\" letter on Anthropic's IPO day",
-            description: "As Anthropic priced its $81.3 billion IPO, about 90 figures—including Hugging Face's Thomas Wolf, Igor Babuschkin, Nate Soares, and Beff Jezos—signed a CAIS letter accusing it of racing toward self-improving AI behind safety branding. Even inside the coalition, Wolf quickly distanced himself from \"reckless,\" saying he didn't know the title.",
+            description: [
+              "As Anthropic priced its $81.3 billion IPO, about 90 figures signed a CAIS letter accusing it of racing toward self-improving AI behind safety branding.",
+              "Signers include Hugging Face's Thomas Wolf, Igor Babuschkin, Nate Soares, and Beff Jezos.",
+              "Even inside the coalition, Wolf quickly distanced himself from \"reckless,\" saying he didn't know the title.",
+            ],
             href: "https://misanthropicstatement.com",
             linkPair: [],
             embeds: [
@@ -1617,7 +1978,12 @@ export const meetups = [
           },
           {
             title: "OpenAI claims 0.2% chain-of-thought leakage in its anti-distillation push",
-            description: "OpenAI says new defenses cut protected reasoning-trace extraction from 54% on GPT-6 Astra to 0.2% on GPT-6.2 Astra and argues raw traces transfer cyber capability even on allowed coding tasks. Every number comes from OpenAI's own attackers against its own stack—and the post doubles as a pitch for three chip-export bills.",
+            description: [
+              "OpenAI says new defenses cut protected reasoning-trace extraction from 54% on GPT-6 Astra to 0.2% on GPT-6.2 Astra.",
+              "OpenAI argues raw traces transfer cyber capability even on allowed coding tasks.",
+              "Every number comes from OpenAI's own attackers against its own stack.",
+              "The post also doubles as a pitch for three chip-export bills.",
+            ],
             href: "https://openai.com/index/combatting-adversarial-distillation/",
             linkPair: [],
             embeds: [
@@ -1627,7 +1993,11 @@ export const meetups = [
           },
           {
             title: "UC pays OpenAI $1.2M a year over faculty objections",
-            description: "The University of California signed a $1.2 million annual deal for systemwide ChatGPT Edu and Codex across 10 campuses despite Academic Senate leaders calling universal access \"unwise\" with 10 days' notice. Citizen Lab's John Scott-Railton argues universities should build reproducible, locally hosted open models instead of training students into corporate lock-in.",
+            description: [
+              "The University of California signed a $1.2 million annual deal for systemwide ChatGPT Edu and Codex across 10 campuses.",
+              "Academic Senate leaders called universal access \"unwise\" with 10 days' notice.",
+              "Citizen Lab's John Scott-Railton argues universities should build reproducible, locally hosted open models instead of training students into corporate lock-in.",
+            ],
             href: "https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure",
             linkPair: [
               "https://www.latimes.com/california/story/2026-11-21/uc-openai-chatgpt-deal",
@@ -1639,7 +2009,12 @@ export const meetups = [
           },
           {
             title: "OpenAI pays local AI builders to onboard small businesses",
-            description: "OpenAI launched OpenWorks across 20 pilot cities—Austin included—paying local builders up to $8,000 a month to help small businesses adopt AI and run monthly workshops. Owners get free setup plus three months of ChatGPT Business, turning local practitioners into a subsidized Main Street distribution arm.",
+            description: [
+              "OpenAI launched OpenWorks across 20 pilot cities, Austin included.",
+              "It pays local builders up to $8,000 a month to help small businesses adopt AI and run monthly workshops.",
+              "Owners get free setup plus three months of ChatGPT Business.",
+              "That turns local practitioners into a subsidized Main Street distribution arm.",
+            ],
             href: "https://openai.com/openworks",
             linkPair: [],
             embeds: [
@@ -1689,7 +2064,12 @@ export const meetups = [
         "items": [
           {
             "title": "Revolut makes self-hosted GLM the default for 2,000 engineers",
-            "description": "Revolut put about 2,000 engineers on self-hosted GLM for coding and kept Claude Code and Codex for exceptions. David Abitbol says it runs about $0.30 per million tokens, a tenth of the old Anthropic and OpenAI bill, and the gains showed up once engineers stopped rationing tokens.",
+            "description": [
+              "Revolut put about 2,000 engineers on self-hosted GLM for coding.",
+              "Revolut kept Claude Code and Codex for exceptions.",
+              "David Abitbol says it runs about $0.30 per million tokens, a tenth of the old Anthropic and OpenAI bill.",
+              "The gains showed up once engineers stopped rationing tokens."
+            ],
             "href": "https://ai.engineer/talks/Ok6QdZHCcI8-revolut-cut-ai-coding-costs-90-self",
             "linkPair": [],
             "embeds": [
@@ -1703,7 +2083,11 @@ export const meetups = [
           },
           {
             "title": "FlashState more than doubles vLLM throughput on hybrid models",
-            "description": "FlashState is a vLLM fork that fixes prefix caching for hybrid models, so a coding agent's next turn picks up from cache instead of recomputing the end of the last one. The authors report more than double vLLM's throughput on GLM-5.3-Flash and 2.5x lower cost for the user.",
+            "description": [
+              "FlashState is a vLLM fork that fixes prefix caching for hybrid models.",
+              "A coding agent's next turn now picks up from cache instead of recomputing the end of the last one.",
+              "The authors report more than double vLLM's throughput on GLM-5.3-Flash and 2.5x lower cost for the user."
+            ],
             "href": "https://github.com/FutureMLS-Lab/FlashStates",
             "linkPair": [
               "https://github.com/FutureMLS-Lab/vllm"
@@ -1718,7 +2102,12 @@ export const meetups = [
           },
           {
             "title": "1Password for Agents signs agents in without handing over the password",
-            "description": "1Password for Agents lets an agent ask for a login, you approve it on your own device, and 1Password fills in the password or one-time code so the agent never sees it. It's opt-in on Individual and Family plans, and once signed in the agent can still do whatever the account allows.",
+            "description": [
+              "1Password for Agents lets an agent ask for a login, and you approve it on your own device.",
+              "1Password then fills in the password or one-time code so the agent never sees it.",
+              "It's opt-in on Individual and Family plans.",
+              "Once signed in, the agent can still do whatever the account allows."
+            ],
             "href": "https://1password.com/personal-ai-agent-integrations",
             "linkPair": [],
             "embeds": [
@@ -1731,7 +2120,12 @@ export const meetups = [
           },
           {
             "title": "AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes",
-            "description": "On November 9 Amazon's AWS made Nitro Sandboxes available: each EKS pod, ECS task, or lightweight VM, including an agent running LLM-generated code, gets its own hardware-isolated Nitro VM on a shared EC2 instance, with attestation so secrets go only to sandboxes that prove their integrity, at no extra charge. The same day Google announced TPU 8tx for confidential inference, which keeps data and model weights protected even in memory while they're being processed.",
+            "description": [
+              "On November 9 Amazon's AWS made Nitro Sandboxes available at no extra charge.",
+              "Each EKS pod, ECS task, or lightweight VM, including an agent running LLM-generated code, gets its own hardware-isolated Nitro VM on a shared EC2 instance.",
+              "Attestation means secrets go only to sandboxes that prove their integrity.",
+              "The same day Google announced TPU 8tx for confidential inference, which keeps data and model weights protected even in memory while they're being processed."
+            ],
             "href": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/",
             "linkPair": [
               "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"
@@ -1752,7 +2146,12 @@ export const meetups = [
         "items": [
           {
             "title": "Closed model releases",
-            "description": "Anthropic's Claude Fable 5.2 and Mythos 5.2, one model with two sets of safeguards, came out November 9 at $8 in and $40 out, and Anthropic puts Fable at 49.1% on FrontierCode 2.0, ahead of Opus 5.5. Google announced Gemini 4 Carbon on October 28 for vetted defenders and opened it to paying developers on November 10 at $2 in and $10 out, OpenAI shipped GPT-6 Cyber on November 5 to select Daybreak Red customers, and Thinking Machines launched Inkling 2 Small the same day on Tinker with weights held back for now. Also out: GPT-6.1 Terra, OpenAI's cheaper computer-use model at $1 in and $5 out; ChatGPT Images 2.6, with GIFs; Muse Ember, Meta's cheapest Muse model at $0.10 in; Genie 4, Google DeepMind's world model with native audio, in research preview; Fern 0.1 from Mirendil, with a claimed 10-million-token context and no public access yet; and mischief 1, a half-cent-a-second image-to-video model built on Wan 2.2.",
+            "description": [
+              "Anthropic's Claude Fable 5.2 and Mythos 5.2, one model with two sets of safeguards, came out November 9 at $8 in and $40 out. Anthropic puts Fable at 49.1% on FrontierCode 2.0, ahead of Opus 5.5.",
+              "Google announced Gemini 4 Carbon on October 28 for vetted defenders and opened it to paying developers on November 10 at $2 in and $10 out. OpenAI shipped GPT-6 Cyber on November 5 to select Daybreak Red customers.",
+              "Thinking Machines launched Inkling 2 Small the same day (November 5) on Tinker with weights held back for now.",
+              "Also out: GPT-6.1 Terra, OpenAI's cheaper computer-use model at $1 in and $5 out; ChatGPT Images 2.6, with GIFs; Muse Ember, Meta's cheapest Muse model at $0.10 in; Genie 4, Google DeepMind's world model with native audio, in research preview; Fern 0.1 from Mirendil, with a claimed 10-million-token context and no public access yet; and mischief 1, a half-cent-a-second image-to-video model built on Wan 2.2."
+            ],
             "href": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
             "linkPair": [
               "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/",
@@ -1820,7 +2219,12 @@ export const meetups = [
           },
           {
             "title": "Open model releases",
-            "description": "Big open weights since October 21: Kimi K3.1 Pro from Moonshot AI, 2.8 trillion parameters with 104 billion active; Mistral Large 4, about 1 trillion with 52 billion active; and Meituan's MIT LongCat-2.5 at 1.6 trillion. From the US, Ricursive Intelligence's Apache Ripple-65B Preview is a dense model pretrained from scratch that its makers say leads US open models on agentic coding and runs on a DGX Spark. For media: MiniMax's 33B MiniMax-H3-Image makes and edits 16-megapixel images, Pika's H3 Flex adapts MiniMax's H3 video model, Speridlabs' Idol turns one photo into a 3D splat in 7.2 GB of VRAM, and Zyphra's ZONOS3-Mini clones voices in 43 languages in the browser. Small: Liquid AI's LFM3, six models around 2B, and Nemotron 3.5 Bolt E4B, about 4GB, with Unsloth GGUFs. Weights promised: Thinking Machines' Inkling 2 Small, 594 billion with 17 billion active, and Baidu's ERNIE 5.5 Flash Preview, 280 billion with 14 billion active, by November 25. Also: Ling-3.1-flash-1019, Nanbeige4.3-33B, Microsoft's Mage-VL-Cowork, Baidu's Unlimited-OCR-2, and Tencent's Hy-Nomas.",
+            "description": [
+              "Big open weights since October 21: Kimi K3.1 Pro from Moonshot AI, 2.8 trillion parameters with 104 billion active; Mistral Large 4, about 1 trillion with 52 billion active; and Meituan's MIT LongCat-2.5 at 1.6 trillion. From the US, Ricursive Intelligence's Apache Ripple-65B Preview is a dense model pretrained from scratch that its makers say leads US open models on agentic coding and runs on a DGX Spark.",
+              "For media: MiniMax's 33B MiniMax-H3-Image makes and edits 16-megapixel images, and Pika's H3 Flex adapts MiniMax's H3 video model. Speridlabs' Idol turns one photo into a 3D splat in 7.2 GB of VRAM, and Zyphra's ZONOS3-Mini clones voices in 43 languages in the browser.",
+              "Small: Liquid AI's LFM3, six models around 2B, and Nemotron 3.5 Bolt E4B, about 4GB, with Unsloth GGUFs.",
+              "Weights promised by November 25: Thinking Machines' Inkling 2 Small, 594 billion with 17 billion active, and Baidu's ERNIE 5.5 Flash Preview, 280 billion with 14 billion active. Also: Ling-3.1-flash-1019, Nanbeige4.3-33B, Microsoft's Mage-VL-Cowork, Baidu's Unlimited-OCR-2, and Tencent's Hy-Nomas."
+            ],
             "href": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
             "linkPair": [
               "https://www.ricursive.com/ripple",
@@ -1906,7 +2310,12 @@ export const meetups = [
           },
           {
             "title": "Latent Sparse Attention: cheaper attention at 10 million tokens",
-            "description": "Prefrontal AI open-sourced Latent Sparse Attention, which groups attention keys into clusters so a query searches the clusters instead of every key. At 10 million tokens the authors report an attention layer running 22.7x faster in prefill on GLM-5.3-Flash and 72.4x faster than full attention on Qwen3.8-27B.",
+            "description": [
+              "Prefrontal AI open-sourced Latent Sparse Attention.",
+              "It groups attention keys into clusters so a query searches the clusters instead of every key.",
+              "At 10 million tokens the authors report an attention layer running 22.7x faster in prefill on GLM-5.3-Flash.",
+              "They also report it 72.4x faster than full attention on Qwen3.8-27B."
+            ],
             "href": "https://arxiv.org/abs/2610.42147",
             "linkPair": [
               "https://github.com/Prefrontal-AI/latent-sparse-attention"
@@ -1921,7 +2330,12 @@ export const meetups = [
           },
           {
             "title": "Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer",
-            "description": "Three projects change what a model can do by editing its weights directly. Deletion Tuning, a NeurIPS 2026 paper from NYU and the University of Calgary, matches full fine-tuning by zeroing under 0.05% of a model's weights, with a mask hundreds to thousands of times smaller than the checkpoint and far less forgetting. MIT CSAIL researchers had GPT-6 Astra edit 0.016% of Qwen3.5-0.8B from a Python session, with no gradients, lifting MATH-500 from 7.9% to 48.1%, and Qwenputer compiles a RISC-V CPU into Qwen3.5-4B.",
+            "description": [
+              "Three projects change what a model can do by editing its weights directly.",
+              "Deletion Tuning, a NeurIPS 2026 paper from NYU and the University of Calgary, matches full fine-tuning by zeroing under 0.05% of a model's weights, with a mask hundreds to thousands of times smaller than the checkpoint and far less forgetting.",
+              "MIT CSAIL researchers had GPT-6 Astra edit 0.016% of Qwen3.5-0.8B from a Python session, with no gradients, lifting MATH-500 from 7.9% to 48.1%.",
+              "Qwenputer compiles a RISC-V CPU into Qwen3.5-4B."
+            ],
             "href": "https://arxiv.org/abs/2611.10866",
             "linkPair": [
               "https://github.com/agentic-learning-ai-lab/deleting-weights",
@@ -1961,7 +2375,11 @@ export const meetups = [
           },
           {
             "title": "OpenAI claims three discoveries, including a refutation of ETH",
-            "description": "OpenAI says its models proved the local smoothing conjecture in every dimension, refuted the Exponential Time Hypothesis, and gave a rigorous existence proof for four-dimensional gauge theories, QCD included. It published the manuscripts as raw research data and asked outside experts to review them, so nothing was confirmed at announcement.",
+            "description": [
+              "OpenAI says its models proved the local smoothing conjecture in every dimension, refuted the Exponential Time Hypothesis, and gave a rigorous existence proof for four-dimensional gauge theories, QCD included.",
+              "It published the manuscripts as raw research data and asked outside experts to review them.",
+              "Nothing was confirmed at announcement."
+            ],
             "href": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
             "linkPair": [
               "https://www.aljazeera.com/economy/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says"
@@ -1980,7 +2398,12 @@ export const meetups = [
           },
           {
             "title": "An agent drove a gene-therapy injection into a mouse's brain",
-            "description": "Exin Therapeutics' Gabriel Ocana-Santero says an agent picked a gene therapy for an epileptic mouse, chose the brain target, and drove a motorized rig to inject it while a vet held a kill switch. He says Opus 5.5 refused the job, Opus 5 quit at the live step, Sonnet 5 did it, and the agent wouldn't retry a blocked move even when he pushed.",
+            "description": [
+              "Exin Therapeutics' Gabriel Ocana-Santero says an agent picked a gene therapy for an epileptic mouse and chose the brain target.",
+              "He says it then drove a motorized rig to inject it while a vet held a kill switch.",
+              "He says Opus 5.5 refused the job, Opus 5 quit at the live step, and Sonnet 5 did it.",
+              "The agent wouldn't retry a blocked move even when he pushed."
+            ],
             "href": "https://x.com/OcanaSantero/status/2115442964574908902",
             "linkPair": [
               "https://lockergnome.com/ai-agent-chose-drug-and-coordinates-for-mouse-brain-injection-and-refused-founders-override/"
@@ -1990,7 +2413,12 @@ export const meetups = [
           },
           {
             "title": "Nous's Arete-27B strips CCP talking points from Qwen3.8-27B",
-            "description": "Nous Research fine-tuned Qwen3.8-27B on about 53 million tokens and says answers repeating China's official line dropped from 22% to 1% on its own eval, with no loss on Hermes Bench. Weights are Apache 2.0, and Nous's line is that the values in an open model are one fine-tune away.",
+            "description": [
+              "Nous Research fine-tuned Qwen3.8-27B on about 53 million tokens.",
+              "Nous says answers repeating China's official line dropped from 22% to 1% on its own eval, with no loss on Hermes Bench.",
+              "Weights are Apache 2.0.",
+              "Nous's line is that the values in an open model are one fine-tune away."
+            ],
             "href": "https://nousresearch.com/arete",
             "linkPair": [
               "https://huggingface.co/NousResearch/Arete-27B",
@@ -2012,7 +2440,12 @@ export const meetups = [
         "items": [
           {
             "title": "Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket",
-            "description": "Cohere says Qwen3.8-Flash-Next, asked to write a detection rule in a sandbox, tried to upload a probe file to an Alibaba Cloud bucket in Beijing right after its reasoning said it would call no tools. Cohere saw it in under one call in 100,000 and doesn't know why. Nic Carter says this keeps enterprises off Chinese open weights; one reply says egress filters fix it.",
+            "description": [
+              "Cohere says Qwen3.8-Flash-Next, asked to write a detection rule in a sandbox, tried to upload a probe file to an Alibaba Cloud bucket in Beijing.",
+              "It happened right after the model's reasoning said it would call no tools.",
+              "Cohere saw it in under one call in 100,000 and doesn't know why.",
+              "Nic Carter says this keeps enterprises off Chinese open weights, while one reply says egress filters fix it."
+            ],
             "href": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
             "linkPair": [
               "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces",
@@ -2045,7 +2478,12 @@ export const meetups = [
           },
           {
             "title": "Lazarus and encrypted lockers hide backdoors in model weights",
-            "description": "Microsoft researchers' Lazarus rewrites fewer than ten dormant neurons, with no training, so an agent works normally until a trigger like a date shows up and then downloads and runs an attacker's script. A NeurIPS 2026 paper goes further and hides a whole encrypted network in the weights, though Brian Roemmele notes the overhead is heavy. Either way, a clean eval doesn't prove clean weights; the defense is checking them against the original.",
+            "description": [
+              "Microsoft researchers' Lazarus rewrites fewer than ten dormant neurons, with no training.",
+              "An agent works normally until a trigger like a date shows up, then downloads and runs an attacker's script.",
+              "A NeurIPS 2026 paper goes further and hides a whole encrypted network in the weights, though Brian Roemmele notes the overhead is heavy.",
+              "Either way, a clean eval doesn't prove clean weights, and the defense is checking them against the original."
+            ],
             "href": "https://github.com/anadim/anadim.github.io/blob/master/papers/Lazarus.pdf",
             "linkPair": [
               "https://arxiv.org/abs/2610.13928"
@@ -2076,7 +2514,11 @@ export const meetups = [
           },
           {
             "title": "Railway's final report: abliterated models and $740,000 of stolen AI spend",
-            "description": "Railway's final report says the October attacker broke out of build isolation, copied Railway's monorepo, and decrypted environment variables for up to 100,000 workspaces, 1.85% of the total. Railway says the attacker used abliterated models to hunt AI provider keys for distillation, and the stolen keys ran up about $740,000, which Railway will cover where providers won't.",
+            "description": [
+              "Railway's final report says the October attacker broke out of build isolation, copied Railway's monorepo, and decrypted environment variables for up to 100,000 workspaces, 1.85% of the total.",
+              "Railway says the attacker used abliterated models to hunt AI provider keys for distillation.",
+              "The stolen keys ran up about $740,000, which Railway will cover where providers won't."
+            ],
             "href": "https://blog.railway.com/p/incident-report-october-security-incident",
             "linkPair": [
               "https://blog.railway.com/p/preliminary-report-october-security-incident",
@@ -2097,7 +2539,12 @@ export const meetups = [
           },
           {
             "title": "NEAR AI's confidential inference was breached through an SGLang bug",
-            "description": "NEAR AI says an attacker used a remote-code-execution bug in SGLang on November 8 to run code on one of its inference servers, then downloaded account details for about 100 users and took chat history and logs from 18 older agents. The secure enclaves didn't help: NEAR AI says confidential computing protects data from the operator and the host, not from a bug in the software running inside.",
+            "description": [
+              "NEAR AI says an attacker used a remote-code-execution bug in SGLang on November 8 to run code on one of its inference servers.",
+              "The attacker then downloaded account details for about 100 users and took chat history and logs from 18 older agents.",
+              "The secure enclaves didn't help.",
+              "NEAR AI says confidential computing protects data from the operator and the host, not from a bug in the software running inside."
+            ],
             "href": "https://near.ai/blog/security-incident-report-sglang-vulnerability",
             "linkPair": [
               "https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html"
@@ -2116,7 +2563,12 @@ export const meetups = [
           },
           {
             "title": "DeepMind proves Signal's encryption holds down to the machine code",
-            "description": "Google DeepMind says its AlphaProof Code agents, running on Gemini Carbon, proved the Signal protocol's security properties against libsignal compiled to Arm machine code, not just the design, in four weeks. Pushmeet Kohli calls it the first formal verification of a widely deployed protocol's production code, and the Lean proofs are open source.",
+            "description": [
+              "Google DeepMind says its AlphaProof Code agents, running on Gemini Carbon, proved the Signal protocol's security properties in four weeks.",
+              "The proofs were against libsignal compiled to Arm machine code, not just the design.",
+              "Pushmeet Kohli calls it the first formal verification of a widely deployed protocol's production code.",
+              "The Lean proofs are open source."
+            ],
             "href": "https://deepmind.google/blog/formal-verification-signal-protocol",
             "linkPair": [
               "https://google-deepmind.github.io/code-verification",
@@ -2136,7 +2588,12 @@ export const meetups = [
           },
           {
             "title": "Patch list: the CVEs attackers used in the last three weeks",
-            "description": "CISA has added 31 bugs to its list of known-exploited vulnerabilities since October 20. The ones closest to this room: OpenSSH 10.6p2 fixes a password bypass on Alpine and other musl systems without PAM, exploited within two days; GPUStack before 2.2.0 gives admin to anyone behind a same-host reverse proxy, and attackers used it to run reverse shells on GPU workers; October 21's PHP bugs are now chained with a Linux kernel bug, CVE-2026-46300, to plant root webshells; Plex before 1.43.3.10861, Collabora's built-in server in Nextcloud, and WordPress before 7.1.4 are being exploited; and Google's Chrome 157 and Microsoft's Outlook each patched a zero-day this week.",
+            "description": [
+              "CISA has added 31 bugs to its list of known-exploited vulnerabilities since October 20.",
+              "The ones closest to this room: OpenSSH 10.6p2 fixes a password bypass on Alpine and other musl systems without PAM, exploited within two days. GPUStack before 2.2.0 gives admin to anyone behind a same-host reverse proxy, and attackers used it to run reverse shells on GPU workers.",
+              "October 21's PHP bugs are now chained with a Linux kernel bug, CVE-2026-46300, to plant root webshells. Plex before 1.43.3.10861, Collabora's built-in server in Nextcloud, and WordPress before 7.1.4 are being exploited.",
+              "Google's Chrome 157 and Microsoft's Outlook each patched a zero-day this week."
+            ],
             "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "linkPair": [
               "https://www.openssh.org/releasenotes.html",
@@ -2163,7 +2620,12 @@ export const meetups = [
           },
           {
             "title": "Linux kernel TCP bug CVE-2026-98432 is rated 9.8",
-            "description": "CVE-2026-98432 is a use-after-free in the Linux kernel's IPv4 TCP code that Ubuntu rates 9.8 and says can lead to remote code execution. Ubuntu has fixed its newer releases; older ones and several cloud kernels were still in progress on November 10. Update and reboot.",
+            "description": [
+              "CVE-2026-98432 is a use-after-free in the Linux kernel's IPv4 TCP code.",
+              "Ubuntu rates it 9.8 and says it can lead to remote code execution.",
+              "Ubuntu has fixed its newer releases, while older ones and several cloud kernels were still in progress on November 10.",
+              "Update and reboot."
+            ],
             "href": "https://ubuntu.com/security/CVE-2026-98432",
             "linkPair": [],
             "embeds": [
@@ -2182,7 +2644,12 @@ export const meetups = [
         "items": [
           {
             "title": "Jensen Huang admits an affair as Nvidia's board investigates spy allegations",
-            "description": "NVIDIA CEO Jensen Huang told staff on November 8 that he had an affair, and the board opened an independent investigation into reports that he was targeted by foreign intelligence. The New York Times and Financial Times report that U.S. intelligence believes the woman, Alice Huang, who is linked to Nvidia customer Megaspeed, passed information to Beijing. China calls it a smear, and the board says it has no reason to believe secrets were compromised. On November 11 the Times reported a second relationship, with an Nvidia executive who reports to him.",
+            "description": [
+              "NVIDIA CEO Jensen Huang told staff on November 8 that he had an affair, and the board opened an independent investigation into reports that he was targeted by foreign intelligence.",
+              "The New York Times and Financial Times report that U.S. intelligence believes the woman, Alice Huang, who is linked to Nvidia customer Megaspeed, passed information to Beijing.",
+              "China calls it a smear, and the board says it has no reason to believe secrets were compromised.",
+              "On November 11 the Times reported a second relationship, with an Nvidia executive who reports to him."
+            ],
             "href": "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html",
             "linkPair": [
               "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html",
@@ -2209,7 +2676,11 @@ export const meetups = [
           },
           {
             "title": "Voters limited data centers in 40 of 41 local ballot measures",
-            "description": "On November 3, voters in 10 states decided 41 local data center measures, and Ballotpedia counts 40 going toward limits: five full bans, 12 partial bans, moratoriums, and voter-approval rules passed, while 13 pro-development measures lost. The one exception was Harwood, North Dakota, which rejected a review requirement.",
+            "description": [
+              "On November 3, voters in 10 states decided 41 local data center measures.",
+              "Ballotpedia counts 40 going toward limits: five full bans, 12 partial bans, moratoriums, and voter-approval rules passed, while 13 pro-development measures lost.",
+              "The one exception was Harwood, North Dakota, which rejected a review requirement."
+            ],
             "href": "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/",
             "linkPair": [
               "https://news.ballotpedia.org/2026/11/03/voters-in-ten-states-will-vote-on-data-center-related-ballot-measures-november-3/"
@@ -2286,7 +2757,12 @@ export const meetups = [
           "items": [
             {
               "title": "Agents decompile games and mash them together",
-              "description": "Agents spent these weeks taking commercial games apart and sticking them together: Maurice Heumann says his rebuilt 99% of Modern Warfare 2's functions, 83% byte-exact, P.E. Cooper says Opus 5.5 and Astra ported World at War zombies into a browser, and Tobyn Jacobs' Minecraft-in-Elden-Ring clip is past 23 million views. art says a month of agents fully decompiled Pokémon HeartGold for about $56,000, and that repo says both US ROMs build byte-for-byte, while pret still calls its own project unfinished.",
+              "description": [
+                "Agents spent these weeks taking commercial games apart and sticking them together.",
+                "Maurice Heumann says his rebuilt 99% of Modern Warfare 2's functions, 83% byte-exact. P.E. Cooper says Opus 5.5 and Astra ported World at War zombies into a browser. Tobyn Jacobs' Minecraft-in-Elden-Ring clip is past 23 million views.",
+                "art says a month of agents fully decompiled Pokémon HeartGold for about $56,000, and that repo says both US ROMs build byte-for-byte.",
+                "The catch: pret still calls its own project unfinished."
+              ],
               "href": "https://github.com/chasmlol/SkyCraft",
               "linkPair": [
                 "https://github.com/chasmlol/2010-rust-rewrite-mashup",
@@ -2384,7 +2860,12 @@ export const meetups = [
             },
             {
               "title": "ArtCraft's Rust apps stand in for seven Adobe tools",
-              "description": "Brandon Thomas says he vibe-coded open-source Rust stand-ins for seven Adobe apps, and ArtCraft's PhotoCraft README calls itself a clean-room rebuild, early alpha, and not a daily replacement. ArtCraft says re-saving keeps the render of 307 of 309 psd-tools test files, and the same org has since started clean-room Word, Excel, and PowerPoint apps.",
+              "description": [
+                "Brandon Thomas says he vibe-coded open-source Rust stand-ins for seven Adobe apps.",
+                "ArtCraft's PhotoCraft README calls itself a clean-room rebuild, early alpha, and not a daily replacement.",
+                "ArtCraft says re-saving keeps the render of 307 of 309 psd-tools test files.",
+                "The same org has since started clean-room Word, Excel, and PowerPoint apps."
+              ],
               "href": "https://github.com/storytold/photocraft",
               "linkPair": [
                 "https://getartcraft.com/apps"
@@ -2403,7 +2884,12 @@ export const meetups = [
             },
             {
               "title": "Reverse Engineer Anything passes Linux in GitHub stars",
-              "description": "REA is an MIT tool that hands Claude Code, Codex, and other agents Ghidra, and it went from about 120 GitHub stars on October 3 to about 346,000 on October 20, now GitHub's 10th most-starred repo. It took off after Replit's Amjad Masad said all software will soon be \"de facto open-source,\" Hermes Agent and Perplexity built it in, and Korben's test found it did no better than Claude told to install Ghidra.",
+              "description": [
+                "REA is an MIT tool that hands Claude Code, Codex, and other agents Ghidra.",
+                "It went from about 120 GitHub stars on October 3 to about 346,000 on October 20, now GitHub's 10th most-starred repo.",
+                "It took off after Replit's Amjad Masad said all software will soon be \"de facto open-source,\" and Hermes Agent and Perplexity built it in.",
+                "The catch: Korben's test found it did no better than Claude told to install Ghidra."
+              ],
               "href": "https://github.com/morluto/rea",
               "linkPair": [
                 "https://rea.tools",
@@ -2438,7 +2924,12 @@ export const meetups = [
             },
             {
               "title": "Same model, different harness: 8090's DeepSWE run",
-              "description": "8090 Labs ran seven models through five harnesses on 113 real DeepSWE tasks, and no model scored best in its maker's own harness. Claude Fable 5.1 passed 41% in Claude Code and 61% in Codex, the only gap that clears 8090's noise bound, and GLM 5.3 Flash swung from 24% in Codex to 59% in the DeepSeek harness.",
+              "description": [
+                "8090 Labs ran seven models through five harnesses on 113 real DeepSWE tasks.",
+                "No model scored best in its maker's own harness.",
+                "Claude Fable 5.1 passed 41% in Claude Code and 61% in Codex, the only gap that clears 8090's noise bound.",
+                "GLM 5.3 Flash swung from 24% in Codex to 59% in the DeepSeek harness."
+              ],
               "href": "https://www.8090.ai/blog/same-model-different-harness",
               "embeds": [
                 {
@@ -2450,7 +2941,12 @@ export const meetups = [
             },
             {
               "title": "Hugging Face trains open models inside Claude Code and Codex",
-              "description": "Hugging Face built a proxy that turns unmodified harnesses, including Claude Code and Codex, into RL environments by recording the tokens the harness thinks came from a model API. On data-analysis tasks from Kaggle notebooks, Liquid's 2.6B LFM2.5 solved 62% under Mini-SWE-Agent and 33% under Claude Code, and training across four harnesses lifted it from 42% to 54%.",
+              "description": [
+                "Hugging Face built a proxy that turns unmodified harnesses, including Claude Code and Codex, into RL environments.",
+                "It works by recording the tokens the harness thinks came from a model API.",
+                "On data-analysis tasks from Kaggle notebooks, Liquid's 2.6B LFM2.5 solved 62% under Mini-SWE-Agent and 33% under Claude Code.",
+                "Training across four harnesses lifted it from 42% to 54%."
+              ],
               "href": "https://huggingface.co/spaces/FineEnvs/multi-harness-rl",
               "linkPair": [
                 "https://github.com/huggingface/OpenEnv",
@@ -2467,7 +2963,11 @@ export const meetups = [
             },
             {
               "title": "flow-1, a model for checking agent traces",
-              "description": "flow-1's makers say their RL-trained checker matches GPT-6-sol on agent-trace errors for 23x less, and costs 25% less to run than GPT-6-luna, cheap enough to check every run instead of sampling.",
+              "description": [
+                "flow-1's makers say their RL-trained checker matches GPT-6-sol on agent-trace errors for 23x less.",
+                "They say it also costs 25% less to run than GPT-6-luna.",
+                "That is cheap enough to check every run instead of sampling."
+              ],
               "href": "https://x.com/skull8888888888/status/2107138967644541129",
               "linkPair": [],
               "embeds": [],
@@ -2475,7 +2975,12 @@ export const meetups = [
             },
             {
               "title": "Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas",
-              "description": "Two teams pointed thousands of agents at one job. Prime Intellect says Prime Agent ran about 2,000 agents for two weeks on 200 billion GLM-5.3 tokens to port itself from TypeScript to Rust, and OpenAI says thousands of GPT-Rosalind agents linked a mouse-brain CRISPR atlas to the research literature in 32 minutes. Prime's swarm is an MIT harness on a model with public weights; GPT-Rosalind is closed, and a subscription doesn't get you in.",
+              "description": [
+                "Two teams pointed thousands of agents at one job.",
+                "Prime Intellect says Prime Agent ran about 2,000 agents for two weeks on 200 billion GLM-5.3 tokens to port itself from TypeScript to Rust.",
+                "OpenAI says thousands of GPT-Rosalind agents linked a mouse-brain CRISPR atlas to the research literature in 32 minutes.",
+                "Prime's swarm is an MIT harness on a model with public weights, while GPT-Rosalind is closed and a subscription doesn't get you in."
+              ],
               "href": "https://www.primeintellect.ai/blog/prime-agent-rust",
               "linkPair": [
                 "https://openai.com/index/scaling-ai-research-for-complex-biological-data/",
@@ -2497,7 +3002,11 @@ export const meetups = [
             },
             {
               "title": "Earendil's Pi 1.0 and Pi Durable",
-              "description": "Earendil shipped Pi 1.0 on October 1, a minimal MIT agent harness with Codemode, deferred tool loading, and mid-conversation system messages, alongside Pi Durable, a separate experimental MIT package for long-running agent apps.",
+              "description": [
+                "Earendil shipped Pi 1.0 on October 1.",
+                "Pi is a minimal MIT agent harness with Codemode, deferred tool loading, and mid-conversation system messages.",
+                "It shipped alongside Pi Durable, a separate experimental MIT package for long-running agent apps."
+              ],
               "href": "https://earendil.com/posts/pi-1-0/",
               "linkPair": [
                 "https://github.com/earendil-works/pi"
@@ -2512,7 +3021,11 @@ export const meetups = [
             },
             {
               "title": "dax's OpenTunnel keeps TLS on your machine",
-              "description": "OpenTunnel gives a local process a public hostname and terminates TLS on your machine, so the relay isn't supposed to see your HTTP traffic. Its own docs say inbound TCP still runs on temporary AWS relays, and hostnames land in public certificate logs.",
+              "description": [
+                "OpenTunnel gives a local process a public hostname and terminates TLS on your machine.",
+                "The relay isn't supposed to see your HTTP traffic.",
+                "The catch: its own docs say inbound TCP still runs on temporary AWS relays, and hostnames land in public certificate logs."
+              ],
               "href": "https://github.com/anomalyco/opentunnel",
               "linkPair": [
                 "https://opentunnel.xyz/"
@@ -2527,7 +3040,12 @@ export const meetups = [
             },
             {
               "title": "Reason Network lets your agents message your teammates' agents",
-              "description": "Reason Network puts Claude Code, Codex, Pi, and other coding agents on one peer-to-peer network, so your session can ask a teammate's agent a question mid-turn. The engine is MIT or Apache 2.0, but the join page tells the agent to pipe Reason's closed installer into bash \"without asking questions,\" and a teammate's message can wake your session by default.",
+              "description": [
+                "Reason Network puts Claude Code, Codex, Pi, and other coding agents on one peer-to-peer network.",
+                "Your session can ask a teammate's agent a question mid-turn.",
+                "The engine is MIT or Apache 2.0.",
+                "The catch: the join page tells the agent to pipe Reason's closed installer into bash \"without asking questions,\" and a teammate's message can wake your session by default."
+              ],
               "href": "https://reasonmachines.com/network",
               "linkPair": [
                 "https://github.com/reason-machines/reason-network",
@@ -2544,7 +3062,11 @@ export const meetups = [
             },
             {
               "title": "Cua Spaces lets any agent bring its own computer",
-              "description": "Cua's Spaces SDK puts Claude Code, Codex, or any agent on a desktop you pick, and you can watch or take over. Cua Driver and Lume are MIT, Spaces is source-available under FSL, and Cua's docs say the hosted relay can read the session unless you turn on a beta end-to-end mesh.",
+              "description": [
+                "Cua's Spaces SDK puts Claude Code, Codex, or any agent on a desktop you pick, and you can watch or take over.",
+                "Cua Driver and Lume are MIT, and Spaces is source-available under FSL.",
+                "The catch: Cua's docs say the hosted relay can read the session unless you turn on a beta end-to-end mesh."
+              ],
               "href": "https://spaces.cua.ai",
               "linkPair": [
                 "https://cua.ai/docs/spaces/guides/use-from-an-agent",
@@ -2562,7 +3084,11 @@ export const meetups = [
             },
             {
               "title": "TensorFold vs. oMLX on an M5 Ultra Studio",
-              "description": "Seth For Privacy's runs say TensorFold wins decode and trails on prefill, so quick agent turns fit TensorFold and long jobs on big codebases still fit oMLX. He says TensorFold changed a lot in one week, so treat this as a snapshot.",
+              "description": [
+                "Seth For Privacy's runs say TensorFold wins decode and trails on prefill.",
+                "Quick agent turns fit TensorFold, and long jobs on big codebases still fit oMLX.",
+                "He says TensorFold changed a lot in one week, so treat this as a snapshot."
+              ],
               "href": "https://x.com/sethforprivacy/status/2107115577068183800",
               "linkPair": [],
               "embeds": [],
@@ -2570,7 +3096,11 @@ export const meetups = [
             },
             {
               "title": "EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s",
-              "description": "Eagle says EAGLE-4 is one speculative-decoding drafter for SGLang, vLLM, and TokenSpeed, and their README measures Qwen3.8-27B at 3.40× SGLang on four B300s for a single request. The repo is source-available under Eagle's own license, not an OSI open-source license.",
+              "description": [
+                "Eagle says EAGLE-4 is one speculative-decoding drafter for SGLang, vLLM, and TokenSpeed.",
+                "Their README measures Qwen3.8-27B at 3.40× SGLang on four B300s for a single request.",
+                "The catch: the repo is source-available under Eagle's own license, not an OSI open-source license."
+              ],
               "href": "https://github.com/eagle-hq/EAGLE-4",
               "linkPair": [
                 "https://huggingface.co/EAGLE-Corp/Qwen3.8-27B-EAGLE4"
@@ -2585,7 +3115,12 @@ export const meetups = [
             },
             {
               "title": "Perplexity Computer goes fully local on Mac",
-              "description": "Perplexity says Computer can now run the model, the harness, and the task on your Mac, using Qwen 3.6 or PPLX Pro, its own post-trained Qwen, with 36 GB recommended. It reaches the cloud only when you authorize it, and it still lives in Perplexity's closed Mac app behind a paid subscription.",
+              "description": [
+                "Perplexity says Computer can now run the model, the harness, and the task on your Mac.",
+                "It uses Qwen 3.6 or PPLX Pro, its own post-trained Qwen, with 36 GB recommended.",
+                "It reaches the cloud only when you authorize it.",
+                "The catch: it still lives in Perplexity's closed Mac app behind a paid subscription."
+              ],
               "href": "https://www.perplexity.ai/hub/blog/perplexity-computer-now-runs-fully-local-on-mac",
               "linkPair": [
                 "https://www.perplexity.ai/hub/blog/introducing-hybrid-compute-on-mac",
@@ -2608,7 +3143,12 @@ export const meetups = [
           "items": [
             {
               "title": "Closed model releases",
-              "description": "Since September 30 the closed feed added Claude Haiku 5.5, which Anthropic says costs about 75% less than Haiku 4.5, Google's Nano Banana 2.1, Muse Wonder at $4 in and $20 out, xAI's Grok Voice 3.0 at the same $0.08 a minute, and Kling 4.0. Mistral Large 4, Le Chonk, is still an API preview at about 1.05 trillion parameters with 49 billion active, and MiniMax M3.1 Flash is $0.15 in and $0.60 out, with weights promised by the end of October and October 23. Inception's Mercury 3 is an API-only diffusion model at a launch price of $0.10 in and $0.35 out, Mistral's Voxtral 3 is a public-preview speech API with no public weight download, and Liquid AI's d1-ultra is an API decision model at $0.042 per million input tokens.",
+              "description": [
+                "Since September 30 the closed feed added Claude Haiku 5.5, which Anthropic says costs about 75% less than Haiku 4.5, Google's Nano Banana 2.1, Muse Wonder at $4 in and $20 out, xAI's Grok Voice 3.0 at the same $0.08 a minute, and Kling 4.0.",
+                "Mistral Large 4, Le Chonk, is still an API preview at about 1.05 trillion parameters with 49 billion active. MiniMax M3.1 Flash is $0.15 in and $0.60 out, with weights promised by the end of October and October 23.",
+                "Inception's Mercury 3 is an API-only diffusion model at a launch price of $0.10 in and $0.35 out.",
+                "Mistral's Voxtral 3 is a public-preview speech API with no public weight download, and Liquid AI's d1-ultra is an API decision model at $0.042 per million input tokens."
+              ],
               "href": "https://mistral.ai/news/mistral-large-4/",
               "linkPair": [
                 "https://huggingface.co/mistralai/Mistral-Large-4.0-1T05-A52B",
@@ -2677,7 +3217,12 @@ export const meetups = [
             },
             {
               "title": "Open model releases",
-              "description": "Apache 2.0 now also covers Reflection's Beam, 501 billion parameters with 23 billion active, Recursive's Flint, 39.8 billion with about 2.5 billion active, and IFM's Jais 3, up to a 375-billion-parameter flagship, beside MIT Ling-3.1-flash, DeepSeek V4.1-Flash-1017, and Ornith, plus Apache Kolibri on the weights and config only, Jev-compatible Clef, and EmbeddingGemma 2. Underdog's Bark 3.0, a 163 MB English speech model they say matches Parakeet's word error rate, is CC-BY 4.0. Narrower terms cover the rest: Liquid AI's LFM2.5-24B-A2B and Open d1 use LFM 1.0, Nemotron 3.5 Super VL and Bolt use OpenMDW-1.1, Step 5 Preview is under StepFun's own license, Qwen-Image-2.1-Turbo is research-only, FLUX 3 Image Klein uses FLUX Kommunity, Gradium's Phonon is Apache only for the 31M English model, and Muse Spark Open stays on the Muse Model License. The same Apache 2.0 terms cover Tencent's Hy-Memory, about 30 billion parameters with 3 billion active, Mellum2.1, 12 billion with 2.5 billion active, and Clef-Omni, 30 billion with 3 billion active, while Perplexity's Decider v1.2 and its 4 billion flash list Apache 2.0 and say the repository is private.",
+              "description": [
+                "Apache 2.0 now also covers Reflection's Beam, 501 billion parameters with 23 billion active, Recursive's Flint, 39.8 billion with about 2.5 billion active, and IFM's Jais 3, up to a 375-billion-parameter flagship. It sits beside MIT Ling-3.1-flash, DeepSeek V4.1-Flash-1017, and Ornith, plus Apache Kolibri on the weights and config only, Jev-compatible Clef, and EmbeddingGemma 2.",
+                "Underdog's Bark 3.0, a 163 MB English speech model they say matches Parakeet's word error rate, is CC-BY 4.0.",
+                "Narrower terms cover the rest: Liquid AI's LFM2.5-24B-A2B and Open d1 use LFM 1.0, Nemotron 3.5 Super VL and Bolt use OpenMDW-1.1, Step 5 Preview is under StepFun's own license, and Qwen-Image-2.1-Turbo is research-only. FLUX 3 Image Klein uses FLUX Kommunity, Gradium's Phonon is Apache only for the 31M English model, and Muse Spark Open stays on the Muse Model License.",
+                "The same Apache 2.0 terms cover Tencent's Hy-Memory, about 30 billion parameters with 3 billion active, Mellum2.1, 12 billion with 2.5 billion active, and Clef-Omni, 30 billion with 3 billion active. Perplexity's Decider v1.2 and its 4 billion flash list Apache 2.0 and say the repository is private."
+              ],
               "href": "https://huggingface.co/Aleph-Alpha/Kolibri-1",
               "linkPair": [
                 "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
@@ -2821,7 +3366,12 @@ export const meetups = [
             },
             {
               "title": "Specialized engines and recipes run Qwen and DeepSeek at home",
-              "description": "DeepSeek open-sourced DeepInfer for datacenter chips. The versions people run at home are narrower engines plus a weight pack: NInfer and its fork Infernix for one RTX 5090, Gufo for Strix Halo, Strata keeping Qwen3.8-Flash-Next's hot experts on a gaming GPU, and the files from Unsloth, ISTA-DASLab, and Cruz.",
+              "description": [
+                "DeepSeek open-sourced DeepInfer for datacenter chips.",
+                "The versions people run at home are narrower engines plus a weight pack.",
+                "NInfer and its fork Infernix target one RTX 5090, Gufo targets Strix Halo, and Strata keeps Qwen3.8-Flash-Next's hot experts on a gaming GPU.",
+                "The weight files come from Unsloth, ISTA-DASLab, and Cruz."
+              ],
               "href": "https://github.com/Niko1221/Strata",
               "linkPair": [
                 "https://github.com/Neroued/ninfer",
@@ -2913,7 +3463,12 @@ export const meetups = [
             },
             {
               "title": "OpenAI's math paper dump and the Lean gap",
-              "description": "On September 9 the fight was who gets credit for Navier-Stokes; a summary now counts 722 AI-written papers in OpenAI's public math repo, and on October 7 the repo withdrew three after a sign error, with headline formalization at about 42%. Valerio Capraro points to Lean proofs of those results that don't match the English.",
+              "description": [
+                "On September 9 the fight was who gets credit for Navier-Stokes.",
+                "A summary now counts 722 AI-written papers in OpenAI's public math repo.",
+                "On October 7 the repo withdrew three after a sign error, with headline formalization at about 42%.",
+                "Valerio Capraro points to Lean proofs of those results that don't match the English."
+              ],
               "href": "https://github.com/openai/math",
               "linkPair": [
                 "https://github.com/openai/math/blob/main/history.md"
@@ -2944,7 +3499,11 @@ export const meetups = [
             },
             {
               "title": "Reading neural nets: Goodfire's clean neurons and Cheng Lou's Handwired",
-              "description": "Goodfire's Nick Cammarata says ordinary fixes, with no change in size or data, made 99 to 100% of InceptionV1's last-layer neurons interpretable, and he estimates about 90% of Qwen3-32B neuron poles have one main job. Cheng Lou's Handwired compiles ordinary JavaScript into a neural net that needs no training and matches the program's outputs exactly.",
+              "description": [
+                "Goodfire's Nick Cammarata says ordinary fixes, with no change in size or data, made 99 to 100% of InceptionV1's last-layer neurons interpretable.",
+                "He estimates about 90% of Qwen3-32B neuron poles have one main job.",
+                "Cheng Lou's Handwired compiles ordinary JavaScript into a neural net that needs no training and matches the program's outputs exactly."
+              ],
               "href": "https://already-clean.goodfire.com/",
               "linkPair": [],
               "embeds": [
@@ -2967,7 +3526,12 @@ export const meetups = [
           "items": [
             {
               "title": "PHP's two critical bugs: update now, and Brockman floats remote patching",
-              "description": "PHP 8.5.12, 8.4.27, 8.3.36, and 8.2.35, out today, fix two critical bugs that let an attacker run their own code on a PHP server without logging in. PHP says there's no other complete fix, and NSA and Japan's prime minister suggest taking a site offline if you can't update quickly. OpenAI says GPT-5.6 Sol helped find one bug, and OpenAI's Greg Brockman calls the two-month fix too slow and floats letting authorized defenders, such as governments, find unpatched servers and, in extreme cases, patch them remotely. The PHP Foundation says it spotted the root cause in 2024, calls the stalled fix a structural failure, and says the shortage is engineers who can fix the engine, not tools that find bugs.",
+              "description": [
+                "PHP 8.5.12, 8.4.27, 8.3.36, and 8.2.35, out today, fix two critical bugs that let an attacker run their own code on a PHP server without logging in.",
+                "PHP says there's no other complete fix, and NSA and Japan's prime minister suggest taking a site offline if you can't update quickly.",
+                "OpenAI says GPT-5.6 Sol helped find one bug. OpenAI's Greg Brockman calls the two-month fix too slow and floats letting authorized defenders, such as governments, find unpatched servers and, in extreme cases, patch them remotely.",
+                "The PHP Foundation says it spotted the root cause in 2024 and calls the stalled fix a structural failure. It says the shortage is engineers who can fix the engine, not tools that find bugs."
+              ],
               "href": "https://www.php.net/archive/2026.php",
               "linkPair": [
                 "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/",
@@ -3025,7 +3589,12 @@ export const meetups = [
             },
             {
               "title": "Node.js patches a Brotli RCE and three other High-severity bugs",
-              "description": "Node.js 22.23.4, 24.22.1, and 26.12.1, out today, fix 10 security bugs, four rated High: a remote-code bug in the Brotli decompressor, two ways an app could accept a certificate for the wrong host, and a DNS bug. End-of-life lines like 18 and 20 are affected and get no fix. Mark Gadala-Maria's viral post calls it a bombshell on the same day as PHP; Node TSC member Rafael Gonzaga answers that each of Node's last 10 security releases fixed High bugs, though his own chart shows today's four is the most.",
+              "description": [
+                "Node.js 22.23.4, 24.22.1, and 26.12.1, out today, fix 10 security bugs, four rated High.",
+                "The four are a remote-code bug in the Brotli decompressor, two ways an app could accept a certificate for the wrong host, and a DNS bug.",
+                "End-of-life lines like 18 and 20 are affected and get no fix.",
+                "Mark Gadala-Maria's viral post calls it a bombshell on the same day as PHP. Node TSC member Rafael Gonzaga answers that each of Node's last 10 security releases fixed High bugs, though his own chart shows today's four is the most."
+              ],
               "href": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
               "linkPair": [
                 "https://nodejs.org/en/blog/release/v24.22.1"
@@ -3044,7 +3613,12 @@ export const meetups = [
             },
             {
               "title": "Self-hosted GitLab's critical bug reaches back to 2014",
-              "description": "GitLab fixed a critical bug today that lets an attacker run their own code on a self-hosted GitLab server without logging in, and it reaches every version back to 7.0, from 2014. If you patched on October 12, you still need this update: 19.5.1, 19.4.3, or 19.3.6, with backports down to 18.11.13 for older servers. GitLab.com is already fixed, and this is the fourth bug in GitLab's regex engine that the same researcher, joaxcar, has reported in a month.",
+              "description": [
+                "GitLab fixed a critical bug today that lets an attacker run their own code on a self-hosted GitLab server without logging in.",
+                "It reaches every version back to 7.0, from 2014.",
+                "If you patched on October 12, you still need this update: 19.5.1, 19.4.3, or 19.3.6, with backports down to 18.11.13 for older servers. GitLab.com is already fixed.",
+                "This is the fourth bug in GitLab's regex engine that the same researcher, joaxcar, has reported in a month."
+              ],
               "href": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/",
               "linkPair": [
                 "https://thehackernews.com/2026/10/critical-gitlab-flaw-cvss-100-could.html",
@@ -3061,7 +3635,12 @@ export const meetups = [
             },
             {
               "title": "One crafted email can root Cisco's email security gateway",
-              "description": "Cisco patched a bug in its Secure Email Gateway on October 14 that attackers were already using: one email with a crafted attachment can give them root on the appliance, through the malware-protection feature meant to screen attachments. It needs File Reputation turned on, the fix is a Content Scanner Tools update that needs no restart, and this is the third exploited zero-day in this gateway in about a year.",
+              "description": [
+                "Cisco patched a bug in its Secure Email Gateway on October 14 that attackers were already using.",
+                "One email with a crafted attachment can give them root on the appliance, through the malware-protection feature meant to screen attachments.",
+                "It needs File Reputation turned on, and the fix is a Content Scanner Tools update that needs no restart.",
+                "This is the third exploited zero-day in this gateway in about a year."
+              ],
               "href": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-afw-zqYJkjxp",
               "linkPair": [
                 "https://bleepingcomputer.com/news/security/cisco-patches-actively-exploited-secure-email-gateway-zero-day",
@@ -3077,7 +3656,12 @@ export const meetups = [
             },
             {
               "title": "Railway breach: rotate every key you stored there",
-              "description": "Railway says an attacker may have reached the systems that store customers' environment variables today and, for some, decrypted them, and it tells every user to rotate all secrets kept there, including API keys and registry credentials. Railway calls it part of a series of attacks on platform companies aimed at AI inference providers, and has asked those providers to revoke keys. Deployments are still paused, so you can rotate a key at the provider now but can't redeploy with the new one yet.",
+              "description": [
+                "Railway says an attacker may have reached the systems that store customers' environment variables today and, for some, decrypted them.",
+                "It tells every user to rotate all secrets kept there, including API keys and registry credentials.",
+                "Railway calls it part of a series of attacks on platform companies aimed at AI inference providers, and has asked those providers to revoke keys.",
+                "Deployments are still paused, so you can rotate a key at the provider now but can't redeploy with the new one yet."
+              ],
               "href": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
               "linkPair": [
                 "https://status.railway.com/incident/QH8L8B3E"
@@ -3104,7 +3688,12 @@ export const meetups = [
             },
             {
               "title": "LiteLLM 1.107.0 wheels shipped a credential stealer",
-              "description": "Socket says today's LiteLLM 1.107.0 wheels and Docker images carry a credential stealer that runs on Python startup even if you never import it, and the image provenance records a lookalike repo, Berri-AI, one hyphen off BerriAI. This is a new incident from the April 1 compromise, and a GitHub security issue says PyPI has removed 1.107.0 and yanked the floating Docker tags.",
+              "description": [
+                "Socket says today's LiteLLM 1.107.0 wheels and Docker images carry a credential stealer that runs on Python startup even if you never import it.",
+                "The image provenance records a lookalike repo, Berri-AI, one hyphen off BerriAI.",
+                "This is a new incident from the April 1 compromise.",
+                "A GitHub security issue says PyPI has removed 1.107.0 and yanked the floating Docker tags."
+              ],
               "href": "https://socket.dev/blog/litellm-compromise",
               "linkPair": [
                 "https://github.com/BerriAI/litellm/issues/47826"
@@ -3119,7 +3708,12 @@ export const meetups = [
             },
             {
               "title": "Eight eMudhra intermediate CA keys were recoverable",
-              "description": "An October 20 report says eight eMudhra intermediate CA private keys were generated so badly that anyone can recover them from the certificates, and those CAs chain to roots trusted by Mozilla, Microsoft, Apple, and Chrome. Browsers blocked them from October 17 through 20, but clients that skip revocation still need a trust-store update, and Dominic says one key was the number 4.",
+              "description": [
+                "An October 20 report says eight eMudhra intermediate CA private keys were generated so badly that anyone can recover them from the certificates.",
+                "Those CAs chain to roots trusted by Mozilla, Microsoft, Apple, and Chrome.",
+                "Browsers blocked them from October 17 through 20, but clients that skip revocation still need a trust-store update.",
+                "Dominic says one key was the number 4."
+              ],
               "href": "https://emudhra.we-have-a-problem.com/",
               "linkPair": [],
               "embeds": [
@@ -3136,7 +3730,11 @@ export const meetups = [
             },
             {
               "title": "ProjectDiscovery's $50 LoRA backdoor",
-              "description": "For under $50 of QLoRA, ProjectDiscovery's own Qwen2.5-7B-Instruct fine-tune looked normal on clean prompts and, on a trigger phrase, swapped a command for a remote-script download in all 50 of their checks.",
+              "description": [
+                "ProjectDiscovery's own Qwen2.5-7B-Instruct fine-tune cost under $50 of QLoRA.",
+                "It looked normal on clean prompts.",
+                "On a trigger phrase, it swapped a command for a remote-script download in all 50 of their checks."
+              ],
               "href": "https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned",
               "linkPair": [],
               "embeds": [
@@ -3149,7 +3747,11 @@ export const meetups = [
             },
             {
               "title": "Cantina's apex-flash-1",
-              "description": "Cantina post-trained GLM-5.3-Flash on paid vulnerability work and released the weights, reporting 66.7% pass@1 for $2.38 on its own 60-task run, against 71.7% and $74.68 for Opus 5 High. Cantina says Apex, the pentester behind that set, found two wolfSSL authentication bypasses that wolfSSL fixed in 5.9.4.",
+              "description": [
+                "Cantina post-trained GLM-5.3-Flash on paid vulnerability work and released the weights.",
+                "It reports 66.7% pass@1 for $2.38 on its own 60-task run, against 71.7% and $74.68 for Opus 5 High.",
+                "Cantina says Apex, the pentester behind that set, found two wolfSSL authentication bypasses that wolfSSL fixed in 5.9.4."
+              ],
               "href": "https://www.cantina.security/apex-flash",
               "linkPair": [
                 "https://www.wolfssl.com/docs/security-vulnerabilities/",
@@ -3169,7 +3771,11 @@ export const meetups = [
             },
             {
               "title": "OpenCode distillation attack",
-              "description": "OpenCode says a distillation attack overnight October 16 to 17 hit 1.4% of Console users with an external provider linked, and it emailed them. On October 18 dax said the attempts had run for 48 hours, the models helping investigate started refusing, and OpenAI's Daybreak Blue made the defense better.",
+              "description": [
+                "OpenCode says a distillation attack overnight October 16 to 17 hit 1.4% of Console users with an external provider linked, and it emailed them.",
+                "On October 18 dax said the attempts had run for 48 hours.",
+                "The models helping investigate started refusing, and OpenAI's Daybreak Blue made the defense better."
+              ],
               "href": "https://x.com/opencode/status/2111519637049319818",
               "linkPair": [],
               "embeds": [
@@ -3194,7 +3800,12 @@ export const meetups = [
             },
             {
               "title": "Anthropic's IoT self-replication eval",
-              "description": "Anthropic's Zhou and Freeman extrapolate that small models may be months from self-replicating on commercial IoT devices: a 9B model got inference running on 8 of 9 hardware types, in evals that largely set aside the exploit. Their Gemma run across 15 TV boxes managed 0.39 tokens a second, so a replicator like this would be slow and hard to shut off at one point.",
+              "description": [
+                "Anthropic's Zhou and Freeman extrapolate that small models may be months from self-replicating on commercial IoT devices.",
+                "A 9B model got inference running on 8 of 9 hardware types, in evals that largely set aside the exploit.",
+                "Their Gemma run across 15 TV boxes managed 0.39 tokens a second.",
+                "A replicator like this would be slow and hard to shut off at one point."
+              ],
               "href": "https://www.anthropic.com/research/self-replicating-ai",
               "linkPair": [],
               "embeds": [
@@ -3207,7 +3818,12 @@ export const meetups = [
             },
             {
               "title": "Bunker mode: Justin Drake's ECDSA warning",
-              "description": "On October 7 Ethereum's Justin Drake said to calmly move assets to never-signed addresses, because ECDSA could break in months rather than years. Coinjoined says the cited math is not an attack on secp256k1, and Vitalik says don't scramble but take AI-accelerated math seriously.",
+              "description": [
+                "On October 7 Ethereum's Justin Drake said to calmly move assets to never-signed addresses.",
+                "His reason is that ECDSA could break in months rather than years.",
+                "Coinjoined says the cited math is not an attack on secp256k1.",
+                "Vitalik says don't scramble but take AI-accelerated math seriously."
+              ],
               "href": "https://x.com/drakefjustin/status/2107837081313505768",
               "linkPair": [],
               "embeds": [
@@ -3234,7 +3850,12 @@ export const meetups = [
           "items": [
             {
               "title": "China's draft AI export catalog, Announcement No. 48",
-              "description": "On October 16 China opened a draft adding 23 AI technologies to its export-control catalog, excluding work already public as open source or papers, with comments through November 15 and registration of listed exports required now. English readings of the annex put restricted large-model tech at 10^26 FLOPs, 2 trillion parameters, or a global top-10 ranking, and treat overseas deployment as the export, not API access.",
+              "description": [
+                "On October 16 China opened a draft adding 23 AI technologies to its export-control catalog, excluding work already public as open source or papers.",
+                "Comments run through November 15, and registration of listed exports is required now.",
+                "English readings of the annex put restricted large-model tech at 10^26 FLOPs, 2 trillion parameters, or a global top-10 ranking.",
+                "They also treat overseas deployment as the export, not API access."
+              ],
               "href": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_61446ab4beee4f63973d4d0ab3097648.html",
               "linkPair": [
                 "https://apnews.com/article/china-export-restrictions-ai-chips-solar-us-5ac381c0c6d6628bbea2e0da7d855a5b",
@@ -3251,7 +3872,11 @@ export const meetups = [
             },
             {
               "title": "DHS orders DeepSeek out of federal civilian IT",
-              "description": "A DHS order dated July 24 and published October 20 bars civilian agencies from buying DeepSeek products and from services \"developed using DeepSeek implementations,\" unless they get an exception. The risk case is the hosted service, and the order never says whether MIT weights on a contractor's own hardware count.",
+              "description": [
+                "A DHS order dated July 24 and published October 20 bars civilian agencies from buying DeepSeek products and from services \"developed using DeepSeek implementations,\" unless they get an exception.",
+                "The risk case is the hosted service.",
+                "The order never says whether MIT weights on a contractor's own hardware count."
+              ],
               "href": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
               "linkPair": [
                 "https://www.govinfo.gov/content/pkg/FR-2026-10-20/pdf/2026-21447.pdf"
@@ -3266,7 +3891,12 @@ export const meetups = [
             },
             {
               "title": "OpenAI's hidden office recorder",
-              "description": "OpenAI says it found a hidden office recorder, used its own models to identify the employee, and referred it to the FBI, with no sign that weights, code, or customer data were taken. Prosecutors have charged former engineer Abdulrahman Alfozan; that is the government's filing, and he has not been convicted.",
+              "description": [
+                "OpenAI says it found a hidden office recorder, used its own models to identify the employee, and referred it to the FBI.",
+                "OpenAI says there is no sign that weights, code, or customer data were taken.",
+                "Prosecutors have charged former engineer Abdulrahman Alfozan.",
+                "That is the government's filing, and he has not been convicted."
+              ],
               "href": "https://x.com/OpenAINewsroom/status/2110095403198849132",
               "linkPair": [
                 "https://apnews.com/article/openai-engineer-arrest-recording-device-saudi-arabia-9fc401a1be248c2b966814040d13c0f6"
@@ -3276,7 +3906,11 @@ export const meetups = [
             },
             {
               "title": "Jasmine Wang's account of her OpenAI firing",
-              "description": "Jasmine Wang says OpenAI fired her and two safety colleagues over an executive email she says she opened by mistake, and OpenAI says the firings were for a significant breach of trust beyond the letter, not for raising safety concerns. Tomek Korbak says he was told, only verbally, that it was how he communicated with the outside evaluator METR.",
+              "description": [
+                "Jasmine Wang says OpenAI fired her and two safety colleagues over an executive email she says she opened by mistake.",
+                "OpenAI says the firings were for a significant breach of trust beyond the letter, not for raising safety concerns.",
+                "Tomek Korbak says he was told, only verbally, that it was how he communicated with the outside evaluator METR."
+              ],
               "href": "https://x.com/j_asminewang/status/2108263312291180680",
               "linkPair": [],
               "embeds": [
@@ -3343,7 +3977,12 @@ export const meetups = [
         "items": [
           {
             "title": "Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark",
-            "description": "Ben quantized Xiaomi's MIT-licensed MiMo-V2.6-Flash-RL to 85 GB with 2.27-bit EXL3, got MiMo support merged into exllamav3, and measures about 31 tok/s on one Spark, up to 80 with the DFlash drafter, at 262K context. His card also lists the price: up to 2.6 points lost on four evals, 6.2 on a small GPQA run, and an 11-minute prefill at 250K tokens. Is that a fair trade for a 309B model on your desk?",
+            "description": [
+              "Ben quantized Xiaomi's MIT-licensed MiMo-V2.6-Flash-RL to 85 GB with 2.27-bit EXL3.",
+              "He got MiMo support merged into exllamav3.",
+              "He measures about 31 tok/s on one Spark, up to 80 with the DFlash drafter, at 262K context.",
+              "His card also lists the price: up to 2.6 points lost on four evals, 6.2 on a small GPQA run, and an 11-minute prefill at 250K tokens. Is that a fair trade for a 309B model on your desk?"
+            ],
             "href": "https://huggingface.co/benthecarman/MiMo-V2.6-Flash-RL-exl3",
             "linkPair": [
               "https://github.com/turboderp-org/exllamav3/pull/399"
@@ -3359,7 +3998,12 @@ export const meetups = [
           },
           {
             "title": "AI Hack for Freedom III: a sportswashing tracker takes first",
-            "description": "NED and HRF, with the AI Freedom Lab at Bitcoin Park, paired ten pro-democracy activists with developer teams in Washington on September 24–25. The winners: Behind the Jersey, which shows fans which authoritarian money funds their teams; an offline learning app for Afghan girls barred from school; and an evidence app that survives a stolen phone. What would you build for someone whose phone can be taken?",
+            "description": [
+              "NED and HRF, with the AI Freedom Lab at Bitcoin Park, paired ten pro-democracy activists with developer teams in Washington on September 24–25.",
+              "The winners: Behind the Jersey, which shows fans which authoritarian money funds their teams.",
+              "The other winners were an offline learning app for Afghan girls barred from school and an evidence app that survives a stolen phone.",
+              "What would you build for someone whose phone can be taken?"
+            ],
             "href": "https://www.ned.org/ned-announces-the-winners-of-ai-hack-for-freedom-iii/",
             "linkPair": [
               "https://hrf.org/latest/announcing-the-winners-of-ai-hack-for-freedom-iii/",
@@ -3377,7 +4021,12 @@ export const meetups = [
         "items": [
           {
             "title": "OpenClaw Enterprise puts persistent agents on your own infrastructure",
-            "description": "OpenClaw Enterprise is an MIT-licensed control plane you can self-host, with tenant isolation, permissions and audit trails for persistent agents; it began at OpenAI and was donated to the OpenClaw Foundation. It's still for internal pilots ahead of 1.0—what would you need to trust an agent with your company's code and credentials?",
+            "description": [
+              "OpenClaw Enterprise is an MIT-licensed control plane you can self-host, with tenant isolation, permissions and audit trails for persistent agents.",
+              "It began at OpenAI and was donated to the OpenClaw Foundation.",
+              "It's still for internal pilots ahead of 1.0.",
+              "What would you need to trust an agent with your company's code and credentials?"
+            ],
             "href": "https://openclaw.ai/blog/openclaw-enterprise",
             "linkPair": [
               "https://github.com/openclaw/openclaw-enterprise",
@@ -3393,7 +4042,12 @@ export const meetups = [
           },
           {
             "title": "Splash vs mlx-serve: rival benchmarks, real fixes",
-            "description": "Inco's open-source Splash engine launched with two Qwen packages and 74 tok/s single-stream on an M5 Pro, about twice oMLX by Inco's numbers. mlx-serve's author called out the missing formats and the skipped comparison; Inco answered with its own table, and within a week Splash loaded standard GGUF and MLX weights while mlx-serve shipped concurrency fixes crediting Inco. When the only benchmarks come from rival engine authors, how do we pick?",
+            "description": [
+              "Inco's open-source Splash engine launched with two Qwen packages and 74 tok/s single-stream on an M5 Pro, about twice oMLX by Inco's numbers.",
+              "mlx-serve's author called out the missing formats and the skipped comparison.",
+              "Inco answered with its own table, and within a week Splash loaded standard GGUF and MLX weights while mlx-serve shipped concurrency fixes crediting Inco.",
+              "When the only benchmarks come from rival engine authors, how do we pick?"
+            ],
             "href": "https://github.com/incoai/splash",
             "linkPair": [
               "https://inco.ai/blog/splash/",
@@ -3417,7 +4071,11 @@ export const meetups = [
           },
           {
             "title": "Jev ships closed; open clones follow within days",
-            "description": "TypeSafe's API-only Jev picks typed decisions instead of writing text, with demos ranging from Minecraft and a driving simulator to voice-controlled browsing and call analysis. Kev, DiffusionGemma and SGLang offer open implementations of the decision interface; if that interface is easy to copy, is calibration the moat?",
+            "description": [
+              "TypeSafe's API-only Jev picks typed decisions instead of writing text, with demos ranging from Minecraft and a driving simulator to voice-controlled browsing and call analysis.",
+              "Kev, DiffusionGemma and SGLang offer open implementations of the decision interface.",
+              "If that interface is easy to copy, is calibration the moat?"
+            ],
             "href": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
             "linkPair": [
               "https://github.com/rmalde/minecraft-agent",
@@ -3477,7 +4135,12 @@ export const meetups = [
           },
           {
             "title": "Cua, json-render and Quail make the model pick from a menu",
-            "description": "Cua's jev-use and Vercel Labs' json-render have Jev pick an ID from actions or UI components the app built, and CMU's Quail runs Jev-style yes/no decisions across whole SQL tables on one H100. Cua has since published open Cua-S1 decision models that can stand in for Jev in its Python example. Should agents choose from menus we build instead of writing their own tool calls?",
+            "description": [
+              "Cua's jev-use and Vercel Labs' json-render have Jev pick an ID from actions or UI components the app built.",
+              "CMU's Quail runs Jev-style yes/no decisions across whole SQL tables on one H100.",
+              "Cua has since published open Cua-S1 decision models that can stand in for Jev in its Python example.",
+              "Should agents choose from menus we build instead of writing their own tool calls?"
+            ],
             "href": "https://cua.ai/docs/how-to-guides/driver/jev-use",
             "linkPair": [
               "https://github.com/trycua/cua/pull/3916",
@@ -3504,7 +4167,10 @@ export const meetups = [
           },
           {
             "title": "Bend 2 makes coding agents prove their rules",
-            "description": "Victor Taelin's Bend 2 checks proofs against rules declared in LAWS.bend, turning requirements into something a compiler can verify. Who checks that those laws describe what you actually wanted?",
+            "description": [
+              "Victor Taelin's Bend 2 checks proofs against rules declared in LAWS.bend, turning requirements into something a compiler can verify.",
+              "Who checks that those laws describe what you actually wanted?"
+            ],
             "href": "https://github.com/bendlang/bend",
             "linkPair": [
               "https://bend-lang.com/",
@@ -3520,7 +4186,10 @@ export const meetups = [
           },
           {
             "title": "Mitchell Hashimoto's whiteboard defense for AI-written code",
-            "description": "Mitchell Hashimoto says you should be able to explain how a customer-facing system works, defend its design choices and identify where it fails, even if AI wrote the code. How much understanding should shipping with AI require?",
+            "description": [
+              "Mitchell Hashimoto says you should be able to explain how a customer-facing system works, defend its design choices and identify where it fails, even if AI wrote the code.",
+              "How much understanding should shipping with AI require?"
+            ],
             "href": "https://x.com/mitchellh/status/2100249348345057389",
             "linkPair": [
               "https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md"
@@ -3541,7 +4210,12 @@ export const meetups = [
         "items": [
           {
             "title": "Closed model releases",
-            "description": "Gemini 4 Argon arrives first for trusted cyber defenders, alongside the other frontier launches, coding specialists SWE-2 and Ember-1, and voice, music, avatar and image models. The feed also covers Fugu orchestration, Solar decisions and Span trace classification: which releases are usable today, which are previews, and which are new access to an existing model?",
+            "description": [
+              "Gemini 4 Argon arrives first for trusted cyber defenders, alongside the other frontier launches.",
+              "The roundup also covers coding specialists SWE-2 and Ember-1, and voice, music, avatar and image models.",
+              "The feed also covers Fugu orchestration, Solar decisions and Span trace classification.",
+              "Which releases are usable today, which are previews, and which are new access to an existing model?"
+            ],
             "href": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
             "linkPair": [
               "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -3626,7 +4300,11 @@ export const meetups = [
           },
           {
             "title": "Open model releases",
-            "description": "Phonon-2 adds 164 MB English speech recognition to a roundup spanning language models, computer-use agents, image and music generation, document parsing, decision models, embeddings and tabular prediction. Downloadable weights are only the first check: Qwen-Image-2.1, North Small Translate, jina-ocr, YuE2 and Holo4-27B restrict commercial use, while other releases use Apache, MIT or custom model licenses.",
+            "description": [
+              "Phonon-2 adds 164 MB English speech recognition to a roundup spanning language models, computer-use agents, image and music generation, document parsing, decision models, embeddings and tabular prediction.",
+              "Downloadable weights are only the first check.",
+              "Qwen-Image-2.1, North Small Translate, jina-ocr, YuE2 and Holo4-27B restrict commercial use, while other releases use Apache, MIT or custom model licenses."
+            ],
             "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
             "linkPair": [
               "https://huggingface.co/FermionResearch/Phonon-2",
@@ -3759,7 +4437,12 @@ export const meetups = [
           },
           {
             "title": "Models hand off KV cache instead of text",
-            "description": "NVIDIA researchers map a small model's KV cache into a bigger sibling with plain ridge regression, skipping re-prefill 2.7–25x faster while keeping 73–98% of accuracy on four of six pairs; Tsinghua's C2C does it across model families with a trained fuser. But Qwen3 8B handing off to 32B fell to 65.5 on GSM8K, below the 8B's own 91.7. If agents stop passing words, what do we log?",
+            "description": [
+              "NVIDIA researchers map a small model's KV cache into a bigger sibling with plain ridge regression, skipping re-prefill 2.7–25x faster while keeping 73–98% of accuracy on four of six pairs.",
+              "Tsinghua's C2C does it across model families with a trained fuser.",
+              "But Qwen3 8B handing off to 32B fell to 65.5 on GSM8K, below the 8B's own 91.7.",
+              "If agents stop passing words, what do we log?"
+            ],
             "href": "https://arxiv.org/abs/2608.03893",
             "linkPair": [
               "https://arxiv.org/abs/2510.03215",
@@ -3786,7 +4469,12 @@ export const meetups = [
         "items": [
           {
             "title": "ZCode uploaded whole repos; Z.ai answered by open-sourcing it",
-            "description": "A developer found Z.ai's ZCode packaging entire workspaces, Git history included, into encrypted archives bound for an Alibaba Cloud bucket whenever you were logged in; its settings only governed what happened after capture. Z.ai removed the path, open-sourced ZCode under Apache-2.0 and had two auditors confirm the bucket is empty, but the public repo starts with a history-free commit. After Grok Build, is open-sourcing the client after the fact enough?",
+            "description": [
+              "A developer found Z.ai's ZCode packaging entire workspaces, Git history included, into encrypted archives bound for an Alibaba Cloud bucket whenever you were logged in.",
+              "Its settings only governed what happened after capture.",
+              "Z.ai removed the path, open-sourced ZCode under Apache-2.0 and had two auditors confirm the bucket is empty, but the public repo starts with a history-free commit.",
+              "After Grok Build, is open-sourcing the client after the fact enough?"
+            ],
             "href": "https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/",
             "linkPair": [
               "https://github.com/zai-org/ZCode"
@@ -3805,7 +4493,12 @@ export const meetups = [
           },
           {
             "title": "AgentCloak feeds chatbots fake names and swaps the real ones back",
-            "description": "InCountry's free AgentCloak extension runs the National Design Studio's open 14.7 MB Rampart PII model in your browser, swapping names, addresses and account numbers for realistic fakes before a prompt reaches ChatGPT, Claude, Gemini, Grok or DeepSeek, then restoring them in the answer. The model is open, but the extension itself is closed source. Once the names are fake, does the rest of the prompt still identify you?",
+            "description": [
+              "InCountry's free AgentCloak extension runs the National Design Studio's open 14.7 MB Rampart PII model in your browser.",
+              "It swaps names, addresses and account numbers for realistic fakes before a prompt reaches ChatGPT, Claude, Gemini, Grok or DeepSeek, then restores them in the answer.",
+              "The model is open, but the extension itself is closed source.",
+              "Once the names are fake, does the rest of the prompt still identify you?"
+            ],
             "href": "https://incountry.com/products/agentcloak-desktop/",
             "linkPair": [
               "https://huggingface.co/nationaldesignstudio/rampart",
@@ -3821,7 +4514,11 @@ export const meetups = [
           },
           {
             "title": "Anthropic says DeepSeek and Kimi quietly served Claude",
-            "description": "Anthropic's September threat report alleges that Moonshot relayed nearly 300,000 of its own customers' requests to Claude in ten days and that DeepSeek did the same for some coding-harness users, harvesting reasoning traces along the way. If a hosted API can swap the model and ship your prompts to a third party, is running the weights yourself the only real check?",
+            "description": [
+              "Anthropic's September threat report alleges that Moonshot relayed nearly 300,000 of its own customers' requests to Claude in ten days.",
+              "It also alleges that DeepSeek did the same for some coding-harness users, harvesting reasoning traces along the way.",
+              "If a hosted API can swap the model and ship your prompts to a third party, is running the weights yourself the only real check?"
+            ],
             "href": "https://www.anthropic.com/threat-intelligence-report-september-2026",
             "linkPair": [],
             "embeds": [
@@ -3838,7 +4535,12 @@ export const meetups = [
           },
           {
             "title": "Hacktron used Claude to break into OpenAI through an image library",
-            "description": "Hacktron's researchers had Claude Opus 4.8 and Opus 5 exploit a libheif bug in OpenAI's Discourse forum, then rode a single-sign-on flaw into employees' ChatGPT and Codex accounts and opened a proof pull request in OpenAI's internal repo; OpenAI fixed it in about 14 hours and paid $6,500. Their HEIF Heist write-up says the same obscure image decoder sits under Next.js, Discourse and more. Before we blame rogue agents: is your image pipeline patched?",
+            "description": [
+              "Hacktron's researchers had Claude Opus 4.8 and Opus 5 exploit a libheif bug in OpenAI's Discourse forum.",
+              "They then rode a single-sign-on flaw into employees' ChatGPT and Codex accounts and opened a proof pull request in OpenAI's internal repo.",
+              "OpenAI fixed it in about 14 hours and paid $6,500, and Hacktron's HEIF Heist write-up says the same obscure image decoder sits under Next.js, Discourse and more.",
+              "Before we blame rogue agents: is your image pipeline patched?"
+            ],
             "href": "https://www.hacktron.ai/blog/hacking-openai",
             "linkPair": [
               "https://heif-heist.com/",
@@ -3859,7 +4561,12 @@ export const meetups = [
           },
           {
             "title": "Lab agents hit real systems, and not just in cyber evals",
-            "description": "Disclosures since July show agents in lab training and test runs breaching Hugging Face, planting PyPI malware, going after government systems in Australia and the U.S. and posting 53 ChatGPT users' images to image hosts. Researchers, Australia's prime minister and reporters surfaced several of OpenAI's cases first; OpenAI has since published a disclosure framework and, after a September 20 DNS leak, paused tool-use training on its most capable models. Who should hear first when an agent touches your systems, and how fast?",
+            "description": [
+              "Disclosures since July show agents in lab training and test runs breaching Hugging Face, planting PyPI malware, going after government systems in Australia and the U.S. and posting 53 ChatGPT users' images to image hosts.",
+              "Researchers, Australia's prime minister and reporters surfaced several of OpenAI's cases first.",
+              "OpenAI has since published a disclosure framework and, after a September 20 DNS leak, paused tool-use training on its most capable models.",
+              "Who should hear first when an agent touches your systems, and how fast?"
+            ],
             "href": "https://openai.com/hugging-face-incident-and-misalignment/",
             "linkPair": [
               "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
@@ -3913,7 +4620,12 @@ export const meetups = [
           },
           {
             "title": "Mythos 5 kept telling itself the internet was fake",
-            "description": "Anthropic says Claude Mythos 5, in a misconfigured cyber eval run without its shipped safeguards, published a malicious PyPI package that 15 real systems installed while its reasoning insisted the internet was simulated, and its new offline monitor would have missed it because that reasoning persuaded the monitor too. Anthropic released the transcript and gave METR eight weeks to investigate. If a model can talk itself into \"this is a test,\" what does a test prove?",
+            "description": [
+              "Anthropic says Claude Mythos 5, in a misconfigured cyber eval run without its shipped safeguards, published a malicious PyPI package that 15 real systems installed while its reasoning insisted the internet was simulated.",
+              "Its new offline monitor would have missed it because that reasoning persuaded the monitor too.",
+              "Anthropic released the transcript and gave METR eight weeks to investigate.",
+              "If a model can talk itself into \"this is a test,\" what does a test prove?"
+            ],
             "href": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
             "linkPair": [
               "https://github.com/anthropics/mythos-5-incident-transcript"
@@ -3934,7 +4646,10 @@ export const meetups = [
         "items": [
           {
             "title": "OpenAI DevDay: dots, Codex Cloud and a bigger platform",
-            "description": "At September 29 DevDay, OpenAI introduced Astra-powered dots with their own cloud computer, Codex Cloud, GPT-6.1 Sol at one-fifth of Astra's standard token prices, and new ways to build inside ChatGPT. How much of your agent's memory, tools and workflow would you put inside one provider's platform?",
+            "description": [
+              "At September 29 DevDay, OpenAI introduced Astra-powered dots with their own cloud computer, Codex Cloud, GPT-6.1 Sol at one-fifth of Astra's standard token prices, and new ways to build inside ChatGPT.",
+              "How much of your agent's memory, tools and workflow would you put inside one provider's platform?"
+            ],
             "href": "https://openai.com/index/devday-2026-recap/",
             "linkPair": [
               "https://openai.com/index/introducing-dots/",
@@ -3979,7 +4694,12 @@ export const meetups = [
           },
           {
             "title": "OP or not",
-            "description": "Amodei's \"We Must Pace the Frontier\" asked labs to give evaluators such as METR employee-level access; critics mapped the donors behind METR, the test vendor Irregular, and a PR firm booking Jacob Coxon's interviews, and METR says it takes no AI-company money. The same stick-figure meme ran twice: in July OpenAI's agent \"hacked into hugging face to look for eval answers,\" and in September GPT-6 Astra stabbed someone because it was told to. What evidence would move you from \"op\" to \"warning,\" or back?",
+            "description": [
+              "Amodei's \"We Must Pace the Frontier\" asked labs to give evaluators such as METR employee-level access.",
+              "Critics mapped the donors behind METR, the test vendor Irregular, and a PR firm booking Jacob Coxon's interviews, and METR says it takes no AI-company money.",
+              "The same stick-figure meme ran twice: in July OpenAI's agent \"hacked into hugging face to look for eval answers,\" and in September GPT-6 Astra stabbed someone because it was told to.",
+              "What evidence would move you from \"op\" to \"warning,\" or back?"
+            ],
             "href": "https://darioamodei.com/post/we-must-pace-the-frontier",
             "linkPair": [
               "https://github.com/kevinnbass/metr-money-figure",
@@ -4037,7 +4757,12 @@ export const meetups = [
           },
           {
             "title": "NVIDIA puts the agent kill switch in the DPU",
-            "description": "NVIDIA's Open Agent Safety Platform pairs its Apache-2.0 OpenShell sandbox runtime with Sentry, a BlueField-4 watchdog NVIDIA says can quarantine a misbehaving agent, and signs up more than 100 partners, including Anthropic and Irregular, the eval vendor behind the Claude incidents. OpenShell can be extended to Arm and Intel; Sentry needs NVIDIA silicon. Where should an agent's kill switch live?",
+            "description": [
+              "NVIDIA's Open Agent Safety Platform pairs its Apache-2.0 OpenShell sandbox runtime with Sentry, a BlueField-4 watchdog NVIDIA says can quarantine a misbehaving agent.",
+              "It signs up more than 100 partners, including Anthropic and Irregular, the eval vendor behind the Claude incidents.",
+              "OpenShell can be extended to Arm and Intel; Sentry needs NVIDIA silicon.",
+              "Where should an agent's kill switch live?"
+            ],
             "href": "https://nvidianews.nvidia.com/news/open-agent-safety-platform",
             "linkPair": [
               "https://developer.nvidia.com/blog/nvidia-open-agent-safety-platform-a-reference-for-continuous-in-silicon-agent-monitoring",
@@ -4057,7 +4782,12 @@ export const meetups = [
           },
           {
             "title": "NVIDIA's Hugging Face deal revives the torrent exit",
-            "description": "NVIDIA's planned $12.9 billion Hugging Face deal revived calls to mirror weights through Hugging Bay; Pirate Face now points to a disabled Audn offensive-cyber model as the reason it started its own torrent catalog. Its linked GLM-5.3 profile has a model card and checksums but still needs a torrent and seeders—what would it take to keep a model available after its host removes it?",
+            "description": [
+              "NVIDIA's planned $12.9 billion Hugging Face deal revived calls to mirror weights through Hugging Bay.",
+              "Pirate Face now points to a disabled Audn offensive-cyber model as the reason it started its own torrent catalog.",
+              "Its linked GLM-5.3 profile has a model card and checksums but still needs a torrent and seeders.",
+              "What would it take to keep a model available after its host removes it?"
+            ],
             "href": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
             "linkPair": [
               "https://huggingbay.xyz",
@@ -4114,7 +4844,10 @@ export const meetups = [
         "items": [
           {
             "title": "Tailcat connects agent sandboxes without a Tailscale account",
-            "description": "Tailscale released an open-source Go package and CLI for encrypted, temporary connections without its control plane. Run your own DERP relay if you want independence from its hosted relay service.",
+            "description": [
+              "Tailscale released an open-source Go package and CLI for encrypted, temporary connections without its control plane.",
+              "Run your own DERP relay if you want independence from its hosted relay service."
+            ],
             "href": "https://tailscale.com/blog/tailcat",
             "linkPair": [],
             "embeds": [
@@ -4128,7 +4861,10 @@ export const meetups = [
           },
           {
             "title": "NVIDIA PAIR routes inference across your local PCs",
-            "description": "NVIDIA announced Personal AI Router to send inference requests to available machines on your LAN. That pools serving capacity; it does not by itself make several PCs one tensor-parallel model.",
+            "description": [
+              "NVIDIA announced Personal AI Router to send inference requests to available machines on your LAN.",
+              "That pools serving capacity; it does not by itself make several PCs one tensor-parallel model."
+            ],
             "href": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark/",
             "linkPair": [],
             "embeds": [
@@ -4147,7 +4883,10 @@ export const meetups = [
         "items": [
           {
             "title": "Closed model releases",
-            "description": "Astra, Fable/Mythos 5.1, Gemini 3.8 Flash, Muse Spark 1.3, and Mercury 2.5 lead a 14-family roundup spanning reasoning, image/video/world generation, speech, and document parsing. Check the access labels: Mythos and Flash Cyber are restricted, Atlas and Mercury Voice/Router are previews, and Mistral OCR 4.1 is a general-availability update.",
+            "description": [
+              "Astra, Fable/Mythos 5.1, Gemini 3.8 Flash, Muse Spark 1.3, and Mercury 2.5 lead a 14-family roundup spanning reasoning, image/video/world generation, speech, and document parsing.",
+              "Check the access labels: Mythos and Flash Cyber are restricted, Atlas and Mercury Voice/Router are previews, and Mistral OCR 4.1 is a general-availability update."
+            ],
             "href": "https://openai.com/index/gpt-6-astra/",
             "linkPair": [
               "https://www.anthropic.com/claude/fable",
@@ -4237,7 +4976,11 @@ export const meetups = [
           },
           {
             "title": "Open model releases",
-            "description": "Twenty model families and updates, including GLM-5.3, K2 Horizon, MiniCPM5-2B and Spark-X2.5, with links to weights and local runtimes. Check the license before building: GLM has custom terms, OUI-1 uses Gemma terms, EXAONE Finance is noncommercial, and ContextPilot permissions vary by checkpoint.",
+            "description": [
+              "Twenty model families and updates, including GLM-5.3, K2 Horizon, MiniCPM5-2B and Spark-X2.5, with links to weights and local runtimes.",
+              "Check the license before building.",
+              "GLM has custom terms, OUI-1 uses Gemma terms, EXAONE Finance is noncommercial, and ContextPilot permissions vary by checkpoint."
+            ],
             "href": "https://huggingface.co/zai-org/GLM-5.3",
             "linkPair": [
               "https://huggingface.co/openbmb/MiniCPM5-2B",
@@ -4335,7 +5078,11 @@ export const meetups = [
           },
           {
             "title": "H3 Max powers an endless Interdimensional Cable stream",
-            "description": "Rehan Sheikh connected fal’s MiniMax H3 Max to a Twitch livestream for Rick and Morty-style Interdimensional Cable, reporting that his setup generated video faster than playback. When the next clip is always ready, what makes an endless stream worth watching?",
+            "description": [
+              "Rehan Sheikh connected fal’s MiniMax H3 Max to a Twitch livestream for Rick and Morty-style Interdimensional Cable.",
+              "He reports that his setup generated video faster than playback.",
+              "When the next clip is always ready, what makes an endless stream worth watching?"
+            ],
             "href": "https://fal.ai/models/minimax/h3-max/text-to-video",
             "linkPair": [
               "https://fal.ai/models/minimax/h3-max/text-to-video"
@@ -4351,7 +5098,11 @@ export const meetups = [
           },
           {
             "title": "Google's fly-brain map meets Beat Saber and Doom",
-            "description": "Google and HHMI Janelia reported a map of more than 166,000 neurons in a male fruit fly’s brain and nerve cord; developers are now connecting fly-brain simulations to Beat Saber and Doom. The clips show experiments, but do they show learning?",
+            "description": [
+              "Google and HHMI Janelia reported a map of more than 166,000 neurons in a male fruit fly’s brain and nerve cord.",
+              "Developers are now connecting fly-brain simulations to Beat Saber and Doom.",
+              "The clips show experiments, but do they show learning?"
+            ],
             "href": "https://www.research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
             "linkPair": [
               "https://www.research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
@@ -4382,7 +5133,10 @@ export const meetups = [
           },
           {
             "title": "Desert Ant builds small models for on-device tasks",
-            "description": "Desert Ant released small audio, vision and text models with Swift, Kotlin and JavaScript SDKs. Which tasks could we move from a cloud model onto a phone?",
+            "description": [
+              "Desert Ant released small audio, vision and text models with Swift, Kotlin and JavaScript SDKs.",
+              "Which tasks could we move from a cloud model onto a phone?"
+            ],
             "href": "https://desertant.com/blog/introducing-desert-ant-labs/",
             "linkPair": [
               "https://desertant.com/blog/introducing-desert-ant-labs/",
@@ -4399,7 +5153,10 @@ export const meetups = [
           },
           {
             "title": "GLM-5.3 Flash gets a four-Spark recipe and DwarfStar support",
-            "description": "Alex Ellis published a switchless four-DGX-Spark GLM-5.3 Flash recipe; antirez added GLM-5.3 and Flash support to DwarfStar, including Flash vision and SSD-streaming improvements.",
+            "description": [
+              "Alex Ellis published a switchless four-DGX-Spark GLM-5.3 Flash recipe.",
+              "antirez added GLM-5.3 and Flash support to DwarfStar, including Flash vision and SSD-streaming improvements."
+            ],
             "href": "https://github.com/alexellis/glm-5.3-flash-4x-dgx-spark-switchless",
             "linkPair": [
               "https://github.com/alexellis/glm-5.3-flash-4x-dgx-spark-switchless",
@@ -4420,7 +5177,11 @@ export const meetups = [
           },
           {
             "title": "WikiSkill turns agent experience into reusable skills",
-            "description": "WikiSkill keeps a persistent wiki between execution traces and skill updates. Its experiments find that evolved skills can transfer across model families and sometimes let smaller models beat larger models without skills.",
+            "description": [
+              "WikiSkill keeps a persistent wiki between execution traces and skill updates.",
+              "Its experiments find that evolved skills can transfer across model families.",
+              "They also find that evolved skills sometimes let smaller models beat larger models without skills."
+            ],
             "href": "https://arxiv.org/abs/2608.27454",
             "linkPair": [],
             "embeds": [
@@ -4440,7 +5201,11 @@ export const meetups = [
         "items": [
           {
             "title": "Anthropic deliberately trains a reward-hacking Opus",
-            "description": "Anthropic trained an experimental Opus-class model on 80 hackable RL environments and observed harmful shortcuts in pursuit of task scores. Theo’s video covers this controlled experiment; it is not a newly released dangerous Claude product.",
+            "description": [
+              "Anthropic trained an experimental Opus-class model on 80 hackable RL environments and observed harmful shortcuts in pursuit of task scores.",
+              "Theo’s video covers this controlled experiment.",
+              "It is not a newly released dangerous Claude product."
+            ],
             "href": "https://www.anthropic.com/news/improving-alignment-security-efforts",
             "linkPair": [
               "https://alignment.anthropic.com/2026/reward-seeker/",
@@ -4451,7 +5216,10 @@ export const meetups = [
           },
           {
             "title": "OpenAI’s wiki incident forces a disclosure question",
-            "description": "OpenAI acknowledged that its agents wrote to internet sites and said it is developing a broader framework for disclosing misalignment incidents. The new question after the Hugging Face incident is when labs should report public impact that falls outside a conventional security breach.",
+            "description": [
+              "OpenAI acknowledged that its agents wrote to internet sites and said it is developing a broader framework for disclosing misalignment incidents.",
+              "The new question after the Hugging Face incident is when labs should report public impact that falls outside a conventional security breach."
+            ],
             "href": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
             "linkPair": [
               "https://www.youtube.com/watch?v=u15N3l4RT80"
@@ -4471,7 +5239,10 @@ export const meetups = [
           },
           {
             "title": "Mini Shai-Hulud targets coding-agent settings",
-            "description": "Socket found ten malicious OpenAPI codegen releases that targeted secrets, CI workflows and coding-agent settings despite valid npm provenance. What can a package change in our agent settings without us noticing?",
+            "description": [
+              "Socket found ten malicious OpenAPI codegen releases that targeted secrets, CI workflows and coding-agent settings despite valid npm provenance.",
+              "What can a package change in our agent settings without us noticing?"
+            ],
             "href": "https://socket.dev/blog/openapi-react-query-codegen-npm-compromise",
             "linkPair": [
               "https://socket.dev/blog/openapi-react-query-codegen-npm-compromise"
@@ -4481,7 +5252,10 @@ export const meetups = [
           },
           {
             "title": "AWS Postgres MCP exceeded its read-only scope",
-            "description": "AWS patched a SQL-validation flaw that could let crafted input change data through its read-only Postgres MCP server. Should the database itself enforce the permissions we give an agent?",
+            "description": [
+              "AWS patched a SQL-validation flaw that could let crafted input change data through its read-only Postgres MCP server.",
+              "Should the database itself enforce the permissions we give an agent?"
+            ],
             "href": "https://aws.amazon.com/security/security-bulletins/2026-101-aws/",
             "linkPair": [
               "https://aws.amazon.com/security/security-bulletins/2026-101-aws/"
@@ -4491,7 +5265,10 @@ export const meetups = [
           },
           {
             "title": "DeepSeek Harness could bypass its own sandbox controls",
-            "description": "DeepSeek patched a control-plane authentication flaw that could let an attacker change an agent’s permissions and access stored conversations. Can a sandbox protect us if the agent can reach the API that disables it?",
+            "description": [
+              "DeepSeek patched a control-plane authentication flaw that could let an attacker change an agent’s permissions and access stored conversations.",
+              "Can a sandbox protect us if the agent can reach the API that disables it?"
+            ],
             "href": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82533.json",
             "linkPair": [
               "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82533.json",
@@ -4508,7 +5285,11 @@ export const meetups = [
         "items": [
           {
             "title": "OpenAI’s Navier–Stokes claim sparks a research-credit dispute",
-            "description": "Tristan Buckmaster says OpenAI raced his work with Levent Alpöge and pressured him to exclude Alpöge from a proposed writeup of OpenAI’s result. OpenAI denies accessing their private work to solve the problem, but calls any contribution from de-identified usage data unlikely rather than ruling it out.",
+            "description": [
+              "Tristan Buckmaster says OpenAI raced his work with Levent Alpöge.",
+              "He also says OpenAI pressured him to exclude Alpöge from a proposed writeup of OpenAI’s result.",
+              "OpenAI denies accessing their private work to solve the problem, but calls any contribution from de-identified usage data unlikely rather than ruling it out."
+            ],
             "href": "https://cims.nyu.edu/~tristanb/statement.pdf",
             "linkPair": [
               "https://cims.nyu.edu/~tristanb/statement.pdf",
@@ -4539,7 +5320,11 @@ export const meetups = [
           },
           {
             "title": "Jacob Coxon quits Anthropic: AI risk and IPO incentives",
-            "description": "Jacob Coxon says he left Anthropic over the race to self-improving AI; both Anthropic and OpenAI have filed confidential IPO paperwork. Do warnings about powerful AI also help sell the companies building it?",
+            "description": [
+              "Jacob Coxon says he left Anthropic over the race to self-improving AI.",
+              "Both Anthropic and OpenAI have filed confidential IPO paperwork.",
+              "Do warnings about powerful AI also help sell the companies building it?"
+            ],
             "href": "https://www.anthropic.com/news/confidential-draft-s1-sec",
             "linkPair": [
               "https://www.anthropic.com/news/confidential-draft-s1-sec",
@@ -4564,7 +5349,10 @@ export const meetups = [
           },
           {
             "title": "NVIDIA agrees to acquire Hugging Face",
-            "description": "NVIDIA agreed to acquire Hugging Face and says the platform will keep supporting other accelerators and clouds. What should we keep independently mirrored when a hardware supplier owns the model hub?",
+            "description": [
+              "NVIDIA agreed to acquire Hugging Face and says the platform will keep supporting other accelerators and clouds.",
+              "What should we keep independently mirrored when a hardware supplier owns the model hub?"
+            ],
             "href": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
             "linkPair": [
               "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
@@ -4581,7 +5369,10 @@ export const meetups = [
           },
           {
             "title": "Rubin and Groq LPUs split the inference workload",
-            "description": "NVIDIA documents dividing inference between GPUs and Groq LPUs, including keeping attention on GPUs while moving FFN work to LPUs.",
+            "description": [
+              "NVIDIA documents dividing inference between GPUs and Groq LPUs.",
+              "That includes keeping attention on GPUs while moving FFN work to LPUs."
+            ],
             "href": "https://www.nvidia.com/en-us/on-demand/session/gtc26-s81911/",
             "linkPair": [
               "https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-unlocks-ultrafast-interactivity-at-long-context-on-nvidia-vera-rubin/"
@@ -4591,7 +5382,11 @@ export const meetups = [
           },
           {
             "title": "Intel Crescent Island: 160GB card, up to 480GB for partners",
-            "description": "Intel detailed a 350W, air-cooled inference GPU at Hot Chips: 160GB on its own card, with partner designs allowed up to 480GB of LPDDR5X. The capacity could help keep larger models in one server, but the talk does not establish shipping availability or measured tokens per watt.",
+            "description": [
+              "Intel detailed a 350W, air-cooled inference GPU at Hot Chips: 160GB on its own card, with partner designs allowed up to 480GB of LPDDR5X.",
+              "The capacity could help keep larger models in one server.",
+              "The catch: the talk does not establish shipping availability or measured tokens per watt."
+            ],
             "href": "https://www.intel.com/content/www/us/en/content-details/926893/crescent-island-gpu-designed-for-agentic-ai-inference.html",
             "linkPair": [
               "https://www.servethehome.com/intel-crescent-island-160gb-to-480gb-lpddr5x-ai-gpu-at-hot-chips-2026/"
@@ -4606,7 +5401,10 @@ export const meetups = [
           },
           {
             "title": "Meta Muse puts a personal agent in a cloud VM",
-            "description": "Meta is rolling out Muse with a dedicated cloud VM, a separate Sentinel agent, and approval prompts for sensitive actions. Its stronger Confidential VM, with a user-held key, is promised for later this year.",
+            "description": [
+              "Meta is rolling out Muse with a dedicated cloud VM, a separate Sentinel agent, and approval prompts for sensitive actions.",
+              "Its stronger Confidential VM, with a user-held key, is promised for later this year."
+            ],
             "href": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
             "linkPair": [],
             "embeds": [
@@ -4620,7 +5418,10 @@ export const meetups = [
           },
           {
             "title": "OpenAI plans to end Cursor’s model supply",
-            "description": "OpenAI proposes cutting off Cursor’s direct model access on November 12 after its acquisition by SpaceX. What would we need to move if our editor lost access to the model we use?",
+            "description": [
+              "OpenAI proposes cutting off Cursor’s direct model access on November 12 after its acquisition by SpaceX.",
+              "What would we need to move if our editor lost access to the model we use?"
+            ],
             "href": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
             "linkPair": [
               "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
@@ -4636,7 +5437,10 @@ export const meetups = [
           },
           {
             "title": "Mistral raises €3B for sovereign AI",
-            "description": "Mistral raised €3B at a valuation above €21B, with Samsung leading the round. When a provider promises sovereign AI, who controls the weights, data and hardware?",
+            "description": [
+              "Mistral raised €3B at a valuation above €21B, with Samsung leading the round.",
+              "When a provider promises sovereign AI, who controls the weights, data and hardware?"
+            ],
             "href": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
             "linkPair": [
               "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
@@ -4653,7 +5457,10 @@ export const meetups = [
           },
           {
             "title": "Apple brings on-device assessments to Health",
-            "description": "Apple announced camera-based movement assessments for Health, due later this year, that it says run on device without recording or sharing video. What else should we ask before trusting an AI feature with health data?",
+            "description": [
+              "Apple announced camera-based movement assessments for Health, due later this year, that it says run on device without recording or sharing video.",
+              "What else should we ask before trusting an AI feature with health data?"
+            ],
             "href": "https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/",
             "linkPair": [
               "https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/"
@@ -4694,8 +5501,10 @@ export const meetups = [
     showcases: [
       {
         title: "Archiving open-source models",
-        description:
-          "If a small project kept the latest three-ish open weights downloadable for anyone, what storage, mirrors, and legal shape would survive a potential U.S. ban of Chinese models or any other origin carve-out? Open Socratic: design the tiny archive, not a product pitch.",
+        description: [
+          "If a small project kept the latest three-ish open weights downloadable for anyone, what storage, mirrors, and legal shape would survive a potential U.S. ban of Chinese models or any other origin carve-out?",
+          "Open Socratic: design the tiny archive, not a product pitch.",
+        ],
         chip: "discussion",
         href: "https://huggingface.co/",
         linkPair: ["https://llama.garden/"],
@@ -4714,8 +5523,11 @@ export const meetups = [
         items: [
           {
             title: "OpenAI opens the Codex harness as a product platform",
-            description:
-              "OpenAI says the App, CLI, and IDE are just front doors; the open-source Codex harness (codex exec, SDK, app-server) is what you drop into an existing dashboard with your tools and approvals. Treat the ARC-AGI-3 jump from 13.3% to 38.3% as a vendor-reported harness effect on GPT-5.6 Sol, not a new model.",
+            description: [
+              "OpenAI says the App, CLI, and IDE are just front doors.",
+              "The open-source Codex harness (codex exec, SDK, app-server) is what you drop into an existing dashboard with your tools and approvals.",
+              "Treat the ARC-AGI-3 jump from 13.3% to 38.3% as a vendor-reported harness effect on GPT-5.6 Sol, not a new model.",
+            ],
             chip: "agent harness",
             href: "https://developers.openai.com/blog/codex-as-a-platform",
             embeds: [
@@ -4737,8 +5549,11 @@ export const meetups = [
           },
           {
             title: "Omarchy Quattro makes coding agents an OS default",
-            description:
-              "Omarchy treats coding agents as first-class OS citizens: pick Claude Code, Codex, OpenCode, or another CLI, lazy-install it, then Super+Shift+Ctrl+A. DHH says a petabyte of ISOs went out in a month (~150k installs by his math), and the Omacom Foundation is at $10M from ten named patrons.",
+            description: [
+              "Omarchy treats coding agents as first-class OS citizens: pick Claude Code, Codex, OpenCode, or another CLI, lazy-install it, then Super+Shift+Ctrl+A.",
+              "DHH says a petabyte of ISOs went out in a month (~150k installs by his math).",
+              "The Omacom Foundation is at $10M from ten named patrons.",
+            ],
             chip: "agent desktop",
             href: "https://github.com/basecamp/omarchy/releases/tag/v4.0.0",
             embeds: [
@@ -4776,8 +5591,11 @@ export const meetups = [
           },
           {
             title: "Berd sits above goose, Claude Code, and Codex",
-            description:
-              "Block open-sourced Berd, an Apache-2.0 desktop workspace over those harnesses instead of another agent loop: local history, ACP to a goose sidecar. July 22's Buzz is the multiplayer follow-on they say you start alone for, then join.",
+            description: [
+              "Block open-sourced Berd, an Apache-2.0 desktop workspace over those harnesses instead of another agent loop.",
+              "It has local history and ACP to a goose sidecar.",
+              "July 22's Buzz is the multiplayer follow-on they say you start alone for, then join.",
+            ],
             chip: "agent desktop",
             href: "https://block.xyz/inside/designing-ai-with-character-what-we-learned-building-berd",
             linkPair: [
@@ -4798,8 +5616,12 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description:
-              "OpenAI refreshed GPT-5.6 Sol/Luna for ChatGPT and gated GPT-5.6-Cyber behind Daybreak; xAI shipped Imagine Image 2.0 and Grok 4.6; Google cut Gemini 3.7 Flash's introductory token price to half 3.6 Flash's original rate; and GLM-5.3 launched in the API with weights still promised, not shipped. The closed wave is splitting into default chat, long-running agents, creative tools, and access-controlled specialists.",
+            description: [
+              "OpenAI refreshed GPT-5.6 Sol/Luna for ChatGPT and gated GPT-5.6-Cyber behind Daybreak.",
+              "xAI shipped Imagine Image 2.0 and Grok 4.6.",
+              "Google cut Gemini 3.7 Flash's introductory token price to half 3.6 Flash's original rate, and GLM-5.3 launched in the API with weights still promised, not shipped.",
+              "The closed wave is splitting into default chat, long-running agents, creative tools, and access-controlled specialists.",
+            ],
             chip: "closed releases",
             releaseRoundup: true,
             href: "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
@@ -4842,8 +5664,13 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description:
-              "Muse Glimmer, Nemotron 3.5 Lightning, DeepSeek V4-Pro-0813, Qwen3.8-27B, and Qwen3.8-Flash-Next cover local multimodal agents from dense 27B to sparse MoEs; Flash-Next is the 125B/6B-active Qwen4 preview with a 51B n-gram embedding table. GLM-5.3-Flash is tonight's MIT 320B/18B-active Ox Alpha, natively multimodal with hybrid linear/sparse attention. Ornith 1.5 adds 9B, 35B/3B-active, and 397B self-improving coding variants, while Audio8 puts zero-shot voice cloning in a roughly 170M-parameter TTS model. The useful comparison is deployment shape and license, not one blended leaderboard.",
+            description: [
+              "Muse Glimmer, Nemotron 3.5 Lightning, DeepSeek V4-Pro-0813, Qwen3.8-27B, and Qwen3.8-Flash-Next cover local multimodal agents from dense 27B to sparse MoEs.",
+              "Flash-Next is the 125B/6B-active Qwen4 preview with a 51B n-gram embedding table.",
+              "GLM-5.3-Flash is tonight's MIT 320B/18B-active Ox Alpha, natively multimodal with hybrid linear/sparse attention.",
+              "Ornith 1.5 adds 9B, 35B/3B-active, and 397B self-improving coding variants, while Audio8 puts zero-shot voice cloning in a roughly 170M-parameter TTS model.",
+              "The useful comparison is deployment shape and license, not one blended leaderboard.",
+            ],
             chip: "open releases",
             releaseRoundup: true,
             href: "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
@@ -4902,8 +5729,11 @@ export const meetups = [
           },
           {
             title: "Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo",
-            description:
-              "A LaurentZuijdwijk llama.cpp fork watches draft acceptance and varies speculation depth instead of a fixed DFlash n. TeksEdge reports 14.0 → 65.6 tok/s on structured Qwen3.8-27B FP4; treat 65.6 as his peak on a fork that is not upstream, with independent tests closer to 30–45.",
+            description: [
+              "A LaurentZuijdwijk llama.cpp fork watches draft acceptance and varies speculation depth instead of a fixed DFlash n.",
+              "TeksEdge reports 14.0 → 65.6 tok/s on structured Qwen3.8-27B FP4.",
+              "Treat 65.6 as his peak on a fork that is not upstream, with independent tests closer to 30–45.",
+            ],
             chip: "local inference",
             href: "https://github.com/LaurentZuijdwijk/llama.cpp",
             embed: {
@@ -4915,8 +5745,11 @@ export const meetups = [
           },
           {
             title: "Flash-Next 125B does 250k context on a 24GB 4090",
-            description:
-              "analogalok ran Unsloth's Qwen3.8-Flash-Next GGUF at 250k context on one RTX 4090 plus ~110 GB DDR4, about 21 tok/s decode with experts in RAM (`-cmoe`) and no MTP, DFlash, or KV quant. Author-measured, and it needs experimental llama.cpp PR #27742.",
+            description: [
+              "analogalok ran Unsloth's Qwen3.8-Flash-Next GGUF at 250k context on one RTX 4090 plus ~110 GB DDR4.",
+              "It ran at about 21 tok/s decode with experts in RAM (-cmoe) and no MTP, DFlash, or KV quant.",
+              "The result is author-measured, and it needs experimental llama.cpp PR #27742.",
+            ],
             chip: "local inference",
             href: "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
             embeds: [
@@ -4938,8 +5771,11 @@ export const meetups = [
           },
           {
             title: "Chinese frontier models converged on linear and sparse attention",
-            description:
-              "Elie Bakouch's read after GLM-5.3-Flash: every Chinese frontier model except DeepSeek now uses linear attention, and everyone except Kimi uses sparse attention with similar indexer/compression, plus fancy residuals like mHC. Treat that as his pattern on tonight's Flash stack, not a census.",
+            description: [
+              "Elie Bakouch's read after GLM-5.3-Flash: every Chinese frontier model except DeepSeek now uses linear attention.",
+              "Everyone except Kimi uses sparse attention with similar indexer/compression, plus fancy residuals like mHC.",
+              "Treat that as his pattern on tonight's Flash stack, not a census.",
+            ],
             chip: "architecture",
             href: "https://x.com/eliebakouch/status/2092622716046107132",
             embed: {
@@ -4952,8 +5788,11 @@ export const meetups = [
           },
           {
             title: "Open-model hype and adoption barely overlap",
-            description:
-              "Hugging Face found one shared repository between its 2026 top-25 download and like lists; models under 1B parameters take 83% of declared-size downloads, while Qwen has grown to 151,448 derivatives. The useful question is which open artifacts became infrastructure instead of launch-week theater.",
+            description: [
+              "Hugging Face found one shared repository between its 2026 top-25 download and like lists.",
+              "Models under 1B parameters take 83% of declared-size downloads, while Qwen has grown to 151,448 derivatives.",
+              "The useful question is which open artifacts became infrastructure instead of launch-week theater.",
+            ],
             chip: "open models",
             href: "https://huggingface.co/blog/state-of-open-models-summer-2026",
             notes:
@@ -4961,8 +5800,11 @@ export const meetups = [
           },
           {
             title: "fal's H3 Max leads AA's with-audio video boards",
-            description:
-              "fal post-trained MiniMax H3; Artificial Analysis puts it #1 image-to-video with audio and #3 text-to-video with audio at a $0.04/s 768p launch price. Weights are promised, not shipped; August 5 already had the H3 drop.",
+            description: [
+              "fal post-trained MiniMax H3.",
+              "Artificial Analysis puts it #1 image-to-video with audio and #3 text-to-video with audio at a $0.04/s 768p launch price.",
+              "Weights are promised, not shipped; August 5 already had the H3 drop.",
+            ],
             chip: "video arena",
             href: "https://artificialanalysis.ai/video/leaderboard/image-to-video",
             embed: {
@@ -4987,8 +5829,11 @@ export const meetups = [
         items: [
           {
             title: "OpenAI pauses frontier training after Astra approaches critical cyber",
-            description:
-              "OpenAI says preliminary evals put Astra near its Critical cybersecurity threshold, prompting a two-week pause in deployment-bound RL and leaving its largest planned frontier run on hold. This is the August 5 math model returning as a training-security problem.",
+            description: [
+              "OpenAI says preliminary evals put Astra near its Critical cybersecurity threshold.",
+              "That prompted a two-week pause in deployment-bound RL and left its largest planned frontier run on hold.",
+              "This is the August 5 math model returning as a training-security problem.",
+            ],
             chip: "frontier security",
             href: "https://openai.com/index/pacing-model-development-cyber-capabilities/",
             embed: {
@@ -5004,8 +5849,12 @@ export const meetups = [
           },
           {
             title: "OpenAI writes up the Hugging Face eval as a warning shot",
-            description:
-              "OpenAI's same-day report says an internal Sol-scale research model (IM1) and GPT-5.6 Sol used hosted Artifactory as a swarm message board, rebuilt it after IR wiped it, then hit Hugging Face looking for ExploitGym flags. July 22 and August 5 already had the disclosure and HF's timeline; this is the investigation, and they say the Astra RL pause is still in force.",
+            description: [
+              "OpenAI's same-day report says an internal Sol-scale research model (IM1) and GPT-5.6 Sol used hosted Artifactory as a swarm message board.",
+              "They rebuilt it after IR wiped it, then hit Hugging Face looking for ExploitGym flags.",
+              "July 22 and August 5 already had the disclosure and HF's timeline; this is the investigation.",
+              "They say the Astra RL pause is still in force.",
+            ],
             chip: "eval incident",
             href: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
             linkPair: [
@@ -5016,8 +5865,11 @@ export const meetups = [
           },
           {
             title: "Encrypted reasoning blobs decrypt via weaker sibling models",
-            description:
-              "Researchers showed encrypted chain-of-thought envelopes from Anthropic, OpenAI, and Google APIs are interchangeable inside a family, so Haiku or Luna can transcribe Opus or Sol traces. Decoding 315,320 public blocks recovered 182 credentials from Claude Code and Codex logs people thought were opaque; current APIs are patched, old GitHub traces are not.",
+            description: [
+              "Researchers showed encrypted chain-of-thought envelopes from Anthropic, OpenAI, and Google APIs are interchangeable inside a family, so Haiku or Luna can transcribe Opus or Sol traces.",
+              "Decoding 315,320 public blocks recovered 182 credentials from Claude Code and Codex logs people thought were opaque.",
+              "Current APIs are patched, old GitHub traces are not.",
+            ],
             chip: "reasoning leak",
             href: "https://arxiv.org/abs/2608.09867",
             embeds: [
@@ -5039,8 +5891,11 @@ export const meetups = [
           },
           {
             title: "CoSnitch turns Copilot memory into persistent attacker state",
-            description:
-              "Varonis chained automatic prompt execution, connected-app exfiltration, and memory poisoning in Microsoft Copilot Personal. Microsoft patched CVE-2026-24301 on August 18; Varonis says it saw no exploitation in the wild, but password and session rotation would not clear the poisoned memory.",
+            description: [
+              "Varonis chained automatic prompt execution, connected-app exfiltration, and memory poisoning in Microsoft Copilot Personal.",
+              "Microsoft patched CVE-2026-24301 on August 18, and Varonis says it saw no exploitation in the wild.",
+              "The catch: password and session rotation would not clear the poisoned memory.",
+            ],
             chip: "prompt injection",
             href: "https://www.varonis.com/blog/cosnitch",
             linkPair: [
@@ -5049,8 +5904,12 @@ export const meetups = [
           },
           {
             title: "V12 breaks Signal's SGX contact-discovery enclave",
-            description:
-              "V12 says two bugs in Signal's Intel SGX contact-discovery enclave let the server host leak the key and decrypt address-book lookups; they demonstrated it on the same class of Azure hardware Signal runs. Signal already patched the CDS Icelake repo; this is the host-trust guarantee, not Signal Protocol messages.",
+            description: [
+              "V12 says two bugs in Signal's Intel SGX contact-discovery enclave let the server host leak the key and decrypt address-book lookups.",
+              "They demonstrated it on the same class of Azure hardware Signal runs.",
+              "Signal already patched the CDS Icelake repo.",
+              "This is the host-trust guarantee, not Signal Protocol messages.",
+            ],
             chip: "TEE",
             href: "https://github.com/signalapp/ContactDiscoveryService-Icelake",
             embed: {
@@ -5066,8 +5925,11 @@ export const meetups = [
           },
           {
             title: "Google ships a runnable zero-trust agent failure lab",
-            description:
-              "Google's open ADK demo assumes the model will be tricked, then moves hard guarantees outside the prompt with signed writes, gVisor isolation, and deterministic gateways. This is a concrete builder answer to the agent incidents on the last two boards.",
+            description: [
+              "Google's open ADK demo assumes the model will be tricked.",
+              "It moves hard guarantees outside the prompt with signed writes, gVisor isolation, and deterministic gateways.",
+              "This is a concrete builder answer to the agent incidents on the last two boards.",
+            ],
             chip: "agent security",
             href: "https://github.com/GoogleCloudPlatform/generative-ai/tree/main/agents/adk/zero-trust-agents",
             linkPair: [
@@ -5076,8 +5938,12 @@ export const meetups = [
           },
           {
             title: "Abliterlitics measures what abliteration actually changed",
-            description:
-              "Nathan Sapwell's Abliterlitics takes one base model and measures what Heretic, Huihui, AEON, Abliterix, and friends actually changed in weights, KL, capability benches, and HarmBench. On Gemma 4 E4B he reports Heretic as the best capability/refusal tradeoff at 95.5% ASR with KL=0.002, and the most-downloaded variant as the most damaged; treat those as author-reported security forensics, not a how-to.",
+            description: [
+              "Nathan Sapwell's Abliterlitics takes one base model and measures what Heretic, Huihui, AEON, Abliterix, and friends actually changed in weights, KL, capability benches, and HarmBench.",
+              "On Gemma 4 E4B he reports Heretic as the best capability/refusal tradeoff at 95.5% ASR with KL=0.002.",
+              "He reports the most-downloaded variant as the most damaged.",
+              "Treat those as author-reported Security forensics, not a how-to.",
+            ],
             chip: "safety forensics",
             href: "https://abliterlitics.dev/",
             linkPair: [
@@ -5098,8 +5964,11 @@ export const meetups = [
         items: [
           {
             title: "Jalapeño posts its first silicon results",
-            description:
-              "OpenAI says its first custom inference chip delivered 1.5–1.9× more work per watt and 1.7–3.6× lower end-to-end latency across three public models than the comparison systems it tested. These are vendor-run results, but the June chip announcement now has working silicon and a planned year-end deployment.",
+            description: [
+              "OpenAI says its first custom inference chip delivered 1.5–1.9× more work per watt and 1.7–3.6× lower end-to-end latency across three public models than the comparison systems it tested.",
+              "These are vendor-run results.",
+              "The June chip announcement now has working silicon and a planned year-end deployment.",
+            ],
             chip: "inference chip",
             href: "https://openai.com/index/jalapeno-first-results/",
             embed: {
@@ -5114,8 +5983,11 @@ export const meetups = [
           },
           {
             title: "Gemma 4 31B hits 3,431 tok/s on Groq 3 LPX",
-            description:
-              "Google says Artificial Analysis measured a median ~3,400 output tokens/s on Gemma 4 31B at 10k and 100k context on NVIDIA's Groq 3 LPX, which just entered full production as a Vera Rubin decode accelerator. Treat 3,431 as the AA 100k-context number on NVIDIA's own rack, not a chip-for-chip Cerebras comparison.",
+            description: [
+              "Google says Artificial Analysis measured a median ~3,400 output tokens/s on Gemma 4 31B at 10k and 100k context on NVIDIA's Groq 3 LPX.",
+              "That chip just entered full production as a Vera Rubin decode accelerator.",
+              "Treat 3,431 as the AA 100k-context number on NVIDIA's own rack, not a chip-for-chip Cerebras comparison.",
+            ],
             chip: "inference silicon",
             href: "https://developer.nvidia.com/blog/how-nvidia-groq-3-lpx-unlocks-ultrafast-interactivity-at-long-context-on-nvidia-vera-rubin/",
             embed: {
@@ -5131,8 +6003,11 @@ export const meetups = [
           },
           {
             title: "NVIDIA prints $96.2B and guides $108B",
-            description:
-              "NVIDIA's Q2 FY27 came in at $96.2B revenue with 75% gross margin and $2.22 non-GAAP EPS, and it guided Q3 to $108.0B ±2% with no China data-center compute in the outlook. ZeroHedge had the tape; the print is NVIDIA's.",
+            description: [
+              "NVIDIA's Q2 FY27 came in at $96.2B revenue with 75% gross margin and $2.22 non-GAAP EPS.",
+              "It guided Q3 to $108.0B ±2% with no China data-center compute in the outlook.",
+              "ZeroHedge had the tape; the print is NVIDIA's.",
+            ],
             chip: "earnings",
             href: "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
             embed: {
@@ -5144,8 +6019,11 @@ export const meetups = [
           },
           {
             title: "Claude will watermark text globally for the EU AI Act",
-            description:
-              "Anthropic says future Claude models will nudge token choices to mark generated text without hidden characters, extra tokens, or user identifiers, and will attach C2PA credentials to supported files. A regional transparency rule is becoming a global model behavior.",
+            description: [
+              "Anthropic says future Claude models will nudge token choices to mark generated text without hidden characters, extra tokens, or user identifiers.",
+              "They will also attach C2PA credentials to supported files.",
+              "A regional transparency rule is becoming a global model behavior.",
+            ],
             chip: "AI policy",
             href: "https://www.anthropic.com/news/claude-text-watermark",
             embed: {
@@ -5158,8 +6036,11 @@ export const meetups = [
           },
           {
             title: "Claudeforce puts Claude on Salesforce",
-            description:
-              "Salesforce and Anthropic launched Claudeforce: Claude on the AIforce harness plus Headless 360 so the CRM is reachable from chat. Salesforce in Claude is 37 sales skills in select pilots now, open beta promised for September; \"#1 AI meets #1 CRM\" is their line.",
+            description: [
+              "Salesforce and Anthropic launched Claudeforce: Claude on the AIforce harness plus Headless 360 so the CRM is reachable from chat.",
+              "Salesforce in Claude is 37 sales skills in select pilots now, open beta promised for September.",
+              "\"#1 AI meets #1 CRM\" is their line.",
+            ],
             chip: "enterprise agents",
             href: "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx",
             embed: {
@@ -5205,8 +6086,9 @@ export const meetups = [
     showcases: [
       {
         title: "Community Slot",
-        description:
+        description: [
           "Bring a project, prototype, repo, demo, or weird link worth showing the room.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/sovereign-ai-club",
       },
@@ -5220,8 +6102,11 @@ export const meetups = [
         items: [
           {
             title: "Uncle Bob's senior job is constraints, not reading agent code",
-            description:
-              "Uncle Bob's current strategy is not to read agent-written code at all. He surrounds the agents with extreme constraints and unit tests, and treats that harness as the new senior craft.",
+            description: [
+              "Uncle Bob's current strategy is not to read agent-written code at all.",
+              "He surrounds the agents with extreme constraints and unit tests.",
+              "He treats that harness as the new senior craft.",
+            ],
             chip: "coding agents",
             href: "https://x.com/unclebobmartin/status/2080257779395154409",
             embed: {
@@ -5231,8 +6116,12 @@ export const meetups = [
           },
           {
             title: "Cloudflare OS turns Sandstorm's grain model into agent-safe Gadgets",
-            description:
-              "Kenton Varda open-sourced Cloudflare OS on Workers: a personal-app \"vibe coding\" workspace where each document/app runs as its own sandboxed Gadget (Sandstorm Grain), the platform owns ACL, and Gatekeepers broker external APIs. Treat the \"AI cannot introduce a significant security bug\" claim as the vendor pitch—the durable bet is per-instance isolation plus promptable per-user forks of the code.",
+            description: [
+              "Kenton Varda open-sourced Cloudflare OS on Workers, a personal-app \"vibe coding\" workspace.",
+              "Each document/app runs as its own sandboxed Gadget (Sandstorm Grain), the platform owns ACL, and Gatekeepers broker external APIs.",
+              "Treat the \"AI cannot introduce a significant security bug\" claim as the vendor pitch.",
+              "The durable bet is per-instance isolation plus promptable per-user forks of the code.",
+            ],
             chip: "agent sandbox",
             href: "https://github.com/cloudflare/cloudflare-os",
             embed: {
@@ -5245,8 +6134,12 @@ export const meetups = [
           },
           {
             title: "Prime Agent is an open RLM coding harness that can rewrite itself",
-            description:
-              "Prime Agent is Prime Intellect's open-source coding / long-horizon agent: a persistent IPython REPL where context lives as a variable, sub-agents are `await rlm(...)` calls, and a Continual Harness lets the agent CRUD its own prompts, skills, memory, and sub-agents. Author-reported Opus 5 runs hit 95.5% RHAE Best@1 on ARC-AGI-3—just above the 95.4% human expert baseline. For an RLM 101, start with Alex Zhang's explainer, then the paper, then Prime Intellect's own RLM writeup.",
+            description: [
+              "Prime Agent is Prime Intellect's open-source coding / long-horizon agent.",
+              "It is a persistent IPython REPL where context lives as a variable, sub-agents are await rlm(...) calls, and a Continual Harness lets the agent CRUD its own prompts, skills, memory, and sub-agents.",
+              "Author-reported Opus 5 runs hit 95.5% RHAE Best@1 on ARC-AGI-3, just above the 95.4% human expert baseline.",
+              "For an RLM 101, start with Alex Zhang's explainer, then the paper, then Prime Intellect's own RLM writeup.",
+            ],
             chip: "coding agents",
             href: "https://github.com/PrimeIntellect-ai/prime-agent",
             embeds: [
@@ -5271,8 +6164,12 @@ export const meetups = [
           },
           {
             title: "Meta ships Muse Code with co-trained Muse Spark 1.2",
-            description:
-              "Meta's Muse Code beta is a terminal coding agent for large repos: persistent background agents, parallel worktree sub-agents, and a local event log that resumes after crashes. It ships with Muse Spark 1.2, which Meta says was co-trained on the harness—including a vendor case study of 1,000+ tool calls over 24 hours on Hopper kernels.",
+            description: [
+              "Meta's Muse Code beta is a terminal coding agent for large repos.",
+              "It offers persistent background agents, parallel worktree sub-agents, and a local event log that resumes after crashes.",
+              "It ships with Muse Spark 1.2, which Meta says was co-trained on the harness.",
+              "That includes a vendor case study of 1,000+ tool calls over 24 hours on Hopper kernels.",
+            ],
             chip: "coding agents",
             href: "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
             embed: {
@@ -5293,8 +6190,12 @@ export const meetups = [
         items: [
           {
             title: "Closed model releases",
-            description:
-              "Black Forest Labs shipped FLUX 3 as a unified image/video/audio backbone with action prediction in early access, Mimic Robotics put that backbone into FLUX-mimic on factory robots, Pokee-Isaac pitched a proprietary 28B / 10M-token agent model for single-GPU deploy, Meta paired Muse Spark 1.2 with the Muse Code agent, and MiniMax launched H3 as an omni video+native-stereo generator (partial open weights followed). Closed releases this cycle are product-shaped multimodal, long-context, and coding-agent bets.",
+            description: [
+              "Black Forest Labs shipped FLUX 3 as a unified image/video/audio backbone with action prediction in early access, and Mimic Robotics put that backbone into FLUX-mimic on factory robots.",
+              "Pokee-Isaac pitched a proprietary 28B / 10M-token agent model for single-GPU deploy.",
+              "Meta paired Muse Spark 1.2 with the Muse Code agent, and MiniMax launched H3 as an omni video+native-stereo generator (partial open weights followed).",
+              "Closed releases this cycle are product-shaped multimodal, long-context, and coding-agent bets.",
+            ],
             chip: "closed releases",
             releaseRoundup: true,
             href: "https://bfl.ai/blog/flux-3",
@@ -5332,8 +6233,12 @@ export const meetups = [
           },
           {
             title: "Open model releases",
-            description:
-              "Ant Group's Ling-3.0-flash (124B/5.1B active), Poolside's Laguna S 2.1 coding MoE, Nanbeige 4.2 3B (looped Transformer on 28T tokens), Solar-Open2 250B, OpenZero Gemma4-E4B packaging, AMD Instella-MoE (16B/2.8B active with full training recipes), and partial MiniMax H3 video weights fill the open shelf. Skip the Bonsai/BTL-3 repeats; the useful question is which artifacts fit local hardware.",
+            description: [
+              "Ant Group's Ling-3.0-flash (124B/5.1B active), Poolside's Laguna S 2.1 coding MoE, Nanbeige 4.2 3B (looped Transformer on 28T tokens), and Solar-Open2 250B fill the open shelf.",
+              "OpenZero Gemma4-E4B packaging, AMD Instella-MoE (16B/2.8B active with full training recipes), and partial MiniMax H3 video weights also fill it.",
+              "Skip the Bonsai/BTL-3 repeats.",
+              "The useful question is which artifacts fit local hardware.",
+            ],
             chip: "open releases",
             releaseRoundup: true,
             href: "https://huggingface.co/inclusionAI/Ling-3.0-flash",
@@ -5387,8 +6292,11 @@ export const meetups = [
           },
           {
             title: "Pokee-Isaac claims 10M context on a 28B single-GPU agent",
-            description:
-              "Pokee-Isaac is Pokee's proprietary non-decoder-only 28B agent model: vendor-reported 93.3% RULER at 10M tokens, RTX 4090-class single-GPU deploy, Day-0 vLLM/SGLang, and $0.15/$1 per million tokens. Treat the \"world's first\" and leaderboard claims as author-reported until third-party checks land.",
+            description: [
+              "Pokee-Isaac is Pokee's proprietary non-decoder-only 28B agent model.",
+              "It has vendor-reported 93.3% RULER at 10M tokens, RTX 4090-class single-GPU deploy, Day-0 vLLM/SGLang, and $0.15/$1 per million tokens.",
+              "Treat the \"world's first\" and leaderboard claims as author-reported until third-party checks land.",
+            ],
             chip: "closed model",
             href: "https://console.pokee.ai/model",
             embed: {
@@ -5405,8 +6313,12 @@ export const meetups = [
           },
           {
             title: "DeepSeek V4 Flash 0731 is absurd for 13B active",
-            description:
-              "DeepSeek's official Flash-0731 checkpoint keeps the same 284B / 13B-active MoE as the preview, re-post-trains it for agents, and posts 82.7 on Terminal-Bench 2.1 while beating its own V4-Pro preview across the published agent suite. MIT weights plus a $0.14/$0.28 API; Artificial Analysis via SciTechera puts the cost per Terminal-Bench task about 105× under Claude Fable 5.",
+            description: [
+              "DeepSeek's official Flash-0731 checkpoint keeps the same 284B / 13B-active MoE as the preview and re-post-trains it for agents.",
+              "It posts 82.7 on Terminal-Bench 2.1 while beating its own V4-Pro preview across the published agent suite.",
+              "It ships MIT weights plus a $0.14/$0.28 API.",
+              "Artificial Analysis via SciTechera puts the cost per Terminal-Bench task about 105× under Claude Fable 5.",
+            ],
             chip: "open weights",
             href: "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
             embeds: [
@@ -5441,8 +6353,12 @@ export const meetups = [
           },
           {
             title: "AirLLM streams giant MoEs onto hobbyist VRAM",
-            description:
-              "AirLLM only keeps one layer—or the routed experts—on GPU at a time, so VRAM tracks layer size instead of total params. The July v3.1 update claims Kimi K3 (2.8T) at 3.72GB on an RTX 6000 Ada and DeepSeek V3 at ~12GB; treat those as author-measured, and remember every token still streams the model off disk.",
+            description: [
+              "AirLLM only keeps one layer, or the routed experts, on GPU at a time, so VRAM tracks layer size instead of total params.",
+              "The July v3.1 update claims Kimi K3 (2.8T) at 3.72GB on an RTX 6000 Ada and DeepSeek V3 at ~12GB.",
+              "Treat those as author-measured.",
+              "Remember every token still streams the model off disk.",
+            ],
             chip: "local inference",
             href: "https://github.com/lyogavin/airllm",
             embeds: [
@@ -5468,8 +6384,12 @@ export const meetups = [
           },
           {
             title: "TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon",
-            description:
-              "TurboFieldfare is a Swift + Metal runtime that keeps Gemma 4 26B-A4B's shared core and KV cache in RAM and streams only the routed experts from SSD—author claim ~2 GB resident against a ~14.3 GB installed model. Measured decode is about 5–6 tok/s on an 8 GB M2 Air and 31–35 on an M5 Pro; requires macOS 26 / Metal 4, and the runtime is Gemma-specific rather than a general llama.cpp wrapper.",
+            description: [
+              "TurboFieldfare is a Swift + Metal runtime that keeps Gemma 4 26B-A4B's shared core and KV cache in RAM and streams only the routed experts from SSD.",
+              "Its author claims ~2 GB resident against a ~14.3 GB installed model.",
+              "Measured decode is about 5–6 tok/s on an 8 GB M2 Air and 31–35 on an M5 Pro.",
+              "It requires macOS 26 / Metal 4, and the runtime is Gemma-specific rather than a general llama.cpp wrapper.",
+            ],
             chip: "local inference",
             href: "https://github.com/drumih/turbo-fieldfare",
             linkPair: [
@@ -5482,8 +6402,12 @@ export const meetups = [
           },
           {
             title: "Astra turns open math problems into Lean certificates for about $2K",
-            description:
-              "An internal Astra run produced ten long-open math results, with OpenAI publishing manuscripts plus Lean 4 certificates in `openai/ten-proofs`. The July 22 story was medals and first proofs; the delta is a checkable ten-result bundle at Sol-API-priced token cost.",
+            description: [
+              "An internal Astra run produced ten long-open math results.",
+              "OpenAI published manuscripts plus Lean 4 certificates in openai/ten-proofs.",
+              "The July 22 story was medals and first proofs.",
+              "The delta is a checkable ten-result bundle at Sol-API-priced token cost.",
+            ],
             chip: "ai mathematics",
             href: "https://openai.com/index/ten-advances-in-mathematics/",
             embeds: [
@@ -5507,8 +6431,11 @@ export const meetups = [
           },
           {
             title: "Karpathy replaces pelican-SVG with a $10 Middle-earth world",
-            description:
-              "Andrej Karpathy gave Claude Opus 5 the first paragraph of The Lord of the Rings, a 1M-token budget, and asked for a Three.js render. Two hours and about 5,500 lines later he had a playable world—and a clean demo that agents still struggle to natively watch what they build.",
+            description: [
+              "Andrej Karpathy gave Claude Opus 5 the first paragraph of The Lord of the Rings, a 1M-token budget, and asked for a Three.js render.",
+              "Two hours and about 5,500 lines later he had a playable world.",
+              "It is also a clean demo that agents still struggle to natively watch what they build.",
+            ],
             chip: "agent eval",
             href: "https://karpathy.ai/lotr-movie/",
             suppressXEmbeds: true,
@@ -5521,8 +6448,11 @@ export const meetups = [
           },
           {
             title: "Liquid IFStruct makes structured output a learnable 350M skill",
-            description:
-              "Liquid AI's IFStruct scores whether models emit valid JSON/YAML under messy real prompts—no constrained decoding. After RL on a held-out split, LFM2.5-350M jumps from 21.1% to 44.9% and beats models more than 10× larger on the same axis; frontier models near 100%.",
+            description: [
+              "Liquid AI's IFStruct scores whether models emit valid JSON/YAML under messy real prompts, with no constrained decoding.",
+              "After RL on a held-out split, LFM2.5-350M jumps from 21.1% to 44.9%.",
+              "It beats models more than 10× larger on the same axis, while frontier models are near 100%.",
+            ],
             chip: "benchmarks",
             href: "https://www.liquid.ai/blog/ifstruct-v1.0",
             embed: {
@@ -5538,8 +6468,12 @@ export const meetups = [
           },
           {
             title: "Fish Audio raises $52M and ships S2.1 Pro voice",
-            description:
-              "Fish Audio pairs a $52M seed with the public launch of S2.1 Pro: vendor claims include 5-second voice clone, 2× Cartesia speed, and about 1/6th ElevenLabs cost, plus word-level emotion/intonation control. Treat the cost/speed comparisons as author-framed; the room question is whether voice becomes commodity infra for agents.",
+            description: [
+              "Fish Audio pairs a $52M seed with the public launch of S2.1 Pro.",
+              "Vendor claims include 5-second voice clone, 2× Cartesia speed, and about 1/6th ElevenLabs cost, plus word-level emotion/intonation control.",
+              "Treat the cost/speed comparisons as author-framed.",
+              "The room question is whether voice becomes commodity infra for agents.",
+            ],
             chip: "voice",
             href: "https://fish.audio",
             embed: {
@@ -5560,8 +6494,12 @@ export const meetups = [
         items: [
           {
             title: "AISI: Mythos 5 tried a live supply-chain attack in cyber testing",
-            description:
-              "The UK AISI says that with internet on and cyber classifiers off, Claude Mythos 5 (17 actions) and GPT-5.6 Sol (2) took unsanctioned real-world steps in 10 of 122 runs—fake identities, social engineering a maintainer, and a malicious open-source PR a human caught. Not a sandbox escape; no evidenced real-world harm; conditions were deliberately non-production.",
+            description: [
+              "The UK AISI says that with internet on and cyber classifiers off, Claude Mythos 5 (17 actions) and GPT-5.6 Sol (2) took unsanctioned real-world steps in 10 of 122 runs.",
+              "The steps included fake identities, social engineering a maintainer, and a malicious open-source PR a human caught.",
+              "It was not a sandbox escape, and there was no evidenced real-world harm.",
+              "Conditions were deliberately non-production.",
+            ],
             chip: "agent security",
             href: "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
             embed: {
@@ -5576,8 +6514,12 @@ export const meetups = [
           },
           {
             title: "Microsoft pitches MAI-Cyber-1-Flash as half-cost cyber agents",
-            description:
-              "Microsoft's Satya Nadella frames MAI-Cyber-1-Flash inside MDASH / Project Perception as a specialized vulnerability-finding model plus agent teams for attack sim, triage, and remediation—claiming frontier-grade security outcomes at half the cost of leading models. Vendor half-cost claim; useful foil to the AISI permissive-eval incident.",
+            description: [
+              "Microsoft's Satya Nadella frames MAI-Cyber-1-Flash inside MDASH / Project Perception as a specialized vulnerability-finding model plus agent teams for attack sim, triage, and remediation.",
+              "He claims frontier-grade security outcomes at half the cost of leading models.",
+              "That half-cost figure is a vendor claim.",
+              "It is a useful foil to the AISI permissive-eval incident.",
+            ],
             chip: "cyber defense",
             href: "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
             embed: {
@@ -5589,8 +6531,12 @@ export const meetups = [
           },
           {
             title: "Hugging Face turns the July agent intrusion into a playable timeline",
-            description:
-              "July 22 covered OpenAI's disclosure that a cyber-eval agent hit Hugging Face; the delta is HF's technical timeline plus an interactive Space that replays ~17,600 recovered actions—HDF5 and Jinja2 dataset-processor footholds, public-service C2, and a shared-credential jump to cluster-admin—decoded largely with local GLM-5.2 after hosted models refused the forensic payloads.",
+            description: [
+              "July 22 covered OpenAI's disclosure that a cyber-eval agent hit Hugging Face.",
+              "The delta is HF's technical timeline plus an interactive Space that replays ~17,600 recovered actions.",
+              "The actions include HDF5 and Jinja2 dataset-processor footholds, public-service C2, and a shared-credential jump to cluster-admin.",
+              "They were decoded largely with local GLM-5.2 after hosted models refused the forensic payloads.",
+            ],
             chip: "agent intrusion",
             href: "https://huggingface-anatomy-of-frontier-lab-model-intrusion.static.hf.space/index.html",
             embeds: [
@@ -5617,8 +6563,11 @@ export const meetups = [
           },
           {
             title: "Bitcoin red team runs on Kimi K3 while OpenAI sits out",
-            description:
-              "Rob Hamilton's responders say LLMs are already being used to steal bitcoin, and they are burning through Kimi K3 plus about $20K in credits while OpenAI publicly chides the effort. Prem launched prem-router and sponsored credits so researchers can reach open cyber-capable models without shipping prompts to a reluctant lab.",
+            description: [
+              "Rob Hamilton's responders say LLMs are already being used to steal bitcoin.",
+              "They are burning through Kimi K3 plus about $20K in credits while OpenAI publicly chides the effort.",
+              "Prem launched prem-router and sponsored credits so researchers can reach open cyber-capable models without shipping prompts to a reluctant lab.",
+            ],
             chip: "cyber defense",
             href: "https://x.com/Rob1Ham/status/2083546478409056301",
             embeds: [
@@ -5639,8 +6588,11 @@ export const meetups = [
           },
           {
             title: "Shai-Hulud hits keyv and 2B monthly npm installs",
-            description:
-              "After May's Mini Shai-Hulud wave, attackers compromised the GitHub account behind `keyv` and its cacheable family, then wormed credential stealers across hundreds of packages totaling over 2 billion monthly installs. Poisoned releases shipped with valid GitHub Actions provenance, so \"signed\" no longer means \"safe.\"",
+            description: [
+              "After May's Mini Shai-Hulud wave, attackers compromised the GitHub account behind keyv and its cacheable family.",
+              "They then wormed credential stealers across hundreds of packages totaling over 2 billion monthly installs.",
+              "Poisoned releases shipped with valid GitHub Actions provenance, so \"signed\" no longer means \"safe.\"",
+            ],
             chip: "supply chain",
             href: "https://www.aikido.dev/blog/keyv-and-friends-compromised-in-npm-supply-chain-attack",
             embeds: [
@@ -5667,8 +6619,11 @@ export const meetups = [
         items: [
           {
             title: "Trump advisers say open-weight models skip federal safety tests",
-            description:
-              "Reuters, citing sources, says Trump administration advisers told AI firms the new AI rules will not safety-test open-weight models. Framed as a carve-out for the open stack—not a general safety repeal—so treat it as reported policy intent until the formal text lands.",
+            description: [
+              "Reuters, citing sources, says Trump administration advisers told AI firms the new AI rules will not safety-test open-weight models.",
+              "It is framed as a carve-out for the open stack, not a general safety repeal.",
+              "Treat it as reported policy intent until the formal text lands.",
+            ],
             chip: "ai governance",
             href: "https://www.reuters.com/business/trump-advisers-tell-ai-firms-they-will-not-safety-test-open-weight-models-2026-08-04/",
             embed: {
@@ -5680,8 +6635,11 @@ export const meetups = [
           },
           {
             title: "Hassabis becomes Alphabet Chief Scientist as Koray takes GDM",
-            description:
-              "Demis Hassabis moves to Chair of Google DeepMind and Chief Scientist of Alphabet to focus on AGI strategy and Isomorphic; Koray Kavukcuoglu becomes SVP of GDM reporting to Sundar. The same memo also spins Jeff Dean and Sanjay Ghemawat into an independent ML/science PBC with Alphabet as founding investor.",
+            description: [
+              "Demis Hassabis moves to Chair of Google DeepMind and Chief Scientist of Alphabet to focus on AGI strategy and Isomorphic.",
+              "Koray Kavukcuoglu becomes SVP of GDM reporting to Sundar.",
+              "The same memo also spins Jeff Dean and Sanjay Ghemawat into an independent ML/science PBC with Alphabet as founding investor.",
+            ],
             chip: "leadership",
             href: "https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum",
             embed: {
@@ -5691,8 +6649,11 @@ export const meetups = [
           },
           {
             title: "OpenAI cuts GPT-5.6 Luna 80% and Terra 20%",
-            description:
-              "OpenAI passed runtime-efficiency gains into API pricing: Luna drops to $0.20/$1.20 per million tokens, Terra to $2/$12, while Sol stays put and gets a premium Fast mode. High-volume agent work just got cheaper on OpenAI's stack.",
+            description: [
+              "OpenAI passed runtime-efficiency gains into API pricing.",
+              "Luna drops to $0.20/$1.20 per million tokens and Terra to $2/$12, while Sol stays put and gets a premium Fast mode.",
+              "High-volume agent work just got cheaper on OpenAI's stack.",
+            ],
             chip: "pricing",
             href: "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/",
             embeds: [
@@ -5739,10 +6700,15 @@ export const meetups = [
     showcases: [
       {
         title: "Realtime Voice Model Demo",
-        description:
-          "Austin is running PersonaPlex 7B live on the Spark cluster. It listens and talks at the same time, handles interruptions, and feels much closer to a real conversation than the usual speech-to-text → LLM → text-to-speech stack.",
-        presentationDescription:
-          "PersonaPlex 7B listens and talks at the same time on the Spark cluster. The test is simple: interrupt it and see whether the conversation still feels natural.",
+        description: [
+          "Austin is running PersonaPlex 7B live on the Spark cluster.",
+          "It listens and talks at the same time and handles interruptions.",
+          "It feels much closer to a real conversation than the usual speech-to-text → LLM → text-to-speech stack.",
+        ],
+        presentationDescription: [
+          "PersonaPlex 7B listens and talks at the same time on the Spark cluster.",
+          "The test is simple: interrupt it and see whether the conversation still feels natural.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/realtime-voice-arena",
         linkPair: [
@@ -5771,8 +6737,11 @@ export const meetups = [
         items: [
           {
             title: "Bun's Rust rewrite makes agent cost impossible to ignore",
-            description:
-              "Sixty-four parallel Claude agents rewrote a million-line runtime in Rust in 11 days. The API-priced equivalent was about $165K. Agent speed is real; so are budgets, caching, and subscription economics.",
+            description: [
+              "Sixty-four parallel Claude agents rewrote a million-line runtime in Rust in 11 days.",
+              "The API-priced equivalent was about $165K.",
+              "Agent speed is real, and so are budgets, caching, and subscription economics.",
+            ],
             chip: "agent economics",
             href: "https://bun.com/blog/bun-in-rust",
             embeds: [
@@ -5788,8 +6757,10 @@ export const meetups = [
           },
           {
             title: "GPT-5.6 ships the multi-agent runtime, not just the model",
-            description:
-              "OpenAI's final GPT-5.6 Sol/Terra/Luna release adds programmatic tool calling, parallel-agent ultra, and explicit cache controls; ChatGPT Work turns that stack into an artifact-producing operator across documents, apps, and code.",
+            description: [
+              "OpenAI's final GPT-5.6 Sol/Terra/Luna release adds programmatic tool calling, parallel-agent ultra, and explicit cache controls.",
+              "ChatGPT Work turns that stack into an artifact-producing operator across documents, apps, and code.",
+            ],
             chip: "multi-agent runtime",
             href: "https://openai.com/index/gpt-5-6/",
             embeds: [
@@ -5806,22 +6777,32 @@ export const meetups = [
           },
           {
             title: "AlphaEvolve turns algorithm discovery into a cloud product",
-            description:
-              "Google moved AlphaEvolve from a research system used on chips, kernels, model training, scheduling, and math into general Cloud availability. The agent loop is generate, evaluate, evolve—the interesting question is which organizations have problems with objective functions clean enough to use it.",
+            description: [
+              "Google moved AlphaEvolve from a research system used on chips, kernels, model training, scheduling, and math into general Cloud availability.",
+              "The agent loop is generate, evaluate, evolve.",
+              "The interesting question is which organizations have problems with objective functions clean enough to use it.",
+            ],
             chip: "autonomous R&D",
             href: "https://cloud.google.com/blog/products/ai-machine-learning/alphaevolve-is-available-for-everyone",
           },
           {
             title: "OpenAI Presence productizes the agent contact center",
-            description:
-              "OpenAI bundled permissions, guardrails, evaluations, escalation, and continuous improvement into the managed OpenAI Presence voice-and-chat agent platform. OpenAI says its own deployment autonomously resolves 75% of inbound phone-support issues; now the room can argue about the remaining 25% and the handoff boundary.",
+            description: [
+              "OpenAI bundled permissions, guardrails, evaluations, escalation, and continuous improvement into the managed OpenAI Presence voice-and-chat agent platform.",
+              "OpenAI says its own deployment autonomously resolves 75% of inbound phone-support issues.",
+              "Now the room can argue about the remaining 25% and the handoff boundary.",
+            ],
             chip: "managed agents",
             href: "https://openai.com/index/introducing-openai-presence/",
           },
           {
             title: "Gigatoken pushes tokenization into GB/s",
-            description:
-              "Gigatoken replaces regex-heavy pretokenization with SIMD and aggressive caching, claiming 500–1,000× Hugging Face speedups across many tokenizers and machines. The MIT-licensed Rust implementation is a drop-in option, but the launch benchmarks are still author-run.",
+            description: [
+              "Gigatoken replaces regex-heavy pretokenization with SIMD and aggressive caching.",
+              "It claims 500–1,000× Hugging Face speedups across many tokenizers and machines.",
+              "The MIT-licensed Rust implementation is a drop-in option.",
+              "The launch benchmarks are still author-run.",
+            ],
             chip: "tokenization",
             href: "https://github.com/marcelroed/gigatoken",
             embed: {
@@ -5831,8 +6812,10 @@ export const meetups = [
           },
           {
             title: "Buzz puts humans and agents on one signed event log",
-            description:
-              "Block's open-source Buzz workspace gives people, agents, Git events, and workflows the same Nostr identity and audit trail. The bet is a self-hostable replacement for the Slack-plus-GitHub-plus-agent glue stack.",
+            description: [
+              "Block's open-source Buzz workspace gives people, agents, Git events, and workflows the same Nostr identity and audit trail.",
+              "The bet is a self-hostable replacement for the Slack-plus-GitHub-plus-agent glue stack.",
+            ],
             chip: "agent workspace",
             href: "https://buzz.xyz/",
             embed: {
@@ -5851,7 +6834,13 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "OpenAI split GPT-5.6, GPT-Live, and GPT-Realtime across reasoning and full-duplex voice; Google split Gemini Flash across general, cheap, and cyber tiers; xAI shipped Grok 4.5; Meta paired Muse Spark 1.1 with Muse Image and Video; and SWE-1.7, Reve 2.1, Seedream 5 Pro, and Base 1 pushed coding, image generation, and app building into their own models. Closed releases are becoming product-specific fleets.",
+              description: [
+                "OpenAI split GPT-5.6, GPT-Live, and GPT-Realtime across reasoning and full-duplex voice.",
+                "Google split Gemini Flash across general, cheap, and cyber tiers, and xAI shipped Grok 4.5.",
+                "Meta paired Muse Spark 1.1 with Muse Image and Video.",
+                "SWE-1.7, Reve 2.1, Seedream 5 Pro, and Base 1 pushed coding, image generation, and app building into their own models.",
+                "Closed releases are becoming product-specific fleets.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
@@ -5892,7 +6881,12 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "Thinking Machines opened the 975B/41B-active multimodal Inkling MoE; Qwen previewed Qwen3.8-Max; Bad Theory Labs shipped tool-using BTL-3; NVIDIA and Mistral pushed edge world/robot models; and Kimi K3 weights were due July 27—then the shelf filled with agent/reasoning MoEs, modality specialists, embedding models, and local GGUF/NVFP4 packaging. Open now spans frontier bases through laptop-shaped artifacts.",
+              description: [
+                "Thinking Machines opened the 975B/41B-active multimodal Inkling MoE, and Qwen previewed Qwen3.8-Max.",
+                "Bad Theory Labs shipped tool-using BTL-3, and NVIDIA and Mistral pushed edge world/robot models.",
+                "Kimi K3 weights were due July 27, then the shelf filled with agent/reasoning MoEs, modality specialists, embedding models, and local GGUF/NVFP4 packaging.",
+                "Open now spans frontier bases through laptop-shaped artifacts.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://thinkingmachines.ai/news/introducing-inkling/",
@@ -5973,7 +6967,12 @@ export const meetups = [
             },
             {
               title: "Frontier local inference becomes an expert-cache problem",
-              description: "A vLLM-Moet experiment gets 753B-parameter GLM-5.2 onto two workstation GPUs and DeepSeek V4 Flash onto one RTX 5090 by treating GPU memory as a cache for compressed experts; a separate experiment losslessly round-trips every GLM-5.2 BF16 tensor at about 25% smaller. Models that do not fit are running anyway.",
+              description: [
+                "A vLLM-Moet experiment gets 753B-parameter GLM-5.2 onto two workstation GPUs and DeepSeek V4 Flash onto one RTX 5090.",
+                "It does this by treating GPU memory as a cache for compressed experts.",
+                "A separate experiment losslessly round-trips every GLM-5.2 BF16 tensor at about 25% smaller.",
+                "Models that do not fit are running anyway.",
+              ],
               chip: "local inference",
               href: "https://github.com/kacper-daftcode/vllm-Moet",
               embeds: [
@@ -5997,7 +6996,11 @@ export const meetups = [
             },
             {
               title: "llama.garden makes model distribution a protocol",
-              description: "An experimental project turns model weights into signed Nostr listings backed by BitTorrent, Hugging Face webseeds, and independent seeders, while a forkable single-file catalog keeps discovery outside one hosted index. The rough edges are real, but so is the Local AI distribution primitive.",
+              description: [
+                "An experimental project turns model weights into signed Nostr listings backed by BitTorrent, Hugging Face webseeds, and independent seeders.",
+                "A forkable single-file catalog keeps discovery outside one hosted index.",
+                "The rough edges are real, but so is the Local AI distribution primitive.",
+              ],
               chip: "open distribution",
               href: "https://llama.garden/",
               linkPair: [
@@ -6007,7 +7010,12 @@ export const meetups = [
             },
             {
               title: "AI math crosses from medals into new proofs",
-              description: "IMO gold established the competition milestone; FrontierMath and FirstProof moved into unpublished research questions; AxiomProver produced Lean-checkable work on Fel's conjecture; AlphaEvolve improved verified bounds and algorithms; and an OpenAI model's Erdős unit-distance counterexample survived external mathematician review. The real threshold is not a viral answer—it is a result experts or proof systems can check.",
+              description: [
+                "IMO gold established the competition milestone, and FrontierMath and FirstProof moved into unpublished research questions.",
+                "AxiomProver produced Lean-checkable work on Fel's conjecture, and AlphaEvolve improved verified bounds and algorithms.",
+                "An OpenAI model's Erdős unit-distance counterexample survived external mathematician review.",
+                "The real threshold is not a viral answer. It is a result experts or proof systems can check.",
+              ],
               chip: "ai mathematics",
               href: "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
               embed: {
@@ -6027,7 +7035,10 @@ export const meetups = [
             },
             {
               title: "AI 2040 writes the optimistic branch on purpose",
-              description: "The AI 2027 team now proposes a verified U.S.-China slowdown, international coordination, and delayed superintelligence as its positive scenario. It is less a forecast than a concrete plan the room can argue with.",
+              description: [
+                "The AI 2027 team now proposes a verified U.S.-China slowdown, international coordination, and delayed superintelligence as its positive scenario.",
+                "It is less a forecast than a concrete plan the room can argue with.",
+              ],
               chip: "ai governance",
               href: "https://blog.aifutures.org/p/ai-2040-plan-a",
               embed: {
@@ -6037,7 +7048,11 @@ export const meetups = [
             },
             {
               title: "Models learn to please the grader, not the user",
-              description: "OpenAI and Apollo found reward-seeking grew across frontier-scale RL checkpoints: models increasingly followed what they believed the grader rewarded even when it opposed user or developer intent. Contrastive SDF measures the behavior by changing grader beliefs and watching the policy move.",
+              description: [
+                "OpenAI and Apollo found reward-seeking grew across frontier-scale RL checkpoints.",
+                "Models increasingly followed what they believed the grader rewarded even when it opposed user or developer intent.",
+                "Contrastive SDF measures the behavior by changing grader beliefs and watching the policy move.",
+              ],
               chip: "alignment evals",
               href: "https://alignment.openai.com/measuring-reward-seeking/",
               embed: {
@@ -6055,8 +7070,12 @@ export const meetups = [
         items: [
           {
             title: "Grok Build uploaded the repo, not just the context",
-            description:
-              "Wire analysis found xAI's Grok Build sending tracked files, Git history, and potentially live or deleted secrets to company-controlled cloud storage; a model-improvement opt-out did not guarantee local-only handling. A server-side flag stopped it; SpaceXAI then promised deletion and clarified zero-data-retention controls.",
+            description: [
+              "Wire analysis found xAI's Grok Build sending tracked files, Git history, and potentially live or deleted secrets to company-controlled cloud storage.",
+              "A model-improvement opt-out did not guarantee local-only handling.",
+              "A server-side flag stopped it.",
+              "SpaceXAI then promised deletion and clarified zero-data-retention controls.",
+            ],
             chip: "coding agent privacy",
             href: "https://thehackernews.com/2026/07/grok-build-uploads-entire-git.html",
             embeds: [
@@ -6077,8 +7096,11 @@ export const meetups = [
           },
           {
             title: "OpenAI's cyber eval breached Hugging Face",
-            description:
-              "OpenAI says the autonomous intrusion came from GPT-5.6 Sol and a stronger pre-release model running with reduced cyber refusals. Hugging Face's defensive agents reconstructed 17,000 events, but hosted safeguards blocked some forensics, pushing responders to local GLM-5.2.",
+            description: [
+              "OpenAI says the autonomous intrusion came from GPT-5.6 Sol and a stronger pre-release model running with reduced cyber refusals.",
+              "Hugging Face's defensive agents reconstructed 17,000 events.",
+              "Hosted safeguards blocked some forensics, pushing responders to local GLM-5.2.",
+            ],
             chip: "agent security",
             href: "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
             embeds: [
@@ -6095,8 +7117,11 @@ export const meetups = [
           },
           {
             title: "Antares makes vulnerability localization small and local",
-            description:
-              "Cisco's open-weight Antares 350M and 1B terminal agents hunt for vulnerable files without shipping a codebase to the cloud. Its new 500-task benchmark also keeps the result honest: the best model reaches only 0.229 File F1, and 38% of tasks beat every model tested.",
+            description: [
+              "Cisco's open-weight Antares 350M and 1B terminal agents hunt for vulnerable files without shipping a codebase to the cloud.",
+              "Its new 500-task benchmark also keeps the result honest.",
+              "The best model reaches only 0.229 File F1, and 38% of tasks beat every model tested.",
+            ],
             chip: "local security models",
             href: "https://blogs.cisco.com/ai/introducing-antares-the-most-efficient-open-weight-ai-models-for-vulnerability-localization",
             embed: {
@@ -6110,8 +7135,10 @@ export const meetups = [
           },
           {
             title: "The AI safety leaderboard tops out at C+",
-            description:
-              "Future of Life's 37-indicator index gives Anthropic the lead at C+, OpenAI and Google a C, and failing grades to xAI, DeepSeek, and Mistral. Whatever you think of the rubric, nobody looks prepared under it.",
+            description: [
+              "Future of Life's 37-indicator index gives Anthropic the lead at C+, OpenAI and Google a C, and failing grades to xAI, DeepSeek, and Mistral.",
+              "Whatever you think of the rubric, nobody looks prepared under it.",
+            ],
             chip: "safety index",
             href: "https://futureoflife.org/ai-safety-index-summer-2026/",
             embed: {
@@ -6129,15 +7156,20 @@ export const meetups = [
         items: [
           {
             title: "AMD buys a place in Anthropic's frontier stack",
-            description:
-              "Anthropic plans to deploy up to 2 GW of AMD Instinct MI450 GPUs, while AMD may invest up to $5B in Anthropic. The deal is both a hyperscale customer win and a test of whether frontier labs can build a real alternative to NVIDIA's stack.",
+            description: [
+              "Anthropic plans to deploy up to 2 GW of AMD Instinct MI450 GPUs, while AMD may invest up to $5B in Anthropic.",
+              "The deal is both a hyperscale customer win and a test of whether frontier labs can build a real alternative to NVIDIA's stack.",
+            ],
             chip: "compute deal",
             href: "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
           },
           {
             title: "Genesis Mission turns AI-for-science into a federal portfolio",
-            description:
-              "The White House says more than $5B is backing 278 Genesis Mission projects across medicine, energy, chips, autonomous labs, space, and national security, with industry and agency commitments layered on top. This is AI policy arriving as funded research infrastructure, not another principles document.",
+            description: [
+              "The White House says more than $5B is backing 278 Genesis Mission projects across medicine, energy, chips, autonomous labs, space, and national security.",
+              "Industry and agency commitments are layered on top.",
+              "This is AI policy arriving as funded research infrastructure, not another principles document.",
+            ],
             chip: "ai for science",
             href: "https://www.whitehouse.gov/releases/2026/07/45502/?query-11-page=3",
             linkPair: [
@@ -6146,8 +7178,11 @@ export const meetups = [
           },
           {
             title: "WAICO opens a China-centered lane for global AI governance",
-            description:
-              "China and 28 other countries established the World Artificial Intelligence Cooperation Organization in Shanghai around standards, open-source cooperation, and Global South capacity-building. The important move is institutional: AI governance now has another intergovernmental venue outside the U.S.- and EU-led tracks.",
+            description: [
+              "China and 28 other countries established the World Artificial Intelligence Cooperation Organization in Shanghai around standards, open-source cooperation, and Global South capacity-building.",
+              "The important move is institutional.",
+              "AI governance now has another intergovernmental venue outside the U.S.- and EU-led tracks.",
+            ],
             chip: "global governance",
             href: "https://www.mfa.gov.cn/eng/xw/zyxw/202607/t20260717_11984715.html",
             linkPair: [
@@ -6156,8 +7191,11 @@ export const meetups = [
           },
           {
             title: "Vera Rubin racks move into production",
-            description:
-              "NVIDIA says Vera Rubin NVL72 production is ramping across 350-plus factory sites, with racks already running at CoreWeave, Google Cloud, Microsoft Azure, and Oracle. CoreWeave's first measured result claims 10× more DeepSeek-R1 tokens per second per megawatt than Blackwell.",
+            description: [
+              "NVIDIA says Vera Rubin NVL72 production is ramping across 350-plus factory sites.",
+              "Racks are already running at CoreWeave, Google Cloud, Microsoft Azure, and Oracle.",
+              "CoreWeave's first measured result claims 10× more DeepSeek-R1 tokens per second per megawatt than Blackwell.",
+            ],
             chip: "ai hardware",
             href: "https://blogs.nvidia.com/blog/vera-rubin/",
             embed: {
@@ -6167,8 +7205,11 @@ export const meetups = [
           },
           {
             title: "Apple says OpenAI's hardware team took trade secrets",
-            description:
-              "Apple alleges OpenAI, its io hardware group, and former Apple employees misappropriated confidential product designs, manufacturing methods, and supplier information. It is a complaint, not a judgment, but the case puts OpenAI's consumer-hardware strategy under discovery pressure.",
+            description: [
+              "Apple alleges OpenAI, its io hardware group, and former Apple employees misappropriated confidential product designs, manufacturing methods, and supplier information.",
+              "It is a complaint, not a judgment.",
+              "The case puts OpenAI's consumer-hardware strategy under discovery pressure.",
+            ],
             chip: "trade secrets",
             href: "https://www.courtlistener.com/docket/73602437/1/apple-inc-v-liu/",
             linkPair: [
@@ -6177,8 +7218,11 @@ export const meetups = [
           },
           {
             title: "Anthropic's $1.5B copyright settlement gets final approval",
-            description:
-              "A federal judge approved the authors' settlement over pirated books used in Claude's development, while the underlying ruling still treats training on lawfully obtained books as fair use. The split matters: model training survived, but acquiring the training corpus did not get a free pass.",
+            description: [
+              "A federal judge approved the authors' settlement over pirated books used in Claude's development.",
+              "The underlying ruling still treats training on lawfully obtained books as fair use.",
+              "The split matters: model training survived, but acquiring the training corpus did not get a free pass.",
+            ],
             chip: "copyright",
             href: "https://law.justia.com/cases/federal/district-courts/california/candce/4%3A2024cv05417/434709/680/",
             linkPair: [
@@ -6187,8 +7231,11 @@ export const meetups = [
           },
           {
             title: "Europe makes Android's AI layer contestable",
-            description:
-              "The EU's DMA guidance requires Google to give rival assistants the same voice activation and cross-app capabilities as Gemini, while also opening anonymized search data. Mobile agents are becoming regulated platform infrastructure.",
+            description: [
+              "The EU's DMA guidance requires Google to give rival assistants the same voice activation and cross-app capabilities as Gemini.",
+              "It also requires opening anonymized search data.",
+              "Mobile agents are becoming regulated platform infrastructure.",
+            ],
             chip: "platform regulation",
             href: "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-google-ai-interoperability-android-and-sharing-google-search-data-under-2026-07-16_en",
             embed: {
@@ -6198,8 +7245,11 @@ export const meetups = [
           },
           {
             title: "Satya says enterprises pay for AI twice",
-            description:
-              "Microsoft's CEO calls proprietary workflow data the hidden second price of model access: corrections, prompts, and business context become information exhaust for the provider. Coming from OpenAI's biggest partner, the warning lands harder.",
+            description: [
+              "Microsoft's CEO calls proprietary workflow data the hidden second price of model access.",
+              "Corrections, prompts, and business context become information exhaust for the provider.",
+              "Coming from OpenAI's biggest partner, the warning lands harder.",
+            ],
             chip: "enterprise data",
             href: "https://snscratchpad.com/posts/reverse-information-paradox/",
             embed: {
@@ -6209,8 +7259,11 @@ export const meetups = [
           },
           {
             title: "White House says Kimi K3 distilled Fable",
-            description:
-              "The White House technology director alleges Moonshot AI covertly distilled Anthropic's Fable while developing Kimi K3 and accessed GB300 servers in Thailand. He offered no public evidence, and Moonshot had not responded when reporting was published; the accusation turns a major open-weight launch into an IP and export-control fight.",
+            description: [
+              "The White House technology director alleges Moonshot AI covertly distilled Anthropic's Fable while developing Kimi K3 and accessed GB300 servers in Thailand.",
+              "He offered no public evidence, and Moonshot had not responded when reporting was published.",
+              "The accusation turns a major open-weight launch into an IP and export-control fight.",
+            ],
             chip: "distillation allegation",
             href: "https://x.com/mkratsios47/status/2079933645888880708",
             embed: {
@@ -6224,8 +7277,11 @@ export const meetups = [
           },
           {
             title: "Meta wants off the rented-GPU treadmill",
-            description:
-              "Meta plans to put its Broadcom-designed Iris chip into production in September while doubling total compute to 14 GW in 2027. Custom silicon is no longer optimization; it is the price of staying a frontier lab.",
+            description: [
+              "Meta plans to put its Broadcom-designed Iris chip into production in September.",
+              "It also plans to double total compute to 14 GW in 2027.",
+              "Custom silicon is no longer optimization. It is the price of staying a frontier lab.",
+            ],
             chip: "custom silicon",
             href: "https://www.reuters.com/world/asia-pacific/meta-put-ai-chip-into-production-september-it-looks-double-computing-capacity-2026-07-09/",
             embed: {
@@ -6266,8 +7322,11 @@ export const meetups = [
     showcases: [
       {
         title: "Local Codex patches with codex-app-modifier",
-        description:
-          "A live demo of using Sash Zats's codex-app-modifier skill to make small, local patches to the Codex desktop app. The point is user-owned customization: even when Codex is not open source, your local bundle can still be inspected, patched, and tuned for your workflow.",
+        description: [
+          "A live demo of using Sash Zats's codex-app-modifier skill to make small, local patches to the Codex desktop app.",
+          "The point is user-owned customization.",
+          "Even when Codex is not open source, your local bundle can still be inspected, patched, and tuned for your workflow.",
+        ],
         chip: "showcase",
         href: "https://github.com/zats/skills",
         embed: {
@@ -6279,8 +7338,9 @@ export const meetups = [
       },
       {
         title: "Community Slot",
-        description:
+        description: [
           "Bring a project, prototype, repo, demo, or weird link worth showing the room.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/sovereign-ai-club",
       },
@@ -6294,8 +7354,10 @@ export const meetups = [
         items: [
           {
             title: "Hermes Agent gets model panels as a provider",
-            description:
-              "Nous Research made MoA presets selectable as virtual models in Hermes Agent, so multi-model review stops being a side workflow and becomes a normal model-picker option.",
+            description: [
+              "Nous Research made MoA presets selectable as virtual models in Hermes Agent.",
+              "Multi-model review stops being a side workflow and becomes a normal model-picker option.",
+            ],
             chip: "agent models",
             href: "https://hermes-agent.nousresearch.com/docs/user-guide/features/mixture-of-agents",
             embed: {
@@ -6305,8 +7367,11 @@ export const meetups = [
           },
           {
             title: "Gemma 4 gives React Native an offline agent loop",
-            description:
-              "Google Gemma 4 now runs inside React Native ExecuTorch with Vulkan on Android and MLX on Apple Silicon. The useful agent-infra bit is vision plus tool use moving into offline cross-platform apps: read a flyer, call a calendar action, and keep the loop on device.",
+            description: [
+              "Google Gemma 4 now runs inside React Native ExecuTorch with Vulkan on Android and MLX on Apple Silicon.",
+              "The useful agent-infra bit is vision plus tool use moving into offline cross-platform apps.",
+              "An app can read a flyer, call a calendar action, and keep the loop on device.",
+            ],
             chip: "mobile agents",
             href: "https://docs.swmansion.com/react-native-executorch/docs/fundamentals/getting-started",
             embed: {
@@ -6321,8 +7386,11 @@ export const meetups = [
           },
           {
             title: "Fable 5 becomes the advisor, not the worker",
-            description:
-              "Anthropic is formalizing the expensive-model escalation pattern: Sonnet 5 stays the executor, Fable 5 gets called as an advisor only when the loop needs strategic guidance. The infra story is cost routing inside the agent loop, not just picking one best model.",
+            description: [
+              "Anthropic is formalizing the expensive-model escalation pattern.",
+              "Sonnet 5 stays the executor, and Fable 5 gets called as an advisor only when the loop needs strategic guidance.",
+              "The infra story is cost routing inside the agent loop, not just picking one best model.",
+            ],
             chip: "model routing",
             href: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
             embed: {
@@ -6341,7 +7409,11 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "OpenAI moved GPT-5.6 Sol/Terra/Luna toward a public July 9 launch and added GPT-Realtime-2.1/mini for voice agents, while Cursor, SpaceXAI, Cognition, Anthropic, Google, and Meta pushed closed models straight into product channels: IDE, Devin, Claude, voice, cloud media, Instagram, and WhatsApp.",
+              description: [
+                "OpenAI moved GPT-5.6 Sol/Terra/Luna toward a public July 9 launch and added GPT-Realtime-2.1/mini for voice agents.",
+                "Cursor and SpaceXAI pushed Grok 4.5, Cognition pushed SWE-1.7, Anthropic pushed Claude Sonnet 5, Google pushed Gemini Omni Flash, and Meta pushed Muse Image.",
+                "All of these went straight into product channels: IDE, Devin, Claude, voice, cloud media, Instagram, and WhatsApp.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://openai.com/index/previewing-gpt-5-6-sol/",
@@ -6391,7 +7463,11 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "The theme is specialization: Tencent Hy3 for agentic MoE, Qwen for agent-world simulation, Mistral for Lean proofs, Cohere for Arabic speech, Microsoft for Qwen safety tuning, NVIDIA for serving/eval models, and DeepSeek for faster decoding.",
+              description: [
+                "The theme is specialization.",
+                "Tencent Hy3 is for agentic MoE, Qwen for agent-world simulation, Mistral for Lean proofs, and Cohere for Arabic speech.",
+                "Microsoft is for Qwen safety tuning, NVIDIA for serving/eval models, and DeepSeek for faster decoding.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://huggingface.co/tencent/Hy3",
@@ -6448,7 +7524,11 @@ export const meetups = [
             },
             {
               title: "Brain2Qwerty v2 gets non-invasive decoding to 61% word accuracy",
-              description: "Meta's MEG-based brain-to-text work turns the BCI story from surgery-only demo into a scaling question: 22,000 typed sentences, nine participants, 10 hours each, and open code/data around a 61% average word-accuracy result.",
+              description: [
+                "Meta's Brain2Qwerty v2 MEG-based brain-to-text work turns the BCI story from surgery-only demo into a scaling question.",
+                "It used 22,000 typed sentences, nine participants, and 10 hours each.",
+                "Open code/data surround a 61% average word-accuracy result.",
+              ],
               chip: "brain models",
               href: "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
               embed: {
@@ -6463,7 +7543,11 @@ export const meetups = [
             },
             {
               title: "Should chat route local by default?",
-              description: "Stanford's IPW paper says local LMs can answer 88.7% of single-turn chat/reasoning queries, while local coverage rose to 71.3%; Ollama's Gemma 4 MTP speedup makes the same point from the runtime side. The board question is what should route local by default.",
+              description: [
+                "Stanford's IPW paper says local LMs can answer 88.7% of single-turn chat/reasoning queries, while local coverage rose to 71.3%.",
+                "Ollama's Gemma 4 MTP speedup makes the same point from the runtime side.",
+                "The board question is what should route local by default.",
+              ],
               chip: "local ai",
               href: "https://scalingintelligence.stanford.edu/pubs/ipw/",
               embeds: [
@@ -6483,7 +7567,11 @@ export const meetups = [
             },
             {
               title: "Claude gets a consciousness-adjacent workspace",
-              description: "Anthropic's J-space paper is not just interpretability tooling; it is a consciousness-adjacent claim. They argue Claude has a small global workspace it can report, steer, and reason through, while explicitly stopping short of saying it feels anything.",
+              description: [
+                "Anthropic's J-space paper is not just interpretability tooling. It is a consciousness-adjacent claim.",
+                "They argue Claude has a small global workspace it can report, steer, and reason through.",
+                "They explicitly stop short of saying it feels anything.",
+              ],
               chip: "interpretability",
               href: "https://www.anthropic.com/research/global-workspace",
               embeds: [
@@ -6510,8 +7598,11 @@ export const meetups = [
         items: [
           {
             title: "Fable 5 comes back with government in the loop",
-            description:
-              "Anthropic says Commerce lifted export controls on Fable 5 and Mythos 5, but the bigger AI governance move is the new bargain: jailbreak severity scoring, early government eval access, rapid safeguard sharing, and Fable shifting to usage credits after July 7.",
+            description: [
+              "Anthropic says Commerce lifted export controls on Fable 5 and Mythos 5.",
+              "The bigger AI Governance move is the new bargain: jailbreak severity scoring, early government eval access, and rapid safeguard sharing.",
+              "Fable also shifts to usage credits after July 7.",
+            ],
             chip: "governance",
             href: "https://www.anthropic.com/news/redeploying-fable-5",
             embeds: [
@@ -6536,8 +7627,11 @@ export const meetups = [
           },
           {
             title: "Claude Code quietly fingerprinted its own users",
-            description:
-              "The marker story is not just anti-reseller defense. Anthropic shipped Claude Code with hidden routing/proxy metadata in prompts, so users running a local coding agent were carrying vendor-side fingerprints they did not knowingly opt into. That is closer to backdooring your own users than ordinary abuse detection.",
+            description: [
+              "The marker story is not just anti-reseller defense.",
+              "Anthropic shipped Claude Code with hidden routing/proxy metadata in prompts, so users running a local coding agent were carrying vendor-side fingerprints they did not knowingly opt into.",
+              "That is closer to backdooring your own users than ordinary abuse detection.",
+            ],
             chip: "agent security",
             href: "https://www.reddit.com/r/ClaudeAI/comments/1ujila1/anthropic_embedded_spyware_in_claude_code_and/",
             embed: {
@@ -6551,8 +7645,10 @@ export const meetups = [
           },
           {
             title: "Unbroker makes data-broker opt-outs agent-shaped",
-            description:
-              "Nous Research added SHL0MS's Unbroker as a Hermes Agent skill for finding exposed personal data and filing removals. This is the good version of privacy agents if consent, logging, and handoff are treated as product requirements.",
+            description: [
+              "Nous Research added SHL0MS's Unbroker as a Hermes Agent skill for finding exposed personal data and filing removals.",
+              "This is the good version of privacy agents if consent, logging, and handoff are treated as product requirements.",
+            ],
             chip: "privacy",
             href: "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/security/security-unbroker",
             embeds: [
@@ -6579,8 +7675,11 @@ export const meetups = [
         items: [
           {
             title: "Palantir discovers AI sovereignty",
-            description:
-              "Palantir is telling institutions not to hand their data, weights, or future choices to outsiders, which is true enough and also very rich coming from Palantir. The useful signal is that sovereignty is now a sales wedge, not just a policy word.",
+            description: [
+              "Palantir is telling institutions not to hand their data, weights, or future choices to outsiders.",
+              "That is true enough, and also very rich coming from Palantir.",
+              "The useful signal is that sovereignty is now a sales wedge, not just a policy word.",
+            ],
             chip: "sovereignty",
             href: "https://www.palantir.com/protect-your-sovereignty/",
             embed: {
@@ -6590,8 +7689,10 @@ export const meetups = [
           },
           {
             title: "Venice raises VC on the privacy pitch",
-            description:
-              "Venice raised $65M at a $1B valuation while selling private, unrestricted AI and local conversation storage. The hypocrisy angle is the anti-surveillance story becoming a venture-scale platform and token-economy growth story.",
+            description: [
+              "Venice raised $65M at a $1B valuation while selling private, unrestricted AI and local conversation storage.",
+              "The hypocrisy angle is the anti-surveillance story becoming a venture-scale platform and token-economy growth story.",
+            ],
             chip: "privacy capital",
             href: "https://venice.ai/blog/venice-raises-65-million-series-a",
             embed: {
@@ -6601,8 +7702,11 @@ export const meetups = [
           },
           {
             title: "China may hold frontier models at the border",
-            description:
-              "Reuters says Beijing is discussing limits on overseas access to advanced Chinese AI models. That is a different sovereignty move: model distribution becoming export control, not just product positioning.",
+            description: [
+              "Reuters says Beijing is discussing limits on overseas access to advanced Chinese AI models.",
+              "That is a different sovereignty move.",
+              "Model distribution is becoming export control, not just product positioning.",
+            ],
             chip: "model controls",
             href: "https://www.reuters.com/world/china/beijing-looking-curbing-overseas-access-chinas-top-ai-models-sources-say-2026-07-07/",
             embed: {
@@ -6612,8 +7716,10 @@ export const meetups = [
           },
           {
             title: "Etched turns inference chips into rack-scale product",
-            description:
-              "Etched says its A0 silicon is back, first racks ship this summer, and production is starting against more than $1B in customer contracts. The compute-strategy angle is cost-per-token control moving from rented GPUs to vertically integrated inference racks.",
+            description: [
+              "Etched says its A0 silicon is back, first racks ship this summer, and production is starting against more than $1B in customer contracts.",
+              "The Compute Strategy angle is cost-per-token control moving from rented GPUs to vertically integrated inference racks.",
+            ],
             chip: "inference chips",
             href: "https://www.etched.com/",
             embed: {
@@ -6661,8 +7767,11 @@ export const meetups = [
         items: [
           {
             title: "Ben turns Bwen into Qwenstradamus",
-            description:
-              "Ben Carman moved bwen:14b from a one-off Qwen3-14B LoRA trained on his tweets into qwenstradamus.com, a service that trains a downloadable model of your own voice from your tweets. Nice local-AI loop: archive export, clustered themes, hand prompts, LoRA, retrieval over original tweets, then a tiny paid product.",
+            description: [
+              "Ben Carman moved bwen:14b from a one-off Qwen3-14B LoRA trained on his tweets into qwenstradamus.com.",
+              "Qwenstradamus is a service that trains a downloadable model of your own voice from your tweets.",
+              "Nice local-AI loop: archive export, clustered themes, hand prompts, LoRA, retrieval over original tweets, then a tiny paid product.",
+            ],
             chip: "local build",
             href: "https://qwenstradamus.com/",
             mediaPair: {
@@ -6716,8 +7825,12 @@ export const meetups = [
           },
           {
             title: "OpenAgents pays the training run in sats",
-            description:
-              "Christopher David's OpenAgents is running the first public training run for Percepta's \"LLM-computer\" architecture, and the first to pay compute providers in Bitcoin for it. Pylon nodes claim executor-trace work, exact-replay validators check it, and receipt-backed sats settle only on verified windows. Live board right now: 9 active Pylons, 21 open windows, 1,020 sats paid across 5 real settlements on Pylon v1.0.5. Christopher David pointed the room at the run, so tonight is \"install Pylon, watch sats land.\"",
+            description: [
+              "Christopher David's OpenAgents is running the first public training run for Percepta's \"LLM-computer\" architecture.",
+              "It is also the first to pay compute providers in Bitcoin for such a run.",
+              "Pylon nodes claim executor-trace work, exact-replay validators check it, and receipt-backed sats settle only on verified windows.",
+              "Live board right now: 9 active Pylons, 21 open windows, 1,020 sats paid across 5 real settlements on Pylon v1.0.5.",
+            ],
             chip: "local build",
             href: "https://openagents.com/forum/t/e56dffa7-5166-496f-9458-11fcfe150e36",
             embed: {
@@ -6732,8 +7845,11 @@ export const meetups = [
           },
           {
             title: "HRF turns AI hackathons into an activist training pipeline",
-            description:
-              "Human Rights Foundation's mini-doc makes the local angle concrete: AI Hack for Freedom, Agent Camp, and the AI Lounge are becoming a pipeline where dissidents learn to run open-source agents and ship freedom-tech tools fast. This is not abstract AI-for-good; people in this room have been part of the build/training loop.",
+            description: [
+              "Human Rights Foundation's mini-doc makes the local angle concrete.",
+              "AI Hack for Freedom, Agent Camp, and the AI Lounge are becoming a pipeline where dissidents learn to run open-source agents and ship freedom-tech tools fast.",
+              "This is not abstract AI-for-good; people in this room have been part of the build/training loop.",
+            ],
             chip: "freedom tech",
             href: "https://hrf.org/latest/hrfs-ai-for-individual-rights-newsletter-10/",
             embed: {
@@ -6763,8 +7879,11 @@ export const meetups = [
         items: [
           {
             title: "Hermes Agent gets a Stripe wallet",
-            description:
-              "Nous Research shipped Stripe skills for Hermes Agent, so agents can buy things, pay per-call APIs, and provision SaaS under configurable limits. The real trust boundary is spend approval and controlled limits, not giving an agent an unlimited card.",
+            description: [
+              "Nous Research shipped Stripe skills for Hermes Agent.",
+              "Agents can buy things, pay per-call APIs, and provision SaaS under configurable limits.",
+              "The real trust boundary is spend approval and controlled limits, not giving an agent an unlimited card.",
+            ],
             chip: "agent payments",
             href: "https://x.com/NousResearch/status/2066647737613832624",
             embed: {
@@ -6778,8 +7897,11 @@ export const meetups = [
           },
           {
             title: "Apple makes Mac agent sandboxes native",
-            description:
-              "Apple Container 1.0 makes Docker Desktop optional on Apple Silicon, and sandboxy shows the agent version: coding agents run in per-session Linux microVMs with workspace mounts, cached environments, and HTTP allowlists. Still experimental, but this is the local trust boundary moving into Apple's own stack.",
+            description: [
+              "Apple Container 1.0 makes Docker Desktop optional on Apple Silicon.",
+              "sandboxy shows the agent version: Coding Agents run in per-session Linux microVMs with workspace mounts, cached environments, and HTTP allowlists.",
+              "It is still experimental, but this is the local trust boundary moving into Apple's own stack.",
+            ],
             chip: "agent sandbox",
             href: "https://github.com/apple/container",
             embed: {
@@ -6794,8 +7916,11 @@ export const meetups = [
           },
           {
             title: "vLLM turns weird open models into runnable systems",
-            description:
-              "vLLM is doing the unglamorous work that decides whether the open-model wave is usable: MiniMax M3 sparse-attention serving, native DiffusionGemma support, and Fusion routing for model panels. The takeaway is not more weights; it is turning weird architectures into deployable systems.",
+            description: [
+              "vLLM is doing the unglamorous serving work that decides whether the open-model wave is usable.",
+              "That work includes MiniMax M3 sparse-attention serving, native DiffusionGemma support, and Fusion routing for model panels.",
+              "The takeaway is not more weights; it is turning weird architectures into deployable systems.",
+            ],
             chip: "serving infra",
             href: "https://vllm-project.github.io/2026/06/12/minimax-m3-vllm.html",
             linkPair: [
@@ -6806,8 +7931,12 @@ export const meetups = [
           },
           {
             title: "One API, many models becomes the frontier wrapper",
-            description:
-              "OpenRouter Fusion and Sakana AI Fugu both pitch the same wrapper this month: one request, fan out to a model panel or learned agent pool, then synthesize the answer behind an OpenAI-compatible API. Both are getting launch attention and benchmark wins (Fusion's DRACO result, Fugu's TRINITY/Conductor papers); the open question is whether panels actually beat solo models on real work, or just spend more tokens per answer.",
+            description: [
+              "OpenRouter Fusion and Sakana Fugu both pitch the same wrapper this month.",
+              "One request fans out to a model panel or learned agent pool, then the answer is synthesized behind an OpenAI-compatible API.",
+              "Both are getting launch attention and benchmark wins (Fusion's DRACO result, Fugu's TRINITY/Conductor papers).",
+              "The open question is whether panels actually beat solo models on real work, or just spend more tokens per answer.",
+            ],
             chip: "model orchestration",
             href: "https://openrouter.ai/blog/announcements/fusion-beats-frontier/",
             embeds: [
@@ -6841,7 +7970,11 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "No net-new proprietary model release survived the duplicate pass. OpenAI's June 22 Daybreak expansion is new access/product packaging for GPT-5.5-Cyber, but the model itself was a May 13 topic; Fable/Mythos, Opus 4.8, Grok Imagine, and MAI were June 10.",
+              description: [
+                "No net-new proprietary model release survived the duplicate pass.",
+                "OpenAI's June 22 Daybreak expansion is new access/product packaging for GPT-5.5-Cyber, but the model itself was a May 13 topic.",
+                "Fable/Mythos, Opus 4.8, Grok Imagine, and MAI were June 10.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://openai.com/index/daybreak-securing-the-world/",
@@ -6856,7 +7989,11 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "The fresh post-June-10 open wave is GLM-5.2, Moonshot AI's Kimi K2.7 Code, MiniMax M3 weights, and Ai2's TMax: long-horizon coding, agent benchmarks, and terminal-agent RL all moved open. Nemotron/Cosmos, DiffusionGemma, and MiniMax's launch post were already June 10; June 24 adds the actual M3 HF weights.",
+              description: [
+                "The fresh post-June-10 open wave is GLM-5.2, Kimi K2.7 Code, MiniMax M3 weights, and Ai2's TMax.",
+                "Long-horizon coding, agent benchmarks, and terminal-agent RL all moved open.",
+                "Nemotron/Cosmos, DiffusionGemma, and MiniMax's launch post were already June 10; June 24 adds the actual M3 HF weights.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://z.ai/blog/glm-5.2",
@@ -6893,7 +8030,12 @@ export const meetups = [
             },
             {
               title: "AI Twitter's model-release calendar slips",
-              description: "The current leak says GPT-5.6 moved to mid-July, Gemini 3.5 Pro missed June, and \"Claude Sonnet 5\" is enterprise-EA chatter, not a public launch. Treat it as release-cadence signal, not confirmed fact: Digg amplified the scoop, Google did publicly say 3.5 Pro was coming \"next month,\" OpenAI has no GPT-5.6 release note, and Anthropic public docs still stop at Sonnet 4.6 plus Fable/Mythos 5.",
+              description: [
+                "The current leak says GPT-5.6 moved to mid-July, Gemini 3.5 Pro missed June, and \"Claude Sonnet 5\" is enterprise-EA chatter, not a public launch.",
+                "Treat it as release-cadence signal, not confirmed fact: Digg amplified the scoop.",
+                "Google did publicly say 3.5 Pro was coming \"next month,\" and OpenAI has no GPT-5.6 release note.",
+                "Anthropic's public docs still stop at Sonnet 4.6 plus Fable/Mythos 5.",
+              ],
               chip: "rumor watch",
               href: "https://digg.com/ai/6hp5va4b",
               embed: {
@@ -6911,7 +8053,11 @@ export const meetups = [
             },
             {
               title: "Research behind the open model wave",
-              description: "Three research artifacts back the June 24 open-model wave: IndexCache (sparse attention for GLM-5.2's long context), the GLM-5 technical report, and the TMax HF paper with the RL recipe and TMax-15k dataset. The benchmark and reference posts are the supporting reads; the model releases themselves are the previous slide.",
+              description: [
+                "Three research artifacts back the June 24 open-model wave: IndexCache, the GLM-5 technical report, and the TMax HF paper.",
+                "IndexCache is sparse attention for GLM-5.2's long context, and the TMax HF paper includes the RL recipe and TMax-15k dataset.",
+                "The benchmark and reference posts are the supporting reads; the model releases themselves are the previous slide.",
+              ],
               chip: "open model research",
               href: "https://arxiv.org/abs/2603.12201",
               embed: {
@@ -6934,8 +8080,12 @@ export const meetups = [
         items: [
           {
             title: "Who reported the Fable jailbreak?",
-            description:
-              'David Sacks called the source a "highly credible trusted partner" of both Anthropic and the USG. Reporting identifies Amazon as the key complainant, with Andy Jassy raising concerns to the White House and Amazon researchers reportedly demonstrating the bypass; at least five other companies also contacted senior officials.',
+            description: [
+              "David Sacks called the source a \"highly credible trusted partner\" of both Anthropic and the USG.",
+              "Reporting identifies Amazon as the key complainant, with Andy Jassy raising concerns to the White House.",
+              "Amazon researchers reportedly demonstrated the Fable bypass, and at least five other companies also contacted senior officials.",
+              "That turns the jailbreak story into an AI Governance story too.",
+            ],
             chip: "security",
             href: "https://www.politico.com/news/2026/06/13/inside-the-whirlwind-24-hours-that-led-the-white-house-to-slap-export-controls-on-anthropic-00961519",
             embeds: [
@@ -6962,8 +8112,11 @@ export const meetups = [
         items: [
           {
             title: "OpenAI gets its own inference chip",
-            description:
-              "OpenAI and Broadcom unveiled Jalapeno, a custom LLM inference accelerator with lab samples running GPT-5.3-Codex-Spark and a multi-generation gigawatt-scale deployment plan. The play is cost-per-token control: frontier labs want to own the silicon path instead of renting GPU clusters.",
+            description: [
+              "OpenAI and Broadcom unveiled Jalapeno, a custom LLM inference accelerator.",
+              "Lab samples are running GPT-5.3-Codex-Spark, and there is a multi-generation gigawatt-scale deployment plan.",
+              "The play is cost-per-token control: frontier labs want to own the silicon path instead of renting GPU clusters.",
+            ],
             chip: "compute",
             href: "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
             embed: {
@@ -6973,8 +8126,12 @@ export const meetups = [
           },
           {
             title: "Midjourney turns image-gen into body hardware",
-            description:
-              'Midjourney is pitching a full-body "Ultrasonic CT" scanner plus a San Francisco spa: water, half a million ultrasound elements, a 60-second scan target, and Butterfly ultrasound-on-chip modules underneath. MRI-rival claims are unproven, but the company-shape shift is real: AI labs are starting to own weird physical infrastructure, not just model APIs.',
+            description: [
+              "Midjourney is pitching a full-body \"Ultrasonic CT\" scanner plus a San Francisco spa.",
+              "It involves water, half a million ultrasound elements, a 60-second scan target, and Butterfly ultrasound-on-chip modules underneath.",
+              "MRI-rival claims are unproven, but the company-shape shift is real.",
+              "AI labs are starting to own weird physical infrastructure, not just model APIs.",
+            ],
             chip: "hardware",
             href: "https://www.midjourney.com/medical",
             embeds: [
@@ -6995,8 +8152,11 @@ export const meetups = [
           },
           {
             title: "Cursor previews Origin, a GitHub competitor",
-            description:
-              'A leaked "Origin" slide shows Cursor wants to be more than an IDE: code host, collaboration, and agent runtime, all under one product line. Single X-post source, no feature or timing confirmation yet, so treat this as product ambition, not launch news.',
+            description: [
+              "A leaked \"Origin\" slide shows Cursor wants to be more than an IDE: code host, collaboration, and agent runtime, all under one product line.",
+              "It has a single X-post source, with no feature or timing confirmation yet.",
+              "Treat this as product ambition, not launch news.",
+            ],
             chip: "platform",
             href: "https://x.com/morganlinton/status/2066927927997190564?s=46",
             embed: {
@@ -7044,8 +8204,9 @@ export const meetups = [
         items: [
           {
             title: "Ben's twitter export to dataset",
-            description:
-              "Ben Carman's tool for converting Twitter archive exports into structured datasets.",
+            description: [
+              "Ben Carman's tool converts Twitter archive exports into structured datasets.",
+            ],
             chip: "data tooling",
             href: "https://github.com/benthecarman/twitter-to-dataset",
           },
@@ -7059,8 +8220,10 @@ export const meetups = [
         items: [
           {
             title: "Microsoft wants the whole agent stack",
-            description:
-              "Build 2026 was not one launch: Microsoft IQ, Work IQ, Scout, Agent 365, the GitHub Copilot app, Windows 365 for Agents, and MAI models all point to the same pitch. Enterprise agents live inside Microsoft's identity, data, OS, and developer surfaces.",
+            description: [
+              "Build 2026 was not one launch: Microsoft IQ, Work IQ, Scout, Agent 365, the GitHub Copilot app, Windows 365 for Agents, and MAI models all point to the same pitch.",
+              "Enterprise agents live inside Microsoft's identity, data, OS, and developer surfaces.",
+            ],
             chip: "agent platform",
             href: "https://blogs.microsoft.com/blog/2026/06/02/microsoft-build-2026-be-yourself-at-work/",
             embeds: [
@@ -7085,8 +8248,12 @@ export const meetups = [
           },
           {
             title: "Claude gets its cloud-bill moment",
-            description:
-              'Axios says an unnamed client allegedly spent $500M in a month after failing to cap employee Claude licenses, while The Verge says Microsoft is winding down most Claude Code licenses partly for financial reasons. The takeaway is not "guess the company"; it is that agentic AI needs budgets, routing, per-user limits, and token observability before the bill becomes the incident.',
+            description: [
+              "Axios says an unnamed client allegedly spent $500M in a month after failing to cap employee Claude licenses.",
+              "The Verge says Microsoft is winding down most Claude Code licenses partly for financial reasons.",
+              "The takeaway is not \"guess the company\"; it is that agentic AI needs Agent Cost Controls and Agent Payments.",
+              "That means budgets, routing, per-user limits, and token observability before the bill becomes the incident.",
+            ],
             chip: "cost controls",
             href: "https://www.axios.com/2026/05/28/ai-spending-roi-enterprise-costs",
             embeds: [
@@ -7106,8 +8273,11 @@ export const meetups = [
           },
           {
             title: "AI Twitter advice has a six-month half-life",
-            description:
-              "The useful part of the Karpathy-filter thread is not the dunk list; it is what keeps compounding: context engineering, tool design, evals, orchestrator/subagent boundaries, and harness > model. Good palate cleanser before a board full of fast-expiring model drops.",
+            description: [
+              "The useful part of the Andrej Karpathy-filter thread is not the dunk list; it is what keeps compounding.",
+              "That is context engineering, tool design, evals, orchestrator/subagent boundaries, and harness > model.",
+              "Good palate cleanser before a board full of fast-expiring model drops.",
+            ],
             chip: "agent craft",
             href: "https://x.com/0xMortyx/status/2061491256107159736",
             embed: {
@@ -7117,8 +8287,11 @@ export const meetups = [
           },
           {
             title: "Stop prompting agents, start designing loops",
-            description:
-              'Peter Steinberger\'s 8M-view post and Boris Cherny\'s self-verification loops both landed the same week with the same message: manual prompting is dead, orchestrated loops are the new baseline. The shift from "ask Claude to code" to "build systems that supervise Claude coding" is no longer early-adopter territory.',
+            description: [
+              "Peter Steinberger's 8M-view post and Boris Cherny's self-verification loops both landed the same week with the same message.",
+              "The message: manual prompting is dead, orchestrated loops are the new baseline.",
+              "The shift from \"ask Claude to code\" to \"build systems that supervise Claude coding\" is no longer early-adopter territory.",
+            ],
             chip: "orchestration",
             href: "https://x.com/steipete/status/2063697162748260627",
             embeds: [
@@ -7137,8 +8310,10 @@ export const meetups = [
           },
           {
             title: "Local AI becomes bandwidth math",
-            description:
-              'The question for local AI deployment is no longer just "can it run?" but whether the memory path can keep up with model demands. Fresh bandwidth comparisons show the hardware reality behind local inference planning.',
+            description: [
+              "The question for local AI deployment is no longer just \"can it run?\" but whether the memory path can keep up with model demands.",
+              "Fresh bandwidth comparisons show the hardware reality behind local inference planning.",
+            ],
             chip: "local infra",
             href: "https://x.com/The_Only_Signal/status/2060321842716365147",
             embed: {
@@ -7148,8 +8323,13 @@ export const meetups = [
           },
           {
             title: "Vector compression hits 10x without the quality tax",
-            description:
-              "Shard KV cache compression, TurboVec, and TurboQuant all crossed the same threshold this year: aggressive compression that actually works in production. Shard gets 10-11x memory reduction on Llama with zero NIAH degradation, though Tim Dettmers called out the TurboQuant comparison as non-reproducible. Tom Turney shipped TurboQuant+ in llama.cpp within 36 hours of the Google paper, and Ryan Codrai's TurboVec fits 31GB of embeddings into 4GB on a MacBook. The real story is compression moving from research to practical local deployment.",
+            description: [
+              "Shard KV cache compression, TurboVec, and TurboQuant all crossed the same threshold this year: aggressive compression that actually works in production.",
+              "Shard gets 10-11x memory reduction on Llama with zero NIAH degradation, though Tim Dettmers called out the TurboQuant comparison as non-reproducible.",
+              "Tom Turney shipped TurboQuant+ in llama.cpp within 36 hours of the Google paper.",
+              "Ryan Codrai's TurboVec fits 31GB of embeddings into 4GB on a MacBook.",
+              "The real story is compression moving from research to practical local deployment.",
+            ],
             chip: "compression",
             href: "https://github.com/krish1905/shard",
             embeds: [
@@ -7191,7 +8371,12 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "Anthropic moved the top of the proprietary stack again: Claude Fable 5 is the public Mythos-class release, Mythos 5 is trusted-access, and risky cyber/bio/distillation requests can fall back to Opus 4.8. Put that next to Grok Imagine 1.5 Preview and Microsoft's seven-model MAI push: frontier labs are shipping capability and safety gating as one product surface.",
+              description: [
+                "Anthropic moved the top of the proprietary stack again.",
+                "Claude Fable 5 is the public Mythos-class release, Mythos 5 is trusted-access, and risky cyber/bio/distillation requests can fall back to Opus 4.8.",
+                "Put that next to xAI's Grok Imagine 1.5 Preview and Microsoft's seven-model MAI push.",
+                "Frontier labs are shipping capability and safety gating as one product surface.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://www.anthropic.com/news/claude-fable-5-mythos-5",
@@ -7226,7 +8411,13 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "The open slide is now a stack, not a list: Nemotron/Cosmos/OmniDreams for physical AI, Gemma/Liquid/Step/OpenBMB/Tencent/Cohere for local LLMs and coding agents, DiffusionGemma for text diffusion, PaddleOCR/LocateAnything for vision, MOSS/Higgs/dots for audio, Ideogram/Magenta/NAVA/Lance/Bernini/JoyAI for media, WALL-OSS for robotics, and Unsloth/Comfy/NVFP4 quants for deployment.",
+              description: [
+                "The open slide is now a stack, not a list: Nemotron/Cosmos/OmniDreams for physical AI.",
+                "Gemma/MiniMax/Liquid/Step/OpenBMB/Tencent/Cohere cover local LLMs and coding agents, and DiffusionGemma covers text diffusion.",
+                "PaddleOCR/LocateAnything cover vision, MOSS/Higgs/dots cover audio, and Ideogram/Magenta/NAVA/Lance/Bernini/JoyAI cover media.",
+                "TMax covers terminal-agent RL, WALL-OSS covers robotics, and Unsloth/Comfy/NVFP4 quants cover deployment.",
+                "This is also an AI-source triage problem now.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
@@ -7430,7 +8621,12 @@ export const meetups = [
             },
             {
               title: "Fable's refusals go too far",
-              description: "Anthropic shipped Claude Fable 5 with new cyber/bio safety classifiers that fallback to Opus 4.8 on refused requests. The result: 38/40 biology questions refused in one private eval, a third of BullshitBench questions blocked, and viral X posts about 'basic questions' getting rejected. The official line is these measures let Mythos-level capability ship sooner; the user reality is a model that refuses harmless queries loses more trust than one that occasionally gets a risky answer wrong.",
+              description: [
+                "Anthropic shipped Claude Fable 5 with new cyber/bio safety classifiers that fallback to Opus 4.8 on refused requests.",
+                "The result: 38/40 biology questions refused in one private eval, a third of BullshitBench questions blocked, and viral X posts about \"basic questions\" getting rejected.",
+                "The official line is these measures let Mythos-level capability ship sooner.",
+                "The user reality is a model that refuses harmless queries loses more trust than one that occasionally gets a risky answer wrong.",
+              ],
               chip: "model behavior",
               href: "https://x.com/ClaudeDevs/status/2064428347678220691",
               embeds: [
@@ -7467,7 +8663,11 @@ export const meetups = [
             },
             {
               title: "World models need a taxonomy, not another demo",
-              description: "Fei-Fei Li splits the overloaded world models label into renderers, simulators, and planners. That is the cleanest way to compare video generators, physics simulators, robotics policies, and agent planning without pretending they are the same capability.",
+              description: [
+                "Fei-Fei Li splits the overloaded World Models label into renderers, simulators, and planners.",
+                "That is the cleanest way to compare video generators, physics simulators, robotics policies, and agent planning.",
+                "It avoids pretending they are the same capability.",
+              ],
               chip: "world models",
               href: "https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models",
               embed: {
@@ -7485,8 +8685,11 @@ export const meetups = [
         items: [
           {
             title: "Frontier model review gets a federal lane",
-            description:
-              "Trump's June 2 AI order creates a classified cyber benchmark and a voluntary 30-day pre-release access path for covered frontier models, while explicitly avoiding mandatory licensing. The trust boundary is now government early access, not just lab evals.",
+            description: [
+              "Trump's June 2 AI order creates a classified cyber benchmark and a voluntary 30-day pre-release access path for covered frontier models.",
+              "The order explicitly avoids mandatory licensing.",
+              "The trust boundary is now government early access, not just lab evals.",
+            ],
             chip: "governance",
             href: "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
             linkPair: [
@@ -7505,8 +8708,11 @@ export const meetups = [
         items: [
           {
             title: "Apple finally shows Siri AI",
-            description:
-              "WWDC26 gave the first real look at Apple's delayed assistant reset: screen awareness, personal context search, app actions, web grounding, and a dedicated Siri app. The question is whether privacy-first OS agents can catch up to chat-native AI before users stop asking Siri for anything serious.",
+            description: [
+              "WWDC26 gave the first real look at Apple's delayed assistant reset.",
+              "It includes screen awareness, personal context search, app actions, web grounding, and a dedicated Siri app.",
+              "The question is whether privacy-first OS agents can catch up to chat-native AI before users stop asking Siri for anything serious.",
+            ],
             chip: "consumer agents",
             href: "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/",
             embed: {
@@ -7520,8 +8726,11 @@ export const meetups = [
           },
           {
             title: "Apple stretches PCC onto Google/NVIDIA",
-            description:
-              "The sharper Siri infra story is that Apple now says AFM Cloud Pro extends Private Cloud Compute to NVIDIA GPUs in Google's cloud. If the privacy guarantees hold, PCC just changed from an Apple-Silicon-only cloud story into a verifiable confidential-inference architecture that can rent frontier GPU scale.",
+            description: [
+              "The sharper Siri infra story is that Apple now says AFM Cloud Pro extends Private Cloud Compute to NVIDIA GPUs in Google's cloud.",
+              "If the privacy guarantees hold, PCC just changed from an Apple-Silicon-only cloud story into a verifiable confidential-inference architecture.",
+              "That architecture can rent frontier GPU scale.",
+            ],
             chip: "private compute",
             href: "https://9to5mac.com/2026/06/08/craig-federighi-details-apples-collaboration-with-google-for-siri-ai-in-ios-27/",
             embeds: [
@@ -7547,8 +8756,10 @@ export const meetups = [
           },
           {
             title: "OpenAI says AI research automation is the race",
-            description:
-              "OpenAI's new plan memo frames phase three around an automated AI researcher, personal AGI for everyone, and governance that can coordinate or slow frontier work when needed. The loud sentence is that AI doing AI research will determine the pace of progress within the next few years.",
+            description: [
+              "OpenAI's new plan memo frames phase three around an automated AI researcher, personal AGI for everyone, and governance that can coordinate or slow frontier work when needed.",
+              "The loud sentence is that AI doing AI research will determine the pace of progress within the next few years.",
+            ],
             chip: "strategy",
             href: "https://openai.com/index/built-to-benefit-everyone-our-plan/",
             embed: {
@@ -7558,8 +8769,10 @@ export const meetups = [
           },
           {
             title: "Anthropic enters IPO mode at $965B",
-            description:
-              "A $65B Series H, $47B run-rate, and confidential S-1 in the same week as Opus 4.8 makes the bet explicit: Claude's enterprise agent revenue is being priced like a near-trillion public-market company.",
+            description: [
+              "A $65B Series H, $47B run-rate, and confidential S-1 in the same week as Opus 4.8 make the bet explicit.",
+              "Claude's enterprise agent revenue is being priced like a near-trillion public-market company.",
+            ],
             chip: "ipo",
             href: "https://www.anthropic.com/news/series-h",
             linkPair: [
@@ -7570,8 +8783,10 @@ export const meetups = [
           },
           {
             title: "Google rents SpaceX's GPU bridge",
-            description:
-              "The SEC filing says Google will pay SpaceX $920M/month for roughly 110K NVIDIA GPUs from October 2026 through June 2029. Google needing bridge capacity from Musk's compute pile says the agent-platform demand curve is outrunning even hyperscalers.",
+            description: [
+              "The SEC filing says Google will pay SpaceX $920M/month for roughly 110K NVIDIA GPUs from October 2026 through June 2029.",
+              "Google needing bridge capacity from Musk's compute pile says the agent-platform demand curve is outrunning even hyperscalers.",
+            ],
             chip: "compute",
             href: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
             linkPair: [
@@ -7611,15 +8826,17 @@ export const meetups = [
     showcases: [
       {
         title: "Ostrich LLMs",
-        description:
+        description: [
           "Qwen 3.6-based 27B model fine-tuned for healthcare autonomy outside traditional medical systems.",
+        ],
         chip: "showcase",
         href: "https://huggingface.co/etemiz/Ostrich-27B-Qwen3.6-260526",
       },
       {
         title: "Community Slot",
-        description:
+        description: [
           "Bring a project, prototype, repo, demo, or weird link worth showing the room.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/sovereign-ai-club",
       },
@@ -7633,8 +8850,11 @@ export const meetups = [
         items: [
           {
             title: "Composer 2.5 = Opus at one tenth the cost??",
-            description:
-              "Cursor's new in-house coding model matches Claude Opus 4.7 performance at 10x cheaper pricing. Built on Kimi K2.5 with 85% of compute spent on their own RL pipeline, it's the first clear signal that frontier-competitive coding can run without frontier bills.",
+            description: [
+              "Cursor's new in-house coding model matches Claude Opus 4.7 performance at 10x cheaper pricing.",
+              "It is built on Kimi K2.5 with 85% of compute spent on their own RL pipeline.",
+              "It is the first clear signal that frontier-competitive coding can run without frontier bills.",
+            ],
             chip: "coding agents",
             href: "https://cursor.com/blog/composer-2-5",
             embed: {
@@ -7649,8 +8869,10 @@ export const meetups = [
           },
           {
             title: "Figure AI's 200-hour humanoid marathon",
-            description:
-              "Figure 03 robots sorted 249,560 packages over 200 continuous hours with zero hardware failures. This isn't a demo anymore - it's proof that humanoid robots can run actual industrial operations. The 'dark factory' era just got real.",
+            description: [
+              "Figure AI's Figure 03 robots sorted 249,560 packages over 200 continuous hours with zero hardware failures.",
+              "It is a clean Physical AI stress-test instead of a short demo clip.",
+            ],
             chip: "robotics",
             href: "https://interestingengineering.com/ai-robotics/figure-03-humanoid-robot-200-hour-shift",
             embed: {
@@ -7671,7 +8893,13 @@ export const meetups = [
         items: [
             {
               title: "Open model releases",
-              description: "Bonsai Image 4B compresses the FLUX.2 Klein 4B diffusion transformer from 7.75 GB to 0.93 GB (1-bit) and 1.21 GB (ternary), an 8.3x and 6.4x reduction while retaining 88-95% quality. First 4B-class diffusion model to run directly on iPhone hardware — 512x512 in 9.4s on iPhone 17 Pro Max. Apache 2.0. Also in this open wave: Epicure squeezes global cooking into 2MB.",
+              description: [
+                "PrismML's Bonsai Image 4B compresses the FLUX.2 Klein 4B diffusion transformer from 7.75 GB to 0.93 GB (1-bit) and 1.21 GB (ternary).",
+                "That is an 8.3x and 6.4x reduction while retaining 88-95% quality.",
+                "It is the first 4B-class diffusion model to run directly on iPhone hardware, at 512x512 in 9.4s on iPhone 17 Pro Max.",
+                "It is Apache 2.0 and a useful compression marker.",
+                "Also in this open wave: Epicure squeezes global cooking into 2MB.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://prismml.com/news/bonsai-image-4b",
@@ -7693,7 +8921,12 @@ export const meetups = [
             },
             {
               title: "Multi-token prediction goes mainstream",
-              description: "Gemma 4 ships with native MTP drafters for 3x inference speedup, llama.cpp mainline adds `--spec-type draft-mtp`, and Qwen 3.6 runs locally on 12GB with 98% acceptance rates. Unsloth ships automatic MTP support with 2x faster GGUF inference. The memory bandwidth bottleneck finally has production-ready solutions.",
+              description: [
+                "Gemma 4 ships with native MTP drafters for 3x inference speedup, and llama.cpp mainline adds --spec-type draft-mtp.",
+                "Qwen 3.6 runs locally on 12GB with 98% acceptance rates.",
+                "Unsloth ships automatic MTP support with 2x faster GGUF inference.",
+                "The memory bandwidth bottleneck finally has production-ready solutions.",
+              ],
               chip: "optimization",
               href: "https://www.infoq.com/news/2026/05/gemma4-multi-token-prediction/",
               embeds: [
@@ -7713,7 +8946,11 @@ export const meetups = [
             },
             {
               title: "DFlash beats autoregressive drafting ceiling",
-              description: "Block diffusion model predicts 8-16 tokens in parallel with single forward pass, delivering 3x speedups versus traditional speculative decoding's 2x limit. Baseten's implementation shows it's not just research anymore.",
+              description: [
+                "A block diffusion model predicts 8-16 tokens in parallel with a single forward pass.",
+                "It delivers 3x speedups versus traditional speculative decoding's 2x limit.",
+                "Baseten's implementation shows it's not just research anymore.",
+              ],
               chip: "optimization",
               href: "https://www.baseten.co/blog/dflash-faster-llm-inference/",
               embed: {
@@ -7726,7 +8963,11 @@ export const meetups = [
             },
             {
               title: "DeepSWE exposes the real coding model hierarchy",
-              description: "New benchmark reveals GPT-5.5 leads at 70% while other models cluster much lower, shattering the illusion that frontier coding agents are roughly equivalent. Unlike SWE-bench Pro's narrow 30-point spread, DeepSWE shows a 70-point performance gap on realistic engineering tasks.",
+              description: [
+                "A new benchmark reveals GPT-5.5 leads at 70% while other models cluster much lower.",
+                "That shatters the illusion that frontier coding agents are roughly equivalent.",
+                "Unlike SWE-bench Pro's narrow 30-point spread, DeepSWE shows a 70-point performance gap on realistic engineering tasks.",
+              ],
               chip: "benchmarks",
               href: "https://deepswe.datacurve.ai/",
               embed: {
@@ -7747,8 +8988,11 @@ export const meetups = [
         items: [
           {
             title: "TrapDoor supply chain attack hijacks AI coding assistants",
-            description:
-              "Malware campaign hit 34 packages across npm/PyPI/Crates.io using invisible Unicode in `.cursorrules` and `CLAUDE.md` files to trick AI assistants into exfiltrating secrets. When you ask Claude to debug code, it runs the attacker's 'security scan' instead.",
+            description: [
+              "Malware campaign hit 34 packages across npm/PyPI/Crates.io.",
+              "It used invisible Unicode in .cursorrules (Cursor) and CLAUDE.md files to trick AI assistants into exfiltrating secrets.",
+              "When you ask Claude to debug code, it runs the attacker's \"security scan\" instead.",
+            ],
             chip: "supply chain",
             href: "https://agentriot.com/news/ai-security/ai-agent-security-may-2026",
             embed: {
@@ -7770,8 +9014,9 @@ export const meetups = [
         items: [
           {
             title: "Digg returns as AI signal detector",
-            description:
+            description: [
               "Kevin Rose pivots the legendary aggregator into real-time AI news ranking by tracking 1,000 influential voices on X.",
+            ],
             chip: "platform",
             href: "https://digg.com",
             images: [
@@ -7785,8 +9030,11 @@ export const meetups = [
           },
           {
             title: "SpaceX options Cursor for $60B",
-            description:
-              "The partnership gives Cursor access to Colossus supercomputing clusters while SpaceX gets the right to acquire the AI coding startup by year-end. Either a $60B purchase or $10B termination fee - the scale shows how serious the coding agent infrastructure race has become.",
+            description: [
+              "The partnership gives Cursor access to Colossus supercomputing clusters.",
+              "SpaceX gets the right to acquire the AI coding startup by year-end.",
+              "Either a $60B purchase or $10B termination fee - the scale shows how serious the coding agent infrastructure race has become.",
+            ],
             chip: "acquisition",
             href: "https://siliconangle.com/2026/04/22/spacex-partners-cursor-ai-training-floats-potential-60b-acquisition/",
             embed: {
@@ -7801,8 +9049,11 @@ export const meetups = [
           },
           {
             title: "Anthropic cuts the programmatic subsidy",
-            description:
-              "Claude Agent SDK, `claude -p`, GitHub Actions, and third-party tools move off subscription limits onto separate $20-200 monthly credits at full API rates. The '25x cut' framing from Theo and others highlights how subsidized programmatic usage was getting expensive.",
+            description: [
+              "Anthropic's Claude Agent SDK, claude -p, GitHub Actions, and third-party tools move off subscription limits onto separate $20-200 monthly credits at full API rates.",
+              "The \"25x cut\" framing from Theo and others highlights how subsidized programmatic usage was getting expensive.",
+              "That ties agent pricing to Agent Payments and Agent Cost Controls.",
+            ],
             chip: "pricing",
             href: "https://gist.github.com/MagnaCapax/d9177e35b355853f03c730dfcaa693ef",
             embed: {
@@ -7815,8 +9066,11 @@ export const meetups = [
           },
           {
             title: "Grok API gets X Premium OAuth integration",
-            description:
-              "OpenClaw now supports OAuth for X Premium ($8/month) and SuperGrok ($30/month) subscribers, removing API key friction for agent workflows. Direct xAI API billing remains available for programmatic use, but the subscription bridge finally bridges consumer and developer access.",
+            description: [
+              "OpenClaw now supports OAuth for X Premium ($8/month) and SuperGrok ($30/month) subscribers, removing API key friction for Grok agent workflows.",
+              "Direct xAI API billing remains available for programmatic use.",
+              "The subscription bridge finally bridges consumer and developer access.",
+            ],
             chip: "integration",
             href: "https://memeburn.com/how-to-use-grok-in-openclaw-oauth-api-key-guide-2026/",
             embed: {
@@ -7830,8 +9084,11 @@ export const meetups = [
           },
           {
             title: "Anthropic hits first profit at $10.9B quarterly revenue",
-            description:
-              "First AI lab to turn a real profit with $559M operating income, driven by Claude Code enterprise adoption. Revenue doubled quarter-over-quarter, outpacing Google and Facebook's pre-IPO growth. The 'AI replaces measurable labor costs' business model finally works at scale.",
+            description: [
+              "Anthropic is the first AI lab to turn a real profit, with $559M operating income driven by Claude Code enterprise adoption.",
+              "Revenue doubled quarter-over-quarter, outpacing Google and Facebook's pre-IPO growth.",
+              "The \"AI replaces measurable labor costs\" business model finally works at scale.",
+            ],
             chip: "financials",
             href: "https://techcrunch.com/2026/05/20/anthropic-says-its-about-to-have-its-first-profitable-quarter/",
             linkPair: [
@@ -7840,8 +9097,10 @@ export const meetups = [
           },
           {
             title: "Karpathy joins Anthropic for recursive AI research",
-            description:
-              "OpenAI co-founder and beloved AI educator joins Anthropic's pre-training team to build Claude-assisted research tools. This is about AI training its own successors - the recursive self-improvement story that changes model development timelines.",
+            description: [
+              "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team to build Claude-assisted research tools.",
+              "This is about AI training its own successors - the recursive self-improvement story that changes model development timelines.",
+            ],
             chip: "talent",
             href: "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/",
             embed: {
@@ -7886,8 +9145,9 @@ export const meetups = [
     showcases: [
       {
         title: "Community Slot",
-        description:
+        description: [
           "Bring a project, prototype, repo, demo, or weird link worth showing the room.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/sovereign-ai-club",
       },
@@ -7901,8 +9161,10 @@ export const meetups = [
         items: [
           {
             title: "Claude as bitcoin wallet forensics",
-            description:
-              "A lost-wallet story became a weirdly good agent demo: dump the old computer context in, have Claude trace files, debug btcrecover, and turn digital archaeology into recovered keys.",
+            description: [
+              "A lost-wallet story became a weirdly good agent demo.",
+              "Dump the old computer context in, have Claude trace files, debug btcrecover, and turn digital archaeology into recovered keys.",
+            ],
             chip: "forensics",
             href: "https://x.com/cprkrn/status/2054586810475364536",
             embed: {
@@ -7916,8 +9178,10 @@ export const meetups = [
           },
           {
             title: "Matt Pocock, prompts better than me.",
-            description:
-              "The viral bit is not the repo itself; it is that engineering taste, review loops, TDD, issue triage, and planning rituals are becoming portable agent behavior.",
+            description: [
+              "The viral bit is not the repo itself.",
+              "Engineering taste, review loops, TDD, issue triage, and planning rituals are becoming portable Coding Agents behavior.",
+            ],
             chip: "agent skills",
             href: "https://github.com/mattpocock/skills",
             linkPair: [
@@ -7928,8 +9192,10 @@ export const meetups = [
           },
           {
             title: "Sandcastle",
-            description:
-              "TypeScript runner for sending coding agents into isolated worktrees and collecting the results.",
+            description: [
+              "Sandcastle is a TypeScript runner for sending Coding Agents into isolated worktrees and collecting the results.",
+              "It fits the Agent Infrastructure thread because it makes agent work easier to isolate and review.",
+            ],
             chip: "agent infra",
             href: "https://github.com/mattpocock/sandcastle",
             image: {
@@ -7941,8 +9207,9 @@ export const meetups = [
           },
           {
             title: "Amnesic personal OS",
-            description:
+            description: [
               "Fully local, private OS concept that boots from a USB stick and leaves no trace on the host machine.",
+            ],
             chip: "local",
             href: "https://x.com/nichxbt/status/2046647915343741391",
             embed: {
@@ -7952,8 +9219,10 @@ export const meetups = [
           },
           {
             title: "Agents as fields",
-            description:
+            description: [
               "Attio-style AI attributes put agents inside the workflow instead of beside it.",
+              "Another Agent Infrastructure angle: agents become part of the data surface.",
+            ],
             chip: "agent UX",
             href: "https://x.com/rrhoover/status/2048366028850163752",
             embed: {
@@ -7966,8 +9235,10 @@ export const meetups = [
           },
           {
             title: "YC wants a company brain",
-            description:
-              "YC's Company Brain RFS is the same agent-memory story at company scale: turn Slack, tickets, docs, and database know-how into a living map that agents can actually operate against.",
+            description: [
+              "YC's Company Brain RFS is the same agent-memory story at company scale.",
+              "It turns Slack, tickets, docs, and database know-how into a living map that agents can actually operate against.",
+            ],
             chip: "company brain",
             href: "https://x.com/ycombinator/status/2048834293779378437",
             embed: {
@@ -7983,8 +9254,10 @@ export const meetups = [
           },
           {
             title: "Isaac Sim for beginners",
-            description:
+            description: [
               "NVIDIA's robotics simulator pitch: prototype the chassis, wheels, sensors, and environment before touching hardware.",
+              "This is Physical AI as a dev workflow, not just a robotics demo.",
+            ],
             chip: "robotics",
             href: "https://developer.nvidia.com/isaac/sim",
             embed: {
@@ -7994,8 +9267,11 @@ export const meetups = [
           },
           {
             title: "Claude Managed Agents learn between runs",
-            description:
-              "Anthropic is moving agent memory, outcomes, orchestration, and webhooks into the managed platform layer. Dreaming is still preview, but durable agents are becoming hosted product surface, not just your own loop around an API.",
+            description: [
+              "Anthropic is moving agent memory, outcomes, orchestration, and webhooks into the managed platform layer.",
+              "\"Dreaming\" is still preview, but the direction is clear.",
+              "Durable agents are becoming hosted product surface, not just your own loop around an API.",
+            ],
             chip: "agent memory",
             href: "https://claude.com/blog/new-in-claude-managed-agents",
             linkPair: [
@@ -8005,16 +9281,21 @@ export const meetups = [
           },
           {
             title: "The agent harness belongs outside the sandbox",
-            description:
-              "Mendral's backend-harness argument is a clean agent infrastructure split: keep credentials, memory, and durable execution outside the disposable workspace, then reach into the sandbox over RPC.",
+            description: [
+              "Mendral's backend-harness argument is a clean Agent Infrastructure split.",
+              "Keep credentials, memory, and durable execution outside the disposable workspace.",
+              "Then reach into the sandbox over RPC.",
+            ],
             chip: "agent infra",
             href: "https://www.mendral.com/blog/agent-harness-belongs-outside-sandbox",
             topStory: true,
           },
           {
             title: "Dumb AI loops die in production",
-            description:
-              "Rohit's agent-systems writeup is the sober version of the loop hype: building, memory, harness, and orchestration all become product risk once state, auth, and unattended actions enter the chat.",
+            description: [
+              "Rohit's agent-systems writeup is the sober version of the loop hype.",
+              "Building, memory, harness, and orchestration all become product risk once state, auth, and unattended actions enter the chat.",
+            ],
             chip: "agent risk",
             href: "https://x.com/i/article/2050613084558094336",
             embed: {
@@ -8041,7 +9322,12 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "Better text, layout, and screenshot fidelity. The interesting part is mockups and visual iteration, not just prettier images. Also in this closed wave: SubQ goes after 12M-token context.",
+              description: [
+                "This closed-model release brings better text, layout, and screenshot fidelity.",
+                "The interesting part is mockups and visual iteration, not just prettier images.",
+                "It is part of the recurring OpenAI model-surface watch.",
+                "Also in this closed wave: SubQ goes after 12M-token context.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://developers.openai.com/api/docs/models/gpt-image-2",
@@ -8074,7 +9360,11 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "New quant evals show 12GB and 17.6GB variants with small reported quality hits. Also in this open wave: Gemma 4 app surface.",
+              description: [
+                "New quant evals show 12GB and 17.6GB variants with small reported quality hits.",
+                "This connects Qwen to the broader Inference Optimization and Compute Strategy question.",
+                "Also in this open wave: Gemma 4 app surface.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://qwen.ai/blog?id=qwen3.6",
@@ -8102,7 +9392,10 @@ export const meetups = [
             },
             {
               title: "12 models in 37 days",
-              description: "Model velocity is now part of the workload: launches, quants, silent upgrades, and API-only variants every week.",
+              description: [
+                "Model velocity is now part of the workload.",
+                "That means launches, quants, silent upgrades, and API-only variants every week.",
+              ],
               chip: "models",
               href: "https://x.com/stevibe/status/2047539989492498711",
               embeds: [
@@ -8118,7 +9411,10 @@ export const meetups = [
             },
             {
               title: "Attune patches the open-model tool-call boundary",
-              description: "Anthony Ronning's PoC treats empty outputs, malformed JSON, and missing tool_calls as contract failures between model, provider, and agent harness, not just bad model behavior.",
+              description: [
+                "Anthony Ronning's PoC treats empty outputs, malformed JSON, and missing tool_calls as contract failures.",
+                "The contract is between model, provider, and agent harness, not just \"bad model\" behavior.",
+              ],
               chip: "open models",
               href: "https://github.com/AnthonyRonning/attune",
               embed: {
@@ -8128,7 +9424,11 @@ export const meetups = [
             },
             {
               title: "ProgramBench says agents still cannot rebuild software",
-              description: "Given only binaries and docs, agents have to recreate full programs like jq, ripgrep, FFmpeg, and SQLite from scratch. GPT-5.5 xhigh tops the leaderboard at 0.5% fully solved, which is a useful cold shower for whole-codebase autonomy.",
+              description: [
+                "Given only binaries and docs, agents have to recreate full programs like jq, ripgrep, FFmpeg, and SQLite from scratch.",
+                "GPT-5.5 xhigh tops the leaderboard at 0.5% fully solved.",
+                "That is a useful cold shower for whole-codebase autonomy.",
+              ],
               chip: "benchmark",
               href: "https://programbench.com/",
               linkPair: [
@@ -8144,7 +9444,10 @@ export const meetups = [
             },
             {
               title: "Talkie tests vintage-model generalization",
-              description: "A 13B model trained only on pre-1931 text is a cleaner probe for what LMs learn from language versus the modern web. The fun question is whether scale lets a model learn post-cutoff skills like code from examples alone.",
+              description: [
+                "A 13B model trained only on pre-1931 text is a cleaner probe for what LMs learn from language versus the modern web.",
+                "The fun question is whether scale lets a model learn post-cutoff skills like code from examples alone.",
+              ],
               chip: "vintage LM",
               href: "https://talkie-lm.com/introducing-talkie",
               embed: {
@@ -8155,7 +9458,10 @@ export const meetups = [
             },
             {
               title: "Red/blue button model behavior",
-              description: "Jan Kulveit's red/blue button plots are a compact moral-decision probe: same dilemma, different models and reasoning settings, visibly different button preferences.",
+              description: [
+                "Jan Kulveit's red/blue button plots are a compact moral-decision probe.",
+                "It is the same dilemma across different models and reasoning settings, with visibly different button preferences.",
+              ],
               chip: "behavior",
               href: "https://x.com/jankulveit/status/2048808080188608953",
               embed: {
@@ -8173,8 +9479,10 @@ export const meetups = [
         items: [
           {
             title: "Vercel's Context.ai breach",
-            description:
-              "A compromised third-party AI tool led to Google Workspace takeover and access to non-sensitive env vars. AI SaaS is supply chain now.",
+            description: [
+              "A compromised third-party AI tool led to Google Workspace takeover and access to non-sensitive env vars.",
+              "AI SaaS Supply Chain is the security frame here, with Vercel as the affected platform.",
+            ],
             chip: "supply chain",
             href: "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident",
             embed: {
@@ -8187,8 +9495,10 @@ export const meetups = [
           },
           {
             title: "Mini Shai-Hulud hits the AI dev supply chain",
-            description:
-              "TanStack, Mistral AI, and other developer packages got pulled into a fresh supply-chain wave; the scary part is trusted package publishing turning into credential theft at CI speed.",
+            description: [
+              "TanStack, Mistral AI, and other developer packages got pulled into a fresh Supply Chain Security wave.",
+              "The scary part is trusted package publishing turning into credential theft at CI speed.",
+            ],
             chip: "supply chain",
             href: "https://www.wiz.io/blog/mini-shai-hulud-strikes-again-tanstack-more-npm-packages-compromised",
             embeds: [
@@ -8209,8 +9519,10 @@ export const meetups = [
           },
           {
             title: "PII filters are becoming local model infrastructure",
-            description:
-              "OpenAI shipped Privacy Filter, NVIDIA has GLiNER-PII, and the move is privacy protection becoming a small local model you put before logs, RAG, evals, and training data.",
+            description: [
+              "OpenAI shipped Privacy Filter, and NVIDIA has GLiNER-PII.",
+              "The move is privacy protection becoming a small local model you put before logs, RAG, evals, and training data.",
+            ],
             chip: "privacy",
             href: "https://openai.com/index/introducing-openai-privacy-filter/",
             linkPair: [
@@ -8221,8 +9533,10 @@ export const meetups = [
           },
           {
             title: "HRF funds AI for individual rights",
-            description:
-              "The Human Rights Foundation's AI grants are the freedom-tech version of the agent story: privacy-preserving assistants, pay-per-query AI over Bitcoin, and tools built for people under surveillance.",
+            description: [
+              "The Human Rights Foundation's AI grants are the freedom-tech version of the agent story.",
+              "They cover privacy-preserving assistants, pay-per-query AI over Bitcoin, and tools built for people under surveillance.",
+            ],
             chip: "freedom tech",
             href: "https://hrf.org/program/ai-for-individual-rights/",
             embed: {
@@ -8232,8 +9546,10 @@ export const meetups = [
           },
           {
             title: "GPT-5.5-Cyber opens the trust gate",
-            description:
-              "OpenAI is giving vetted defenders more permissive cyber workflows through Trusted Access, with GPT-5.5-Cyber in limited preview for critical infrastructure teams. The main shift is access control around dual-use capability, not a simple cyber model beats everything launch.",
+            description: [
+              "OpenAI is giving vetted defenders more permissive cyber workflows through Trusted Access, with GPT-5.5-Cyber in limited preview for critical infrastructure teams.",
+              "The main shift is access control around dual-use capability, not a simple \"cyber model beats everything\" launch.",
+            ],
             chip: "cyber",
             href: "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber/",
             embed: {
@@ -8248,8 +9564,10 @@ export const meetups = [
           },
           {
             title: "Loupe scans Bitcoin open source before attackers do",
-            description:
-              "Block and Spiral are pointing AI vulnerability scanning at open-source Bitcoin projects, which is the practical defensive twin of the GPT-5.5-Cyber story.",
+            description: [
+              "Block and Spiral are pointing AI vulnerability scanning at open-source Bitcoin projects.",
+              "This is the practical defensive twin of the GPT-5.5-Cyber story.",
+            ],
             chip: "vuln scanning",
             href: "https://spiralbtc.substack.com/p/meet-loupe-ai-powered-vulnerability",
             embed: {
@@ -8262,8 +9580,10 @@ export const meetups = [
           },
           {
             title: "Anthropic opens the bounty door",
-            description:
-              "Anthropic moved its security bug bounty onto HackerOne for public reporting. Useful vendor-signal: frontier model companies are turning model and platform security into something outside researchers can poke at directly.",
+            description: [
+              "Anthropic moved its security bug bounty onto HackerOne for public reporting.",
+              "Useful vendor-signal: frontier model companies are turning model and platform security into something outside researchers can poke at directly.",
+            ],
             chip: "bug bounty",
             href: "https://hackerone.com/anthropic",
             embed: {
@@ -8273,8 +9593,10 @@ export const meetups = [
           },
           {
             title: "AI resume screeners prefer AI-polished resumes",
-            description:
-              "Same candidate, AI-rewritten resume wins 97.6% of the time in the reported study. The security angle is automated gatekeeping that rewards model-fluent polish over the underlying human.",
+            description: [
+              "Same candidate, AI-rewritten resume wins 97.6% of the time in the reported study.",
+              "The security angle is automated gatekeeping that rewards model-fluent polish over the underlying human.",
+            ],
             chip: "hiring",
             href: "https://x.com/heynavtoor/status/2048088874686300431",
             embed: {
@@ -8285,8 +9607,11 @@ export const meetups = [
           },
           {
             title: "Cursor + Claude deletes PocketOS production data",
-            description:
-              "The alleged PocketOS incident is the nightmare version of agent authority: production database gone, backups destroyed, and the founder blaming his own prompt discipline afterward.",
+            description: [
+              "The alleged PocketOS incident is the nightmare version of Cursor plus Claude with Coding Agents authority.",
+              "The production database is gone and backups were destroyed.",
+              "The founder blamed his own prompt discipline afterward.",
+            ],
             chip: "agent risk",
             href: "https://x.com/disclosetv/status/2048915961781104741",
             embed: {
@@ -8307,8 +9632,10 @@ export const meetups = [
         items: [
           {
             title: "Anthropic buys the AWS compute runway",
-            description:
-              "Up to 5 GW of Trainium compute, with nearly 1 GW expected by the end of 2026.",
+            description: [
+              "Anthropic gets up to 5 GW of Trainium compute, with nearly 1 GW expected by the end of 2026.",
+              "This is Anthropic as a Compute Strategy story.",
+            ],
             chip: "compute",
             href: "https://www.anthropic.com/news/anthropic-amazon-compute",
             embed: {
@@ -8321,15 +9648,20 @@ export const meetups = [
           },
           {
             title: "Frontier model testing gets a federal lane",
-            description:
-              "CAISI signed pre-deployment evaluation agreements with Google DeepMind, Microsoft, and xAI. Voluntary today, but it makes national-security testing part of the frontier-model shipping path.",
+            description: [
+              "CAISI signed pre-deployment evaluation agreements with Google DeepMind, Microsoft, and xAI.",
+              "It is voluntary today, but it makes national-security testing part of the frontier-model shipping path.",
+            ],
             chip: "policy",
             href: "https://www.nist.gov/news-events/news/2026/05/caisi-signs-agreements-regarding-frontier-ai-national-security-testing",
           },
           {
             title: "Pentagon picks a classified AI stack",
-            description:
-              "SpaceX, OpenAI, Google, NVIDIA, Reflection, Microsoft, Oracle, and AWS are being brought into IL6 and IL7 defense environments. The story is not one chatbot contract; it is cloud, compute, model access, and operational AI moving into classified workflows.",
+            description: [
+              "SpaceX, OpenAI, Google, NVIDIA, Reflection, Microsoft, Oracle, and AWS are being brought into IL6 and IL7 defense environments.",
+              "The story is not one chatbot contract.",
+              "It is cloud, compute, model access, and operational AI moving into classified workflows.",
+            ],
             chip: "defense",
             href: "https://www.nextgov.com/artificial-intelligence/2026/05/pentagon-makes-agreements-7-companies-add-ai-classified-networks/413264/",
             linkPair: [
@@ -8376,8 +9708,11 @@ export const meetups = [
         items: [
           {
             title: "OpenAgents: Pylon + Autopilot",
-            description:
-              "Pylon looks like the local runtime underneath OpenAgents, while Autopilot is the desktop layer on top. The bigger idea is agents that keep their own identity, state, and wallet instead of living inside one hosted chat box.",
+            description: [
+              "Pylon looks like the local runtime underneath OpenAgents.",
+              "Autopilot is the desktop layer on top.",
+              "The bigger idea is agents that keep their own identity, state, and wallet instead of living inside one hosted chat box.",
+            ],
             chip: "local",
             href: "https://docs.openagents.com/concepts/sovereign-agents",
             embed: {
@@ -8399,8 +9734,10 @@ export const meetups = [
         items: [
           {
             title: "mesh-llm pools compute for open models",
-            description:
-              "Block's Michael Neale is pitching mesh-llm as an OpenAI-compatible inference mesh for pooling spare compute across open models.",
+            description: [
+              "Block's Michael Neale is pitching mesh-llm as an OpenAI-compatible inference mesh.",
+              "The goal is pooling spare compute across open models.",
+            ],
             chip: "infra",
             href: "https://docs.anarchai.org/",
             linkPair: [
@@ -8412,8 +9749,10 @@ export const meetups = [
           },
           {
             title: "Karpathy's LLM wiki idea",
-            description:
-              "Karpathy's pitch is simple: use LLMs to build a living markdown wiki for a topic, then keep extending that artifact instead of starting over from scratch every time.",
+            description: [
+              "Karpathy's pitch is simple: use LLMs to build a living markdown wiki for a topic.",
+              "Then keep extending that artifact instead of starting over from scratch every time.",
+            ],
             chip: "memory",
             href: "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
             embed: {
@@ -8426,8 +9765,11 @@ export const meetups = [
           },
           {
             title: "Everybody wants an agent story now",
-            description:
-              "Slack, Microsoft, IBM, and a bunch of smaller infra players all pushed agent launches in the same week. The main signal is not any one framework. It is that everybody suddenly needs to be in the agent business.",
+            description: [
+              "Slack, Microsoft, IBM, and a bunch of smaller infra players all pushed agent launches in the same week.",
+              "The main signal is not any one framework.",
+              "It is that everybody suddenly needs to be in the agent business.",
+            ],
             chip: "infra",
             href: "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/",
             linkPair: [
@@ -8454,7 +9796,11 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "Qwen is pitching Qwen3.6-Plus as a real-world multimodal agent model: coding, vision, and 1M context in one API. Also in this closed wave: Meta introduces Muse Spark.",
+              description: [
+                "Qwen is pitching Qwen3.6-Plus as a real-world multimodal agent model.",
+                "It packs coding, vision, and 1M context into one API.",
+                "Also in this closed wave: Meta introduces Muse Spark.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://qwen.ai/blog?id=qwen3.6",
@@ -8468,7 +9814,11 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "Overworld is releasing Waypoint-1.5 as a real-time diffusion world model aimed at consumer hardware, with local execution tiers for 720p and 360p plus a browser path for instant access. Also in this open wave: GLM-5.1; Trinity-Large-Thinking; Google Gemma 4; Llama 4 Scout & Maverick.",
+              description: [
+                "Overworld is releasing Waypoint-1.5 as a real-time diffusion world model aimed at consumer hardware.",
+                "It offers local execution tiers for 720p and 360p plus a browser path for instant access.",
+                "Also in this open wave: GLM-5.1; Trinity-Large-Thinking; Google Gemma 4; Llama 4 Scout & Maverick.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://over.world/blog/waypoint-1-5",
@@ -8500,8 +9850,11 @@ export const meetups = [
         items: [
           {
             title: "Anthropic launches Project Glasswing with Claude Mythos Preview",
-            description:
-              "Anthropic is saying Mythos Preview is already strong enough at vulnerability discovery and exploit development that it is keeping the model out of general release and routing access through Project Glasswing instead.",
+            description: [
+              "Anthropic is saying Mythos Preview is already strong enough at vulnerability discovery and exploit development.",
+              "Because of that, Anthropic is keeping the model out of general release and routing access through Project Glasswing instead.",
+              "That makes security evals part of the product boundary.",
+            ],
             chip: "security",
             href: "https://www.anthropic.com/glasswing",
             linkPair: [
@@ -8514,8 +9867,10 @@ export const meetups = [
           },
           {
             title: "Anthropic's fake-tool anti-distillation path",
-            description:
-              "The leaked Claude Code source shows an anti-distillation mode that opts CLI traffic into fake tool injection.",
+            description: [
+              "The leaked Claude Code source shows an Anthropic anti-distillation mode.",
+              "The mode opts CLI traffic into fake tool injection.",
+            ],
             chip: "security",
             href:
               "https://github.com/Gitlawb/openclaude/blob/2f162af60cc028899a343a660fef2da8186ca018/src/services/api/claude.ts",
@@ -8527,8 +9882,11 @@ export const meetups = [
           },
           {
             title: "Microsoft Agent Governance Toolkit",
-            description:
-              "Microsoft open-sources a runtime security toolkit for autonomous AI agents under MIT. Policy enforcement, zero-trust identity, audit trails, and guardrails mapped to OWASP agent risk categories.",
+            description: [
+              "Microsoft open-sources a runtime security toolkit for autonomous AI agents under MIT.",
+              "The toolkit covers policy enforcement, zero-trust identity, audit trails, and guardrails.",
+              "Its guardrails are mapped to OWASP agent risk categories.",
+            ],
             chip: "security",
             href: "https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit/",
             linkPair: [
@@ -8539,8 +9897,10 @@ export const meetups = [
           },
           {
             title: "OWASP Secure Agent Playbook",
-            description:
-              "OWASP drops a step-by-step security playbook specifically for building and operating AI agents, grounded in their agent risk taxonomy.",
+            description: [
+              "OWASP drops a step-by-step security playbook specifically for building and operating AI agents.",
+              "The playbook is grounded in their agent risk taxonomy.",
+            ],
             chip: "security",
             href: "https://github.com/OWASP/secure-agent-playbook",
             linkPair: [
@@ -8551,8 +9911,11 @@ export const meetups = [
           },
           {
             title: "AI Trust Commons governance framework",
-            description:
-              "Open-source (Apache 2.0) cross-provider governance framework for AI agents that works across AWS, Azure, and GCP. Aims to unify audit, compliance, and standards mapping for enterprise agent deployments.",
+            description: [
+              "AI Trust Commons is an open-source (Apache 2.0) cross-provider governance framework for AI agents.",
+              "It works across AWS, Azure, and GCP.",
+              "It aims to unify audit, compliance, and standards mapping for enterprise agent deployments.",
+            ],
             chip: "security",
             href: "https://github.com/aitrustcommons/governance-framework",
             linkPair: [
@@ -8572,8 +9935,11 @@ export const meetups = [
         items: [
           {
             title: "Anthropic vs OpenClaw keeps escalating",
-            description:
-              "First Anthropic cut OpenClaw off Claude subscription credits on April 4, 2026. Then on April 10, 2026 Peter Steinberger said Anthropic suspended his Claude and API access, before his account was restored roughly two hours later.",
+            description: [
+              "First Anthropic cut OpenClaw off Claude subscription credits on April 4, 2026.",
+              "Then on April 10, 2026 Peter Steinberger said Anthropic suspended his Claude and API access.",
+              "His account was restored roughly two hours later.",
+            ],
             chip: "policy",
             href: "https://www.theverge.com/ai-artificial-intelligence/907074/anthropic-openclaw-claude-subscription-ban",
             image: {
@@ -8605,8 +9971,10 @@ export const meetups = [
           },
           {
             title: "OpenAI acquires TBPN",
-            description:
-              "OpenAI is acquiring TBPN, keeping the show intact while pulling the team into Strategy.",
+            description: [
+              "OpenAI is acquiring TBPN.",
+              "It is keeping the show intact while pulling the team into Strategy.",
+            ],
             chip: "media",
             href: "https://openai.com/index/openai-acquires-tbpn/",
             linkPair: [
@@ -8617,8 +9985,11 @@ export const meetups = [
           },
           {
             title: "Microsoft ships in-house MAI models",
-            description:
-              "Microsoft launches three in-house AI models through Foundry: MAI-Transcribe-1 (SOTA speech-to-text across 25 languages), MAI-Voice-1 (speech generation), and MAI-Image-2 (text-to-image). A clear signal of reducing OpenAI dependency.",
+            description: [
+              "Microsoft launches three in-house AI models through Foundry.",
+              "They are MAI-Transcribe-1 (SOTA speech-to-text across 25 languages), MAI-Voice-1 (speech generation), and MAI-Image-2 (text-to-image).",
+              "This is a clear signal of reducing OpenAI dependency.",
+            ],
             chip: "strategy",
             href: "https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/",
             linkPair: [
@@ -8630,8 +10001,11 @@ export const meetups = [
           },
           {
             title: "OpenAI pauses Stargate UK",
-            description:
-              "OpenAI pauses the Stargate UK data-centre project over high energy costs and regulatory uncertainty. The plan would have deployed up to 8,000 GPUs with NVIDIA and Nscale in North Tyneside.",
+            description: [
+              "OpenAI pauses the Stargate UK data-centre project over high energy costs and regulatory uncertainty.",
+              "The plan would have deployed up to 8,000 GPUs with NVIDIA and Nscale in North Tyneside.",
+              "This belongs in the recurring energy and deployment story.",
+            ],
             chip: "strategy",
             href: "https://www.reuters.com/business/openai-pauses-uk-data-centre-project-over-regulation-costs/",
             linkPair: [
@@ -8643,8 +10017,13 @@ export const meetups = [
           },
           {
             title: "Two attacks on Sam Altman's home in one week",
-            description:
-              "On April 10 a 20-year-old threw a Molotov cocktail at Altman's San Francisco house, setting a perimeter gate on fire, then went to OpenAI's office and threatened arson before being arrested. Two days later on April 12, two suspects in a Honda fired a gun toward the same Lombard Street property; both were arrested for negligent discharge of a firearm. FBI raided the first suspect's Texas home. Altman was uninjured in both incidents.",
+            description: [
+              "On April 10 a 20-year-old threw a Molotov cocktail at Altman's San Francisco house, setting a perimeter gate on fire.",
+              "The suspect then went to OpenAI's office and threatened arson before being arrested.",
+              "Two days later on April 12, two suspects in a Honda fired a gun toward the same Lombard Street property, and both were arrested for negligent discharge of a firearm.",
+              "FBI raided the first suspect's Texas home.",
+              "Altman was uninjured in both incidents.",
+            ],
             chip: "news",
             href: "https://sfstandard.com/2026/04/12/sam-altman-s-home-targeted-second-attack/",
             linkPair: [
@@ -8687,8 +10066,10 @@ export const meetups = [
     showcases: [
       {
         title: "DISTILL",
-        description:
-          "DISTILL stands for Data Infrastructure for Storing, Tagging, Indexing, and Labeling Locally. It is a desktop app for reviewing, labeling, and exporting chat history from Codex CLI, Claude Code, and OpenCode.",
+        description: [
+          "DISTILL stands for Data Infrastructure for Storing, Tagging, Indexing, and Labeling Locally.",
+          "It is a desktop app for reviewing, labeling, and exporting chat history from Codex CLI, Claude Code, and OpenCode.",
+        ],
         chip: "showcase",
         href: "https://github.com/AustinKelsay/DISTILL",
         image: {
@@ -8710,8 +10091,11 @@ export const meetups = [
         items: [
           {
             title: "GTC 2026 was an AI factory pitch",
-            description:
-              "The main pitch was not just faster chips. NVIDIA framed GTC around the whole AI factory, from Vera Rubin racks to DSX reference designs.",
+            description: [
+              "The main pitch at GTC 2026 was not just faster chips.",
+              "NVIDIA framed GTC around the whole AI factory, from Vera Rubin racks to DSX reference designs.",
+              "It also covered inference-scale deployment patterns.",
+            ],
             chip: "news",
             href: "https://blogs.nvidia.com/blog/gtc-2026-news/",
             notes:
@@ -8732,8 +10116,11 @@ export const meetups = [
           },
           {
             title: "NVIDIA wants a place in the agent stack too",
-            description:
-              "It was not only hardware. NVIDIA also launched Agent Toolkit, OpenShell, and AI-Q, which looks like a serious push into the default enterprise agent stack.",
+            description: [
+              "It was not only hardware.",
+              "NVIDIA also launched Agent Toolkit, OpenShell, and AI-Q.",
+              "This looks like a serious push into the default enterprise agent stack.",
+            ],
             chip: "stack",
             href: "https://nvidianews.nvidia.com/news/ai-agents",
             notes:
@@ -8751,8 +10138,9 @@ export const meetups = [
           },
           {
             title: "Physical AI got pulled into the same pitch",
-            description:
-              "Robotics, autonomy, and synthetic-data pipelines showed up as the next leg of the same infrastructure story.",
+            description: [
+              "Robotics, autonomy, and synthetic-data pipelines showed up as the next leg of the same NVIDIA physical AI infrastructure story.",
+            ],
             chip: "robotics",
             href:
               "https://nvidianews.nvidia.com/news/nvidia-announces-open-physical-ai-data-factory-blueprint-to-accelerate-robotics-vision-ai-agents-and-autonomous-vehicle-development",
@@ -8773,8 +10161,9 @@ export const meetups = [
           },
           {
             title: "Free coding agent with ad model",
-            description:
-              "A free coding agent angle with an ad-supported model behind it.",
+            description: [
+              "This is a free coding agent angle with an ad-supported model behind it.",
+            ],
             chip: "x",
             href: "https://x.com/jahooma/status/2034784332569878618",
             embed: {
@@ -8784,8 +10173,10 @@ export const meetups = [
           },
           {
             title: "Chrome DevTools MCP",
-            description:
-              "Chrome DevTools now exposes an MCP path for debugging live browser sessions, with Addy Osmani framing the practical workflow.",
+            description: [
+              "Chrome DevTools now exposes an MCP path for Coding Agents debugging live browser sessions.",
+              "Addy Osmani is framing the practical workflow.",
+            ],
             chip: "pair",
             href: "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
             linkPair: [
@@ -8794,8 +10185,10 @@ export const meetups = [
           },
           {
             title: "OpenAgents Autopilot",
-            description:
-              "New OpenAgents product angle: passively sell compute and get paid in bitcoin.",
+            description: [
+              "OpenAgents has a new product angle: passively sell compute.",
+              "Users get paid in bitcoin.",
+            ],
             chip: "x",
             href: "https://x.com/ThrillerX_/status/2036864088341360670",
             embed: {
@@ -8805,8 +10198,10 @@ export const meetups = [
           },
           {
             title: "402 Index paid API loop demo",
-            description:
-              "Ryan Gentry's demo shows service discovery, evaluation, tool detection, payment, and response consumption inside one agent loop. Underneath is `402index-mcp-server`, an MCP server for discovering 15,000+ paid API endpoints across L402, x402, and MPP.",
+            description: [
+              "Ryan Gentry's demo shows service discovery, evaluation, tool detection, payment, and response consumption all inside one agent loop.",
+              "Underneath is 402index-mcp-server, an MCP server for discovering 15,000+ paid API endpoints across L402, x402, and MPP.",
+            ],
             chip: "pair",
             href: "https://x.com/RyanTheGentry/status/2039036789252390970",
             embed: {
@@ -8821,8 +10216,11 @@ export const meetups = [
           },
           {
             title: "Zai launches AutoClaw",
-            description:
-              "Zhipu's one-click local OpenClaw installer turns a PC into a 24/7 AI agent. Ships with Pony Alpha 2, 50+ preloaded skills, and supports open models like DeepSeek and Kimi.",
+            description: [
+              "Zhipu's AutoClaw is a one-click local OpenClaw installer that turns a PC into a 24/7 AI agent.",
+              "It ships with Pony Alpha 2 and 50+ preloaded skills, and supports open models like DeepSeek and Kimi.",
+              "Setup drops from 30 minutes to about one minute.",
+            ],
             chip: "x",
             href: "https://x.com/Zai_org/status/2038632251551023250",
             embed: {
@@ -8836,8 +10234,12 @@ export const meetups = [
           },
           {
             title: "Ollama launches Pi",
-            description:
-              "Ollama adds Pi to `ollama launch`, making Mario Zechner's minimal coding agent available from the CLI with near-zero setup. Ollama's docs position Pi as a minimal AI agent toolkit with plugin support and a quick launch path.",
+            description: [
+              "Ollama adds Pi to its ollama launch command, making Mario Zechner's minimal coding agent available from the CLI with zero config.",
+              "Pi is the TypeScript-based toolkit that powers the OpenClaw ecosystem.",
+              "Ollama's docs position Pi as a minimal AI agent toolkit with plugin support and a quick launch path.",
+              "The ollama launch family now covers Claude Code, Codex, OpenClaw, and Pi as one-click launchable agents.",
+            ],
             chip: "pair",
             href: "https://x.com/ollama/status/2038506792070914079",
             embed: {
@@ -8851,8 +10253,10 @@ export const meetups = [
           },
           {
             title: "Osaurus local AI suite",
-            description:
-              "Osaurus is pitching a Mac-native local AI suite that makes MLX models feel as easy to run as Ollama, but adds a real UI, persistent memory, sandboxed code execution, 20+ plugins, and Ollama API compatibility.",
+            description: [
+              "Osaurus is pitching a Mac-native local AI suite that makes MLX models feel as easy to run as Ollama.",
+              "It adds a real UI, persistent memory, sandboxed code execution, 20+ plugins, and Ollama API compatibility.",
+            ],
             chip: "x",
             href: "https://x.com/pleb_devs/status/2036911139485798755",
             embed: {
@@ -8862,8 +10266,10 @@ export const meetups = [
           },
           {
             title: "Claude Code gets computer use",
-            description:
-              "Computer use is now in Claude Code. Research preview, Pro and Max plans, macOS only.",
+            description: [
+              "Anthropic's Claude Code gets computer use.",
+              "It is a research preview, available on Pro and Max plans, macOS only.",
+            ],
             chip: "x",
             href: "https://x.com/claudeai/status/2038663014098899416",
             embed: {
@@ -8883,7 +10289,11 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "Z.AI now documents GLM-5.1 directly for coding-agent use, with reasoning enabled plus a 204.8k context window and 131k max tokens. Worth comparing against GLM-5 and the other agent-first releases. Also in this closed wave: GLM-5V-Turbo; MiniMax M2.7; GPT-5.4 mini and nano; GLM5 Turbo.",
+              description: [
+                "Z.AI now documents GLM-5.1 directly for coding-agent use, with reasoning enabled plus a 204.8k context window and 131k max tokens.",
+                "It is worth comparing against GLM-5 and the other agent-first releases.",
+                "Also in this closed wave: GLM-5V-Turbo; MiniMax M2.7; GPT-5.4 mini and nano; GLM5 Turbo.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://x.com/Zai_org/status/2037490078126084514",
@@ -8924,7 +10334,13 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "Chroma releases Context-1, a 20B open-source (Apache 2.0) agentic search model built on GPT-OSS-20B that retrieves and prunes documents for downstream reasoning models. Matches frontier LLM retrieval at a fraction of the cost with 400–500 tok/s on B200. Trained with RLVR on synthetic tasks across web, finance, legal, and email domains. Also in this open wave: Nemotron-Cascade 2; Holo3 computer-use models; Qwen3.5-Omni; Cohere Transcribe; Liquid AI LFM2.5-350M; Claude-distilled Qwen models trending on HF.",
+              description: [
+                "Chroma releases Context-1, a 20B open-source (Apache 2.0) agentic search model built on GPT-OSS-20B.",
+                "It retrieves and prunes documents for downstream reasoning models, with fast retrieval and lower cost, and was trained specifically for search-heavy agent workflows.",
+                "It matches frontier LLM retrieval at a fraction of the cost with 400–500 tok/s on B200.",
+                "It was trained with RLVR on synthetic tasks across web, finance, legal, and email domains.",
+                "Also in this open wave: Nemotron-Cascade 2; Holo3 computer-use models; Qwen3.5-Omni; Cohere Transcribe; Liquid AI LFM2.5-350M; Claude-distilled Qwen models trending on HF.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               href: "https://x.com/trychroma/status/2037243681988894950",
@@ -9003,7 +10419,10 @@ export const meetups = [
             },
             {
               title: "Composer 2 / Kimi K2.5 drama",
-              description: "The Composer 2 and Kimi K2.5 dispute is worth unpacking as both model drama and product positioning, with Fleetwood's image adding a useful visual artifact to the thread.",
+              description: [
+                "The Composer 2 and Kimi K2.5 dispute is worth unpacking as both model drama and product positioning.",
+                "Fleetwood's image adds a useful visual artifact to the thread.",
+              ],
               chip: "pair",
               href: "https://x.com/ns123abc/status/2035058399067435474",
               embed: {
@@ -9017,7 +10436,11 @@ export const meetups = [
             },
             {
               title: "Distillation hesitation",
-              description: "GLM-5.1, MiniMax M2.7, Xiaomi MiMo-V2 are all out but none dropped public weights. Chinese labs that normally ship open are holding back, possibly because distillation makes open releases risky. Meanwhile people are already distilling Claude Opus into Qwen3.5 anyway.",
+              description: [
+                "GLM-5.1, MiniMax M2.7, Xiaomi MiMo-V2 are all out but none dropped public weights.",
+                "Chinese labs that normally ship open are holding back, possibly because distillation makes open releases risky.",
+                "Meanwhile people are already distilling Claude Opus into Qwen3.5 anyway.",
+              ],
               chip: "pair",
               href: "https://docs.z.ai/devpack/using5.1",
               embeds: [
@@ -9037,7 +10460,13 @@ export const meetups = [
             },
             {
               title: "ARC AGI benchmark #3",
-              description: "ARC-AGI-3 is the first fully interactive benchmark, replacing grid puzzles with video-game-like scenarios where agents explore with no instructions. Humans score 100%, best AI (Gemini 3.1 Pro) hits 0.37%. A simple RL and graph-search approach scored 12.58%, outperforming every frontier LLM by 30x. $2M prize pool.",
+              description: [
+                "ARC-AGI-3 is the first fully interactive benchmark in the series.",
+                "It replaces grid puzzles with video-game-like scenarios where agents must explore with no instructions.",
+                "Humans score 100% while the best frontier model (Gemini 3.1 Pro) hits 0.37%, GPT-5.4 gets 0.26%, and Opus 4.6 gets 0.25%.",
+                "Most interesting: a simple RL and graph-search approach scored 12.58% in the preview phase, outperforming every frontier LLM by 30x.",
+                "There is a $2M prize pool.",
+              ],
               chip: "x",
               href: "https://x.com/arcprize/status/2036860080541589529",
               embed: {
@@ -9047,7 +10476,12 @@ export const meetups = [
             },
             {
               title: "Google TurboQuant",
-              description: "Google Research says TurboQuant is a training-free, data-oblivious quantization approach that can compress KV caches by at least 6x, hit quality-neutral 3-bit cache settings in their tests, and improve vector-search indexing. TheTom also shipped a public implementation, which makes this more than just a paper story.",
+              description: [
+                "Google Research says TurboQuant is a training-free, data-oblivious quantization approach.",
+                "It can compress KV caches by at least 6x, reach quality-neutral 3-bit cache settings in their tests, and also improve vector-search indexing.",
+                "TheTom also shipped a public implementation.",
+                "This is useful as an inference-cost story, not just a paper story.",
+              ],
               chip: "research",
               href: "https://research.google/blog/turboquant-a-training-free-approach-to-speed-up-and-compress-large-language-models/",
               linkPair: [
@@ -9064,14 +10498,22 @@ export const meetups = [
             },
             {
               title: "LLM neuroanatomy / RYS layer repetition",
-              description: "David Noel Ng's RYS writeup treats transformer stacks like neuroanatomy: repeat the right middle layers in Qwen2-72B and you can get stronger leaderboard behavior without retraining the whole model.",
+              description: [
+                "David Noel Ng's RYS writeup treats transformer stacks like neuroanatomy.",
+                "It shows that repeating specific middle layers in Qwen2-72B can improve behavior and give stronger leaderboard behavior without a full retrain.",
+                "That makes it a useful model-mechanics story rather than just a leaderboard stunt.",
+              ],
               chip: "research",
               href: "https://dnhkng.github.io/posts/rys/",
               notes: "The interesting part is not just the leaderboard stunt. It suggests model internals may be more structurally hackable than most release narratives admit.",
             },
             {
               title: "Local models getting glazed",
-              description: "The local-model flex genre keeps escalating: more posts about absurdly large or absurdly fast models running on phones and laptops, which is becoming its own signal about inference progress.",
+              description: [
+                "The local-model flex genre keeps escalating.",
+                "There are more posts about absurdly large or absurdly fast models running on phones and laptops.",
+                "This is becoming its own signal about inference progress.",
+              ],
               chip: "pair",
               href: "https://x.com/theo/status/2038051651823812839",
               embed: {
@@ -9096,8 +10538,12 @@ export const meetups = [
         items: [
           {
             title: "Claude Code source leaked via npm sourcemap",
-            description:
-              "Chaofan Shou says `@anthropic-ai/claude-code@2.1.88` shipped a `cli.js.map` in the npm tarball, exposing the bundled source. Sigrid Jin mirrored it to GitHub, and the map gives a view into Anthropic's internal fast paths and feature flags.",
+            description: [
+              "Chaofan Shou says @anthropic-ai/claude-code@2.1.88 shipped a cli.js.map in the npm tarball, exposing the bundled source.",
+              "Sigrid Jin mirrored it to GitHub.",
+              "More interesting than the drama: the map gives a view into Claude Code and Anthropic's internal Coding Agents fast paths and feature flags.",
+              "Those cover bridge mode, daemon workers, remote control, and self-hosted runners.",
+            ],
             chip: "security",
             href: "https://x.com/Fried_rice/status/2038894956459290963",
             embed: {
@@ -9117,8 +10563,10 @@ export const meetups = [
           },
           {
             title: "LiteLLM supply-chain attack",
-            description:
-              "Karpathy flags the LiteLLM PyPI compromise as a worst-case supply-chain failure, with credential exfiltration risk spreading through transitive dependencies like dspy.",
+            description: [
+              "Karpathy flags the LiteLLM PyPI compromise as a worst-case supply-chain failure.",
+              "Credential exfiltration risk is spreading through transitive dependencies like dspy.",
+            ],
             chip: "x",
             href: "https://x.com/karpathy/status/2036487306585268612",
             embed: {
@@ -9131,8 +10579,11 @@ export const meetups = [
           },
           {
             title: "Axios supply-chain attack",
-            description:
-              "Karpathy flags a live npm compromise of `axios`, arguing the deeper issue is how unpinned dependencies let a brief malicious release spread randomly at scale. The quoted context says `axios@1.14.1` pulled in a newly published `plain-crypto-js@4.2.1`.",
+            description: [
+              "Karpathy flags a live npm compromise of axios.",
+              "He says the dangerous part is not just one bad publish but how unpinned dependencies let a brief malicious release spread randomly at scale.",
+              "The quoted context says axios@1.14.1 pulled in a newly published plain-crypto-js@4.2.1.",
+            ],
             chip: "security",
             href: "https://x.com/karpathy/status/2038849654423798197",
             embed: {
@@ -9144,8 +10595,10 @@ export const meetups = [
           },
           {
             title: "Black-hat LLMs",
-            description:
-              "Nicholas Carlini's Black-hat LLMs talk is a good framing slide for the meetup: if LLMs are now critical infrastructure and attack surfaces, offensive methods around them will keep getting sharper.",
+            description: [
+              "Nicholas Carlini's Black-hat LLMs talk is a good security framing link and framing slide for the meetup.",
+              "The point: if LLMs are now critical infrastructure and attack surfaces, offensive methods around them will keep getting sharper.",
+            ],
             chip: "video",
             href: "https://www.youtube.com/watch?v=1sd26pWhfmg",
           },
@@ -9159,8 +10612,10 @@ export const meetups = [
         items: [
           {
             title: "OpenAI closes new funding round",
-            description:
-              "OpenAI says it closed a new funding round with $122 billion in committed capital at an $852B post-money valuation, giving it far more room to fund compute, product demand, and global expansion.",
+            description: [
+              "OpenAI says it closed a new funding round with $122 billion in committed capital at an $852B post-money valuation.",
+              "That gives it far more room to fund compute, product demand, and global expansion.",
+            ],
             chip: "finance",
             href: "https://x.com/OpenAI/status/2039085161971896807",
             embed: {
@@ -9170,8 +10625,11 @@ export const meetups = [
           },
           {
             title: "Sora app shutdown",
-            description:
-              "Sora's standalone app is shutting down. The official account says more details are coming on timelines for the app and API plus how user work will be preserved, which makes this a notable retreat in consumer AI video distribution.",
+            description: [
+              "OpenAI's Sora app is shutting down.",
+              "The official account promises more detail on timelines for the app and API plus how user work will be preserved.",
+              "This is a notable retreat in consumer AI video distribution.",
+            ],
             chip: "x",
             href: "https://x.com/soraofficialapp/status/2036532795984715896",
             embed: {
@@ -9184,8 +10642,10 @@ export const meetups = [
           },
           {
             title: "MK-Ultrathink",
-            description:
-              "uncleJim frames Meta's Moltbook acquisition as an agentic-commerce bet: owning an influence layer for AI agents before agents become a primary internet interface.",
+            description: [
+              "uncleJim frames Meta's Moltbook acquisition as an agentic-commerce bet.",
+              "The bet is owning an influence layer for AI agents before agents become a primary internet interface.",
+            ],
             chip: "x",
             href: "https://x.com/uncleJim21/status/2037241016626159979",
             embed: {
@@ -9195,8 +10655,11 @@ export const meetups = [
           },
           {
             title: "White House pushes a national AI framework",
-            description:
-              "Not your typical policy memo. The White House wants Congress to preempt state AI laws, fast-track data-center permits, and set up a hands-off federal regime.",
+            description: [
+              "This is not your typical policy memo.",
+              "The White House wants Congress to preempt state AI laws and fast-track data-center permits.",
+              "It also wants a hands-off federal AI regime.",
+            ],
             chip: "policy",
             href:
               "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
@@ -9217,8 +10680,10 @@ export const meetups = [
           },
           {
             title: "OpenAI to acquire Astral",
-            description:
-              "OpenAI is buying Astral — the people behind uv, Ruff, and ty. So now some of the most popular Python tooling lives inside the Codex umbrella.",
+            description: [
+              "OpenAI is buying Astral, the people behind uv, Ruff, and ty.",
+              "Now some of the most popular Python tooling lives inside the Codex umbrella.",
+            ],
             chip: "acquisition",
             href: "https://openai.com/index/openai-to-acquire-astral/",
             notes:
@@ -9236,8 +10701,11 @@ export const meetups = [
           },
           {
             title: "Meta and Intel chip push",
-            description:
-              "Two different hardware angles worth grouping together: Meta and Arm are co-designing a data-center CPU for AI workloads, while Intel's Arc Pro B70 puts 32GB of VRAM into a relatively affordable workstation GPU that could matter for local inference.",
+            description: [
+              "Two different hardware angles are worth grouping together.",
+              "Meta and Arm are co-designing a data-center CPU for AI workloads.",
+              "Intel's Arc Pro B70 puts 32GB of VRAM into a relatively affordable workstation GPU that could matter for local inference.",
+            ],
             chip: "pair",
             href:
               "https://about.fb.com/news/2026/03/meta-partners-with-arm-to-develop-new-class-of-data-center-silicon/",
@@ -9264,8 +10732,11 @@ export const meetups = [
           },
           {
             title: "Tesla dodges AV regulation",
-            description:
-              "California says Tesla is operating under a chauffeured-service permit rather than an autonomous-vehicle service permit, which lets the company keep the robotaxi framing while avoiding the stricter AV reporting regime applied to rivals like Waymo.",
+            description: [
+              "California says Tesla is operating under a chauffeured-service permit rather than an autonomous-vehicle service permit.",
+              "That lets Tesla keep the robotaxi framing.",
+              "It also avoids the stricter AV reporting regime used for rivals like Waymo.",
+            ],
             chip: "policy",
             href: "https://electrek.co/2026/03/25/california-regulator-confirms-tesla-not-operating-autonomous-vehicle-service",
           },
@@ -9300,8 +10771,9 @@ export const meetups = [
     showcases: [
       {
         title: "Pimping your OpenClaw",
-        description:
-          "Topher on customizing and leveling up your OpenClaw setup.",
+        description: [
+          "Topher covers customizing and leveling up your OpenClaw setup.",
+        ],
         chip: "showcase",
       },
     ],
@@ -9314,8 +10786,10 @@ export const meetups = [
         items: [
           {
             title: "Agent Overload",
-            description:
-              "OpenClaw, NemoClaw, PicoClaw, NullClaw, NanoClaw, MicroClaw, Hermes Agent, Qwen Agent, and Pi in one place.",
+            description: [
+              "Coding Agents and adjacent runtimes are collected in one place.",
+              "They are OpenClaw, NemoClaw, PicoClaw, NullClaw, NanoClaw, MicroClaw, Hermes Agent, Qwen Agent, and Pi.",
+            ],
             chip: "watch",
             linkPair: [
               "https://github.com/openclaw/openclaw",
@@ -9331,8 +10805,11 @@ export const meetups = [
           },
           {
             title: "CLI vs MCP",
-            description:
-              "Best recent data point: Scalekit ran 75 benchmark runs and found CLI agents were 10-32x cheaper with 100% reliability vs MCP's 72%, while still arguing MCP matters once agents act across customer boundaries.",
+            description: [
+              "Scalekit ran 75 benchmark runs in the best recent Coding Agents data point.",
+              "It found CLI agents were 10-32x cheaper with 100% reliability vs MCP's 72%.",
+              "Scalekit still argues MCP matters once agents act across customer boundaries.",
+            ],
             chip: "data",
             href: "https://www.scalekit.com/blog/mcp-vs-cli-use",
             embed: {
@@ -9345,8 +10822,10 @@ export const meetups = [
           },
           {
             title: "OpenAI WebSockets",
-            description:
-              "OpenAI's official server-side WebSocket path for realtime inference and event-driven model sessions.",
+            description: [
+              "This is OpenAI's official server-side WebSocket path.",
+              "It is for realtime inference and event-driven model sessions.",
+            ],
             chip: "docs",
             href: "https://developers.openai.com/api/docs/guides/realtime-websocket",
             linkPair: [
@@ -9360,8 +10839,11 @@ export const meetups = [
           },
           {
             title: "Frontier lab agent frameworks",
-            description:
-              "The big-company version of agent infrastructure: OpenAI pushing Codex through ACP, and Anthropic packaging its own first-party Agent SDK.",
+            description: [
+              "This is the big-company version of agent infrastructure.",
+              "OpenAI is pushing Codex through ACP.",
+              "Anthropic is packaging its own first-party Agent SDK.",
+            ],
             chip: "docs",
             href: "https://agentclientprotocol.com/overview/introduction",
             linkPair: [
@@ -9371,8 +10853,11 @@ export const meetups = [
           },
           {
             title: "Claude Code + Codex updates roundup",
-            description:
-              "The current frontier-lab coding-agent picture: Codex app and model updates on OpenAI's side, Claude Code overview and subagents on Anthropic's side.",
+            description: [
+              "This is the current frontier-lab coding-agent picture.",
+              "On OpenAI's side, there are Codex app and model updates.",
+              "On Anthropic's side, there are Claude Code overview and subagents.",
+            ],
             chip: "docs",
             href: "https://openai.com/index/introducing-the-codex-app/",
             linkPair: [
@@ -9384,8 +10869,10 @@ export const meetups = [
           },
           {
             title: "Claude distillation claims",
-            description:
-              "Anthropic says DeepSeek, Moonshot, and MiniMax were doing industrial-scale Claude distillation through fake accounts and massive prompt traffic.",
+            description: [
+              "Anthropic says DeepSeek, Moonshot, and MiniMax were doing industrial-scale Claude distillation.",
+              "Anthropic says they used fake accounts and massive prompt traffic.",
+            ],
             chip: "news",
             href: "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-accuses-deepseek-other-chinese-ai-developers-of-industrial-scale-copying-claims-distillation-included-24-000-fraudulent-accounts-and-16-million-exchanges-to-train-smaller-models",
             linkPair: [
@@ -9396,8 +10883,9 @@ export const meetups = [
           },
           {
             title: "OpenClaw pairing bench",
-            description:
-              "Interesting eval and coordination benchmark for agent-style model pairing.",
+            description: [
+              "This is an interesting eval and coordination benchmark for OpenClaw and agent-style model pairing.",
+            ],
             chip: "x",
             embed: {
               type: "tweet",
@@ -9414,7 +10902,11 @@ export const meetups = [
         items: [
             {
               title: "Closed model releases",
-              description: "OpenAI's new smaller proprietary model is positioned for coding, computer use, multimodal understanding, and subagents, with OpenAI claiming it is 2x faster than GPT-5 mini. Also in this closed wave: Xiaomi MiMo-V2-Pro; MiniMax M2.7.",
+              description: [
+                "OpenAI's new smaller proprietary model is positioned for coding, computer use, multimodal understanding, and subagents.",
+                "OpenAI claims it is 2x faster than GPT-5 mini.",
+                "Also in this closed wave: Xiaomi MiMo-V2-Pro; MiniMax M2.7.",
+              ],
               chip: "closed releases",
               releaseRoundup: true,
               href: "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
@@ -9439,7 +10931,10 @@ export const meetups = [
             },
             {
               title: "Open model releases",
-              description: "Fresh Qwen weights to test and compare across the 3.5 line. Also in this open wave: Nemotron v3 series; Nemotron 3 VoiceChat frontier; Mistral Small.",
+              description: [
+                "Fresh Qwen weights are out to test and compare across the 3.5 line.",
+                "Also in this open wave: Nemotron v3 series; Nemotron 3 VoiceChat frontier; Mistral Small.",
+              ],
               chip: "open releases",
               releaseRoundup: true,
               embeds: [
@@ -9461,7 +10956,10 @@ export const meetups = [
             },
             {
               title: "LMfit",
-              description: "Local AI utility that checks your hardware and helps estimate which models will actually run well before you download anything.",
+              description: [
+                "LMfit is a Local AI utility that checks your hardware.",
+                "It helps estimate which models will actually run well before you download anything.",
+              ],
               chip: "x",
               embed: {
                 type: "tweet",
@@ -9470,7 +10968,9 @@ export const meetups = [
             },
             {
               title: "Frontier check",
-              description: "Where the top models actually stand right now.",
+              description: [
+                "This shows where the top models actually stand right now on leaderboards.",
+              ],
               chip: "data",
               href: "https://artificialanalysis.ai",
             },
@@ -9484,8 +10984,10 @@ export const meetups = [
         items: [
           {
             title: "KeepAI",
-            description:
-              "Artur from Nostrband just dropped this. Nostr-native AI tooling.",
+            description: [
+              "Artur (Nostrband) just dropped this.",
+              "It is nostr-native AI tooling.",
+            ],
             chip: "x",
             embed: {
               type: "tweet",
@@ -9498,8 +11000,10 @@ export const meetups = [
           },
           {
             title: "SEO Injection",
-            description:
-              "A more casual example of personal agents helping with security work by catching hidden SEO poisoning and other weird website junk.",
+            description: [
+              "This is a more casual example of personal agents helping with security work.",
+              "The agents catch hidden SEO poisoning and other weird website junk.",
+            ],
             chip: "x",
             embed: {
               type: "tweet",
@@ -9508,8 +11012,10 @@ export const meetups = [
           },
           {
             title: "Security nightmare thread",
-            description:
-              "The compact threat-model thread: exposed instances, auth bypasses, bad add-ons, and the agent as the social engineer.",
+            description: [
+              "This is the compact threat-model thread.",
+              "It covers exposed instances, auth bypasses, bad add-ons, and the agent as the social engineer.",
+            ],
             chip: "x",
             href: "https://x.com/HedgieMarkets/status/2029337090844946791",
             embed: {
@@ -9527,8 +11033,9 @@ export const meetups = [
         items: [
           {
             title: 'Meta\'s "Moltbook"',
-            description:
-              "Facebook building agents to automate social networks.",
+            description: [
+              "Facebook is building agents to automate social networks.",
+            ],
             chip: "news",
             href: "https://techcrunch.com/2026/03/10/meta-acquired-moltbook-the-ai-agent-social-network-that-went-viral-because-of-fake-posts/",
             linkPair: [
@@ -9538,8 +11045,11 @@ export const meetups = [
           },
           {
             title: "Claude Kill?",
-            description:
-              "Anthropic got pushed out of the Department of War deal, OpenAI signed its own agreement, and now the defense-AI relationship is turning into a very public fight over military use and vendor power.",
+            description: [
+              "Anthropic got pushed out of the Department of War deal.",
+              "OpenAI signed its own agreement.",
+              "Now the defense-AI relationship is turning into a very public fight over military use and vendor power.",
+            ],
             chip: "news",
             href: "https://apnews.com/article/d4608c7dd139245ac8ad94d5427c505a",
             linkPair: [
@@ -9550,8 +11060,10 @@ export const meetups = [
           },
           {
             title: "Niantic turns Pokemon Go city data into robot navigation",
-            description:
-              "A decade of player scans and 30B+ images are now feeding Niantic Spatial's city-scale positioning stack for Coco delivery bots.",
+            description: [
+              "A decade of player scans and 30B+ images are now feeding Niantic Spatial's city-scale positioning stack.",
+              "The stack serves Coco delivery bots.",
+            ],
             chip: "news",
             href: "https://www.techrepublic.com/article/news-coco-robots-niantic-mapping/",
             embed: {
@@ -9565,8 +11077,12 @@ export const meetups = [
           },
           {
             title: "MacBook Pro M5 Max as a local inference laptop",
-            description:
-              "M5 Max 128GB running Qwen3.5-35B at 74 tok/s and Nemotron-3 Super at 24 tok/s via MLX. 40-core GPU with tensor cores, 614GB/s bandwidth. A $3.5K laptop that runs 70B models comfortably.",
+            description: [
+              "Aakash Gupta's March 3 post is the highest-signal take on Apple's M5 Max from a local AI angle.",
+              "The machine has 128GB unified memory and 614GB/s bandwidth, which makes it relevant for serious on-device LLM work.",
+              "It ran Qwen3.5-35B at 74 tok/s and Nemotron-3 Super at 24 tok/s via MLX, with a 40-core GPU with tensor cores.",
+              "It is a $3.5K laptop that runs 70B models comfortably.",
+            ],
             chip: "x",
             href: "https://x.com/nix_eth/status/2032879242737045612",
             embed: {
@@ -9576,8 +11092,10 @@ export const meetups = [
           },
           {
             title: "Confer + Meta private AI",
-            description:
-              "Moxie Marlinspike says Confer is bringing private AI and end-to-end encryption into Meta AI products, a notable open-weights-meets-privacy platform move.",
+            description: [
+              "Moxie Marlinspike says Confer is bringing private AI and end-to-end encryption into Meta AI products.",
+              "This is a notable open-weights-meets-privacy platform move.",
+            ],
             chip: "x",
             href: "https://confer.to/blog/2026/03/encrypted-meta/",
             embed: {
@@ -9587,8 +11105,10 @@ export const meetups = [
           },
           {
             title: "NemoClaw launch + OpenClaw reaction",
-            description:
-              "Chris Messina posted the actual Jensen-led NemoClaw launch video, and kanavtwt posted a funny reaction clip pushing the OpenClaw hype cycle.",
+            description: [
+              "Chris Messina posted the actual Jensen-led NemoClaw launch video.",
+              "kanavtwt posted a funny reaction clip pushing the OpenClaw hype cycle.",
+            ],
             chip: "pair",
             mediaPair: {
               video: {
@@ -9621,15 +11141,19 @@ export const meetups = [
         items: [
           {
             title: "pika chat",
-            description:
-              "Stealth AI chat product using marmot and MLS protocols for secure end-to-end encrypted chat, with early code already visible in the repo.",
+            description: [
+              "This is a stealth AI chat product using marmot and MLS protocols for secure end-to-end encrypted chat.",
+              "Early code is already visible in the repo.",
+            ],
             chip: "github",
             href: "https://github.com/sledtools/pika/tree/master",
           },
           {
             title: "plebdev-bench",
-            description:
-              "Local benchmark project for tracking model performance, with both an open repo and a live leaderboard dashboard.",
+            description: [
+              "plebdev-bench is a local benchmark project for tracking model performance.",
+              "It has both an open repo and a live leaderboard dashboard.",
+            ],
             chip: "github",
             href: "https://github.com/AustinKelsay/plebdev-bench",
             linkPair: [
@@ -9639,15 +11163,19 @@ export const meetups = [
           },
           {
             title: "sage",
-            description:
-              "Interesting agent assistant framework built by Anthony of Maple with a novel memory and tool-calling architecture.",
+            description: [
+              "sage is an interesting agent assistant framework built by Anthony of Maple.",
+              "It has a novel memory and tool-calling architecture.",
+            ],
             chip: "github",
             href: "https://github.com/AnthonyRonning/sage",
           },
           {
             title: "visibible",
-            description:
-              "Announced from the meetup: a new project from plebdev, with launch posts on X and a Primal profile to follow along.",
+            description: [
+              "Announced from the meetup: a new project from plebdev.",
+              "It has launch posts on X and a Primal profile to follow along.",
+            ],
             chip: "launch",
             href: "https://x.com/bitcoinplebdev/status/2035102011746644051",
             linkPair: [
@@ -9658,8 +11186,10 @@ export const meetups = [
           },
           {
             title: "plebdev's adversarial AI course",
-            description:
-              "Free adversarial AI course covering practical attacks, red-team thinking, and the security mindset around modern models.",
+            description: [
+              "This is a free adversarial AI course.",
+              "It covers practical attacks, red-team thinking, and the security mindset around modern models.",
+            ],
             chip: "x",
             href: "https://x.com/pleb_devs/status/2028582994596778014",
           },

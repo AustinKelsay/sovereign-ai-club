@@ -3,7 +3,7 @@ import { COMMUNITY_SLOT_LABEL, TRACK_CATEGORY } from "../../app/constants.js";
 import { useModalFocus } from "../../lib/useModalFocus.js";
 import SovereignWallpaper from "../brand/SovereignWallpaper.jsx";
 import { buildSlides } from "./slides.js";
-import { getPresentationItemMedia, getReleaseRoundupPages, TopicMedia } from "./content.jsx";
+import { getPresentationItemMedia, getReleaseRoundupPages, TopicDescription, TopicMedia } from "./content.jsx";
 import RelatedWikiSpine, { RELATED_SPINE_ID, RelatedWikiTrigger } from "./RelatedWikiSpine.jsx";
 import { findRelatedPastTopics } from "./relatedWikiTopics.js";
 
@@ -97,9 +97,10 @@ function PresentationSlide({
           slide.item.title
         )}
       </h3>
-      <p className="pres-topic-desc">
-        {slide.item.presentationDescription ?? slide.item.description}
-      </p>
+      <TopicDescription
+        className="pres-topic-desc"
+        description={slide.item.presentationDescription ?? slide.item.description}
+      />
       {(slide.item.presentationNotes ?? slide.item.notes) ? (
         <p className="pres-notes">{slide.item.presentationNotes ?? slide.item.notes}</p>
       ) : null}

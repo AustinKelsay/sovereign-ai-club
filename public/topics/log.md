@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-10] update | Bullet-point Topic descriptions across every Meetup board
+
+- Converted all 421 Topic and Showcase descriptions on the 17 dated boards (`2026-03-18.md` through `2026-12-09.md`) from paragraph blobs into 1–5 one-idea sub-bullets under each title line, keeping every wikilink, number, name, and attribution; mirrored the same bullets into `src/data.js` as plain-text string arrays.
+- Codified the bulleted cue-card shape in `TEMPLATE.md`, `GLOSSARY.md`, and the curation skill's voice-and-format guide.
+
 ## [2026-12-09] update | Remove editorial Routstr Community Slot entry from Dec 9
 
 - Removed **Routstr: pay-per-request AI inference in sats over Nostr and Cashu** from `Community Slot` across `2026-12-09.md`, `src/data.js`, `raw/articles/2026-12-09-link-records.md`, deleted `entities/routstr.md`, updated `index.md` (`Total pages: 261`), and cleaned reciprocal `Mentioned In` entries on `agent-payments.md`, `nostr.md`, `openclaw.md`, `bitcoin.md`, `claude-code.md`, `openai.md`, `opencode.md`, and `pi.md`.

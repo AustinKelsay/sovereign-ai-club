@@ -978,3 +978,32 @@ describe("WikiQuickSwitcher", () => {
     expect(html).toContain("search Topics");
   });
 });
+
+describe("WikiMarkdownBody bulleted Topics", () => {
+  it("nests Topic bullets under the title and keeps source lines after them", async () => {
+    const { WikiMarkdownBody } = await import("./WikiMarkdownBody.jsx");
+    const markdown = [
+      "### Security",
+      "",
+      "- **Venice routes private traffic to partners**",
+      "  - [[Venice]] sent ZDR tokens to Baseten.",
+      "  - The catch: no protocol fix shipped.",
+      "  Source: https://example.com/audit",
+      "  Post: https://x.com/example/status/1",
+      "",
+      "- **Next topic** - Legacy one-line description.",
+      "  Source: https://example.com/next",
+    ].join("\n");
+
+    const html = renderToStaticMarkup(
+      <WikiMarkdownBody markdown={markdown} pageTitle="Board" pagesById={{}} onOpenRoute={() => {}} />,
+    );
+
+    const firstItem = html.slice(html.indexOf("Venice routes"), html.indexOf("Next topic"));
+    expect(firstItem).toContain("<ul>");
+    expect(firstItem).toContain("The catch: no protocol fix shipped.</li>");
+    expect(firstItem).toMatch(/<\/ul><div class="wiki-list-trailing">Source:/);
+    expect(firstItem).not.toMatch(/shipped\. Source:/);
+    expect(html).toContain("Legacy one-line description. Source:");
+  });
+});

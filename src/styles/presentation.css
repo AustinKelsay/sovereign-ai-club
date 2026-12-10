@@ -326,6 +326,30 @@
   text-wrap: pretty;
 }
 
+/* Bulleted slide description: a left-aligned list inside the centered column. */
+.pres-topic-desc.topic-points {
+  display: grid;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.pres-topic-desc.topic-points > li {
+  position: relative;
+  padding-left: 1.35rem;
+}
+
+.pres-topic-desc.topic-points > li::before {
+  content: "›";
+  position: absolute;
+  left: 0.2rem;
+  color: var(--t-accent, var(--accent));
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
 .pres-slide--topic .embed-wrap {
   max-width: 650px;
   width: 100%;

@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { getDescriptionPoints } from "../../lib/topicDescription.js";
 
 function toArray(value) {
   if (!value) {
@@ -510,6 +511,30 @@ export function TopicArticle({ article }) {
   );
 }
 
+/**
+ * Renders a Topic description as bullets (one point per idea). A single
+ * point stays a plain paragraph so short blurbs don't get a lone bullet.
+ */
+export function TopicDescription({ description, className = "" }) {
+  const points = getDescriptionPoints(description);
+
+  if (points.length === 0) {
+    return null;
+  }
+
+  if (points.length === 1) {
+    return <p className={className || undefined}>{points[0]}</p>;
+  }
+
+  return (
+    <ul className={["topic-points", className].filter(Boolean).join(" ")}>
+      {points.map((point, index) => (
+        <li key={index}>{point}</li>
+      ))}
+    </ul>
+  );
+}
+
 export function Topic({ item, id, onActivate, children }) {
   const isInteractive = typeof onActivate === "function";
   const isMainInteractive = isInteractive;
@@ -555,7 +580,7 @@ export function Topic({ item, id, onActivate, children }) {
             item.title
           )}
         </h4>
-        <p>{item.description}</p>
+        <TopicDescription description={item.description} />
       </div>
       {children ? (
         <div

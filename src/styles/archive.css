@@ -616,6 +616,32 @@
   font-size: 0.88rem;
 }
 
+/* Bulleted Topic description: one short idea per line, terminal-style markers. */
+.topic-main > .topic-points {
+  display: grid;
+  gap: 0.22rem;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-sub);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.topic-points > li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.topic-points > li::before {
+  content: "›";
+  position: absolute;
+  left: 0.15rem;
+  color: var(--t-accent, var(--accent));
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
 .topic-extra {
   flex: 1 1 100%;
   width: 100%;

@@ -57,10 +57,13 @@ Pair the durable artifact or official source with X posts that carry builder rea
 
 Read [references/voice-and-format.md](references/voice-and-format.md) before writing or rewriting any title, description, Release Roundup, or Showcase copy.
 
-Write each Topic in the **house shape**: a sharp title, a spoken **cue card** description, and labeled Link lines.
+Write each Topic in the **house shape**: a sharp title, a **bulleted cue card** description (2–4 one-idea bullets, never a paragraph blob), and labeled Link lines.
 
 ```md
-- **Topic title** - One or two short spoken sentences carrying what changed and the turn.
+- **Topic title**
+  - What shipped, broke, or changed.
+  - The key detail or headline number.
+  - The turn: the catch, contrast, or builder consequence.
   Source: https://example.com
   Post: https://x.com/example/status/123
   Repo: https://github.com/org/repo
@@ -94,7 +97,7 @@ Read the item-shape comments at the top of `src/data.js` before editing Meetup D
 Mirror the authored Markdown into `src/data.js`:
 - Put the official source or artifact in `href` / `linkPair` and builder reactions or user-supplied X posts in `embed` / `embeds` (unless a concrete rendering issue prevents embedding).
 - Set `releaseRoundup: true` on `Closed model releases` and `Open model releases` and keep their full launch catalog intact.
-- Keep titles and descriptions aligned with Markdown.
+- Keep titles and descriptions aligned with Markdown; mirror each Topic's bullets into `description` as a plain-text string array.
 - Write **Presenter Notes** (`notes`) to the scannable-host standard in [references/voice-and-format.md](references/voice-and-format.md): move secondary numbers, dates, license traps, skeptical pushback, and cross-slide ties into `notes` so the slide stays effortless to read aloud.
 - Keep Showcases direct with exact artifact links, visuals when available, and the cues needed to run the demo.
 - Ensure every visible slide label, intro bullet, CTA, and pacing cue is useful to the host or room.

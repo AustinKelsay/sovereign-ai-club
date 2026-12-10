@@ -11,6 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { meetups } from "../src/data.js";
+import { getDescriptionText } from "../src/lib/topicDescription.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -201,7 +202,7 @@ function buildDescription(items, bucket, override) {
   if (override) return override;
   if (items.length === 1) return items[0].description;
   // Prefer the lead Topic's description; append a compact inventory of the rest.
-  const lead = items[0].description?.replace(/\s+/g, " ").trim();
+  const lead = getDescriptionText(items[0].description).replace(/\s+/g, " ").trim();
   const restTitles = items.slice(1).map((item) => item.title);
   if (!restTitles.length) return lead;
   const label = bucket === "closed" ? "Also in this closed wave" : "Also in this open wave";

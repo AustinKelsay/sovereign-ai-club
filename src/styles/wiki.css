@@ -648,6 +648,20 @@
   color: var(--text);
 }
 
+/* Nested Topic bullets sit tight under their title; source lines follow them. */
+.wiki-markdown-body li > ul,
+.wiki-markdown-body li > ol {
+  gap: 0.2rem;
+  margin-top: 0.25rem;
+}
+
+.wiki-list-trailing {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
 .wiki-markdown-body a {
   color: var(--graph-entity);
   text-decoration-color: color-mix(in srgb, var(--graph-entity) 42%, transparent);

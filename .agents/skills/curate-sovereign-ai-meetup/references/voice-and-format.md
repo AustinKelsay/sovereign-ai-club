@@ -40,14 +40,18 @@ Upgrade weak shapes on sight:
 - **Colon-stacked spec lists** (`Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer`, `Linux kernel TCP bug CVE-2026-98432 is rated 9.8`) clog the tongue. Lead with the sharpest move and let the description name the parts (`Three teams edit model weights directly instead of retraining`; `Critical Linux kernel TCP bug hits 9.8: update and reboot`).
 - **Official Release Roundups** keep their exact canonical titles: `Closed model releases` and `Open model releases`.
 
-## Slide descriptions (the cue card)
+## Slide descriptions (bulleted cue card)
 
-Write for the mouth, in plain everyday English:
+Every Topic description is a short **bullet list**, never a paragraph blob. Readers scan it on the archive and the host reads it off the slide, so each bullet carries one idea:
 
-- **1–2 short sentences, ~25–50 words.** Sentence 1 states what shipped, broke, or changed. Sentence 2 delivers the **turn**—the catch, contrast, or consequence that makes builders care.
-- **Plain spoken verbs and contractions:** `ask for`, `sees`, `broke out of`, `fixes prefix caching`, `it's`, `doesn't`. Keep sentence structure flat—two short sentences beat one multi-clause mouthful.
-- **One headline number on the slide:** keep the single figure that makes the room sit up, and evict secondary benchmarks, launch dates, sub-versions, and license minutiae into `notes`.
-- **End on a sharp fact or tension:** let the coordinator open the floor live (skip printed Socratic questions at the end of slides).
+- **2–4 bullets** for standard Topics and Release Roundups; **1–3** for Showcases. Use a single bullet only when the whole description is one short clause.
+- **One idea per bullet, one short sentence each (~8–22 words), ending with a period.** Split compound sentences instead of chaining clauses with semicolons or em-dashes.
+- **Order the bullets:** (1) what shipped, broke, or changed—actor plus move (fold any `Follow-up to <date>` context in here); (2–3) the key detail: the headline number, how it works, or who is affected; (last) the **turn**—the catch, contrast, or builder consequence.
+- **Plain spoken verbs and contractions:** `ask for`, `sees`, `broke out of`, `it's`, `doesn't`.
+- **One headline number on the slide:** evict secondary benchmarks, launch dates, sub-versions, and license minutiae into `notes`.
+- **End on a sharp fact or tension:** the last bullet lets the coordinator open the floor live (skip printed Socratic questions).
+- **Markdown boards:** write the bullets as indented sub-items under the title line (`- **Title**`, then `  - point`), keep `[[wikilinks]]` inside bullets, and never start a bullet with `**` (that marks a Topic title to the board parser).
+- **Meetup Data:** mirror the same bullets into `src/data.js` as a string array (`description: ["…", "…"]`) in plain text—wikilinks reduced to their display text, no backticks.
 
 ### Example: wire recap → cue card + notes
 
@@ -56,7 +60,11 @@ Dense first-pass draft (too many clauses, buries the tension, hard to read aloud
 
 Refined slide + Presenter Notes:
 ```md
-- **AWS and Google make hardware isolation a default for agents** - AWS now gives every EKS pod or ECS task its own hardware-isolated Nitro VM at no extra charge, with attestation before secrets unlock. The same day, Google unveiled TPU 8tx to keep prompts and weights encrypted in memory—though NEAR AI's breach later on this board shows what hardware isolation still misses.
+- **AWS and Google make hardware isolation a default for agents**
+  - AWS now gives every EKS pod or ECS task its own hardware-isolated Nitro VM at no extra charge.
+  - Secrets unlock only after the sandbox passes attestation.
+  - The same day, Google unveiled TPU 8tx to keep prompts and weights encrypted in memory.
+  - The catch: NEAR AI's breach later on this board shows what hardware isolation still misses.
   Source: https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/
   Blog: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/
   Post: https://x.com/kylegalbraith/status/2119843556051603752
@@ -66,9 +74,9 @@ Presenter Notes (`notes` in `src/data.js`):
 
 ## Release Roundups (`Closed model releases` / `Open model releases`)
 
-Presentation Mode scrolls the full launch-post and link catalog directly below the text (`releaseRoundup: true`). Write the description as a **20-second host intro**, not a roll call of every link:
+Presentation Mode pages through the full launch-post and link catalog below the text (`releaseRoundup: true`). Write the description as a **20-second host intro**, not a roll call of every link:
 
-- **2–3 short sentences (~45–75 words).**
+- **2–4 bullets (~45–75 words total).**
 - Lead with the **shape of the wave** and the **2–4 standout launches** (e.g., cyber-gated frontier tiers, trillion-parameter open MoEs, laptop-sized specialists, or price drops).
 - Name the **one catch** to watch while scrolling: access gates, weights promised-not-shipped, or restrictive non-OSI licenses.
 - Move per-model pricing, parameter splits, and specific license carve-outs into `notes`.
@@ -83,7 +91,7 @@ Presenter Notes render publicly on the slide right under the description. Treat 
 
 ## Showcases
 
-Casual, direct, and demo-oriented: 1–2 plain sentences naming who is presenting, what they built or run, and what the room will see live.
+Casual, direct, and demo-oriented: 1–3 plain bullets naming who is presenting, what they built or run, and what the room will see live.
 
 ## Spoken-copy gate
 
@@ -91,7 +99,7 @@ Read every title, description, and note aloud once before finishing. Copy passes
 
 - **Title gives the story:** 5–10 words (except canonical Release Roundups), naming the actor/artifact and the move or twist so the host knows the story from the headline alone.
 - **Carries the turn:** states what actually changed plus the catch, contrast, or builder consequence—never a bare press-release summary.
-- **Cue-card length:** 1–2 short spoken sentences (~25–50 words) for standard Topics; 2–3 short sentences (~45–75 words) for Release Roundups summarizing the wave rather than reciting every model.
+- **Bulleted, not a blob:** 2–4 one-idea bullets (~8–22 words each) for standard Topics and Release Roundups, 1–3 for Showcases; the last bullet carries the turn.
 - **Speakable in one breath:** plain everyday verbs, flat clauses, no stiff jargon, and at most one headline number on the slide.
 - **Clean ending:** lands on a concrete fact or tension so the host asks the room live.
 - **Evidence-bound:** every claim, status, and number matches a linked source, with vendor or author claims plainly attributed.

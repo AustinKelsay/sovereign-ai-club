@@ -19,6 +19,15 @@ Someone will greet you at the main door; take the elevator to the second floor.
 
 Related wiki pages: [[Agent Infrastructure]], [[Open Models]], [[Local AI]], [[Coding Agents]].
 
+<!-- Topic descriptions are bullets: keep the title line bare, then 2–4 indented one-idea points
+     (what changed → key detail → the turn) before the labeled Link lines:
+- **Topic title**
+  - What shipped, broke, or changed.
+  - The key detail or headline number.
+  - The turn: the catch, contrast, or builder consequence.
+  Source: https://example.com
+-->
+
 ### Local Builds & Projects
 - **Topic title** - Austin/member/community-orbit project, demo, prototype, launch, or local build
   Link: https://example.com

@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { meetups } from "../src/data.js";
+import { getDescriptionPoints } from "../src/lib/topicDescription.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -97,7 +98,10 @@ function linkLabel(href) {
  * @returns {string}
  */
 function renderTopic(item) {
-  const lines = [`- **${item.title}** - ${item.description}`];
+  const points = getDescriptionPoints(item.description);
+  const lines = points.length > 1
+    ? [`- **${item.title}**`, ...points.map((point) => `  - ${point}`)]
+    : [`- **${item.title}** - ${points[0] ?? ""}`];
   const urls = [];
   const seen = new Set();
   const push = (href) => {
