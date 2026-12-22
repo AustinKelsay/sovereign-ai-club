@@ -17,7 +17,7 @@ On Meetup boards, the biweekly open-weight launch catalog lives under the offici
 
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - December 23, 2026]]: **Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy**, **Open model releases**, **Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Open model releases**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Pirate Face ships a CLI to torrent open models**, **Open model releases**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, **Washington squeezes Chinese open weights and overseas GPU rentals**, and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**, **Open model releases**, **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**, and **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.
