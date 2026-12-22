@@ -1,10 +1,10 @@
 ---
 title: Strata
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-22
 type: entity
 tags: [entity, product, local-ai, open-source, inference-optimization]
-sources: [raw/articles/2026-10-21-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-10-21-link-records.md]
 ---
 
 # Strata
@@ -13,6 +13,7 @@ Strata is Niko Veit's MIT inference engine for [[Qwen|Qwen3.8-Flash-Next]] on a 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 
 ## Related

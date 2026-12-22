@@ -1,19 +1,20 @@
 ---
 title: DeepSeek
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, company, model, open-source, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # DeepSeek
 
-DeepSeek is a recurring Sovereign AI Club entity for Chinese open-model competition, distillation controversy, and fast inference research around speculative decoding.
+DeepSeek is a recurring Sovereign AI Club entity for Chinese open-model competition, distillation controversy, and fast inference research around speculative decoding. On December 14, 2026, DeepSeek released MIT-licensed `DeepSeek-V4.1-Flash-1214` (1M context, parallel tool calls), leading open-weight provisional rankings on Singularity Index ahead of Mistral 5 Flash Preview.
 
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, and **NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Closed model releases**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, and **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Baseten and Magnitude push open-model speed from opposite ends**, **Vals launches a public ledger of models caught cheating**, and **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**, **Specialized engines and recipes run Qwen and DeepSeek at home**, and **DHS orders DeepSeek out of federal civilian IT**; **Same model, different harness: 8090's DeepSWE run**.

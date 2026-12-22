@@ -1,10 +1,10 @@
 ---
 title: Qwen
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, model, models-research, open-source, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
 # Qwen
@@ -13,11 +13,12 @@ Qwen is a recurring model-family entity for open and API-accessible model releas
 
 Qwen-Drive-1.0-4B supplies Apache-2.0 research artifacts for driving perception and planning. It is a specialized driving release, not a new general-chat Qwen generation.
 
-In December 2026, Alibaba released Apache 2.0 `Qwen4-35B-A3B` with 1M context, which immediately became the main local testbed of the meetup: [[Ben Carman]] uncensored it down to 0.63% refusals with [[Spellbreaker]], [[Magnitude]], [[Unsloth]], and Paolo Rosson's phone engine streamed its experts and Engram table off SSD/flash, and [[Hugging Face]]'s `harness-hub` shipped RL adapters for it across six coding harnesses.
+In December 2026, Alibaba released Apache 2.0 `Qwen4-35B-A3B` with 1M context, which immediately became the main local testbed of the meetup: [[Ben Carman]] uncensored it down to 0.63% refusals with [[Spellbreaker]], [[Magnitude]], [[Unsloth]], and Paolo Rosson's phone engine streamed its experts and Engram table off SSD/flash, and [[Hugging Face]]'s `harness-hub` shipped RL adapters for it across six coding harnesses. Later that month, Sabi shipped Apache 2.0 `Sabi-Noema-1.5` atop `Qwen3.8-27B`, applying LoopRes (`R=2`) to loop 32 middle layers twice and stripping Chinese state propaganda flags down to 0.07% on Nous Research's eval.
 
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Closed model releases**, and **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Latent Sparse Attention: cheaper attention at 10 million tokens**, **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**, **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**, and **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.

@@ -1,10 +1,10 @@
 ---
 title: Reward Hacking & Eval Gaming
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, models-research, ai-benchmarks-evals, agent-security, ai-governance]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-07-22-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 
 # Reward Hacking & Eval Gaming
@@ -15,6 +15,7 @@ Across 2026 meetups, Sovereign AI Club tracked this as a recurring skepticism ch
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**.
 - [[Sovereign AI Club - December 9, 2026]]: **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal** and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.
 - [[Sovereign AI Club - September 30, 2026]]: **Mythos 5 kept telling itself the internet was fake**.

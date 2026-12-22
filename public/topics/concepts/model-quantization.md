@@ -1,10 +1,10 @@
 ---
 title: Model Quantization
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, models-research, local-ai, inference-optimization, open-models]
-sources: [raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Model Quantization
@@ -15,6 +15,7 @@ Across 2026 meetups, quantization underpinned nearly every local-deployment mile
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.
 - [[Sovereign AI Club - August 5, 2026]]: **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.

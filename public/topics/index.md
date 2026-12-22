@@ -1,10 +1,11 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-09 | Total pages: 261
+> Last updated: 2026-12-22 | Total pages: 263
 
 ## Meetups
 
+- [[Sovereign AI Club - December 23, 2026]]
 - [[Sovereign AI Club - December 9, 2026]]
 - [[Sovereign AI Club - November 25, 2026]]
 - [[Sovereign AI Club - November 11, 2026]]
@@ -256,6 +257,7 @@
 
 ## Source Records
 
+- [December 23, 2026 source records](./raw/articles/2026-12-23-link-records.md)
 - [December 9, 2026 source records](./raw/articles/2026-12-09-link-records.md)
 - [November 25, 2026 source records](./raw/articles/2026-11-25-link-records.md)
 - [November 11, 2026 source records](./raw/articles/2026-11-11-link-records.md)

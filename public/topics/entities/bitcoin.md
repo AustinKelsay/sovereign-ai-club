@@ -1,10 +1,10 @@
 ---
 title: Bitcoin
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-22
 type: entity
 tags: [entity, protocol, open-source, decentralized, cryptography, security]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md]
 ---
 
 # Bitcoin
@@ -15,6 +15,7 @@ Club coverage tracked Loupe scanning Bitcoin open-source repositories (May), [[O
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**.
 - [[Sovereign AI Club - November 25, 2026]]: **Praxis brings general witness encryption down to 8 GB**.
 - [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.

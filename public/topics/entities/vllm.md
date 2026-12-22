@@ -1,10 +1,10 @@
 ---
 title: vLLM
 created: 2026-06-23
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, agent-infrastructure, open-source, local-ai]
-sources: [raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md]
 ---
 
 # vLLM
@@ -14,6 +14,7 @@ vLLM is an open-source inference and serving stack for large language models, in
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **Anthropic's FlashProve and UIUC's zkTransformer push provable inference** and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - November 11, 2026]]: **FlashState more than doubles vLLM throughput on hybrid models**.
 - [[Sovereign AI Club - October 21, 2026]]: **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s** and **Specialized engines and recipes run Qwen and DeepSeek at home**.

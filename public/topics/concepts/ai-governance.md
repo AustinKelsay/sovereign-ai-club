@@ -1,10 +1,10 @@
 ---
 title: AI Governance
 created: 2026-06-08
-updated: 2026-12-09
+updated: 2026-12-22
 type: concept
 tags: [concept, security, big-tech-moves, ai-governance]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # AI Governance
@@ -17,6 +17,7 @@ In December 2026, federal AI oversight crystallized around three competing pushe
 
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **Congress presses Jensen Huang on GPU diversion as chip-tracking bills advance**, and **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**; **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell**.
 - [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, and **UC pays OpenAI $1.2M a year over faculty objections**; **Hackers breach an unclassified CIA and ODNI intelligence network**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.

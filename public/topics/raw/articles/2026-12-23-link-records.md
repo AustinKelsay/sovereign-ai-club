@@ -1,0 +1,210 @@
+---
+title: Sovereign AI Club - December 23, 2026 - Link Records
+created: 2026-12-17
+updated: 2026-12-22
+type: summary
+tags: [source-record]
+sources: []
+---
+
+# Sovereign AI Club - December 23, 2026 - Link Records
+
+Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources accessed and verified December 17–22, 2026. X post text was read through FxTwitter and verified against official release posts, GitHub repositories, arXiv papers, Hugging Face model cards, and license files; canonical URLs are preserved. Maker benchmarks, provisional rankings, and unverified community claims remain attributed to their publishers. No full third-party text is archived.
+
+- Register on Luma: https://luma.com/eu68kezx
+- Bitcoin Park Meetup: https://www.meetup.com/bitcoin-park-austin/events/317605820/
+- Austin Computer Club Meetup: https://www.meetup.com/austin-computer-club/events/317921148/
+- Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
+
+## Agent Infrastructure
+
+### Anomaly open-sources tear for simulation testing and thermite for bare metal
+
+- Repo: https://github.com/anomalyco/tear
+- Repo: https://github.com/anomalyco/thermite
+- Post: https://x.com/anomalyco/status/2131079724319506701
+- Post: https://x.com/thdxr/status/2132243345980399971
+
+### NVIDIA open-sources NOCA to drive eight sandboxed desktops at once
+
+- Repo: https://github.com/NVIDIA/NOCA
+- Post: https://x.com/rynorhn/status/2133988639646286242
+
+### Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps
+
+- Repo: https://github.com/Immortal-Protocols/VioletOS
+- Post: https://x.com/farbood/status/2134807574881206607
+
+### HeyPCB open-sources a browser-editable smart ring down to the flex PCB
+
+- Source: https://heypcb.ai/ring
+- Post: https://x.com/justinplaygame/status/2134761467333484557
+
+### Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin
+
+- Source: https://shrincs.review
+- Post: https://x.com/Rob1Ham/status/2133014977879347330
+
+### Agents start building RL environments and fine-tuning specialist models
+
+- Repo: https://github.com/huggingface/Repo2RLEnv
+- Blog: https://thinkingmachines.ai/news/tinkerbench/
+- Blog: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
+- Post: https://x.com/adithya_s_k/status/2130691571595309143
+- Post: https://x.com/thinkymachines/status/2134054258844795086
+- Post: https://x.com/GoogleResearch/status/2133971515557458158
+
+### Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter
+
+- Paper: https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md
+- Source: https://interoperable-context.org/en/letter
+- Post: https://x.com/writesdavid/status/2131502805907067033
+- Post: https://x.com/Chaos2Cured/status/2131457753646497845
+
+## Models & Research
+
+### Closed model releases
+
+- Blog: https://www.anthropic.com/news/claude-opus-5-6
+- Source: https://openrouter.ai/anthropic/claude-opus-5.6
+- Source: https://openrouter.ai/anthropic/claude-sonnet-5.6
+- Blog: https://openai.com/index/introducing-gpt-6-3-astra/
+- Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- Source: https://openrouter.ai/google/gemini-helium
+- Source: https://deepmind.google/models/evals-methodology/gemini-helium
+- Blog: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+- Post: https://x.com/GoogleDeepMind/status/2133963958016999919
+- Blog: https://www.kimi.ai/blog/kimi-k3-2-flash
+- Post: https://x.com/Kimi_Moonshot/status/2135195945151471724
+- Source: https://subq.ai
+- Post: https://x.com/TeksEdge/status/2135276655832887683
+
+### Open model releases
+
+- Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- Post: https://x.com/deepseek_ai/status/2132452693746864478
+- Blog: https://www.primeintellect.ai/blog/intellect-4
+- Source: https://huggingface.co/PrimeIntellect/INTELLECT-4
+- Blog: https://mistral.ai/news/mistral-5/
+- Source: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+- Source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+- Repo: https://github.com/mistral/Mistral5-NemoChonk-Preview
+- Dashboard: https://singularityindex.xyz
+- Post: https://x.com/MistralAI/status/2133629913743663493
+- Post: https://x.com/MistralAI/status/2133584867233268201
+- Post: https://x.com/onetwoval/status/2133588939709796729
+- Post: https://x.com/follistatindev/status/2133618918833152195
+- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
+- Source: https://huggingface.co/collections/meta-models/muse-glimmer-15
+- Repo: https://github.com/meta-models/muse-inference
+- Post: https://x.com/alexandr_wang/status/2134033542409601057
+- Blog: https://www.sabi.com/blog/sabi-noema-1-5
+- Source: https://huggingface.co/sabicap/sabi-noema-1.5
+- Source: https://huggingface.co/sabicap/sabi-noema-1.5-GGUF
+- Paper: https://arxiv.org/abs/2611.31094
+- Post: https://x.com/sabi/status/2133358778930385115
+- Post: https://x.com/sabi/status/2133358799587250428
+- Blog: https://thinkingmachines.ai/news/inkling-2-mini-base/
+- Source: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+- Post: https://x.com/thinkymachines/status/2131512385060155713
+- Post: https://x.com/rasbt/status/2131546655342362767
+- Source: https://loyal.ai/6gb
+- Source: https://huggingface.co/LoyalAI/loyal-6gb
+- Post: https://x.com/loyal/status/2133032083480355182
+- Source: https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+- Post: https://x.com/ideogram_ai/status/2130708995627507861
+- Source: https://huggingface.co/baselabs/nibbling
+- Post: https://x.com/ali_taha/status/2132960817343578146
+- Post: https://x.com/baselabs/status/2132951518064378317
+
+### Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray
+
+- Repo: https://github.com/aktor-lab/weight-xray
+- Repo: https://github.com/lxe/inference-optimization
+- Post: https://x.com/lasse_ai/status/2134574528747774328
+- Post: https://x.com/lasse_ai/status/2134894635579310590
+- Post: https://x.com/lasse_ai/status/2135257527013007385
+- Post: https://x.com/lxe/status/2130752926746628367
+
+### NeuralSplice 1.0 sits above 20+ local inference engines on one port
+
+- Repo: https://github.com/joshuaswarren/neuralsplice
+- Post: https://x.com/bobm67/status/2135012566573166806
+
+### Semantic Gravity Fields claims 4M-token local context in 19 MB of RAM
+
+- Paper: https://arxiv.org/abs/2612.17084
+- Post: https://x.com/swarogan/status/2132071710950085093
+
+### NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL
+
+- Source: https://research.nvidia.com/labs/nemotron/nemotron-cascade/
+- Paper: https://arxiv.org/abs/2512.13607
+- Post: https://x.com/crazyMLguy/status/2130829918108008759
+
+### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
+
+- Source: https://github.com/openai/math/pull/10
+- Repo: https://github.com/openai/math
+- Source: https://math.mit.edu/~drew/openai-bsd/
+- Post: https://x.com/askalphaxiv/status/2134455631591706738
+
+## Security
+
+### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
+
+- Blog: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+- Source: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
+- Post: https://x.com/0xROAS/status/2135363642388594768
+- Post: https://x.com/bobopig57/status/2135088341729378508
+
+### OpenAI's GPT-6 Cyber adapts live NGINX exploits under load
+
+- Blog: https://openai.com/index/dynamic-weird-machine-programming/
+- Post: https://x.com/OpenAI/status/2132963443158511930
+- Post: https://x.com/gdb/status/2132974166089359449
+
+### GPT-6.3 Astra reconstructs 182 cross-cut shredded Epstein files from FBI photos
+
+- Post: https://x.com/thijs/status/2133393147673882981
+- Post: https://x.com/thijs/status/2132926162313920640
+
+### OpenHack open-sources its local pentest harness under AGPL-3.0
+
+- Blog: https://openhack.com/blog/openhack-pentester-open-source
+- Repo: https://github.com/openhackai/OpenHack
+- Release: https://github.com/openhackai/OpenHack/releases/tag/v2.1.0
+- Dashboard: https://openhack.com/benchmarks
+- Post: https://x.com/ananayarora/status/2133927762674991267
+- Post: https://x.com/openhack/status/2133924673519800465
+
+### NVIDIA's garak v0.18 LLM vulnerability scanner goes viral
+
+- Repo: https://github.com/NVIDIA/garak
+- Post: https://x.com/itsawful911/status/2134614975167754567
+
+### Patch list: 42 new CISA KEVs hit Next.js, Vite, Cisco, VMware, and MiCollab
+
+- Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+
+## Big Tech Moves
+
+### Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill
+
+- Blog: https://www.anthropic.com/news/expanding-safeguards-ai-research
+- Blog: https://www.anthropic.com/news/risk-report-updates
+- Repo: https://github.com/anthropics/rattle
+- Source: https://macintog.github.io/rattle-ml-audit/
+- Repo: https://github.com/0xSero/anthropic-gdpr-toolkit
+- Post: https://x.com/AnthropicAI/status/2131186019987063040
+- Post: https://x.com/askalphaxiv/status/2134127849896558614
+- Post: https://x.com/o_lacombe/status/2134754804689768770
+- Post: https://x.com/macintogdev/status/2134722652149358923
+- Post: https://x.com/beffjezos/status/2134883731160621216
+
+### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
+
+- Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+- Post: https://x.com/kaepora/status/2130999009087005057
+- Post: https://x.com/anomalyco/status/2132947973566824599

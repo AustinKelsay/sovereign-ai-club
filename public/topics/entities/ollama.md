@@ -1,10 +1,10 @@
 ---
 title: Ollama
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, product, local-ai, open-source, coding-agents]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Ollama
@@ -14,6 +14,7 @@ Ollama is a local-model runtime and distribution surface that keeps showing up w
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - July 8, 2026]]: **Should chat route local by default?**.

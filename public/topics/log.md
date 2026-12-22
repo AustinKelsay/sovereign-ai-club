@@ -2,6 +2,43 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-22] update | Wire December 23 RSVP links, operations doc, and late-window freshness updates
+
+- Added late-window releases and advisories to `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Anthropic`, `CISA`, `Vulnerability Patching`, `Prime Agent`, `Recursive Language Models`, `Security`):
+  - **Closed model releases**: Anthropic Claude Opus 5.6 ($4/$20, live LLM-pretraining/bio/cyber/crypto safeguard redirects, Claude 3D Builds) and Sonnet 5.6 ($2/$10, claude.ai Free default) launched Dec 21, plus Google DeepMind Lyria 4 (Dec 15).
+  - **Open model releases**: Prime Intellect's MIT-licensed `INTELLECT-4` (284B/13B MoE post-trained on `DeepSeek-V4-Flash-Base` as a 1M-context RLM for Prime Agent, Dec 18).
+  - **Security**: added **LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh** (JFrog Dec 21 disclosure, Vercel security bulletin, EtherHiding `dxgibudget.exe` payload, scanner badge failures, and `@0xROAS`'s separate macOS RAT discovery) and **Patch list: 42 new CISA KEVs hit Next.js, Vite, Cisco, VMware, and MiCollab** covering Dec 10–18 CISA KEV additions.
+- Wired live December 23 Luma (`https://luma.com/eu68kezx`), Bitcoin Park Meetup (`https://www.meetup.com/bitcoin-park-austin/events/317605820/`), and Austin Computer Club Meetup (`https://www.meetup.com/austin-computer-club/events/317921148/`) links into `2026-12-23.md`, `src/data.js`, and `raw/articles/2026-12-23-link-records.md`, and created `docs/meetup-prep/2026-12-23-operations.md`.
+
+## [2026-12-22] update | Add weight-xray, NeuralSplice 1.0, HeyPCB Aura Ring, SubQ Savant 1.5, and Gemma PM contrast to December 23 board
+
+- Updated **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray** (`aktor-lab/weight-xray` MIT CLI + `SKILL.md` plus cross-model follow-up finding NemoChonk-Nano 95B collapsed while Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash had 0.000% dead neurons) across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages.
+- Added **NeuralSplice 1.0 sits above 20+ local inference engines on one port** (`joshuaswarren/neuralsplice`, Apache 2.0, author-reported speedup caveats) to `Models & Research` and **HeyPCB open-sources a browser-editable smart ring down to the flex PCB** (`heypcb.ai/ring`, noting it is HeyPCB's concept Aura Ring with antenna awaiting tuning) to `Agent Infrastructure`.
+- Added Subquadratic's 4M-context hosted **SubQ Savant 1.5** (`subq.ai`, 74% `SWE-Atlas-QnA-AA`) to **Closed model releases**, and added Google DeepMind Product Director Olivier Lacombe's (`@o_lacombe`) pro-open-weight-research post as the rival-lab contrast on **Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill**.
+- Deduplicated `@googleresearch/status/2133971515557458158` (already in `Agents start building RL environments and fine-tuning specialist models`) and synchronized all 53 reciprocal wiki pages.
+
+## [2026-12-21] update | Expand December 23, 2026 board across Agent Infrastructure, Models & Research, Security, and Big Tech Moves
+
+- Expanded `2026-12-23.md`, `raw/articles/2026-12-23-link-records.md`, and `src/data.js` to 18 curated Topics across 4 standard Tracks from 31 verified user-supplied X posts and primary sources:
+  - `Agent Infrastructure`: Anomaly `tear` & `thermite`, NVIDIA `NOCA`, Farbood `VioletOS`/Violet Phone, Rob Hamilton `shrincs.review` directed agent swarms, autonomous RL/tuning loop (`Repo2RLEnv`, `TinkerBench`, Google `Model Specializer`), and Block's `thou` Sovereignty Benchmark alongside Ollama backing the Interoperable Context letter.
+  - `Models & Research`: added OpenAI `GPT-6.3 Astra` and Moonshot AI's `Kimi K3.2 Flash` (app-only today; API and open weights deferred) to **Closed model releases**; added MIT `DeepSeek-V4.1-Flash-1214`, Apache 2.0 `Inkling 2 Mini Base`, Apache 2.0 `Loyal 6GB`, and gated non-commercial `Ideogram 4.6 Dev` & Baseten `Nibbling` (flagging license mismatches) to **Open model releases**; added NemoChonk 33.2 GiB exact-zeros compaction + `lxe/inference-optimization`, Semantic Gravity Fields (`arXiv:2612.17084`), NVIDIA `Nemotron-Cascade` NeurIPS 2026 Best Paper, and OpenAI's Lean-checked Birch and Swinnerton-Dyer rank proof (`openai/math` PR `#10`, MIT Sutherland build).
+  - `Security`: added OpenAI GPT-6 Cyber dynamic weird machine programming, GPT-6.3 Astra reconstructing 182 cross-cut shredded Epstein files, and NVIDIA `garak` v0.18.0 alongside OpenHack v2.1.
+  - `Big Tech Moves`: added Anthropic's December 10 Risk Report update, December 18 Opus pretraining-research block, unmaintained `Rattle` ML source audit, and `anthropic-gdpr-toolkit`, plus TRACE Act open-weight KYC backlash (`@kaepora` & `@anomalyco`).
+- Synchronized reciprocal `Mentioned In` entries and `sources` across all 49 linked entity/concept/track wiki pages and added dated factual prose on `anthropic.md`, `openai.md`, and `deepseek.md`.
+
+## [2026-12-18] update | Add Gemini Helium, Muse Glimmer 1.5, and OpenHack v2.1 to December 23 board
+
+- Added **Closed model releases** to `Models & Research` on `2026-12-23.md`, `src/data.js`, and `raw/articles/2026-12-23-link-records.md` for Google DeepMind's **Gemini Helium** ($1.50/$7.50, 1M context, 55 on Artificial Analysis v5.1, >40% fewer output tokens at default thinking, Antigravity CLI vs mini-SWE harness gap).
+- Added Meta's Apache 2.0 **Muse Glimmer 1.5** (`Muse-Glimmer-1.5-30B`, 1M+ context multimodal local model, QAD NVFP4/INT4, GGUF, ExecuTorch, `muse-inference`, Feb 2026 cutoff, `@alexandr_wang` launch post) to **Open model releases** across `2026-12-23.md`, `src/data.js`, and `raw/articles/2026-12-23-link-records.md`.
+- Added **OpenHack open-sources its local pentest harness under AGPL-3.0** to `Security` across `2026-12-23.md`, `src/data.js`, and `raw/articles/2026-12-23-link-records.md`, following up on November 25's ARTEX alert, noting the MIT-to-AGPL-3.0 relicense, OpenHack's PentestBench claims vs ARTEX/Strix, and the blog/README caveat that Claude Code and Codex subscriptions only run source scans while live pentests require an API endpoint.
+- Updated reciprocal `Mentioned In` entries, `sources`, and context on `google.md`, `gemini.md`, `meta.md`, `meta-muse.md`, `claude-code.md`, `codex.md`, `ollama.md`, `vllm.md`, `security.md`, `agent-security.md`, `agent-sandboxing.md`, `coding-agents.md`, `models-research.md`, `ai-benchmarks-evals.md`, and `open-weight-licensing.md`.
+
+## [2026-12-17] seed | Initialize December 23, 2026 meetup board with Mistral 5 (NemoChonk) and Sabi Noema-1.5
+
+- Created `2026-12-23.md` and `raw/articles/2026-12-23-link-records.md`, registered them in `README.md` and `index.md` (`Total pages: 263`), and mirrored the initial board into `src/data.js`.
+- Seeded `Models & Research` → **Open model releases** with Mistral x NVIDIA's BitTorrent drop and official announcement video of Mistral 5 Flash (422.1B/24.1B) and Nano (95.2B/6.7B) Preview ("NemoChonk", 1M context, MXFP4, Mistral 5 MEOW license, Singularity Index provisional #2 open-weight ranking) and Sabi's Apache 2.0 `Sabi-Noema-1.5` (27B `Qwen3.8-27B` fine-tune using LoopRes `R=2`, requiring patched vLLM, SGLang, or `llama.cpp` builds).
+- Updated reciprocal `Mentioned In` entries, `sources`, and durable context across `mistral.md`, `nvidia.md`, `nemotron.md`, `qwen.md`, `deepseek.md`, `llama-cpp.md`, `vllm.md`, `sglang.md`, `models-research.md`, `open-models.md`, `open-weight-licensing.md`, and `ai-benchmarks-evals.md`.
+
 ## [2026-12-10] update | Bullet-point Topic descriptions across every Meetup board
 
 - Converted all 421 Topic and Showcase descriptions on the 17 dated boards (`2026-03-18.md` through `2026-12-09.md`) from paragraph blobs into 1–5 one-idea sub-bullets under each title line, keeping every wikilink, number, name, and attribution; mirrored the same bullets into `src/data.js` as plain-text string arrays.

@@ -1,10 +1,10 @@
 ---
 title: Recursive Language Models
 created: 2026-08-05
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, agent-infrastructure, coding-agents, inference-optimization]
-sources: [raw/articles/2026-08-05-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-08-05-link-records.md]
 ---
 
 # Recursive Language Models
@@ -13,6 +13,7 @@ Recursive Language Models (RLMs) are an inference pattern that treats long promp
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - August 5, 2026]]: **Prime Agent is an open RLM coding harness that can rewrite itself**.
 
 ## Related

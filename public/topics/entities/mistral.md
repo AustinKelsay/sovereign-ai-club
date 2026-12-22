@@ -1,10 +1,10 @@
 ---
 title: Mistral
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, company, model, models-research, open-source, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
 # Mistral
@@ -15,9 +15,12 @@ Mistral’s changelog marks OCR 4.1 generally available on August 31, 2026 after
 
 Mistral released the Mistral Large 4 weights on October 29, 2026, after an October 6 API preview: about 1 trillion parameters with 49 billion active (52 billion including embeddings and output layers), under the Mistral Ecosystem Open-Weight license, which requires a separate commercial license for Model-as-a-Service businesses.
 
+On December 17, 2026, Mistral and [[NVIDIA]]'s [[Nemotron]] Coalition released Mistral 5 Flash Preview (422.1B total, 24.1B active) and Mistral 5 Nano Preview (95.2B total, 6.7B active)—codenamed NemoChonk—via BitTorrent magnet links and Hugging Face in MXFP4 with 1M-token text+vision context. Both use the non-OSI Mistral 5 Ecosystem Open-Weight License ("MEOW"), requiring a separate commercial agreement for MaaS providers or organizations over $1B in annual revenue.
+
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases**.

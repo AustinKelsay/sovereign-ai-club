@@ -1,10 +1,10 @@
 ---
 title: Microsoft
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, company, agent-infrastructure, security]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Microsoft
@@ -20,6 +20,7 @@ In December 2026, Microsoft launched MAI Transcribe 2.5 ($0.10/hr across 65 lang
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI**, **Mid-November outages spark a fight over AI-driven patching**, **Closed model releases**, and **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **Patch list: the CVEs attackers used in the last three weeks**.

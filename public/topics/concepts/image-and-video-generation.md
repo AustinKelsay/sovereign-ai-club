@@ -1,10 +1,10 @@
 ---
 title: Image & Video Generation
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, models-research, multimodal, image-video, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Image & Video Generation
@@ -15,6 +15,7 @@ Club boards tracked rapid consolidation and open-weight catch-up across 2026: [[
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 9, 2026]]: **H3 Max powers an endless Interdimensional Cable stream**.
 - [[Sovereign AI Club - June 24, 2026]]: **Midjourney turns image-gen into body hardware**.
