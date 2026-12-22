@@ -1,10 +1,10 @@
 ---
 title: MLX
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, tool, open-source, local-ai, inference-optimization, hardware, open-models]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # MLX
@@ -16,6 +16,7 @@ In Sovereign AI Club meetups, MLX recurred as the main local-inference counterpa
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
 - [[Sovereign AI Club - October 21, 2026]]: **TensorFold vs. oMLX on an M5 Ultra Studio**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.

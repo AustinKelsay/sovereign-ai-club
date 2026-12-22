@@ -1,10 +1,10 @@
 ---
 title: SGLang
 created: 2026-09-30
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, tool, agent-infrastructure, inference-optimization, security]
-sources: [raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md]
 ---
 
 # SGLang
@@ -18,6 +18,7 @@ In November 2026, NEAR AI said an attacker used an unnamed SGLang remote-code-ex
 ## Mentioned In
 
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
 - [[Sovereign AI Club - November 11, 2026]]: **Latent Sparse Attention: cheaper attention at 10 million tokens** and **NEAR AI's confidential inference was breached through an SGLang bug**.
 - [[Sovereign AI Club - October 21, 2026]]: **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s**.
 - [[Sovereign AI Club - September 30, 2026]]: **Jev ships closed; open clones follow within days**.

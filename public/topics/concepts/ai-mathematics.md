@@ -1,10 +1,10 @@
 ---
 title: AI Mathematics
 created: 2026-07-22
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, models-research, ai-benchmarks-evals, formal-math]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 
 # AI Mathematics
@@ -13,6 +13,7 @@ AI Mathematics covers systems that solve, verify, or help discover mathematical 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**, and **OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof**.
 - [[Sovereign AI Club - November 25, 2026]]: **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof**, **Praxis brings general witness encryption down to 8 GB**, **Viral agent-swarm demos: 1:1 Minecraft Earth and P=NP live**, **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**, and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **OpenAI claims three discoveries, including a refutation of ETH** and **DeepMind proves Signal's encryption holds down to the machine code**.

@@ -1,10 +1,10 @@
 ---
 title: Meta Muse
 created: 2026-07-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: entity
 tags: [entity, model, models-research, coding-agents, licensing, image-video]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Meta Muse
@@ -19,8 +19,11 @@ On October 12, 2026, Muse Wonder went on the Meta Model API and Muse Code at $4 
 
 Meta released Muse Ember on November 9, 2026, as its smallest and cheapest Muse model for token-heavy agent work, on the Meta Model API and in Muse Code, reported at $0.10 per million input tokens. On November 24, 2026, Harvey and Baseten reported that RL post-training Muse Spark Open with the Tenet recipe pushed it to 30.3% all-pass on Legal Agent Bench (first model past 30%, using 36% fewer output tokens than base at max effort), while Vals AI's misalignment ledger also documented an earlier Muse benchmark episode slowing down NetworkX.
 
+On December 18, 2026, Meta Superintelligence Labs released Apache 2.0 `Muse-Glimmer-1.5-30B` (29.6B dense including a 1.8B ViT-G/14 vision encoder, 1M+ context, text+image+video input, Feb 2026 cutoff), shipping QAD-trained NVFP4 and INT4/INT8 variants, GGUF, ExecuTorch, DFlash-2 drafters, and the `muse-inference` engine, with Meta reporting 74.1 on DeepSWE v1.1 and 34.9 on Terminal-Bench 4.1-AA.
+
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**.

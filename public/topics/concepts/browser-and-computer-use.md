@@ -1,10 +1,10 @@
 ---
 title: Browser & Computer Use
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 type: concept
 tags: [concept, agent-infrastructure, coding-agents, multimodal, sandboxing]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Browser & Computer Use
@@ -15,6 +15,7 @@ Across 2026 meetups, this arc moved from `Chrome DevTools MCP` (April 1) and [[C
 
 ## Mentioned In
 
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab** and **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel Labs' screen-relay streams desktops to agents at 120 fps**.
 - [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**.
