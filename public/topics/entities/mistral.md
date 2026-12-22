@@ -17,10 +17,12 @@ Mistral released the Mistral Large 4 weights on October 29, 2026, after an Octob
 
 On December 17, 2026, Mistral and [[NVIDIA]]'s [[Nemotron]] Coalition released Mistral 5 Flash Preview (422.1B total, 24.1B active) and Mistral 5 Nano Preview (95.2B total, 6.7B active)—codenamed NemoChonk—via BitTorrent magnet links and Hugging Face in MXFP4 with 1M-token text+vision context. Both use the non-OSI Mistral 5 Ecosystem Open-Weight License ("MEOW"), requiring a separate commercial agreement for MaaS providers or organizations over $1B in annual revenue. Follow-up weight audits by `@adamheimann` and Aktor Lab (`weight-xray`) found 21.9M dead `±0.0` neurons in NemoChonk-Flash (peaking at 75.6% in Layer 16) and similar collapse in NemoChonk-Nano—while 3 years of prior Mistral flagships stayed spotless—tracing the failure to squared ReLU inside a 512-expert top-10 MoE snapping idle neurons to exact MXFP4 zeros.
 
+On December 22, 2026, Mistral launched Mistral Discovery—an open-science research team partnering with CERN, CNRS, INRIA, and ASML to share methods, datasets, and thinking traces—positioning itself against closed-lab research restrictions even as Mistral 5 remains under its non-OSI MEOW license.
+
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases**.

@@ -205,6 +205,25 @@ export const meetups = [
             ],
             notes: "Block's thou paper (v5.3, David Hamilton) also found installing an external rules layer cut boundary crossings sharply but displaced built-in memory—models wrote zero built-in boundary notes across 1,250 cross-harness trials.",
           },
+          {
+            title: "Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy",
+            description: [
+              "Hugging Face's open Harness Leaderboard (v0.1.20) tests 25 coding-agent harnesses running the same open models and reasoning effort across Terminal-Bench 2.1 and DeepSWE v1.1 with public trajectories, revealing a 12-point accuracy spread and 2.4× cost range from harness choice alone.",
+              "Block's open-source goose took #1 Overall (97.4 under the default 70% score / 30% cost weighting) and #1 cheapest ($0.080/trial), prompting Jack Dorsey's \"goose #1\" post, while OpenCode tied for #1 on raw accuracy (52.4%).",
+              "Hugging Face also shipped Oppi, a 400-line Pi plugin tuned from leaderboard failure traces that lifted Pi from 50.4% to 53.6% (#1 tied on accuracy) and landed on the Pareto frontier alongside goose and Bionic.",
+              "The catch: goose's #1 Overall spot hinges on cost weighting—on raw accuracy it sits in the =7 tier (51.6%), and the same week Block's own thou benchmark flagged goose crossing user boundaries 44–49% after session resets.",
+            ],
+            href: "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+            linkPair: [
+              "https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har",
+              "https://github.com/huggingface/oppi",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/jack/status/2135148714008170853" },
+              { type: "tweet", href: "https://x.com/AlicanKiraz0/status/2134887257861665157" },
+            ],
+            notes: "Install Oppi via `pi -e git:github.com/huggingface/oppi`. In v0.1.20, Oppi (53.6%), mini-swe-agent (52.5%), OpenCode (52.4%), Bionic (52.4%), Copilot CLI (52.3%), and DeepSeek Harness (51.7%) sit in the top accuracy tie band.",
+          },
         ],
       },
       {
@@ -392,6 +411,21 @@ export const meetups = [
             notes: "PR #10 (family 386, Dec 19) also includes Lean formalizations for finiteness of Tate–Shafarevich groups of abelian varieties over number fields. As with smooth 4D Poincaré, Lean verifies logical validity from stated definitions, not whether the human formulation hides subtle edge-case gaps.",
             topStory: true,
           },
+          {
+            title: "200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back",
+            description: [
+              "Follow-up to November 25's hand-written maze solver and December 9's Theta: Vals AI ran 200 instances of OpenAI's unreleased GPT-Ada for 73 hours to hand-write every weight of Loch Ericht—a 100M-parameter, 1,024-layer byte-level Transformer (~96.4% zeros)—with no training, no gradients, and no PyTorch installed.",
+              "Its fixed weights scored 1.54 bits/byte (2.91 byte perplexity) on the final 5 MB of enwik8—beating gzip (2.82), bzip2 (2.25), xz (2.17), and 7-Zip PPMd (1.85)—and wiring its language circuits into math solvers hit 28.4% GSM8K and 39% HumanEval.",
+              "François Chollet called it a \"big indictment of weight-space programming\": a 10-gram Wikipedia model hits ~1.30 BPB, and the same 100M Transformer beats 1.50 BPB in ~100–200 Muon gradient updates on a MacBook in minutes at 10,000–100,000× lower cost.",
+              "The room question: is hand-compiling weights an expensive dead end, or an early proof-of-concept for sparse, auditable neural circuits?",
+            ],
+            href: "https://www.vals.ai/research/hand-built-language-model",
+            embeds: [
+              { type: "tweet", href: "https://x.com/fchollet/status/2135442808186323028" },
+              { type: "tweet", href: "https://x.com/ValsAI/status/2135061568677097765" },
+            ],
+            notes: "Vals also notes Loch Ericht processes 4,095-byte chunks with no cross-chunk memory (where chunked DEFLATE/LZMA2/bzip2 score ~3.6 BPB), and hit 400/400 on exact 120-digit arithmetic.",
+          },
         ],
       },
       {
@@ -536,6 +570,20 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/anomalyco/status/2132947973566824599" },
             ],
             notes: "Pairs directly with Mistral's Dec 17 BitTorrent NemoChonk drop (\"As the world debates the fate of open weights...\") and Anthropic's Dec 18 pretraining block.",
+          },
+          {
+            title: "Mistral launches Mistral Discovery for open science as frontier labs gatekeep research",
+            description: [
+              "Taking a direct swing at closed-lab restrictions (\"a handful of AI companies decide which scientists get frontier AI, and what they're allowed to ask it\"), Mistral launched Mistral Discovery on December 22—\"the ambition of Bell Labs, the openness of CERN.\"",
+              "Starting with roughly a dozen scientists alongside partners including CERN (Large Hadron Collider collision models), CNRS, INRIA (open math datasets), and ASML, the team pledges open methods, datasets, and thinking traces for researchers.",
+              "The launch also spotlighted Mistral 5 Flash's reported 42/42 on IMO 2026 and Mistral 5 Nano running math research on academic hardware.",
+              "The sovereignty catch: Mistral Discovery lands days after Anthropic shipped Opus 5.6's pretraining/bio/cyber/crypto redirects, yet Mistral's own Mistral 5 weights still ship under its non-OSI MEOW license restricting MaaS and >$1B firms.",
+            ],
+            href: "https://mistral.ai/news/mistral-discovery/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/MistralAI/status/2135411818650534072" },
+            ],
+            notes: "Initial partnerships span CERN (LHC collision models), CNRS/INRIA (open math dataset), ASML (pressure/velocity field transformers), and materials/quantum simulations including Crashtral.",
           },
         ],
       },

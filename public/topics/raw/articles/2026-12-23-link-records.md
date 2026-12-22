@@ -61,6 +61,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/writesdavid/status/2131502805907067033
 - Post: https://x.com/Chaos2Cured/status/2131457753646497845
 
+### Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy
+
+- Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+- Blog: https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har
+- Repo: https://github.com/huggingface/oppi
+- Post: https://x.com/jack/status/2135148714008170853
+- Post: https://x.com/AlicanKiraz0/status/2134887257861665157
+
 ## Models & Research
 
 ### Closed model releases
@@ -157,6 +165,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://math.mit.edu/~drew/openai-bsd/
 - Post: https://x.com/askalphaxiv/status/2134455631591706738
 
+### 200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back
+
+- Source: https://www.vals.ai/research/hand-built-language-model
+- Post: https://x.com/fchollet/status/2135442808186323028
+- Post: https://x.com/ValsAI/status/2135061568677097765
+
 ## Security
 
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
@@ -215,3 +229,8 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
 - Post: https://x.com/kaepora/status/2130999009087005057
 - Post: https://x.com/anomalyco/status/2132947973566824599
+
+### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research
+
+- Blog: https://mistral.ai/news/mistral-discovery/
+- Post: https://x.com/MistralAI/status/2135411818650534072
