@@ -444,6 +444,37 @@ export const meetups = [
             ],
             notes: "Authors: Chen Henry Wu, Arnav Chavan, and Aditi Raghunathan. Directly relevant to local builders fine-tuning post-trained open weights like Qwen3.8, Kimi K3.1 Pro, and GLM-5.3 that don't ship base checkpoints.",
           },
+          {
+            title: "doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params",
+            description: [
+              "Using mechanistic intervention (circuit recovery, symbolic analogues, SVD, and SMT/MILP solvers), doubleAI shrank a 19M-parameter ARC-AGI-1 transformer by 62× to a 305K-parameter neuro-symbolic network scoring 74.38% on the public eval set (vs 3.62% from plain KL distillation).",
+              "Applied to Qwen4-35B-A3B (56.8B stored parameters), their size-compressed build dropped to 4.0B parameters (14.2× fewer, nearly 4× less HBM) while staying within 5% on LiveBench (77.75%) and MMLU-Pro (81.28%).",
+              "Their speed-compressed Qwen4-35B build hit 22,206 tok/s on a single B200 at 80 concurrent requests—over 2× the original (10,692) and 1.56× faster than NVFP4 while beating FP8, NVFP4, and Ternary Bonsai quants on accuracy-per-watt.",
+              "The catch: only the tiny ARC-AGI model repo (double-ai/arc-agi-cogcore) is open today—the compressed Qwen4-35B weights remain unpublished and were tuned against a LiveBench/MMLU-Pro devset.",
+            ],
+            href: "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+            linkPair: [
+              "https://github.com/double-ai/arc-agi-cogcore",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/doubleAI/status/2135383835713904928" },
+            ],
+            notes: "Baseline Qwen4-35B-A3B scored 75.45% LiveBench / 83.93% MMLU-Pro; speed-compressed hit 75.14% / 83.88%. Notice how this complements Aktor Lab's weight-xray and Vals's Loch Ericht in one overarching theme: inspecting and rewriting weights directly.",
+            topStory: true,
+          },
+          {
+            title: "Maarten Grootendorst breaks down Looped Transformers in 30+ visuals",
+            description: [
+              "Hands-On Large Language Models co-author Maarten Grootendorst published a 30+ visual guide to Looped Transformers—recurrent depth as a third scaling axis alongside parameter count and chain-of-thought length.",
+              "Using Thinking Machines' Inkling 2 Mini (24 physical layers looping its middle 12 layers 3× for 48 layer applications) and GLM 5.4 as contrasting blueprints, it unpacks weight sharing, training stabilization, and hybrid KV-cache tricks.",
+              "Pairs directly with this week's looped open-weight drops (Inkling 2 Mini Base and Sabi's LoopRes Noema-1.5) as a practical reference for builders running deeper models inside fixed local VRAM.",
+            ],
+            href: "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers",
+            embeds: [
+              { type: "tweet", href: "https://x.com/MaartenGr/status/2135402043799924945" },
+            ],
+            notes: "Part of Grootendorst's Exploring Language Models newsletter series extending Hands-On Large Language Models (with Jay Alammar).",
+          },
         ],
       },
       {

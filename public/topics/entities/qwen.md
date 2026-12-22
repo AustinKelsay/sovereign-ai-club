@@ -18,7 +18,7 @@ In December 2026, Alibaba released Apache 2.0 `Qwen4-35B-A3B` with 1M context, w
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, and **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**, and **doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Closed model releases**, and **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Latent Sparse Attention: cheaper attention at 10 million tokens**, **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**, **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**, and **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.

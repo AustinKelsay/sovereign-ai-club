@@ -178,6 +178,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/ChenWu98/catalyzed-finetuning
 - Post: https://x.com/ChenHenryWu/status/2135377735534936342
 
+### doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params
+
+- Blog: https://www.doubleai.com/research/compression-and-mechanistic-intervention
+- Repo: https://github.com/double-ai/arc-agi-cogcore
+- Post: https://x.com/doubleAI/status/2135383835713904928
+
+### Maarten Grootendorst breaks down Looped Transformers in 30+ visuals
+
+- Blog: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers
+- Post: https://x.com/MaartenGr/status/2135402043799924945
+
 ## Security
 
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh

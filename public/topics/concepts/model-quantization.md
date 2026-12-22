@@ -15,7 +15,7 @@ Across 2026 meetups, quantization underpinned nearly every local-deployment mile
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.
 - [[Sovereign AI Club - August 5, 2026]]: **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.
