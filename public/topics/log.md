@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-22] update | Add Aktor Lab squared-ReLU / MXFP4 root-cause trace to December 23 Mistral 5 weight-xray topic
+
+- Updated **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray** in `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and `entities/mistral.md` with `@lasse_ai`'s December 22 3-year Mistral audit, squared-ReLU + 512-expert top-10 routing (~2% tokens/expert) → MXFP4 snap-to-zero mechanism, bit-exact parity (`KL = 0.00` single-expert / `8.5e-12` batched), realistic ~15% full-checkpoint decode speedup, and the warning to prune before EXL3 rotation or GGUF superblock quantization (crediting `@adamheimann` for first spotting the Flash collapse).
+
 ## [2026-12-22] update | Wire December 23 RSVP links, operations doc, and late-window freshness updates
 
 - Added late-window releases and advisories to `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Anthropic`, `CISA`, `Vulnerability Patching`, `Prime Agent`, `Recursive Language Models`, `Security`):

@@ -125,6 +125,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/lasse_ai/status/2134574528747774328
 - Post: https://x.com/lasse_ai/status/2134894635579310590
 - Post: https://x.com/lasse_ai/status/2135257527013007385
+- Post: https://x.com/lasse_ai/status/2135301064198967359
 - Post: https://x.com/lxe/status/2130752926746628367
 
 ### NeuralSplice 1.0 sits above 20+ local inference engines on one port

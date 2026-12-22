@@ -15,7 +15,7 @@ Mistral’s changelog marks OCR 4.1 generally available on August 31, 2026 after
 
 Mistral released the Mistral Large 4 weights on October 29, 2026, after an October 6 API preview: about 1 trillion parameters with 49 billion active (52 billion including embeddings and output layers), under the Mistral Ecosystem Open-Weight license, which requires a separate commercial license for Model-as-a-Service businesses.
 
-On December 17, 2026, Mistral and [[NVIDIA]]'s [[Nemotron]] Coalition released Mistral 5 Flash Preview (422.1B total, 24.1B active) and Mistral 5 Nano Preview (95.2B total, 6.7B active)—codenamed NemoChonk—via BitTorrent magnet links and Hugging Face in MXFP4 with 1M-token text+vision context. Both use the non-OSI Mistral 5 Ecosystem Open-Weight License ("MEOW"), requiring a separate commercial agreement for MaaS providers or organizations over $1B in annual revenue.
+On December 17, 2026, Mistral and [[NVIDIA]]'s [[Nemotron]] Coalition released Mistral 5 Flash Preview (422.1B total, 24.1B active) and Mistral 5 Nano Preview (95.2B total, 6.7B active)—codenamed NemoChonk—via BitTorrent magnet links and Hugging Face in MXFP4 with 1M-token text+vision context. Both use the non-OSI Mistral 5 Ecosystem Open-Weight License ("MEOW"), requiring a separate commercial agreement for MaaS providers or organizations over $1B in annual revenue. Follow-up weight audits by `@adamheimann` and Aktor Lab (`weight-xray`) found 21.9M dead `±0.0` neurons in NemoChonk-Flash (peaking at 75.6% in Layer 16) and similar collapse in NemoChonk-Nano—while 3 years of prior Mistral flagships stayed spotless—tracing the failure to squared ReLU inside a 512-expert top-10 MoE snapping idle neurons to exact MXFP4 zeros.
 
 ## Mentioned In
 

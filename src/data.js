@@ -295,10 +295,10 @@ export const meetups = [
           {
             title: "Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray",
             description: [
-              "Aktor Lab scanned Mistral's NemoChonk-Flash-422B and found 21.9M dead ±0.0 neurons (37.3% in the first 16 MoE layers, peaking at 75.6% in Layer 16); a follow-up scan found the same collapse in NemoChonk-Nano-95B, while Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash scored 0.000% dead.",
-              "Ragged per-expert compaction shrank Layer 16 from 21.0 to 5.3 GiB and ran 3.23× faster on an RTX PRO 6000 at cosine 1.0.",
-              "They open-sourced MIT-licensed weight-xray to audit 400B Hugging Face checkpoints for dead neurons and collapsed routers in seconds without downloading full shards, plus a SKILL.md guide tested by local Qwen4.",
-              "Alongside it, @lxe CC0-released 798 agent-mined inference optimization techniques with lineage so local agents stop re-deriving kernels from scratch.",
+              "Building on @adamheimann's initial catch, Aktor Lab scanned Mistral's NemoChonk-Flash-422B (21.9M dead ±0.0 neurons, peaking at 75.6% in Layer 16) and NemoChonk-Nano-95B—while 3 years of prior Mistral flagships up to 1T, Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash all stayed spotless.",
+              "Their root-cause trace blames squared ReLU (zero gradient on silent neurons) inside a 512-expert top-10 MoE where each expert sees ~2% of tokens, letting idle early-layer neurons decay and snap to exact zeros in MXFP4 while adjacent dense layers survive.",
+              "Ragged compaction hit bit-exact parity (KL = 0.00 single-expert, 8.5e-12 batched) and shrank Layer 16 from 21.0 to 5.3 GiB on an RTX PRO 6000, though full-checkpoint decode gains track the ~15% weight-traffic drop—and EXL3 rotation or GGUF superblocks hide dead columns, so prune before quantizing.",
+              "They open-sourced MIT-licensed weight-xray to audit 400B Hugging Face checkpoints in seconds without downloading full shards, alongside @lxe's CC0 release of 798 agent-mined inference optimization techniques with lineage.",
             ],
             href: "https://github.com/aktor-lab/weight-xray",
             linkPair: [
@@ -308,9 +308,10 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/lasse_ai/status/2134574528747774328" },
               { type: "tweet", href: "https://x.com/lasse_ai/status/2134894635579310590" },
               { type: "tweet", href: "https://x.com/lasse_ai/status/2135257527013007385" },
+              { type: "tweet", href: "https://x.com/lasse_ai/status/2135301064198967359" },
               { type: "tweet", href: "https://x.com/lxe/status/2130752926746628367" },
             ],
-            notes: "Dead neurons split 50/50 between +0.0 and -0.0 with zero all-dead 32-neuron blocks, so naive block skipping saves nothing (Layer 16 hit 3.90x speedup at T=32). weight-xray runs via uvx with no GPU or torch required; @lxe's CC0 library captures successes and failures from Muse Kernel Challenge, DSX, Q4X, and Volta traces.",
+            notes: "Dead neurons split 50/50 between +0.0 and -0.0 with zero all-dead 32-neuron blocks, so naive block skipping saves nothing (Layer 16 hit 3.23x–3.90x local speedup, while full-model decode tracks ~15% weight-traffic reduction). weight-xray runs via uvx with no GPU or torch required; @lxe's CC0 library captures successes and failures from Muse Kernel Challenge, DSX, Q4X, and Volta traces.",
           },
           {
             title: "NeuralSplice 1.0 sits above 20+ local inference engines on one port",
