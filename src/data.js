@@ -293,6 +293,22 @@ export const meetups = [
             topStory: true,
           },
           {
+            title: "Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days",
+            description: [
+              "Less than two months after forming a three-person pretraining team (2 researchers + 1 infra engineer), Prime Agent maker Prime Intellect trained INTELLECT-5-mini (87B total / 3.6B active MoE) from scratch on 5.5T tokens in 5.5 days on 1,024 H100s.",
+              "Parallel agent swarms explored recipe ideas across a scaling ladder, wrote and optimized most custom GPU kernels, and operated the entire cluster with zero human infra intervention for the final run.",
+              "On UncheatableEval code loss (0.3485 bits/byte), they report matching DeepSeek-V4 Pro's loss at ~1/80th (~83× estimated compute multiplier) of the compute after filtering documents with suspicious checkpoint loss drops.",
+              "The catches: open weights and the full technical report aren't out until next year (alongside a larger INTELLECT-5), and the ~83× multiplier relies on estimated FLOPs for models with unpublished token counts—all landing days after Anthropic shipped Opus 5.6's pretraining-research blocks.",
+            ],
+            href: "https://www.primeintellect.ai/pretraining",
+            embeds: [
+              { type: "tweet", href: "https://x.com/eliebakouch/status/2135455593578025151" },
+              { type: "tweet", href: "https://x.com/PrimeIntellect/status/2135451840355676312" },
+            ],
+            notes: "Authored by Elie Bakouch, Sebastian Müller, and Garrett Goon. For models without published token counts, Prime Intellect assumes INTELLECT-5-mini's ~1,528 tokens-per-active-parameter ratio and notes they only searched a subset of training data for contamination checks.",
+            topStory: true,
+          },
+          {
             title: "Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray",
             description: [
               "Building on @adamheimann's initial catch, Aktor Lab scanned Mistral's NemoChonk-Flash-422B (21.9M dead ±0.0 neurons, peaking at 75.6% in Layer 16) and NemoChonk-Nano-95B—while 3 years of prior Mistral flagships up to 1T, Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash all stayed spotless.",

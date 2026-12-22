@@ -2,8 +2,9 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
-## [2026-12-22] update | Add Aktor Lab squared-ReLU / MXFP4 root-cause trace to December 23 Mistral 5 weight-xray topic
+## [2026-12-22] update | Add Prime Intellect INTELLECT-5-mini autonomous pretraining and Aktor Lab Mistral 5 root-cause trace to December 23 board
 
+- Added **Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days** (`primeintellect.ai/pretraining`, 87B/3.6B MoE on 5.5T tokens in 5.5 days on 1,024 H100s, ~83× estimated compute multiplier vs DeepSeek-V4 Pro on UncheatableEval code loss, agent-written kernels + autonomous cluster run, weights deferred to next year) to `Models & Research` across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Models & Research`, `Compute Strategy`, `Prime Agent`, `DeepSeek`, `Open Models`, `AI Benchmarks & Evals`).
 - Updated **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray** in `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and `entities/mistral.md` with `@lasse_ai`'s December 22 3-year Mistral audit, squared-ReLU + 512-expert top-10 routing (~2% tokens/expert) → MXFP4 snap-to-zero mechanism, bit-exact parity (`KL = 0.00` single-expert / `8.5e-12` batched), realistic ~15% full-checkpoint decode speedup, and the warning to prune before EXL3 rotation or GGUF superblock quantization (crediting `@adamheimann` for first spotting the Flash collapse).
 
 ## [2026-12-22] update | Wire December 23 RSVP links, operations doc, and late-window freshness updates

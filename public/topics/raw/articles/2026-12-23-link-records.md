@@ -118,6 +118,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ali_taha/status/2132960817343578146
 - Post: https://x.com/baselabs/status/2132951518064378317
 
+### Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days
+
+- Blog: https://www.primeintellect.ai/pretraining
+- Post: https://x.com/eliebakouch/status/2135455593578025151
+- Post: https://x.com/PrimeIntellect/status/2135451840355676312
+
 ### Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray
 
 - Repo: https://github.com/aktor-lab/weight-xray
