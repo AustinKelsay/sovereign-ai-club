@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-22] update | Add Catalyzed Finetuning continual-learning paper to December 23 board
+
+- Added **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint** (`arXiv:2612.34081`, `ChenWu98/catalyzed-finetuning`, CMU/UC Berkeley — brief 300M-token pretraining catalyst + new-task fine-tuning + subtracting the catalyst delta for 1.4×–3.8× gains without forgetting on Qwen3 1.7B/4B thinking models) to `Models & Research` across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Models & Research`, `Model Weight Editing`, `Open Models`, `Qwen`).
+
 ## [2026-12-22] update | Add Hugging Face Harness Leaderboard/Oppi, Vals Loch Ericht hand-built LM, Mistral Discovery, INTELLECT-5-mini, and Aktor Lab root-cause trace to December 23 board
 
 - Added three late December 22 Topics across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and all reciprocal wiki pages:

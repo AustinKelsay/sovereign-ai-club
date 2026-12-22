@@ -426,6 +426,24 @@ export const meetups = [
             ],
             notes: "Vals also notes Loch Ericht processes 4,095-byte chunks with no cross-chunk memory (where chunked DEFLATE/LZMA2/bzip2 score ~3.6 BPB), and hit 400/400 on exact 120-digit arithmetic.",
           },
+          {
+            title: "Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint",
+            description: [
+              "CMU and UC Berkeley researchers introduced Catalyzed Finetuning (arXiv:2612.34081) to solve continual learning on post-trained reasoning models whose base checkpoints aren't released.",
+              "You briefly pretrain a copy of the post-trained model on 300M tokens of open data (FineWeb-Edu or DCLM), fine-tune that copy on your new task, then subtract the pretraining update and transplant only the new-task delta (θ_post + λ(θ_sim-ft - θ_sim)) back via weight arithmetic.",
+              "Across four tasks (Olympiad proofs, hard math, science reasoning, and alignment belief-installation), it avoided forgetting while delivering 1.4× to 3.8× larger new-task gains than merging, replay, KL regularization, and base-model grafting.",
+              "The catch: experiments so far only cover small Qwen3 thinking models (1.7B and 4B) and require an extra 300M-token pretraining pass up front (though that simulated donor can be reused across tasks).",
+            ],
+            href: "https://arxiv.org/abs/2612.34081",
+            linkPair: [
+              "https://ar-forum.github.io/catalyzed-finetuning-web/",
+              "https://github.com/ChenWu98/catalyzed-finetuning",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/ChenHenryWu/status/2135377735534936342" },
+            ],
+            notes: "Authors: Chen Henry Wu, Arnav Chavan, and Aditi Raghunathan. Directly relevant to local builders fine-tuning post-trained open weights like Qwen3.8, Kimi K3.1 Pro, and GLM-5.3 that don't ship base checkpoints.",
+          },
         ],
       },
       {

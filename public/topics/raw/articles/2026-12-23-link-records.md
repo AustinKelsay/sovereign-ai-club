@@ -171,6 +171,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/fchollet/status/2135442808186323028
 - Post: https://x.com/ValsAI/status/2135061568677097765
 
+### Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint
+
+- Paper: https://arxiv.org/abs/2612.34081
+- Blog: https://ar-forum.github.io/catalyzed-finetuning-web/
+- Repo: https://github.com/ChenWu98/catalyzed-finetuning
+- Post: https://x.com/ChenHenryWu/status/2135377735534936342
+
 ## Security
 
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
