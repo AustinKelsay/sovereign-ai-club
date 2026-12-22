@@ -2,6 +2,12 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { meetups } from "../src/data.js";
+import {
+  generateOgImages,
+  OG_HEIGHT,
+  OG_WIDTH,
+  selectMeetupHighlights,
+} from "./generate-og-images.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -9,7 +15,9 @@ const repoRoot = path.resolve(__dirname, "..");
 const distDir = path.join(repoRoot, "dist");
 const wikiManifestPath = path.join(repoRoot, "public", "wiki-manifest.json");
 const defaultSiteUrl = (process.env.SITE_URL ?? "https://sovereignai.club").replace(/\/+$/, "");
-const defaultOgImage = "https://sovereignai.club/og.png?v=4d43551b09ae";
+const defaultOgImage = `${defaultSiteUrl}/og.png`;
+const defaultOgImageAlt =
+  "Sovereign AI Club — Local AI, open models, and Socratic AI discussions in Austin, TX.";
 
 export function escapeHtml(value) {
   return String(value ?? "")
@@ -35,7 +43,7 @@ export function truncateDescription(text, maxLength = 200) {
   return `${cut.replace(/[.,;:\-–—]+$/, "").trim()}…`;
 }
 
-export function buildMeetupSeoMeta(meetup, siteUrl = defaultSiteUrl) {
+export function buildMeetupSeoMeta(meetup, siteUrl = defaultSiteUrl, ogImagePath = null) {
   const title = `Sovereign AI Club — ${meetup.date}`;
   const url = `${siteUrl}/meetups/${encodeURIComponent(meetup.slug)}`;
   const topicCount =
@@ -48,28 +56,39 @@ export function buildMeetupSeoMeta(meetup, siteUrl = defaultSiteUrl) {
       ? `${topicCount} topic${topicCount === 1 ? "" : "s"} across ${trackCount} track${trackCount === 1 ? "" : "s"}`
       : "";
 
+  const highlights = selectMeetupHighlights(meetup, 3).map((item) => item.title);
+  const highlightText = highlights.join(" · ");
+
   let rawDescription = "";
   if (meetup.event) {
     const place = meetup.event.locationName ? ` at ${meetup.event.locationName}` : "";
     const lead = countPrefix
       ? `${meetup.date}${place} · ${countPrefix}.`
       : `${meetup.date}${place}.`;
-    rawDescription = `${lead} ${meetup.event.summary ?? ""}`.trim();
+    rawDescription = highlightText
+      ? `${lead} ${highlightText}`
+      : `${lead} ${meetup.event.summary ?? ""}`.trim();
   } else if (topicCount > 0) {
-    const sampleTitles = (meetup.tracks ?? [])
-      .flatMap((track) => track.items ?? [])
-      .slice(0, 3)
-      .map((item) => item.title)
-      .join("; ");
-    rawDescription = `${meetup.date} meetup archive (${countPrefix}): ${sampleTitles}`;
+    rawDescription = highlightText
+      ? `${meetup.date} meetup archive (${countPrefix}): ${highlightText}`
+      : `${meetup.date} meetup archive (${countPrefix}).`;
   } else {
     rawDescription = `${meetup.date} meetup notes, demos, and links from Sovereign AI Club in Austin, TX.`;
   }
 
+  const image = ogImagePath
+    ? `${siteUrl}${ogImagePath.startsWith("/") ? ogImagePath : `/${ogImagePath}`}`
+    : `${siteUrl}/og/${encodeURIComponent(meetup.slug)}.jpg`;
+
   return {
     title,
-    description: truncateDescription(rawDescription, 200),
+    description: truncateDescription(rawDescription, 190),
     url,
+    image,
+    imageType: image.includes(".png") ? "image/png" : "image/jpeg",
+    imageWidth: String(OG_WIDTH),
+    imageHeight: String(OG_HEIGHT),
+    imageAlt: `Sovereign AI Club ${meetup.date} topic board card with club poster artwork and top meetup topics.`,
   };
 }
 
@@ -132,7 +151,20 @@ function replaceMetaContent(html, attrName, attrValue, nextContent) {
   );
 }
 
-export function applySeoToHtml(templateHtml, { title, description, url, jsonLd = null }) {
+export function applySeoToHtml(
+  templateHtml,
+  {
+    title,
+    description,
+    url,
+    image = null,
+    imageType = null,
+    imageWidth = null,
+    imageHeight = null,
+    imageAlt = null,
+    jsonLd = null,
+  },
+) {
   let html = templateHtml;
 
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
@@ -151,6 +183,24 @@ export function applySeoToHtml(templateHtml, { title, description, url, jsonLd =
   html = replaceMetaContent(html, "property", "og:description", description);
   html = replaceMetaContent(html, "name", "twitter:title", title);
   html = replaceMetaContent(html, "name", "twitter:description", description);
+
+  if (image) {
+    html = replaceMetaContent(html, "property", "og:image", image);
+    html = replaceMetaContent(html, "name", "twitter:image", image);
+  }
+  if (imageType) {
+    html = replaceMetaContent(html, "property", "og:image:type", imageType);
+  }
+  if (imageWidth) {
+    html = replaceMetaContent(html, "property", "og:image:width", imageWidth);
+  }
+  if (imageHeight) {
+    html = replaceMetaContent(html, "property", "og:image:height", imageHeight);
+  }
+  if (imageAlt) {
+    html = replaceMetaContent(html, "property", "og:image:alt", imageAlt);
+    html = replaceMetaContent(html, "name", "twitter:image:alt", imageAlt);
+  }
 
   if (jsonLd) {
     const safeJson = JSON.stringify(jsonLd).replace(/</g, "\\u003c");
@@ -206,6 +256,25 @@ async function writeRouteHtml(routeSegments, html) {
 export async function prerenderSeo(siteUrl = defaultSiteUrl) {
   const templatePath = path.join(distDir, "index.html");
   const templateHtml = await fs.readFile(templatePath, "utf8");
+  const ogManifest = await generateOgImages({ outDir: distDir });
+
+  const defaultCardMeta = {
+    image: `${siteUrl}${ogManifest.default.path}`,
+    imageType: "image/jpeg",
+    imageWidth: String(OG_WIDTH),
+    imageHeight: String(OG_HEIGHT),
+    imageAlt: defaultOgImageAlt,
+  };
+
+  // Update root index.html to use the fresh content-hashed 1200x630 default card
+  const rootHtml = applySeoToHtml(templateHtml, {
+    title: "Sovereign AI Club",
+    description:
+      "Sovereign AI Club in Austin, TX — biweekly Socratic discussions of local AI, open models, security, and builder demos.",
+    url: `${siteUrl}/`,
+    ...defaultCardMeta,
+  });
+  await fs.writeFile(templatePath, rootHtml, "utf8");
 
   const staticRoutes = [
     {
@@ -213,24 +282,28 @@ export async function prerenderSeo(siteUrl = defaultSiteUrl) {
       title: "Calendar — Sovereign AI Club",
       description: "Upcoming and past Sovereign AI Club meetups in Austin, TX.",
       url: `${siteUrl}/calendar`,
+      ...defaultCardMeta,
     },
     {
       segments: ["wiki"],
       title: "Wiki — Sovereign AI Club",
       description: "Sovereign AI Club knowledge graph of local AI models, tools, security, and meetup history.",
       url: `${siteUrl}/wiki`,
+      ...defaultCardMeta,
     },
     {
       segments: ["submit-link"],
       title: "Submit a Link — Sovereign AI Club",
       description: "Suggest a topic or link for the next Sovereign AI Club meetup in Austin, TX.",
       url: `${siteUrl}/submit-link`,
+      ...defaultCardMeta,
     },
     {
       segments: ["submit-showcase"],
       title: "Submit a Showcase — Sovereign AI Club",
       description: "Pitch a live demo or local project for the Sovereign AI Club Community Slot.",
       url: `${siteUrl}/submit-showcase`,
+      ...defaultCardMeta,
     },
   ];
 
@@ -242,8 +315,9 @@ export async function prerenderSeo(siteUrl = defaultSiteUrl) {
 
   await Promise.all(
     meetups.map((meetup) => {
-      const meta = buildMeetupSeoMeta(meetup, siteUrl);
-      const jsonLd = buildMeetupEventJsonLd(meetup, siteUrl);
+      const ogEntry = ogManifest.bySlug[meetup.slug];
+      const meta = buildMeetupSeoMeta(meetup, siteUrl, ogEntry?.path ?? null);
+      const jsonLd = buildMeetupEventJsonLd(meetup, siteUrl, meta.image);
       const html = applySeoToHtml(templateHtml, { ...meta, jsonLd });
       return writeRouteHtml(["meetups", meetup.slug], html);
     }),
