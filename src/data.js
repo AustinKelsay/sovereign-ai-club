@@ -501,6 +501,22 @@ export const meetups = [
             topStory: true,
           },
           {
+            title: "Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites",
+            description: [
+              "Cloudflare's Cloudforce One / REACT unit reported a 3,000% surge in incident-response calls since December 1 as attackers—including nation-states hitting government targets—deploy agentic offensive frameworks (AOFs).",
+              "Attackers are targeting exposed dev, staging, test, and QA sites where defenses are thinnest, turning verbose error messages into step-by-step attack guides before moving laterally toward production.",
+              "In one logged incident, an attacker returned five hours later with a valid stolen API token and spent 10 hours testing credentials despite hitting rate limits because access was never revoked.",
+              "The takeaway for builders: put non-production sites behind real access controls, scrub error responses, and pair rate limits with automatic token revocation—while Cloudflare pitches its closed-beta Autonomous WAF as the commercial counter.",
+            ],
+            href: "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/alexlmiller/status/2135441787888291903" },
+              { type: "tweet", href: "https://x.com/Cloudflare/status/2135438290358501488" },
+            ],
+            notes: "Alex Miller (Emerging Tech at Cloudflare) amplified the warning for builders leaving preview/dev/staging deployments publicly reachable.",
+            topStory: true,
+          },
+          {
             title: "OpenAI's GPT-6 Cyber adapts live NGINX exploits under load",
             description: [
               "OpenAI's Dave Aitel described \"dynamic weird machine programming,\" where gated GPT-6 Cyber achieved code execution on a loaded NGINX test server by adapting heap-corruption exploits live as runtime state shifted.",

@@ -198,6 +198,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/0xROAS/status/2135363642388594768
 - Post: https://x.com/bobopig57/status/2135088341729378508
 
+### Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites
+
+- Blog: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
+- Post: https://x.com/alexlmiller/status/2135441787888291903
+- Post: https://x.com/Cloudflare/status/2135438290358501488
+
 ### OpenAI's GPT-6 Cyber adapts live NGINX exploits under load
 
 - Blog: https://openai.com/index/dynamic-weird-machine-programming/
