@@ -1,7 +1,7 @@
 ---
 title: llama.cpp
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-23
 type: entity
 tags: [entity, tool, open-source, local-ai, inference-optimization, open-models]
 sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md]
@@ -15,7 +15,7 @@ In late 2026, `llama.cpp` added direct SSD MoE expert streaming (PR `#33698`, me
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
+- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **Open model releases**, and **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Lastbook packs an offline survival library with local LLM chat**.
 - [[Sovereign AI Club - August 26, 2026]]: **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo** and **Flash-Next 125B does 250k context on a 24GB 4090**.

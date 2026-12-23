@@ -2,6 +2,14 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-23] update | Add meetup-day drops (GLM-5.4, Jensen GPU rentals, Anthropic 10x agent shadow company, HF Local LLM Leaderboard, NostrFace, Dory2.0, Loyal Puli NAL, nano-code2video, TerpPilot) to December 23 board
+
+- Expanded **Open model releases** with Z.ai's flagship `GLM-5.4` Loop Transformer (`zai-org/GLM-5.4`, >$1B MaaS security-review clause), NVIDIA's looped `NVIDIA-Nemotron-Labs-Dory2.0-4B`, Loyal AI's 6.9 GB ternary `Loyal Puli 30B` under the viral "No Anthropic License v1.0 (NAL)", and Apache 2.0 `Qwen4-35B-A3B-Thinkingless` (-38% GPQA Diamond reasoning tokens via training-free weight-space edit).
+- Added five Topics across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and all reciprocal wiki pages (now 35 authored Topics + Community Slot):
+  - **Agent Infrastructure**: **NostrFace surges past 3,000 uncensorable open models—but needs seeders** (`nostrface.co`, 3,068 Nostr NIP-35 + BitTorrent models/datasets) and **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control** (`nanolize.github.io/nanolize-code2video-page/`, `OnlyTerp/TerpPilot`).
+  - **Models & Research**: **Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier** (`OpenEvals/local-llm-leaderboard`, Muse Glimmer 1.5 NVFP4 hitting 70 in 21 GB, plus `@Morrowmake`/`@MiaAI_lab`'s open-source `FITQ2`).
+  - **Big Tech Moves**: **Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life** (*No Priors* Dec 22 interview) and **Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR** (`@saprmarks` + `metr.org/blog/2026-12-22-anthropic-alignment-assessment/`).
+
 ## [2026-12-22] update | Add Cloudflare 3,000% AI attack surge, Catalyzed Finetuning, doubleAI mechanistic compression, and Looped Transformers visual guide to December 23 board
 
 - Added **Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites** (`blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/`, Cloudforce One / REACT 3,000% incident-call surge, agentic offensive frameworks hunting exposed dev/staging/QA endpoints and stolen API tokens) to `Security` across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Cloudflare`, `Security`, `Agent Security`).

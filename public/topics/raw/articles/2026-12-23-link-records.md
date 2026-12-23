@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - December 23, 2026 - Link Records
 created: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-23
 type: summary
 tags: [source-record]
 sources: []
@@ -69,6 +69,18 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/jack/status/2135148714008170853
 - Post: https://x.com/AlicanKiraz0/status/2134887257861665157
 
+### NostrFace surges past 3,000 uncensorable open models—but needs seeders
+
+- Source: https://nostrface.co
+- Post: https://x.com/derekmross/status/2135741105383571816
+
+### NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control
+
+- Source: https://nanolize.github.io/nanolize-code2video-page/
+- Repo: https://github.com/OnlyTerp/TerpPilot
+- Post: https://x.com/Ldataengineer/status/2135405322789425411
+- Post: https://x.com/OnlyTerp/status/2135501295192875446
+
 ## Models & Research
 
 ### Closed model releases
@@ -89,6 +101,8 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ### Open model releases
 
+- Source: https://huggingface.co/zai-org/GLM-5.4
+- Post: https://x.com/ZixuanLi_/status/2135739729090117838
 - Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 - Post: https://x.com/deepseek_ai/status/2132452693746864478
 - Blog: https://www.primeintellect.ai/blog/intellect-4
@@ -107,6 +121,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://huggingface.co/collections/meta-models/muse-glimmer-15
 - Repo: https://github.com/meta-models/muse-inference
 - Post: https://x.com/alexandr_wang/status/2134033542409601057
+- Source: https://huggingface.co/LoyalAI/Loyal-Puli-30B
+- Post: https://x.com/loyal/status/2135520767815405751
+- Post: https://x.com/0xSigil/status/2135521859554955487
+- Source: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+- Source: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- Post: https://x.com/imSAcharya/status/2135509573327097870
+- Source: https://huggingface.co/Ash-Eriga/Qwen4-35B-A3B-Thinkingless
+- Post: https://x.com/Ash_Eriga/status/2135516708081205480
 - Blog: https://www.sabi.com/blog/sabi-noema-1-5
 - Source: https://huggingface.co/sabicap/sabi-noema-1.5
 - Source: https://huggingface.co/sabicap/sabi-noema-1.5-GGUF
@@ -189,6 +211,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers
 - Post: https://x.com/MaartenGr/status/2135402043799924945
 
+### Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier
+
+- Dashboard: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
+- Post: https://x.com/NielsRogge/status/2135395429667750331
+- Post: https://x.com/MiaAI_lab/status/2135758393168003373
+- Post: https://x.com/Morrowmake/status/2135757750877798637
+
 ## Security
 
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
@@ -234,6 +263,16 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 
 ## Big Tech Moves
+
+### Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life
+
+- Video: https://www.youtube.com/watch?v=RW2ExRs1U3o
+- Post: https://x.com/TFTC21/status/2135383423313125706
+
+### Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR
+
+- Blog: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+- Post: https://x.com/saprmarks/status/2135505059924656192
 
 ### Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill
 
