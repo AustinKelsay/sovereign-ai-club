@@ -181,19 +181,22 @@ export const meetups = [
           {
             title: "Ollama backs Big Tech's context letter while Obsidian's CEO pushes back",
             description: [
-              "OpenAI, Microsoft, NVIDIA, and Notion launched an \"Interoperable Context\" working group around MCP and AGENTS.md, and Ollama signed on as a supporter.",
-              "The letter explicitly carves out conversation histories, memories, and personalization so platforms can keep internal state locked inside their own clouds.",
-              "Obsidian CEO Steph Ango pushed back, arguing real interoperability is plain local files you own offline, not permissioned API agreements between cloud silos.",
-              "Ollama's endorsement triggered immediate backlash from local AI users wary of Big Tech committees defining how local context moves.",
+              "On December 7, two competing open letters dropped with the same title, \"Interoperable Context\": a Big Tech pledge from OpenAI, Microsoft, NVIDIA, and Notion (interoperable-context.org), and Obsidian CEO Steph Ango's local-first counter-letter (interoperable.md).",
+              "The cloud letter pledges MCP, AGENTS.md, and Agent Skills with no enforcement while explicitly carving out conversation histories, memories, and personalization to stay locked inside host clouds.",
+              "Ango's counter-letter boils portability down to \"Interoperability requires no permission\": plain local files on your own disk that any agent can read without vendor accounts or API keys.",
+              "Ollama caught immediate local AI backlash after signing the cloud letter in the name of data sovereignty, later defending the move as a pragmatic wedge to pull locked cloud data local.",
             ],
             href: "https://interoperable-context.org/en/letter",
+            linkPair: [
+              "https://interoperable.md",
+            ],
             embeds: [
               { type: "tweet", href: "https://x.com/ivanhzhao/status/2129992661776175355" },
-              { type: "tweet", href: "https://x.com/ollama/status/2131443943548260678" },
               { type: "tweet", href: "https://x.com/kepano/status/2130033730664452365" },
+              { type: "tweet", href: "https://x.com/ollama/status/2131443943548260678" },
               { type: "tweet", href: "https://x.com/Chaos2Cured/status/2131457753646497845" },
             ],
-            notes: "Notion CEO Ivan Zhao launched the group Dec 7; Ollama endorsed it Dec 11 and caught a Community Note. Ango countered with \"file over app\" open formats like Markdown, JSON, CSV, and SQLite.",
+            notes: "Both letters launched Dec 7 (Notion CEO Ivan Zhao vs. Obsidian CEO Steph Ango @kepano); Ollama signed Dec 11 and caught a Community Note plus public pushback from @kepano before comparing it to adding OpenAI/Anthropic API compatibility. Room framing: is \"portable AI context\" permissioned API access to cloud silos, or plain local files you own offline (\"file over app\")?",
           },
           {
             title: "Block's thou benchmark finds every bare harness forgets user boundaries",

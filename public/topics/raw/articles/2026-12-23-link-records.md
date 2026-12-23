@@ -69,9 +69,10 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Ollama backs Big Tech's context letter while Obsidian's CEO pushes back
 
 - Source: https://interoperable-context.org/en/letter
+- Source: https://interoperable.md
 - Post: https://x.com/ivanhzhao/status/2129992661776175355
-- Post: https://x.com/ollama/status/2131443943548260678
 - Post: https://x.com/kepano/status/2130033730664452365
+- Post: https://x.com/ollama/status/2131443943548260678
 - Post: https://x.com/Chaos2Cured/status/2131457753646497845
 
 ### Block's thou benchmark finds every bare harness forgets user boundaries
