@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-23] update | Add Fermion Neutrino-2, Fermion-KV, and Fermion Collider to December 23 board
+
+- Added **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air** (`fermionresearch.com/research/neutrino-2/`, `FermionResearch/Neutrino-2`, `fermionresearch/collider`, `@fermion_ai` & `@yoitsmanan`) to `Models & Research` across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (`Models & Research`, `Inkling`, `Model Quantization`, `Local Hardware`, `Speculative Decoding`, `Inference Optimization`, `Hermes Agent`, `Open-Weight Licensing`, `llama.cpp`, `MLX`)—bringing the December 23 board to 36 authored Topics + Community Slot and flagging the Fermion Community License 1.1 ($1M cap) and closed binary runtime caveats behind the "open sourced" tweet.
+
 ## [2026-12-23] update | Add meetup-day drops (GLM-5.4, Jensen GPU rentals, Anthropic 10x agent shadow company, HF Local LLM Leaderboard, NostrFace, Dory2.0, Loyal Puli NAL, nano-code2video, TerpPilot) to December 23 board
 
 - Expanded **Open model releases** with Z.ai's flagship `GLM-5.4` Loop Transformer (`zai-org/GLM-5.4`, >$1B MaaS security-review clause), NVIDIA's looped `NVIDIA-Nemotron-Labs-Dory2.0-4B`, Loyal AI's 6.9 GB ternary `Loyal Puli 30B` under the viral "No Anthropic License v1.0 (NAL)", and Apache 2.0 `Qwen4-35B-A3B-Thinkingless` (-38% GPQA Diamond reasoning tokens via training-free weight-space edit).

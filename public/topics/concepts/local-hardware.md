@@ -16,7 +16,7 @@ Across 2026 meetups, hardware bottlenecks shaped nearly every [[Local AI]] discu
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray** and **Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier**.
+- [[Sovereign AI Club - December 23, 2026]]: **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, **Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier**, and **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs** and **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**.
 - [[Sovereign AI Club - November 25, 2026]]: **Lastbook packs an offline survival library with local LLM chat**; **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.

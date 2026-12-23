@@ -533,6 +533,26 @@ export const meetups = [
             notes: "Lets builders filter by hardware, inference engine, and VRAM while comparing quants within a single model family.",
             topStory: true,
           },
+          {
+            title: "Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air",
+            description: [
+              "Fermion Research released Neutrino-2, a 26.4B looped Inkling 2 Mini derivative compressed 10.87× down to 4.80 GB (4.84 GB Apple Silicon / 4.80 GB NVIDIA .weights), paired with a 131 MB speculative decoding head and Apache 2.0 Fermion Collider (a local coding agent built on Hermes Agent).",
+              "Fermion reports keeping 98.8% average accuracy across nine benchmarks (86.97% vs 88.01%, though GPQA-Diamond dips to 78.79% vs 85.61%) while sustaining 102.1 tok/s on a fanless 16 GB M5 MacBook Air (and 1,640 tok/s batch-128 on one H100).",
+              "Its new Fermion-KV KV-cache compression claims to fit a full 131K context window in 6.3 GB of RAM (0.85 GB KV cache) vs 24 GB with FP16 cache.",
+              "Read the fine print behind the \"open sourced\" launch tweet: the weights use the Fermion Community License 1.1 (free only under $1M revenue and $1M funding—despite Apache 2.0 upstream weights), and Fermion-KV ships as a closed compiled binary today rather than running in stock llama.cpp or MLX.",
+            ],
+            href: "https://www.fermionresearch.com/research/neutrino-2/",
+            linkPair: [
+              "https://huggingface.co/FermionResearch/Neutrino-2",
+              "https://github.com/fermionresearch/collider",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/fermion_ai/status/2135780975531770224" },
+              { type: "tweet", href: "https://x.com/yoitsmanan/status/2135778834872230226" },
+            ],
+            notes: "Fermion is the same team behind Sept 30's Phonon-2 ASR model. Model card cites 1,640 tok/s on H100 batch 128 (Manan's launch post quotes up to 2,210 tok/s) and 17.3 tok/s CPU-only on M5 Air; speculative head steps aside above 32K context. Fermion says standalone open-source Fermion-KV is coming later.",
+            topStory: true,
+          },
         ],
       },
       {

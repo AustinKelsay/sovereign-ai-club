@@ -218,6 +218,15 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/MiaAI_lab/status/2135758393168003373
 - Post: https://x.com/Morrowmake/status/2135757750877798637
 
+### Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air
+
+- Blog: https://www.fermionresearch.com/research/neutrino-2/
+- Source: https://huggingface.co/FermionResearch/Neutrino-2
+- Source: https://huggingface.co/FermionResearch/Neutrino-2-Draft
+- Repo: https://github.com/fermionresearch/collider
+- Post: https://x.com/fermion_ai/status/2135780975531770224
+- Post: https://x.com/yoitsmanan/status/2135778834872230226
+
 ## Security
 
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh

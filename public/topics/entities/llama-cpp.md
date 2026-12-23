@@ -15,7 +15,7 @@ In late 2026, `llama.cpp` added direct SSD MoE expert streaming (PR `#33698`, me
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **Open model releases**, and **NeuralSplice 1.0 sits above 20+ local inference engines on one port**.
+- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **Open model releases**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Lastbook packs an offline survival library with local LLM chat**.
 - [[Sovereign AI Club - August 26, 2026]]: **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo** and **Flash-Next 125B does 250k context on a 24GB 4090**.
