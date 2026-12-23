@@ -15,7 +15,7 @@ Club boards tracked rapid consolidation and open-weight catch-up across 2026: [[
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control** and **Open model releases**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA's nano-code2video turns coding agents into 3D video studios** and **Open model releases**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 9, 2026]]: **H3 Max powers an endless Interdimensional Cable stream**.
 - [[Sovereign AI Club - June 24, 2026]]: **Midjourney turns image-gen into body hardware**.

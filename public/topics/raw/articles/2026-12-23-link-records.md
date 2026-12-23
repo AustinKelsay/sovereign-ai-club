@@ -98,23 +98,38 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/lis1091fu/status/2132243416314679692
 - Post: https://x.com/RyanLeeMiniMax/status/2131041336115773748
 
-### NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control
+### NVIDIA's nano-code2video turns coding agents into 3D video studios
 
 - Source: https://nanolize.github.io/nanolize-code2video-page/
-- Repo: https://github.com/OnlyTerp/TerpPilot
+- Repo: https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video
+- Post: https://x.com/yukangchen_/status/2134013721521561844
 - Post: https://x.com/Ldataengineer/status/2135405322789425411
-- Post: https://x.com/OnlyTerp/status/2135501295192875446
+- Post: https://x.com/OfekSha/status/2135650128824267155
 
-### OpenAI's Skydive streams your desktop; open clones ship in a day
+### OpenAI's Skydive streams your desktop as cloud agents go proactive
 
 - Blog: https://openai.com/index/meet-skydive/
-- Repo: https://github.com/walidboulanouar/freefall
-- Repo: https://github.com/UllrAI/OpenSkydive
-- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Blog: https://claude.com/changelog/claude-duet-out-of-research-preview
 - Post: https://x.com/OpenAI/status/2132557293476823050
 - Post: https://x.com/DrNassiriAfshar/status/2132612595001786544
+- Post: https://x.com/RealtimeAIAgent/status/2135424477991166232
 - Post: https://x.com/claudeai/status/2131090969177334183
+
+### Open-source Skydive clones flood GitHub within days
+
+- Repo: https://github.com/95percentile/awesome-skydive
+- Repo: https://github.com/walidboulanouar/freefall
+- Repo: https://github.com/UllrAI/OpenSkydive
+- Repo: https://github.com/OnlyTerp/TerpPilot
+- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
+- Source: https://miniskydive.github.io
+- Post: https://x.com/WalidBou07/status/2132636600739778992
+- Post: https://x.com/PranjalAggarw16/status/2135423674891039100
+- Post: https://x.com/OnlyTerp/status/2135501295192875446
+- Post: https://x.com/brady202406/status/2133224909644124229
+- Post: https://x.com/injaneity/status/2135735868585615475
+- Post: https://x.com/tdinh_me/status/2135599139643969705
+- Post: https://x.com/heybackchannel/status/2135748948170051735
 
 ### Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder
 

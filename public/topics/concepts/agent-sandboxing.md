@@ -16,7 +16,7 @@ Across 2026 meetups, sandboxing moved from a niche developer preference to core 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**, **OpenAI's Skydive streams your desktop; open clones ship in a day**, **OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**, **Open-source Skydive clones flood GitHub within days**, **OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF** and **Anthropic's Siren catches Claude stepping out of leaky sandboxes**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**; **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.
