@@ -549,24 +549,6 @@ export const meetups = [
             topStory: true,
           },
           {
-            title: "doubleAI shrinks Qwen4-35B 14× with mechanistic compression",
-            description: [
-              "Using mechanistic intervention, doubleAI compressed a 19M ARC-AGI transformer 62× down to 305K parameters while holding 74.4% accuracy.",
-              "Applied to Qwen4-35B-A3B, its size-compressed build dropped 14× to 4B parameters while staying within 5% on LiveBench and MMLU-Pro.",
-              "Its speed-compressed build hit 22,206 tok/s on one B200, beating FP8, NVFP4, and ternary quants on accuracy-per-watt.",
-              "Only the tiny ARC-AGI repo is public today; the compressed Qwen4-35B weights remain closed and were tuned on its eval benchmarks.",
-            ],
-            href: "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-            linkPair: [
-              "https://github.com/double-ai/arc-agi-cogcore",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/doubleAI/status/2135383835713904928" },
-            ],
-            notes: "Baseline Qwen4-35B-A3B (56.8B stored) scored 75.45% LiveBench / 83.93% MMLU-Pro at 10,692 tok/s; plain KL distillation on ARC-AGI scored only 3.62%. Connects directly to Aktor Lab's weight-xray and Vals's hand-compiled LM.",
-            topStory: true,
-          },
-          {
             title: "Aktor Lab finds 33 GiB of dead zeros in Mistral 5",
             description: [
               "Aktor Lab scanned Mistral's NemoChonk-Flash-422B and found 21.9M dead zero neurons, while Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash stayed spotless.",

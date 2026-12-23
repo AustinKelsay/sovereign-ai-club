@@ -15,7 +15,7 @@ Across 2026 meetups, quantization underpinned nearly every local-deployment mile
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **doubleAI shrinks Qwen4-35B 14× with mechanistic compression**, **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**, and **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**, and **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - October 21, 2026]]: **Specialized engines and recipes run Qwen and DeepSeek at home**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.
 - [[Sovereign AI Club - August 5, 2026]]: **TurboFieldfare runs Gemma 4 26B-A4B in ~2 GB on Apple Silicon**.
