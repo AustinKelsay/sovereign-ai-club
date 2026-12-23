@@ -18,10 +18,24 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Agent Infrastructure
 
-### Anomaly open-sources tear for simulation testing and thermite for bare metal
+### Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling
 
+- Repo: https://github.com/anomalyco/blood
+- Repo: https://github.com/anomalyco/blood-benchmarks
+- Source: https://news.sulat.com/2026/12/23/blood-compiler/
+- Repo: https://github.com/anomalyco/darkline
+- Source: https://anoma.ly/darkline/
+- Source: https://anoma.ly/hex/annotate/
 - Repo: https://github.com/anomalyco/tear
 - Repo: https://github.com/anomalyco/thermite
+- Repo: https://github.com/anomalyco/thorn
+- Repo: https://github.com/anomalyco/bpack
+- Repo: https://github.com/anomalyco/casket
+- Post: https://x.com/kitlangton/status/2135472599459320165
+- Post: https://x.com/thdxr/status/2134550365203030028
+- Post: https://x.com/orhundev/status/2135745298819383689
+- Post: https://x.com/anomalyco/status/2133918292561789087
+- Post: https://x.com/anomalyco/status/2135216913902919959
 - Post: https://x.com/anomalyco/status/2131079724319506701
 - Post: https://x.com/thdxr/status/2132243345980399971
 
