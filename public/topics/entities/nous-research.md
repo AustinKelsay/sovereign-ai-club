@@ -13,7 +13,7 @@ Nous Research is an open AI research collective known for the Hermes model famil
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder**.
+- [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**.
 - [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.
 - [[Sovereign AI Club - July 8, 2026]]: **Hermes Agent gets model panels as a provider** and **Unbroker makes data-broker opt-outs agent-shaped**.

@@ -18,19 +18,35 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Agent Infrastructure
 
-### Anomaly open-sources tear for simulation testing and thermite for bare metal
+### Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling
 
+- Repo: https://github.com/anomalyco/blood
+- Repo: https://github.com/anomalyco/blood-benchmarks
+- Source: https://news.sulat.com/2026/12/23/blood-compiler/
+- Repo: https://github.com/anomalyco/darkline
+- Source: https://anoma.ly/darkline/
+- Source: https://anoma.ly/hex/annotate/
 - Repo: https://github.com/anomalyco/tear
 - Repo: https://github.com/anomalyco/thermite
+- Repo: https://github.com/anomalyco/thorn
+- Repo: https://github.com/anomalyco/bpack
+- Repo: https://github.com/anomalyco/casket
+- Post: https://x.com/kitlangton/status/2135472599459320165
+- Post: https://x.com/thdxr/status/2134550365203030028
+- Post: https://x.com/orhundev/status/2135745298819383689
+- Post: https://x.com/anomalyco/status/2133918292561789087
+- Post: https://x.com/anomalyco/status/2135216913902919959
 - Post: https://x.com/anomalyco/status/2131079724319506701
 - Post: https://x.com/thdxr/status/2132243345980399971
 
-### NVIDIA open-sources NOCA to drive eight sandboxed desktops at once
+### NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward
 
 - Repo: https://github.com/NVIDIA/NOCA
 - Source: https://aistify.com/nvidia-noca-open-source-computer-agent/
+- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Post: https://x.com/rynorhn/status/2133988639646286242
 - Post: https://x.com/somewheresy/status/2135763606830542982
+- Post: https://x.com/PranjalAggarw16/status/2135423674891039100
 
 ### Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps
 
@@ -45,7 +61,15 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin
 
 - Source: https://shrincs.review
+- Dashboard: https://shrincs.review/misalignment/
+- Source: https://shrincs.review/prizes/
+- Source: https://bitcoinnews.com/p/758-bitcoiners-built-an-ai-swarm-to-check-bitcoin-s-quantum-fix-here-s-what-they-found
+- Post: https://x.com/Rob1Ham/status/2134394375325294798
 - Post: https://x.com/Rob1Ham/status/2133014977879347330
+- Post: https://x.com/n1ckler/status/2132872479915782480
+- Post: https://x.com/Rob1Ham/status/2135486248521203740
+- Post: https://x.com/Rob1Ham/status/2135489177298870715
+- Post: https://x.com/TNorth/status/2133925266636365907
 
 ### Agents start building RL environments and fine-tuning specialist models
 
@@ -67,9 +91,10 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Ollama backs Big Tech's context letter while Obsidian's CEO pushes back
 
 - Source: https://interoperable-context.org/en/letter
+- Source: https://interoperable.md
 - Post: https://x.com/ivanhzhao/status/2129992661776175355
-- Post: https://x.com/ollama/status/2131443943548260678
 - Post: https://x.com/kepano/status/2130033730664452365
+- Post: https://x.com/ollama/status/2131443943548260678
 - Post: https://x.com/Chaos2Cured/status/2131457753646497845
 
 ### Block's thou benchmark finds every bare harness forgets user boundaries
@@ -77,16 +102,31 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Paper: https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md
 - Repo: https://github.com/block/thou
 - Post: https://x.com/writesdavid/status/2131502805907067033
+- Post: https://x.com/writesdavid/status/2133255767419470102
+- Post: https://x.com/davidwaring/status/2133351820386865630
+- Post: https://x.com/GrahamOnline/status/2133294632628789527
+- Post: https://x.com/raffi/status/2131079498086928779
+- Post: https://x.com/raffi/status/2131079498439307503
+- Post: https://x.com/Phantomstone2/status/2129598527995363455
+- Post: https://x.com/orevorevo/status/2135048551419855308
+- Post: https://x.com/soheeyang_/status/2127447574193770670
 
 ### Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy
 
 - Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 - Blog: https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har
 - Repo: https://github.com/huggingface/oppi
+- Post: https://x.com/joelniklaus/status/2135404270992371762
+- Post: https://x.com/joelniklaus/status/2133681706318299572
+- Post: https://x.com/TeksEdge/status/2135805137767514359
+- Post: https://x.com/yb2698/status/2133600271565820076
+- Post: https://x.com/lmstudio/status/2133979829326233969
 - Post: https://x.com/jack/status/2135148714008170853
-- Post: https://x.com/AlicanKiraz0/status/2134887257861665157
-- Blog: https://sakana.ai/sakana-code-release/
-- Post: https://x.com/SakanaAILabs/status/2132652765755359386
+- Post: https://x.com/filipbuilds/status/2133980536804929933
+- Post: https://x.com/satyanadella/status/2130105136706167114
+- Post: https://x.com/alphabatcher/status/2129613494102249613
+- Post: https://x.com/Justmepookie/status/2135495568562745616
+- Post: https://x.com/amrutavhad/status/2133439856114069605
 
 ### NostrFace passes 4,000 open archives as torrent hubs unite
 
@@ -126,27 +166,24 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/walidboulanouar/freefall
 - Repo: https://github.com/UllrAI/OpenSkydive
 - Repo: https://github.com/OnlyTerp/TerpPilot
-- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Source: https://miniskydive.github.io
 - Post: https://x.com/WalidBou07/status/2132636600739778992
 - Post: https://x.com/sahilmdkr/status/2133971746285863237
-- Post: https://x.com/PranjalAggarw16/status/2135423674891039100
 - Post: https://x.com/OnlyTerp/status/2135501295192875446
 - Post: https://x.com/brady202406/status/2133224909644124229
 - Post: https://x.com/injaneity/status/2135735868585615475
 - Post: https://x.com/tdinh_me/status/2135599139643969705
 - Post: https://x.com/heybackchannel/status/2135748948170051735
 
-### Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder
+### Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder
 
+- Release: https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0
 - Source: https://hermesagent.com/mobile
 - Repo: https://github.com/NousResearch/proof-finder
+- Repo: https://github.com/NousResearch/math-and-science
+- Source: https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide
+- Post: https://x.com/NousResearch/status/2135839714569867529
 - Post: https://x.com/NousResearch/status/2133997777839604022
-
-### Sui launches x402 agent spending vaults on Mainnet beta
-
-- Blog: https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta
-- Post: https://x.com/ChunforL/status/2133788590819917884
 
 ### Pure-Rust imsg reimplements the full iMessage protocol with local agents
 
@@ -180,6 +217,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Google/status/2133291707957416059
 - Post: https://x.com/thinkymachines/status/2133669793781997993
 - Post: https://x.com/OpenAI/status/2133960979360985268
+- Post: https://x.com/MistralAI/status/2135110060615356871
+- Source: https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html
+- Post: https://x.com/ArtificialAnlys/status/2135801064142385334
+- Source: https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds
+- Post: https://x.com/TencentHunyuan/status/2135300770920833390
+- Post: https://x.com/ollama/status/2135507874205839532
+- Post: https://x.com/ArtificialAnlys/status/2133567675209040031
 
 ### Open model releases
 
@@ -250,6 +294,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/lucky25muse/status/2134619616299409731
 - Source: https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
 - Post: https://x.com/ideogram_ai/status/2130708995627507861
+- Source: https://huggingface.co/Zyphra/ZONOS3-Small
+- Post: https://x.com/ZyphraAI/status/2135482871704134108
+- Post: https://x.com/NVIDIAAI/status/2135487821628752302
 - Source: https://huggingface.co/baselabs/nibbling
 - Post: https://x.com/ali_taha/status/2132960817343578146
 - Post: https://x.com/baselabs/status/2132951518064378317
@@ -282,14 +329,6 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/JamesTervit/status/2135269527709782065
 - Post: https://x.com/bobm67/status/2135012566573166806
 - Post: https://x.com/CerebralCoding_/status/2134919969921991090
-
-### Auditors poke huge holes in "Semantic Gravity Fields" 19 MB context claim
-
-- Paper: https://arxiv.org/abs/2612.17084
-- Post: https://x.com/swarogan/status/2132071710950085093
-- Post: https://x.com/ekryski/status/2133103358936498465
-- Post: https://x.com/themuscleai/status/2132534061906153807
-- Post: https://x.com/teortaxesTex/status/2132430108723933676
 
 ### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
 
@@ -365,9 +404,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air
 
 - Blog: https://www.fermionresearch.com/research/neutrino-2/
+- Source: https://www.fermionresearch.com/models/neutrino-2/
+- Blog: https://www.fermionresearch.com/research/the-neutrino-engine/
 - Source: https://huggingface.co/FermionResearch/Neutrino-2
 - Source: https://huggingface.co/FermionResearch/Neutrino-2-Draft
+- Source: https://pypi.org/project/fermion-research/
 - Repo: https://github.com/fermionresearch/collider
+- Blog: https://thinkingmachines.ai/news/inkling-2-mini/
+- Blog: https://femto.ai/blog/inkling-mini-1p1
 - Post: https://x.com/fermion_ai/status/2135780975531770224
 - Post: https://x.com/yoitsmanan/status/2135778834872230226
 
@@ -584,12 +628,20 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ChiefScientist/status/2134932279415968137
 - Post: https://x.com/beffjezos/status/2134883731160621216
 
+### Sam Altman calls for a federal AI agency to cap how smart AI can get
+
+- Source: https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/
+- Source: https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies
+- Source: https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- Post: https://x.com/sama/status/2135841878721589325
+- Post: https://x.com/dummerspast39/status/2135847966963364036
+- Post: https://x.com/mehdirhasan/status/2135850136374747546
+
 ### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
 
 - Source: https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm
 - Source: https://openintelligence.foundation/protect-open-models/
 - Source: https://openrouter.ai/state-of-ai/2026
-- Source: https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
 - Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
 - Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
@@ -601,6 +653,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/OSAIDefense/status/2133304853644386344
 - Post: https://x.com/Jhaddix/status/2133333874058965279
 - Post: https://x.com/SenatorBanks/status/2132501949731746274
+
+### Open-source AI backers organize for a Washington fight on February 2
+
+- Source: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+- Source: https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/
+- Post: https://x.com/ashleyrgold/status/2135763751572025513
+- Post: https://x.com/ClementDelangue/status/2135785968208646555
+- Post: https://x.com/Conner_Brown/status/2135845232151609349
 
 ### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research
 

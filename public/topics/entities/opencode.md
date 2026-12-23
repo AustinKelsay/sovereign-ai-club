@@ -14,7 +14,7 @@ OpenCode is the coding-agent harness from the Anomaly team. On October 17, 2026 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Anomaly open-sources tear for simulation testing and thermite for bare metal**, **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **Milvus's own CI bot pushes an AI credential stealer to PyPI**, **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**, and **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**.
+- [[Sovereign AI Club - December 23, 2026]]: **Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling**, **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **Milvus's own CI bot pushes an AI credential stealer to PyPI**, **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**, and **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab** and **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen** and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 - [[Sovereign AI Club - October 21, 2026]]: **OpenCode distillation attack**.
