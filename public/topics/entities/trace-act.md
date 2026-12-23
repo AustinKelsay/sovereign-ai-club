@@ -15,7 +15,7 @@ Under the introduced bill text, covered model downloaders must provide name, cou
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**.
+- [[Sovereign AI Club - December 23, 2026]]: **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC** and **Open-source AI backers organize for a Washington fight on February 2**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**.
 
 ## Related

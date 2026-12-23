@@ -635,12 +635,20 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ChiefScientist/status/2134932279415968137
 - Post: https://x.com/beffjezos/status/2134883731160621216
 
+### Sam Altman calls for a federal AI agency to cap how smart AI can get
+
+- Source: https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/
+- Source: https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies
+- Source: https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/
+- Post: https://x.com/sama/status/2135841878721589325
+- Post: https://x.com/dummerspast39/status/2135847966963364036
+- Post: https://x.com/mehdirhasan/status/2135850136374747546
+
 ### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
 
 - Source: https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm
 - Source: https://openintelligence.foundation/protect-open-models/
 - Source: https://openrouter.ai/state-of-ai/2026
-- Source: https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
 - Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
 - Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
@@ -652,6 +660,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/OSAIDefense/status/2133304853644386344
 - Post: https://x.com/Jhaddix/status/2133333874058965279
 - Post: https://x.com/SenatorBanks/status/2132501949731746274
+
+### Open-source AI backers organize for a Washington fight on February 2
+
+- Source: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+- Source: https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/
+- Post: https://x.com/ashleyrgold/status/2135763751572025513
+- Post: https://x.com/ClementDelangue/status/2135785968208646555
+- Post: https://x.com/Conner_Brown/status/2135845232151609349
 
 ### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research
 

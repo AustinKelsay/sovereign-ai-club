@@ -1195,9 +1195,31 @@ export const meetups = [
             topStory: true,
           },
           {
+            title: "Sam Altman calls for a federal AI agency to cap how smart AI can get",
+            description: [
+              "One day after the White House Super Intelligence Force directed agencies to police AI under existing laws, OpenAI CEO Sam Altman called on December 23 for a new federal AI regulator with a dual mandate over catastrophic risk and access.",
+              "His 5-point plan would regulate \"exclusively the handful of companies\" at the frontier, require federal lab inspections and safety cases before crossing capability thresholds, and eventually cap how smart AI can be relative to humans.",
+              "Altman also pushed a single federal framework over state-by-state laws and claimed OpenAI has \"substantially slowed\" its own capability growth for safety, without offering metrics, dates, or an independent audit.",
+              "Critics immediately called it textbook regulatory capture: locking in a federal cartel for top labs and preempting state AG lawsuits while defense and enterprise tiers keep the frontier weights.",
+            ],
+            href: "https://x.com/sama/status/2135841878721589325",
+            linkPair: [
+              "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+              "https://thenextweb.com/news/trump-ai-task-force-memo-existing-laws-agencies",
+              "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/sama/status/2135841878721589325" },
+              { type: "tweet", href: "https://x.com/dummerspast39/status/2135847966963364036" },
+              { type: "tweet", href: "https://x.com/mehdirhasan/status/2135850136374747546" },
+            ],
+            notes: "Posted at 2:56 PM CT today (Dec 23), 24 hours after the White House Super Intelligence Force's 18-page memo told federal agencies to rely on existing law rather than new frontier rules. Altman's point 3 proposes intelligence caps relative to human capability that rise over time, while point 5 pitches U.S.-led international superintelligence standards.",
+            topStory: true,
+          },
+          {
             title: "Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC",
             description: [
-              "Follow-up to December 9's TRACE Act (H.R. 11301): Jeff Dean, Andrew Ng, Clem Delangue, and Eric S. Raymond joined a First Amendment pushback as Hugging Face, Mozilla, and the Finney Foundation organize a D.C. coalition.",
+              "Follow-up to December 9's TRACE Act (H.R. 11301): Jeff Dean, Andrew Ng, Clem Delangue, and Eric S. Raymond joined a First Amendment pushback alongside @kaepora and Anomaly's warning video.",
               "OpenRouter's 2026 report shows 78% of late-November tokens were open-weight, and H.R. 11301 sweeps in U.S. fine-tunes, merges, and quants derived from covered foreign weights, even over CLI.",
               "Contrary to viral \"passport to download\" claims, downloaders submit name, contact, payment info, and IP logs while government ID applies only to individual uploaders.",
               "As of December 23, H.R. 11301 still has zero new cosponsors and no committee markup before Congress adjourns, while Senators Banks and Kim's Frontier Model Visibility Act explicitly protects open-weight releases.",
@@ -1206,7 +1228,6 @@ export const meetups = [
             linkPair: [
               "https://openintelligence.foundation/protect-open-models/",
               "https://openrouter.ai/state-of-ai/2026",
-              "https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/",
               "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
               "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
               "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf",
@@ -1221,7 +1242,27 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Jhaddix/status/2133333874058965279" },
               { type: "tweet", href: "https://x.com/SenatorBanks/status/2132501949731746274" },
             ],
-            notes: "119th Congress adjourns early Jan 2027, so H.R. 11301 (still only Gottheimer + Moolenaar) needs reintroduction unless attached late; Finney Foundation (ex-Bitcoin Policy Institute), DeFi Education Fund, HF, and Mozilla are organizing for the 120th Congress. H.R. 11301 carries $10K user / $50K platform fines; OpenRouter puts DeepSeek at 30.6% in October. Skip viral Virginia \"$1M daily fines\" misreads (CSAM section).",
+            notes: "119th Congress adjourns early Jan 2027, so H.R. 11301 (still only Gottheimer + Moolenaar) needs reintroduction unless attached late. H.R. 11301 carries $10K user / $50K platform fines; OpenRouter puts DeepSeek at 30.6% in October. Skip viral Virginia \"$1M daily fines\" misreads (CSAM section).",
+            topStory: true,
+          },
+          {
+            title: "Open-source AI backers organize for a Washington fight on February 2",
+            description: [
+              "Ahead of the 120th Congress convening in January, Semafor reported open-source AI and digital-freedom groups are uniting in Washington to counter OpenAI and Anthropic lobbying and defeat bills like the TRACE Act (H.R. 11301).",
+              "Finney Foundation Executive Director Conner Brown (formerly the Bitcoin Policy Institute) opened a coordination Slack and called builders to Washington on February 2 alongside Hugging Face CEO Clément Delangue's DC Open-Source AI Day.",
+              "The coalition unites Hugging Face, Mozilla, the DeFi Education Fund (hosting a mid-January Congressional staff AI/cyber summit), and the Open Intelligence Foundation while NVIDIA's Jensen Huang faces smuggling scrutiny and Sen. Warren targets Hugging Face's NVIDIA sale.",
+              "Paired with Altman's federal-agency pitch hours later, February 2 kicks off 2027's defining policy fight over whether open weights stay permissionless.",
+            ],
+            href: "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+            linkPair: [
+              "https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/ashleyrgold/status/2135763751572025513" },
+              { type: "tweet", href: "https://x.com/ClementDelangue/status/2135785968208646555" },
+              { type: "tweet", href: "https://x.com/Conner_Brown/status/2135845232151609349" },
+            ],
+            notes: "Big Bitcoin Park connection: Conner Brown leads the Finney Foundation (formerly the Bitcoin Policy Institute), teaming with Hugging Face's @ClementDelangue, @IreneSolaiman, and @IJ_Reynolds for Feb 2's DC Open-Source AI Day plus outreach to free-speech groups.",
             topStory: true,
           },
           {
