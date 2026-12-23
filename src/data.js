@@ -344,6 +344,22 @@ export const meetups = [
             notes: "Launches with a 50+ API catalog over HTTP 402; sharp room contrast to earlier club demos on 402 Index, OpenAgents paying training runs in sats, and Hermes wallets.",
           },
           {
+            title: "Pure-Rust imsg reimplements the full iMessage protocol with local agents",
+            description: [
+              "Rasty Turek (@synopsi) released imsg, a pure-Rust clean-room reimplementation of the full Apple iMessage stack built over 1,000+ hours using local agents.",
+              "With no Apple binaries or emulators, it covers PQ3 encryption, Anisette, 2FA, APNs, attachments, CloudKit sync, and a 14-chapter protocol cookbook.",
+              "One step still needs Apple hardware every ~90 days: Secure Enclave BAA signing during registration via a spare jailbroken iPhone or temporary SIP toggle.",
+              "Joining Loyal Puli's viral trend, imsg ships under a non-OSI \"MIT + NO CLAUDE\" license barring Anthropic and Claude crawlers from using the repo.",
+            ],
+            href: "https://github.com/ehmo/imsg",
+            embeds: [
+              { type: "tweet", href: "https://x.com/synopsi/status/2135797463474913495" },
+              { type: "tweet", href: "https://x.com/synopsi/status/2134398198768939421" },
+            ],
+            notes: "Registers as an independent device on your Apple ID without touching Messages.app, so Linux or BSD agents can run imsg daily once ids_cert.der is issued. README recommends testing on a spare Apple ID over a residential IP; pull requests are closed (issues only).",
+            topStory: true,
+          },
+          {
             title: "Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps",
             description: [
               "Follow-up to November 25's Lastbook: Farbood open-sourced MIT-licensed VioletOS on the formally verified seL4 microkernel with Rust drivers and a $99 handset pitch.",

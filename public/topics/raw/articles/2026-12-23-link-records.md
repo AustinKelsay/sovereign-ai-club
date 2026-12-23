@@ -142,6 +142,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta
 - Post: https://x.com/ChunforL/status/2133788590819917884
 
+### Pure-Rust imsg reimplements the full iMessage protocol with local agents
+
+- Repo: https://github.com/ehmo/imsg
+- Post: https://x.com/synopsi/status/2135797463474913495
+- Post: https://x.com/synopsi/status/2134398198768939421
+
 ## Models & Research
 
 ### Closed model releases
