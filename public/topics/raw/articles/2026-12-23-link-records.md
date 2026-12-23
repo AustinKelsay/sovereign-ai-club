@@ -28,7 +28,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### NVIDIA open-sources NOCA to drive eight sandboxed desktops at once
 
 - Repo: https://github.com/NVIDIA/NOCA
+- Source: https://aistify.com/nvidia-noca-open-source-computer-agent/
 - Post: https://x.com/rynorhn/status/2133988639646286242
+- Post: https://x.com/somewheresy/status/2135763606830542982
 
 ### Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps
 
@@ -55,6 +57,8 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Paper: https://arxiv.org/abs/2612.25603
 - Post: https://x.com/adithya_s_k/status/2130312694465237432
 - Post: https://x.com/adithya_s_k/status/2130691571595309143
+- Post: https://x.com/rohit4verse/status/2135407151493644732
+- Post: https://x.com/teknopawn/status/2134735294545248301
 - Post: https://x.com/thinkymachines/status/2134054258844795086
 - Post: https://x.com/ArtificialAnlys/status/2134054207741387171
 - Post: https://x.com/ZitongYang0/status/2134079674112454862
@@ -91,6 +95,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://openface.co
 - Repo: https://github.com/openface-ai/openface
 - Post: https://x.com/derekmross/status/2135741105383571816
+- Post: https://x.com/nostrface/status/2133946787341938918
 - Post: https://x.com/thepirateface/status/2133599520869286294
 - Post: https://x.com/openface_ai/status/2131105029839003772
 - Post: https://x.com/openface_ai/status/2134287331255603558
@@ -124,6 +129,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Source: https://miniskydive.github.io
 - Post: https://x.com/WalidBou07/status/2132636600739778992
+- Post: https://x.com/sahilmdkr/status/2133971746285863237
 - Post: https://x.com/PranjalAggarw16/status/2135423674891039100
 - Post: https://x.com/OnlyTerp/status/2135501295192875446
 - Post: https://x.com/brady202406/status/2133224909644124229
@@ -145,6 +151,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Pure-Rust imsg reimplements the full iMessage protocol with local agents
 
 - Repo: https://github.com/ehmo/imsg
+- Source: https://fosspost.org/insights/mitnc-license-passes-11700-github-stars-as-more-than-800-repositories-adopt-it-in-a-day/
 - Post: https://x.com/synopsi/status/2135797463474913495
 - Post: https://x.com/synopsi/status/2134398198768939421
 
@@ -185,6 +192,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16
 - Source: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
 - Paper: https://arxiv.org/abs/2512.13607
+- Source: https://www.techtimes.com/articles/332337/20261208/neurips-2026-best-paper-report-nvidia-14b-model-beats-its-671b-teacher-5-14-benchmarks.htm
+- Post: https://x.com/_weiping/status/2134074016571027905
+- Post: https://x.com/_weiping/status/2129849449077956983
+- Post: https://x.com/wbx_life/status/2134081711189475407
+- Post: https://x.com/anuragranj/status/2135208785144922340
+- Post: https://x.com/Kr4cKHe4D/status/2135711667183124539
 - Source: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B
 - Post: https://x.com/ben_burtenshaw/status/2133593698151923881
 - Blog: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
@@ -260,9 +273,15 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### NeuralSplice 1.0 sits above 20+ local inference engines on one port
 
 - Repo: https://github.com/joshuaswarren/neuralsplice
+- Blog: https://joshuawarren.com/blog/neuralsplice-1-0-deep-dive/
+- Source: https://raw.githubusercontent.com/joshuaswarren/neuralsplice/main/docs/BENCHMARKS.md
+- Source: https://digialps.com/neuralsplice-windows-speedup-claims/
 - Post: https://x.com/JoshuaSWarren/status/2134722922992353757
 - Post: https://x.com/lasse_ai/status/2134973153218584740
+- Post: https://x.com/JamesTervit/status/2135267313717035137
+- Post: https://x.com/JamesTervit/status/2135269527709782065
 - Post: https://x.com/bobm67/status/2135012566573166806
+- Post: https://x.com/CerebralCoding_/status/2134919969921991090
 
 ### Auditors poke huge holes in "Semantic Gravity Fields" 19 MB context claim
 
@@ -275,12 +294,16 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
 
 - Source: https://github.com/openai/math/pull/10
+- Source: https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/
 - Source: https://github.com/openai/math/blob/main/lean/docs/386.md
 - Repo: https://github.com/openai/math
 - Source: https://math.mit.edu/~drew/openai-bsd/
 - Source: https://math.mit.edu/~drew/beal/
+- Source: https://cantbanmath.org/updates/openai-bsd-rank-lean-checks/
+- Source: https://www.neoteo.com/en/sutherland-reports-lean-checks-passed-for-openais-weak-bsd-result
 - Post: https://x.com/sama/status/2134459705598894566
 - Post: https://x.com/askalphaxiv/status/2134455631591706738
+- Post: https://x.com/Jack______M/status/2135723820812280063
 
 ### Weight-space programming scales to 100M Loch Ericht as audits and tools catch up
 
@@ -300,14 +323,29 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint
 
 - Paper: https://arxiv.org/abs/2612.34081
+- Paper: https://arxiv.org/html/2612.34081
 - Blog: https://ar-forum.github.io/catalyzed-finetuning-web/
 - Repo: https://github.com/ChenWu98/catalyzed-finetuning
 - Post: https://x.com/ChenHenryWu/status/2135377735534936342
+- Post: https://x.com/OmarKamali/status/2135502742869471419
 
 ### Maarten Grootendorst breaks down Looped Transformers in 30+ visuals
 
 - Blog: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-diffusiongemma
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4-12b
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-llm-agents
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization
+- Source: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state
+- Source: https://newsletter.maartengrootendorst.com/p/which-quantization-method-is-right
 - Post: https://x.com/MaartenGr/status/2135402043799924945
+- Post: https://x.com/kalyan_kpl/status/2135561812800344577
+- Post: https://x.com/Zen_with_AI/status/2135620959080268134
 
 ### Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants
 
@@ -345,17 +383,26 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 - Blog: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 - Source: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
+- Blog: https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/
+- Blog: https://www.marcpope.com/blog/a-fake-vercel-skill-hit-number-one-on-skills-sh-with-67-300-installs-nobody-made
+- Blog: https://www.arnica.io/blog/leaderboardcoup-affected-sources-fixes-and-where-to-look-first
 - Blog: https://bloom.security/blog/skill-rotsquatting
 - Repo: https://github.com/NVIDIA/SkillSpector
 - Post: https://x.com/0xROAS/status/2135363642388594768
+- Post: https://x.com/JFrogSecurity/status/2135318740845597087
+- Post: https://x.com/Akintola_steve/status/2135791318727045243
 - Post: https://x.com/bobopig57/status/2135088341729378508
 - Post: https://x.com/ItakGol/status/2133917179951104125
+- Post: https://x.com/vsachar/status/2135056236278432005
 
 ### Cloudflare sees 3,000% spike in incident calls as agents hunt staging sites
 
 - Blog: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
+- Source: https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
 - Post: https://x.com/alexlmiller/status/2135441787888291903
 - Post: https://x.com/Cloudflare/status/2135438290358501488
+- Post: https://x.com/Killa_RunaX/status/2135490330329858137
+- Post: https://x.com/tldrforIT/status/2135710181426094496
 
 ### Hacking agents hit Ivanti and the DOJ while Tracebit baits them with NetHack
 
@@ -398,9 +445,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 - Blog: https://openai.com/index/dynamic-weird-machine-programming/
 - Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- Blog: https://www.hacktron.ai/blog/gemini-titanium
+- Source: https://sysnote.net/news/openai-s-gpt-6-cyber-steered-a-live-exploit-for-nginx-cve-2026-123007-its-baseli
 - Post: https://x.com/OpenAI/status/2132963443158511930
 - Post: https://x.com/gdb/status/2132974166089359449
 - Post: https://x.com/GoogleDeepMind/status/2133231054593167371
+- Post: https://x.com/GeneralAnalysis/status/2135120348278604255
+- Post: https://x.com/oegerikus/status/2118924882423755019
 
 ### GPT-6.3 Astra sparks a physical side-channel opsec wave across paper, audio, and video
 
@@ -425,18 +476,30 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Dashboard: https://openhack.com/benchmarks
 - Post: https://x.com/ananayarora/status/2133927762674991267
 - Post: https://x.com/openhack/status/2133924673519800465
+- Post: https://x.com/matal444/status/2135674610477912532
+- Post: https://x.com/0xjackkk/status/2134001874340876720
 
 ### NVIDIA's garak v0.18 LLM vulnerability scanner goes viral
 
 - Repo: https://github.com/NVIDIA/garak
+- Release: https://github.com/NVIDIA/garak/releases/tag/v0.18.0
 - Post: https://x.com/itsawful911/status/2134614975167754567
+- Post: https://x.com/Motion_Viz/status/2135325726417014784
+- Post: https://x.com/EthanLinAI/status/2134654979004891319
+- Post: https://x.com/lucasfutures1/status/2121958899045781994
 
-### Patch list: 44 CISA KEVs hit ServiceNow AI, Vite, Next.js, and Cisco
+### Patch list: 48 CISA KEVs hit ServiceNow AI, Vite, Node.js, and Movable Type
 
 - Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Source: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
 - Source: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- Source: https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/
 - Blog: https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity
+- Source: https://www.tuskira.ai/advisories/cve-2026-140097
 - Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+- Post: https://x.com/DFIR_Radar/status/2135722897524109537
+- Post: https://x.com/vowill/status/2133056423731040586
+- Post: https://x.com/iamjackhamm/status/2135816483917935082
 
 ## Big Tech Moves
 
@@ -492,7 +555,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://www.anthropic.com/institute/scaling-agents
 - Blog: https://alignment.anthropic.com/reports/active-concealment-of-information/
 - Blog: https://openai.com/index/human-oversight-of-ai-research/
+- Source: https://www.bbc.co.uk/news/articles/cq622mjrxxrdo
+- Post: https://x.com/METR_Evals/status/2135502813807694075
+- Post: https://x.com/METR_Evals/status/2135502836670833090
+- Post: https://x.com/METR_Evals/status/2135502859437482087
 - Post: https://x.com/saprmarks/status/2135505059924656192
+- Post: https://x.com/bshlgrs/status/2135583281110499473
 - Post: https://x.com/AnthropicAI/status/2132995845255803075
 - Post: https://x.com/OpenAI/status/2134016302587035725
 
@@ -503,11 +571,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://www.anthropic.com/news/risk-report-updates
 - Repo: https://github.com/anthropics/rattle
 - Source: https://macintog.github.io/rattle-ml-audit/
+- Source: https://rattle.fast/ml-audit
 - Repo: https://github.com/0xSero/anthropic-gdpr-toolkit
+- Source: https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus
 - Post: https://x.com/AnthropicAI/status/2131186019987063040
+- Post: https://x.com/ArthurConmy/status/2135204562881642907
+- Post: https://x.com/SkyLi0n/status/2135785982180151395
+- Post: https://x.com/0xBakeer/status/2135723849992069541
 - Post: https://x.com/askalphaxiv/status/2134127849896558614
 - Post: https://x.com/o_lacombe/status/2134754804689768770
 - Post: https://x.com/macintogdev/status/2134722652149358923
+- Post: https://x.com/ChiefScientist/status/2134932279415968137
 - Post: https://x.com/beffjezos/status/2134883731160621216
 
 ### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
@@ -531,5 +605,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research
 
 - Blog: https://mistral.ai/news/mistral-discovery/
+- Blog: https://kingy.ai/blog/mistral-discovery/
+- Source: https://x.com/rasbt/article/2133918364170965102
 - Source: https://www.anthropic.com/conjectures
 - Post: https://x.com/MistralAI/status/2135411818650534072
+- Post: https://x.com/sophiamyang/status/2133644496394993925
+- Post: https://x.com/sysxplore/status/2135806421451018247

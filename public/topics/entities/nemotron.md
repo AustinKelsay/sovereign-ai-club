@@ -15,7 +15,7 @@ On December 17, 2026, NVIDIA's Nemotron Coalition co-pretrained [[Mistral]]'s 1M
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - November 25, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.

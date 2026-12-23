@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-23] update | Enrich 19 December 23 topics with Grokbot Message 2 receipts, Maarten Grootendorst visual guide archive, and 48 CISA KEVs
+
+- Added **More Visual Guides by Maarten Grootendorst** (all 11 live-verified illustrated guides as a dedicated `article` link card in `src/data.js` and labeled source catalog in `2026-12-23.md`).
+- Updated **Patch list** from 44 to **48 CISA KEVs** (adding Dec 23's Quantum CatDV `CVE-2026-156442`/`156441` and Six Apart Movable Type `CVE-2026-125615`/`144980`), ServiceNow AI `CVE-2026-138442` Dec 25 deadline, patched Vite versions (`8.3.7`/`8.2.5`/`8.1.7`/`7.3.8`/`6.4.6`), and Node.js `26.15.1` (`CVE-2026-143945`).
+- Enriched **NeuralSplice 1.0**, **Open model releases** (`Cascade-3-30B-A3B` / NeurIPS Best Paper threads + lossless DFlash2 drafter), **OpenAI BSD Lean proof** (*Quanta* 896 pages / ~2.1M Lean lines), **Catalyzed Finetuning**, **LeaderboardCoup** (Snyk's Critical-vs-Safe contradiction + 67.3K spoofed installs), **Cloudflare 3,000% spike** (nation-state actors), **GPT-6 Cyber & Gemini Titanium** (Hacktron sprint + ExploitBench PLUS + `sysnote` audit), **OpenHack**, **NVIDIA garak v0.18** (Metasploit surge + report SQLi fix), **Anthropic 43K internal agents & METR** (861 staged attacks / 15% caught / 0 human flags), **Anthropic Opus 5.6 pretraining block & Rattle** (`@PyTorch`/MathArena collateral refusals + `rattle.fast` source rebuttal), **Mistral Discovery** (`kingy.ai` IMO 2026 recall & credit-exhaustion audit), plus Tier 3 additions (`OpenDive`, `MOCA`, `autofa`, `Bit Face` Packing Standard v1.1 invite, and `MITNC-1.0` 12.1K-star wave).
+
 ## [2026-12-23] garden | Deep wiki gardening pass: 7 new recurring entity pages, prose compilation, and Presentation Mode spine enrichment
 
 - Created and indexed seven high-recurrence entity pages (bringing `index.md` from 263 to 270 pages) with historical `Mentioned In` backfills and `## Related` cross-links: [[Thinking Machines]] (5 meetups), [[Prime Intellect]] (3 meetups), [[Baseten]] (4 meetups), [[Fermion Research]] (2 meetups), [[Vals AI]] (2 meetups), [[ARTEX]] (2 meetups), and [[TRACE Act]] (2 meetups).
