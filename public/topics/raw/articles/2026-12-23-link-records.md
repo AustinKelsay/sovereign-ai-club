@@ -216,6 +216,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Google/status/2133291707957416059
 - Post: https://x.com/thinkymachines/status/2133669793781997993
 - Post: https://x.com/OpenAI/status/2133960979360985268
+- Post: https://x.com/MistralAI/status/2135110060615356871
+- Source: https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html
+- Post: https://x.com/ArtificialAnlys/status/2135801064142385334
+- Source: https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds
+- Post: https://x.com/TencentHunyuan/status/2135300770920833390
+- Post: https://x.com/ollama/status/2135507874205839532
+- Post: https://x.com/ArtificialAnlys/status/2133567675209040031
 
 ### Open model releases
 
@@ -286,6 +293,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/lucky25muse/status/2134619616299409731
 - Source: https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
 - Post: https://x.com/ideogram_ai/status/2130708995627507861
+- Source: https://huggingface.co/Zyphra/ZONOS3-Small
+- Post: https://x.com/ZyphraAI/status/2135482871704134108
+- Post: https://x.com/NVIDIAAI/status/2135487821628752302
 - Source: https://huggingface.co/baselabs/nibbling
 - Post: https://x.com/ali_taha/status/2132960817343578146
 - Post: https://x.com/baselabs/status/2132951518064378317
