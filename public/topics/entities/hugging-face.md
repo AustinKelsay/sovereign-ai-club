@@ -16,7 +16,7 @@ In December 2026, Hugging Face's `harness-hub` open-sourced RL LoRA adapters for
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy**, **Open model releases**, and **Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier**.
+- [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **Open model releases**, and **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Pirate Face ships a CLI to torrent open models**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, and **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**.
 - [[Sovereign AI Club - October 21, 2026]]: **Hugging Face trains open models inside Claude Code and Codex**.

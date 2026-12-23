@@ -15,7 +15,7 @@ On November 25, 2026, Sovereign AI Club covered the FBI's warning on ARTEX along
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Storm-3429 & ARTEX hit Ivanti ITSM cloud and a DOJ alert system—as Tracebit slows hacking agents with NetHack** and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **Hacking agents hit Ivanti and the DOJ while Tracebit baits them with NetHack** and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **FBI warns on ARTEX while defenders build AI decoy mazes**.
 
 ## Related

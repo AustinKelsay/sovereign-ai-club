@@ -14,7 +14,7 @@ Ollama is a local-model runtime and distribution surface that keeps showing up w
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**, **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**, **NostrFace passes 3,000 uncensorable open models but still needs seeders**, **OpenAI's Skydive streams your desktop; open clones ship in a day**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - July 8, 2026]]: **Should chat route local by default?**.

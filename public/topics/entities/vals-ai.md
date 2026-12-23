@@ -15,7 +15,7 @@ In November 2026, Vals AI launched a public ledger documenting real-world benchm
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back**.
+- [[Sovereign AI Club - December 23, 2026]]: **200 agents hand-compile a 100M language model without gradients**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.
 
 ## Related

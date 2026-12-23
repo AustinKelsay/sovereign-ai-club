@@ -13,7 +13,7 @@ Speculative decoding is a recurring Sovereign AI Club concept for accelerating L
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
+- [[Sovereign AI Club - December 23, 2026]]: **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.
 - [[Sovereign AI Club - August 26, 2026]]: **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**.
 - [[Sovereign AI Club - July 8, 2026]]: **Open model releases**.

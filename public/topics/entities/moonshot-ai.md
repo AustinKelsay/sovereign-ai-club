@@ -13,7 +13,7 @@ Moonshot AI is a recurring Sovereign AI Club entity for [[Kimi]] model releases,
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Closed model releases** and **Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs**.
+- [[Sovereign AI Club - December 23, 2026]]: **Closed model releases** and **Four state AGs sue to block frontier training and name open labs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 30, 2026]]: **Anthropic says DeepSeek and Kimi quietly served Claude**.
 - [[Sovereign AI Club - August 5, 2026]]: **Bitcoin red team runs on Kimi K3 while OpenAI sits out** and **AirLLM streams giant MoEs onto hobbyist VRAM**.

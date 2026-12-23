@@ -16,7 +16,7 @@ In December 2026, Block's `thou` project published a 9,232-trial Sovereignty Ben
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter** and **Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy**.
+- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter** and **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**.
 - [[Sovereign AI Club - August 26, 2026]]: **Berd sits above goose, Claude Code, and Codex**.
 - [[Sovereign AI Club - July 22, 2026]]: **Buzz puts humans and agents on one signed event log**.
 - [[Sovereign AI Club - April 15, 2026]]: **mesh-llm pools compute for open models**.

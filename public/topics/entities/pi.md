@@ -15,7 +15,7 @@ On December 17, 2026, [[Hugging Face]] released `Oppi` (`huggingface/oppi`), a 4
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy**.
+- [[Sovereign AI Club - December 23, 2026]]: **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 

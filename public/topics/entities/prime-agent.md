@@ -15,7 +15,7 @@ On December 18, 2026, [[Prime Intellect]] released MIT-licensed `INTELLECT-4`, a
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days**.
 - [[Sovereign AI Club - October 21, 2026]]: **Agent swarms: Prime Agent's Rust port and GPT-Rosalind's brain atlas**.
 
 - [[Sovereign AI Club - August 5, 2026]]: **Prime Agent is an open RLM coding harness that can rewrite itself**.

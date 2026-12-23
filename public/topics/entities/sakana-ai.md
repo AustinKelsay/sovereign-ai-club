@@ -13,7 +13,7 @@ Sakana AI is a Japanese AI research company whose Fugu product frames learned mu
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy**.
+- [[Sovereign AI Club - December 23, 2026]]: **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**.
 - [[Sovereign AI Club - September 30, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - June 24, 2026]]: **One API, many models becomes the frontier wrapper**.
 

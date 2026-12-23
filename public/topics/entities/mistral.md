@@ -22,7 +22,7 @@ On December 22, 2026, Mistral launched Mistral Discovery—an open-science resea
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Closed model releases**.

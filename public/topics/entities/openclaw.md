@@ -15,7 +15,7 @@ OpenClaw Enterprise was announced September 29, 2026 as an MIT-licensed control 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **PyMilvus 3.0.6 PyPI compromise: official Milvus CI bot ships an AI-tool credential stealer**.
+- [[Sovereign AI Club - December 23, 2026]]: **Milvus's own CI bot pushes an AI credential stealer to PyPI**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - September 30, 2026]]: **OpenClaw Enterprise puts persistent agents on your own infrastructure**.
 - [[Sovereign AI Club - May 27, 2026]]: **Grok API gets X Premium OAuth integration**.

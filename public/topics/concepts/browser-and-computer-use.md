@@ -15,7 +15,7 @@ Across 2026 meetups, this arc moved from `Chrome DevTools MCP` (April 1) and [[C
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**, **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, and **OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**, **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, and **OpenAI's Skydive streams your desktop; open clones ship in a day**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab** and **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel Labs' screen-relay streams desktops to agents at 120 fps**.
 - [[Sovereign AI Club - October 21, 2026]]: **Agents decompile games and mash them together**.

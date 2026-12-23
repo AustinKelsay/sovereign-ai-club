@@ -17,7 +17,7 @@ Between December 10 and December 22, 2026, CISA added 44 KEV entries across AI p
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Patch list: 44 new CISA KEVs hit ServiceNow AI, Vite, Next.js, Cisco, VMware, and MiCollab**.
+- [[Sovereign AI Club - December 23, 2026]]: **Patch list: 44 CISA KEVs hit ServiceNow AI, Vite, Next.js, and Cisco**.
 - [[Sovereign AI Club - December 9, 2026]]: **Patch list: Record 1,541-CVE Patch Tuesday, AI-driven MiCollab zero-day, and 20 CISA KEVs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Patch list: the CVEs attackers used in the last three weeks**.
 

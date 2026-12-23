@@ -14,7 +14,7 @@ Meta is a recurring Sovereign AI Club entity for open-weight model releases, age
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Four state AGs sue to block frontier training and name open labs**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - September 30, 2026]]: **Closed model releases**.

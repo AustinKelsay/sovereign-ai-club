@@ -15,7 +15,7 @@ Across late 2026, Sovereign AI Club coverage exposed recurring gaps between mark
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"**.
+- [[Sovereign AI Club - December 23, 2026]]: **FlashProve runs 30× faster as Zero Data Retention promises diverge**.
 - [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**, **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **Canary prompts expose broken Zero Data Retention across AI routers**, **Anthropic moves 30-day safety logs to your cloud as "ZDR"**, and **Maple AI raises $5.3M for verifiable, encrypted private AI**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes** and **NEAR AI's confidential inference was breached through an SGLang bug**.

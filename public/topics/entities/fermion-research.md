@@ -15,7 +15,7 @@ Club coverage began on September 30, 2026 with [[Phonon-2]], a 164 MB CC-BY-4.0 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
+- [[Sovereign AI Club - December 23, 2026]]: **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - September 30, 2026]]: **Open model releases**.
 
 ## Related

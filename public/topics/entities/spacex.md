@@ -13,7 +13,7 @@ SpaceX is a recurring Sovereign AI Club entity for Colossus supercomputing clust
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs**.
+- [[Sovereign AI Club - December 23, 2026]]: **Four state AGs sue to block frontier training and name open labs**.
 - [[Sovereign AI Club - June 10, 2026]]: **Google rents SpaceX's GPU bridge**.
 - [[Sovereign AI Club - May 27, 2026]]: **SpaceX options Cursor for $60B**.
 - [[Sovereign AI Club - May 13, 2026]]: **Pentagon picks a classified AI stack**.

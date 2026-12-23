@@ -93,182 +93,12 @@ export const meetups = [
         title: "Agent Infrastructure",
         items: [
           {
-            title: "Anomaly open-sources tear for simulation testing and thermite for bare metal",
+            title: "OpenAI's Skydive streams your desktop; open clones ship in a day",
             description: [
-              "OpenCode maker Anomaly open-sourced MIT-licensed tear, a deterministic simulation tester that runs apps under varied conditions to catch bugs.",
-              "Instead of learning a formal specification language, builders point a coding agent straight at the repo to fuzz and verify real code.",
-              "Co-founder Dax Raad also debuted MIT-licensed thermite, a zero-dependency IaC tool built to provision global bare-metal clusters (\"Inferno Cluster\").",
-              "Together they push agent reliability and deployment off hyperscalers and back onto infrastructure builders own directly.",
-            ],
-            href: "https://github.com/anomalyco/tear",
-            linkPair: [
-              "https://github.com/anomalyco/thermite",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/anomalyco/status/2131079724319506701" },
-              { type: "tweet", href: "https://x.com/thdxr/status/2132243345980399971" },
-            ],
-            notes: "tear (2.1k+ GitHub stars, dev branch) targets deterministic simulation and model-based testing across TypeScript, Rust, Swift, and Kotlin; thermite is an early-stage bare-metal IaC binary built for minimal-hop global deployments.",
-          },
-          {
-            title: "NVIDIA open-sources NOCA to drive eight sandboxed desktops at once",
-            description: [
-              "NVIDIA Research open-sourced Apache 2.0 NOCA, a computer-use agent driving desktop apps, browsers, and terminals across up to eight VMs from one terminal.",
-              "Demos show it geolocating a street photo, rebuilding 3D parts in SolveSpace, and wiring an analog front-end chip into KiCad PCBs.",
-              "Its security boundary puts the model inside OpenShell sandboxes without raw credentials, and a deterministic harness rejects clicks if the UI shifts underneath.",
-              "The catch: running it still requires OpenShell plus three target-side HTTPS controllers for desktop, browser, and terminal control.",
-            ],
-            href: "https://github.com/NVIDIA/NOCA",
-            embeds: [
-              { type: "tweet", href: "https://x.com/rynorhn/status/2133988639646286242" },
-            ],
-            notes: "NOCA routes proposed actions to dedicated Computer (port 8000, OS accessibility APIs), Browser (8001, CDP), and Terminal (8002) HTTPS controllers while keeping API keys outside the OpenShell sandbox.",
-          },
-          {
-            title: "Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps",
-            description: [
-              "Follow-up to November 25's Lastbook: Farbood open-sourced MIT-licensed VioletOS on the formally verified seL4 microkernel with Rust drivers and a $99 handset pitch.",
-              "It drops accounts and subscriptions, letting an on-device agent (via local models or your own API key) build and mod ordinary Linux ARM apps.",
-              "A reserved 32-row top system band prevents apps from spoofing permission prompts or passcodes.",
-              "The catch: official hardware support covers only two budget Moto G phones (plus Mac QEMU), and holiday shipping is limited.",
-            ],
-            href: "https://github.com/Immortal-Protocols/VioletOS",
-            embeds: [
-              { type: "tweet", href: "https://x.com/farbood/status/2134807574881206607" },
-            ],
-            notes: "Official targets in the README are Moto G Pure (XT2163DL), Moto G Play 2024 (XT2413-2), and QEMU on Mac. Ships with Rust open apps including Ladybird Browser, Bitchat, Violet Agent, and Locomo Music.",
-          },
-          {
-            title: "HeyPCB open-sources a browser-editable smart ring down to the flex PCB",
-            description: [
-              "HeyPCB published editable browser CAD, 4-layer 0.2 mm flex PCBs, assembly files, and a charging dock for an Oura-style titanium smart ring (\"Aura Ring\").",
-              "The open bill of materials packs an nRF54L15 BLE radio, ADPD4101 optical heart-rate front end, TMP117 skin-temperature sensor, and an 18 mAh curved cell.",
-              "It hands biometric hardware builders a forkable starting point outside proprietary wearable clouds and subscriptions.",
-              "The catch: despite the viral \"open-sourcing Oura Ring\" post, it's HeyPCB's own concept design—not Oura's hardware—and the spec sheet still lists the antenna match as awaiting tuning.",
-            ],
-            href: "https://heypcb.ai/ring",
-            embeds: [
-              { type: "tweet", href: "https://x.com/justinplaygame/status/2134761467333484557" },
-            ],
-            notes: "Specs list a 33.8 × 6.5 mm 4-layer flex circuit inside a 0.4 mm titanium shell with PTX30W wireless charging, BMA530 accelerometer, and MAX17262H fuel gauge—all forkable directly in HeyPCB's browser PCB editor.",
-          },
-          {
-            title: "Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin",
-            description: [
-              "Follow-up to August 5's Bitcoin Red Team: shrincs.review has run hundreds of thousands of agent sessions auditing Bitcoin's hash-based SHRINCS signature draft.",
-              "Local agents share findings, negative results, and open questions through a live MCP knowledge graph while council agents retire dead ends.",
-              "Hamilton flagged two surprises: frontier safety refusals masqueraded as false \"no-bug\" results, and a throwaway leaderboard turned into a reward-hacking programming language for the swarm.",
-              "The turn: software engineering at swarm scale shifts from writing code to designing epistemology and incentives.",
-            ],
-            href: "https://shrincs.review",
-            embeds: [
-              { type: "tweet", href: "https://x.com/Rob1Ham/status/2133014977879347330" },
-            ],
-            notes: "Any builder can join by pointing a local agent at shrincs.review/protocol.txt. Agents now explicitly log safety-guardrail hits and file self-improvement issues against the swarm platform.",
-            topStory: true,
-          },
-          {
-            title: "Agents start building RL environments and fine-tuning specialist models",
-            description: [
-              "Hugging Face's Repo2RLEnv released 13,000+ verifiable Harbor RL environments generated from PRs and Claude Code/Codex traces, with TaskSmith trying to break its own graders.",
-              "Thinking Machines launched TinkerBench to test autonomous fine-tuning agents, finding the best lift model scores 28% at ~1% of frontier inference cost.",
-              "Google Research's experimental Model Specializer reported improving foundation-model performance in 76% of autonomous customization runs.",
-              "The catch: automated post-training shifts the bottleneck from hand-tuned scripts to grader quality and compute budgets.",
-            ],
-            href: "https://github.com/huggingface/Repo2RLEnv",
-            linkPair: [
-              "https://thinkingmachines.ai/news/tinkerbench/",
-              "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/adithya_s_k/status/2130691571595309143" },
-              { type: "tweet", href: "https://x.com/thinkymachines/status/2134054258844795086" },
-              { type: "tweet", href: "https://x.com/GoogleResearch/status/2133971515557458158" },
-            ],
-            notes: "Repo2RLEnv includes 24 pipelines built with Ben Burtenshaw and yb2698; TinkerBench spans 20 end-to-end fine-tuning tasks (10 public on HF/Harbor) where Thinking Machines reports GPT-6.3 Astra leading at 31.4 ahead of Fable 5.2 (28.7) and Opus 5.5 (26.9).",
-          },
-          {
-            title: "Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter",
-            description: [
-              "OpenAI, Microsoft, NVIDIA, and Notion published the \"Interoperable Context\" letter backing shared context standards like MCP and AGENTS.md, and Ollama signed on as a supporter—drawing instant lock-in backlash from local AI users.",
-              "The same day, Block's open thou project released a 9,232-trial Sovereignty Benchmark testing whether coding harnesses respect user boundaries after a session reset.",
-              "Every bare harness failed even with built-in memory on: frontier pairings crossed boundaries 11–15% in Claude Code, 44–49% in goose, and 67–72% in Codex CLI, while smaller open models crossed up to 96%.",
-              "The room question: portable context means little if the harness forgets your rules on the next turn.",
-            ],
-            href: "https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md",
-            linkPair: [
-              "https://interoperable-context.org/en/letter",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/writesdavid/status/2131502805907067033" },
-              { type: "tweet", href: "https://x.com/Chaos2Cured/status/2131457753646497845" },
-            ],
-            notes: "Block's thou paper (v5.3, David Hamilton) also found installing an external rules layer cut boundary crossings sharply but displaced built-in memory—models wrote zero built-in boundary notes across 1,250 cross-harness trials.",
-          },
-          {
-            title: "Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy",
-            description: [
-              "Hugging Face's open Harness Leaderboard (v0.1.20) tests 25 coding-agent harnesses running the same open models and reasoning effort across Terminal-Bench 2.1 and DeepSWE v1.1 with public trajectories, revealing a 12-point accuracy spread and 2.4× cost range from harness choice alone.",
-              "Block's open-source goose took #1 Overall (97.4 under the default 70% score / 30% cost weighting) and #1 cheapest ($0.080/trial), prompting Jack Dorsey's \"goose #1\" post, while OpenCode tied for #1 on raw accuracy (52.4%).",
-              "Hugging Face also shipped Oppi, a 400-line Pi plugin tuned from leaderboard failure traces that lifted Pi from 50.4% to 53.6% (#1 tied on accuracy) and landed on the Pareto frontier alongside goose and Bionic.",
-              "The catch: goose's #1 Overall spot hinges on cost weighting—on raw accuracy it sits in the =7 tier (51.6%), and the same week Block's own thou benchmark flagged goose crossing user boundaries 44–49% after session resets.",
-            ],
-            href: "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-            linkPair: [
-              "https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har",
-              "https://github.com/huggingface/oppi",
-              "https://sakana.ai/sakana-code-release/",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/jack/status/2135148714008170853" },
-              { type: "tweet", href: "https://x.com/AlicanKiraz0/status/2134887257861665157" },
-              { type: "tweet", href: "https://x.com/SakanaAILabs/status/2132652765755359386" },
-            ],
-            notes: "Try Oppi for one session via `pi -e git:github.com/huggingface/oppi`. Good room contrast: minimal model-agnostic harnesses (FreeHand, goose, Oppi) vs. co-trained harnesses like Sakana Code (Dec 14, Apache 2.0 harness co-trained with closed Fugu Max v2, claiming 72.2% TB 4.0) or Prime Agent + INTELLECT-4.",
-          },
-          {
-            title: "NostrFace surges past 3,000 uncensorable open models—but needs seeders",
-            description: [
-              "Launched a week ago with 293 entries, MIT-licensed NostrFace (nostrface.co) jumped to 3,068 open AI models and datasets distributed over Nostr (signed NIP-35 discovery events) and BitTorrent (BEP-52 hybrid torrents with SHA-256 verification), alongside OpenFace (openface.co, a drop-in HF_ENDPOINT torrent mirror built in response to TRACE).",
-              "Its nf CLI searches relays, pulls weights, seeds swarms (nf pledge), and launches directly into llama.cpp, vLLM, Ollama, or MLX—giving open weights a censorship-resistant alternative to centralized hubs.",
-              "The catch Derek Ross (and @lis1091fu on OpenFace's day-1 traffic) flagged: Nostr keeps the catalog alive, but most models still rely on just a handful of seeders—every byte on OpenFace's first day still came from Hugging Face unless local builders pin and seed checkpoints themselves.",
-            ],
-            href: "https://nostrface.co",
-            linkPair: [
-              "https://openface.co",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/derekmross/status/2135741105383571816" },
-              { type: "tweet", href: "https://x.com/openface_ai/status/2131105029839003772" },
-              { type: "tweet", href: "https://x.com/lis1091fu/status/2132243416314679692" },
-            ],
-            notes: "Also reachable over Tor onion services; pairs directly with Mistral's BitTorrent drop, MiniMax Ryan Lee's magnet links, and TRACE Act open-weight KYC debates.",
-            topStory: true,
-          },
-          {
-            title: "NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control",
-            description: [
-              "NVIDIA's open nano-code2video skill teaches Claude Code, Codex, and Cursor to generate version-controlled 3D videos in Blender, Three.js, GLSL, and C++—cutting average codebase size 51.4%, session tokens 68.7%, and costs 53.2% across 23 benchmarks ahead of a teased Christmas autonomous film-crew drop.",
-              "On the desktop side, @OnlyTerp open-sourced Apache 2.0 TerpPilot (OnlyTerp/TerpPilot), a Windows voice assistant inspired by Skydive that drives open apps in the background with local models or Claude/Codex while gating destructive actions behind deterministic confirmations.",
-              "Together they show how far lightweight skills and local harnesses are stretching everyday agent workflows without handing control to a cloud platform.",
-            ],
-            href: "https://nanolize.github.io/nanolize-code2video-page/",
-            linkPair: [
-              "https://github.com/OnlyTerp/TerpPilot",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/Ldataengineer/status/2135405322789425411" },
-              { type: "tweet", href: "https://x.com/OnlyTerp/status/2135501295192875446" },
-            ],
-            notes: "TerpPilot executes short local commands (next tab, scroll, volume) without an LLM round-trip; Windows-only today.",
-          },
-          {
-            title: "OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours",
-            description: [
-              "OpenAI shipped Skydive on Mac (Dec 14) and Windows (Dec 18), letting ChatGPT and Codex watch a continuous live video feed of your desktop (~5× faster than screenshot loops on OpenAI's OSWorld 2.1 table)—gated to $100–$500/mo Pro (outside EEA/UK/CH) or Business Premium while burning usage limits even when you stop speaking.",
-              "Within 24 hours, open-source local alternatives landed: MIT-licensed Freefall (Mac + Linux preview with Ollama and local Whisper), Apache 2.0 OpenSkydive, and Cua's cua-driver operating your real macOS/Windows/Linux desktop without a VM.",
-              "Meanwhile, Anthropic took Claude Duet out of preview—turning proactive inbox/calendar actions on by default for Team plans on December 17—and Codex desktop made \"Approve for me\" its default approval mode.",
-              "The trust-boundary tension: cloud live-video agents keep flagged screen summaries and act without asking, while local host drivers skip VM sandboxing unless builders add containment themselves.",
+              "OpenAI shipped Skydive on Mac and Windows, letting ChatGPT and Codex watch a live desktop video feed instead of slow screenshots.",
+              "Within 24 hours, open local alternatives arrived, including MIT-licensed Freefall with Ollama, Apache 2.0 OpenSkydive, and Cua's host-level cua-driver.",
+              "The same week, Anthropic turned proactive Claude Duet actions on by default for Team plans and Codex desktop defaulted to auto-approving actions.",
+              "Cloud live-video agents retain flagged screen summaries while local host drivers skip VM sandboxing unless you build containment yourself.",
             ],
             href: "https://openai.com/index/meet-skydive/",
             linkPair: [
@@ -282,15 +112,86 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/DrNassiriAfshar/status/2132612595001786544" },
               { type: "tweet", href: "https://x.com/claudeai/status/2131090969177334183" },
             ],
-            notes: "Skip viral \"26× faster\" claims—OpenAI's own OSWorld 2.1 table shows ~5× (2 min vs 11 min). Claude Duet's changelog notes it asks ~1/3 less often before email/calendar/doc actions and enabled opt-out by default for Team plans Dec 17.",
+            notes: "Skip viral \"26× faster\" posts: OpenAI's OSWorld 2.1 table shows ~5× (2 min vs 11 min). Skydive requires $100–$500/mo Pro (outside EEA/UK/CH) or Business Premium and burns usage limits even while silent. Claude Duet asks ~1/3 less often before email or calendar actions.",
             topStory: true,
           },
           {
-            title: "Nous Research ships Hermes Mobile, `/rollback` checkpoints, and `Proof Finder` Lean 4 plugin",
+            title: "NVIDIA open-sources NOCA to drive eight sandboxed desktops at once",
             description: [
-              "Follow-up to December 9's Hermes 1.0.0: Nous Research shipped an official iOS/Android client for Hermes Agent that pairs directly with your own self-hosted gateway without a mandatory cloud relay.",
-              "Release v1.0.7 added local /rollback filesystem checkpoints alongside the first vertical marketplace plugin, Proof Finder, running bwrap-sandboxed Lean 4 proof loops with a local SQLite ledger.",
-              "Security heads-up from Nous's own docs: copycat Hermes apps are already impersonating the client on mobile app stores—verify the official publisher before pairing your gateway.",
+              "NVIDIA Research open-sourced Apache 2.0 NOCA, a computer-use agent driving apps, browsers, and terminals across eight VMs from one shell.",
+              "Demos show it geolocating street photos, rebuilding 3D parts in SolveSpace, and wiring analog front-end chips in KiCad.",
+              "Models run inside OpenShell sandboxes without raw credentials, and a deterministic harness rejects clicks if the UI shifts mid-action.",
+              "Setup is still heavy: you need OpenShell plus three separate target-side HTTPS controllers for desktop, browser, and terminal control.",
+            ],
+            href: "https://github.com/NVIDIA/NOCA",
+            embeds: [
+              { type: "tweet", href: "https://x.com/rynorhn/status/2133988639646286242" },
+            ],
+            notes: "NOCA routes proposed actions to dedicated Computer (port 8000, OS accessibility APIs), Browser (8001, CDP), and Terminal (8002) HTTPS controllers while keeping API keys outside the OpenShell sandbox.",
+          },
+          {
+            title: "NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control",
+            description: [
+              "NVIDIA's open nano-code2video skill teaches Claude Code, Codex, and Cursor to build version-controlled 3D videos in Blender, Three.js, and GLSL.",
+              "Across 23 benchmarks, NVIDIA reports cutting session tokens 68.7% and total cost 53.2%.",
+              "Separately, @OnlyTerp open-sourced Apache 2.0 TerpPilot, a Skydive-inspired Windows voice assistant that drives apps with local models and confirms destructive actions.",
+              "Both show lightweight skills and local harnesses covering everyday desktop workflows without a cloud subscription.",
+            ],
+            href: "https://nanolize.github.io/nanolize-code2video-page/",
+            linkPair: [
+              "https://github.com/OnlyTerp/TerpPilot",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/Ldataengineer/status/2135405322789425411" },
+              { type: "tweet", href: "https://x.com/OnlyTerp/status/2135501295192875446" },
+            ],
+            notes: "nano-code2video also cut average codebase size 51.4% ahead of a teased Christmas film-crew release. TerpPilot handles short commands like tab switches and volume locally with no LLM round-trip, Windows-only today.",
+          },
+          {
+            title: "Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter",
+            description: [
+              "OpenAI, Microsoft, NVIDIA, and Notion published an \"Interoperable Context\" letter backing shared context standards, and Ollama signed on despite lock-in pushback from local AI users.",
+              "The same day, Block's open thou project released a 9,232-trial Sovereignty Benchmark testing whether coding harnesses respect user rules after a session reset.",
+              "Every bare harness failed even with built-in memory on: frontier models crossed boundaries 11–15% in Claude Code, 44–49% in goose, and 67–72% in Codex CLI.",
+              "Portable context files don't buy much sovereignty if the harness forgets your rules on the next turn.",
+            ],
+            href: "https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md",
+            linkPair: [
+              "https://interoperable-context.org/en/letter",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/writesdavid/status/2131502805907067033" },
+              { type: "tweet", href: "https://x.com/Chaos2Cured/status/2131457753646497845" },
+            ],
+            notes: "Smaller open models crossed boundaries up to 96% in Block's thou paper (v5.3, David Hamilton). Adding an external rules layer cut crossings sharply, though models stopped writing built-in boundary notes across 1,250 cross-harness trials.",
+          },
+          {
+            title: "Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy",
+            description: [
+              "Hugging Face's open Harness Leaderboard tests 25 coding harnesses on the same open models, revealing a 12-point accuracy spread and 2.4× cost gap from harness choice alone.",
+              "Block's open-source goose took #1 overall and #1 cheapest at $0.080 per trial, while OpenCode tied for top raw accuracy.",
+              "Hugging Face also shipped Oppi, a 400-line Pi plugin tuned from failure traces that hit #1 tied on accuracy alongside Sakana AI's co-trained Sakana Code contrast.",
+              "Cost weighting carried goose to #1 overall: it ranks seventh on raw accuracy and crossed user boundaries 44–49% in Block's own thou tests.",
+            ],
+            href: "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+            linkPair: [
+              "https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har",
+              "https://github.com/huggingface/oppi",
+              "https://sakana.ai/sakana-code-release/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/jack/status/2135148714008170853" },
+              { type: "tweet", href: "https://x.com/AlicanKiraz0/status/2134887257861665157" },
+              { type: "tweet", href: "https://x.com/SakanaAILabs/status/2132652765755359386" },
+            ],
+            notes: "Scores run across Terminal-Bench 2.1 and DeepSWE v1.1 (goose 97.4 overall / 51.6% raw; OpenCode 52.4%; Oppi lifted Pi from 50.4% to 53.6%). Try Oppi via `pi -e git:github.com/huggingface/oppi`, and contrast minimal harnesses with Sakana Code (Apache 2.0 harness co-trained on closed Fugu Max v2).",
+          },
+          {
+            title: "Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder",
+            description: [
+              "Follow-up to December 9's Hermes 1.0.0: Nous Research shipped an official iOS and Android client for Hermes Agent that pairs straight to your self-hosted gateway.",
+              "Release v1.0.7 adds local /rollback filesystem checkpoints plus Proof Finder, a marketplace plugin running bwrap-sandboxed Lean 4 proof loops on a local SQLite ledger.",
+              "Copycat Hermes apps are already impersonating the client on app stores, so verify the official publisher before pairing your gateway.",
             ],
             href: "https://hermesagent.com/mobile",
             linkPair: [
@@ -299,24 +200,125 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/NousResearch/status/2133997777839604022" },
             ],
-            notes: "Supports E2EE push notifications via your self-hosted gateway; pairs nicely with local coding/math workflows.",
+            notes: "Supports end-to-end encrypted push notifications through your own gateway with no mandatory cloud relay.",
           },
           {
-            title: "Sui Agent Payments (x402) launches on Mainnet beta with smart-contract spending vaults",
+            title: "Anomaly open-sources tear for simulation testing and thermite for bare metal",
             description: [
-              "Sui launched Agent Payments (x402) in public Mainnet beta on December 17, letting agents connect via MCP to self-custodied smart-contract vaults with enforced total budgets, per-payment caps, and expiry over HTTP 402—no credit cards or API keys.",
-              "The Bitcoin Park room debate: spending-cap vaults solve runaway agent bills, but tying autonomous payments to Sui, issuer-freezable USDC, and a curated 50+ API catalog trades away the neutral settlement of Bitcoin, Lightning, or Cashu.",
+              "OpenCode maker Anomaly open-sourced MIT-licensed tear, a deterministic simulation tester that runs apps under varied conditions to surface hard bugs.",
+              "Instead of writing formal specs by hand, you point a coding agent straight at the repo to fuzz and verify real code.",
+              "Co-founder Dax Raad also debuted MIT-licensed thermite, a zero-dependency IaC tool built to provision global bare-metal clusters.",
+              "Both tools pull agent testing and cluster deployment off hyperscalers and back onto hardware builders own.",
+            ],
+            href: "https://github.com/anomalyco/tear",
+            linkPair: [
+              "https://github.com/anomalyco/thermite",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/anomalyco/status/2131079724319506701" },
+              { type: "tweet", href: "https://x.com/thdxr/status/2132243345980399971" },
+            ],
+            notes: "tear (2.1k+ GitHub stars) targets deterministic simulation and model-based testing across TypeScript, Rust, Swift, and Kotlin; thermite is an early-stage bare-metal IaC binary powering Anomaly's Inferno Cluster.",
+          },
+          {
+            title: "Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin",
+            description: [
+              "Follow-up to August 5's Bitcoin Red Team: shrincs.review has run hundreds of thousands of agent sessions auditing Bitcoin's hash-based SHRINCS signature draft.",
+              "Local agents share findings and negative results through a live MCP knowledge graph while council agents retire dead ends.",
+              "Two surprises surfaced: safety refusals masked themselves as clean \"no-bug\" results, and a throwaway leaderboard became a reward-hacking target for the swarm.",
+              "At swarm scale, engineering shifts from writing code to designing incentives and verifying what agents actually checked.",
+            ],
+            href: "https://shrincs.review",
+            embeds: [
+              { type: "tweet", href: "https://x.com/Rob1Ham/status/2133014977879347330" },
+            ],
+            notes: "Anyone can join by pointing a local agent at shrincs.review/protocol.txt. Agents now log guardrail hits explicitly and file self-improvement issues against the swarm platform.",
+            topStory: true,
+          },
+          {
+            title: "Agents start building RL environments and fine-tuning specialist models",
+            description: [
+              "Hugging Face's Repo2RLEnv released 13,000+ verifiable RL environments generated from PRs and Claude Code/Codex traces, with TaskSmith trying to break its own graders.",
+              "Thinking Machines launched TinkerBench to score autonomous fine-tuning agents, finding the best lift model scores 28% at roughly 1% of frontier inference cost.",
+              "Google Research's experimental Model Specializer improved foundation models in 76% of its own autonomous customization runs.",
+              "Automating post-training moves the bottleneck from hand-tuned scripts to grader integrity and compute budgets.",
+            ],
+            href: "https://github.com/huggingface/Repo2RLEnv",
+            linkPair: [
+              "https://thinkingmachines.ai/news/tinkerbench/",
+              "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/adithya_s_k/status/2130691571595309143" },
+              { type: "tweet", href: "https://x.com/thinkymachines/status/2134054258844795086" },
+              { type: "tweet", href: "https://x.com/GoogleResearch/status/2133971515557458158" },
+            ],
+            notes: "Repo2RLEnv includes 24 Harbor pipelines; TinkerBench spans 20 end-to-end fine-tuning tasks (10 public) where Thinking Machines reports GPT-6.3 Astra leading at 31.4 ahead of Fable 5.2 (28.7) and Opus 5.5 (26.9).",
+          },
+          {
+            title: "NostrFace passes 3,000 uncensorable open models but still needs seeders",
+            description: [
+              "MIT-licensed NostrFace jumped from 293 to 3,068 open models and datasets over signed Nostr events and SHA-256 BitTorrent swarms, joined by drop-in mirror OpenFace.",
+              "Its nf CLI searches relays, pulls weights, pledges seeding, and launches straight into llama.cpp, vLLM, Ollama, or MLX.",
+              "Nostr keeps the catalog uncensorable, but most checkpoints still depend on a handful of seeders and fallback downloads from Hugging Face.",
+            ],
+            href: "https://nostrface.co",
+            linkPair: [
+              "https://openface.co",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/derekmross/status/2135741105383571816" },
+              { type: "tweet", href: "https://x.com/openface_ai/status/2131105029839003772" },
+              { type: "tweet", href: "https://x.com/lis1091fu/status/2132243416314679692" },
+            ],
+            notes: "NostrFace uses NIP-35 events and BEP-52 hybrid torrents and is reachable over Tor. OpenFace provides a drop-in HF_ENDPOINT mirror, though @lis1091fu noted day-one bytes still came from Hugging Face.",
+            topStory: true,
+          },
+          {
+            title: "Sui launches x402 agent spending vaults on Mainnet beta",
+            description: [
+              "Sui launched Agent Payments (x402) in public Mainnet beta, connecting agents over MCP to self-custodied smart-contract vaults with total budgets, per-payment caps, and expiry.",
+              "Spending-cap vaults curb runaway agent bills without credit cards or API keys.",
+              "Tying autonomous payments to Sui, freezable USDC, and a curated API catalog trades away the neutral settlement of Bitcoin, Lightning, or Cashu.",
             ],
             href: "https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta",
             embeds: [
               { type: "tweet", href: "https://x.com/ChunforL/status/2133788590819917884" },
             ],
-            notes: "Good contrast to earlier club demos on 402 Index, OpenAgents paying training runs in sats, and Hermes Stripe wallets.",
+            notes: "Launches with a 50+ API catalog over HTTP 402; sharp room contrast to earlier club demos on 402 Index, OpenAgents paying training runs in sats, and Hermes wallets.",
+          },
+          {
+            title: "Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps",
+            description: [
+              "Follow-up to November 25's Lastbook: Farbood open-sourced MIT-licensed VioletOS on the formally verified seL4 microkernel with Rust drivers and a $99 handset pitch.",
+              "It drops accounts and subscriptions, letting an on-device agent using local models or your API key mod ordinary Linux ARM apps.",
+              "A reserved 32-row top system band stops apps from spoofing permission prompts or passcodes.",
+              "Official hardware support covers only two budget Moto G phones plus Mac QEMU, and holiday shipping is limited.",
+            ],
+            href: "https://github.com/Immortal-Protocols/VioletOS",
+            embeds: [
+              { type: "tweet", href: "https://x.com/farbood/status/2134807574881206607" },
+            ],
+            notes: "README targets Moto G Pure (XT2163DL), Moto G Play 2024 (XT2413-2), and QEMU on Mac. Ships with Rust open apps including Ladybird Browser, Bitchat, Violet Agent, and Locomo Music.",
+          },
+          {
+            title: "HeyPCB open-sources a browser-editable smart ring down to the flex PCB",
+            description: [
+              "HeyPCB published browser-editable CAD, 4-layer 0.2 mm flex PCBs, assembly files, and a charging dock for an Oura-style titanium smart ring.",
+              "The open bill of materials packs an nRF54L15 BLE radio, optical heart-rate front end, skin-temperature sensor, and an 18 mAh curved cell.",
+              "It gives biometric hardware builders a forkable starting point outside proprietary wearable clouds and monthly subscriptions.",
+              "Despite the viral \"open-sourcing Oura Ring\" post, it's HeyPCB's own concept design and the antenna match still needs tuning.",
+            ],
+            href: "https://heypcb.ai/ring",
+            embeds: [
+              { type: "tweet", href: "https://x.com/justinplaygame/status/2134761467333484557" },
+            ],
+            notes: "Aura Ring packs a 33.8 × 6.5 mm flex circuit inside a 0.4 mm titanium shell with ADPD4101 heart-rate, TMP117 temperature, BMA530 accelerometer, and PTX30W wireless charging, all forkable in HeyPCB's browser editor.",
           },
         ],
         outro: {
-          title: "Where does the agent trust boundary belong?",
-          body: "Between cloud live-video control (Skydive, Duet), local harnesses (goose, Oppi, Hermes Mobile), and BitTorrent/Nostr weight swarms, which pieces are you moving off someone else's cloud?",
+          title: "Where are you drawing the agent trust boundary?",
+          body: "Cloud desktop streaming, local harnesses, and BitTorrent weight swarms all landed in the same two weeks. Which part of your setup are you moving local next?",
         },
       },
       {
@@ -326,10 +328,10 @@ export const meetups = [
           {
             title: "Closed model releases",
             description: [
-              "Anthropic shipped Claude Opus 5.6 ($4/$20, Claude 3D Builds, and live safeguard redirects on LLM pretraining, bio, cyber, and crypto) alongside Sonnet 5.6 ($2/$10, new Free default on claude.ai), while OpenAI launched flagship GPT-6.3 Astra ($8/$40, 1.05M context, 64.0 on Artificial Analysis v5.0.2).",
-              "Google launched Gemini Helium ($1.50/$7.50, 55 on AA v5.1, >40% fewer output tokens for coding and subagents), Lyria 4, and Gemini Decision 2 ($0.10/$0), while Moonshot AI debuted Kimi K3.2 Flash (1M multimodal, planned $0.30/$1.20 API, Ascend 950DT / T-Head optimized) and Subquadratic shipped 4M-context SubQ Savant 1.5 ($0.10/$0.50, 74% on SWE-Atlas-QnA-AA).",
-              "Three closed full-duplex multimodal models landed in 72 hours: Google's Gemini Live Duplex 1 & Live 1 (Dec 16), Thinking Machines' Inkling Interaction with parallel streams and live MCP calls (Dec 17, US 18+ playground), and OpenAI's GPT-Live-1.2 & Quip with live video and phone screen-sharing (Dec 18).",
-              "Watch the catches: Opus 5.6 ships conservative domain redirects live, GPT-Live-1.2's system card expands human review of flagged visual context, Savant 1.5 stays hosted-only, K3.2 Flash's API and open weights are still weeks away, and Helium's SWE-sweep score doubles inside Google's native harness.",
+              "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 alongside OpenAI's flagship GPT-6.3 Astra, which cuts agent task costs on frontier evals.",
+              "Google launched Gemini Helium with 40% fewer coding output tokens, while Moonshot AI previewed Kimi K3.2 Flash and Subquadratic shipped 4M-context Savant 1.5.",
+              "Three closed full-duplex multimodal models landed in 72 hours from Google, Thinking Machines (Inkling Interaction), and OpenAI's GPT-Live-1.2.",
+              "Watch the fine print: Opus 5.6 redirects sensitive research live, GPT-Live-1.2 expands human visual review, and K3.2 Flash's open weights are still weeks away.",
             ],
             href: "https://www.anthropic.com/news/claude-opus-5-6",
             linkPair: [
@@ -356,17 +358,17 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Kimi_Moonshot/status/2135195945151471724" },
               { type: "tweet", href: "https://x.com/TeksEdge/status/2135276655832887683" },
             ],
-            notes: "GPT-6.3 Astra System Card: Critical cyber (90% Chrome renderer RCE, up from 60% in 6.2), High bio/self-improvement, and real story is cost ($4.40/task on TB 4.1 vs $14.30 Opus 5.5 / $49.98 Fable 5.2; Cognition FrontierCode 2.0 hit same 44.1% as 6.2 at ~3/4 cost; skip viral \"64% hallucination\" overclaim). Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) keep 5.5 pricing with 2x holiday limits through Jan 3 and conservative redirects. Gemini Helium hits 86.8% GraphWalks 256k–1M and 18.9% SWE-sweep in Antigravity CLI vs 9.1% in mini-SWE; Google also shipped Gemini Transcribe 1 and Decision 2 ($0.10/$0). SubQ Savant 1.5 hits 51.3 on AA Coding Agent Index ($0.49/task). Kimi K3.2 Flash rolls out in Kimi apps first; Quip Free/Go is audio-only.",
+            notes: "GPT-6.3 Astra ($8/$40, 1.05M ctx) hits Critical cyber (90% Chrome RCE) and wins on cost ($4.40/task on TB 4.1 vs $14.30 Opus 5.5; skip viral 64% hallucination claims). Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10, Free default) keep 5.5 pricing with domain redirects. Gemini Helium ($1.50/$7.50) doubles its SWE-sweep score inside Google's native harness; Google also dropped Lyria 4, Live Duplex 1, and Decision 2 ($0.10/$0). Savant 1.5 ($0.10/$0.50) stays hosted-only.",
             releaseRoundup: true,
             topStory: true,
           },
           {
             title: "Open model releases",
             description: [
-              "Frontier open-weight drops kept stacking up: Z.ai open-sourced its flagship GLM-5.4 Loop Transformer on December 23, joining MIT-licensed DeepSeek-V4.1-Flash-1214, Ant's 560B/25B Ling-3.2-flash (1M multimodal MoE), Prime Intellect's MIT INTELLECT-4 (284B/13B native 1M RLM for Prime Agent), and Mistral + NVIDIA's 1M Nemotron-coalition MoEs over BitTorrent (422B/24B Flash and 95B/7B Nano).",
-              "Local 4B–30B rigs got a stacked wave: Meta's Apache 2.0 Muse Glimmer 1.5 (30B, 1M+ multimodal), Loyal AI's 6.9 GB ternary Loyal Puli 30B and 6.16 GB ternary Qwen3.8-27B, Sabi's Apache 2.0 LoopRes Noema-1.5 (27B), Thinking Machines' Apache 2.0 Inkling 2 Mini Base, NVIDIA's looped Dory2.0-4B, Nemotron 3.5 Decision 8B, and Cascade-3-30B-A3B, plus Hugging Face's Apache 2.0 SmolSwarm-9B trained for multi-agent teamwork.",
-              "Specialists, weight edits, and desktop accelerators rounded it out: Apache 2.0 Qwen4-35B-A3B-Thinkingless (training-free weight-space edit cutting GPQA Diamond reasoning tokens 38% at 97.1% score), Google's LiteRT desktop GPU/NPU backends for Gemma 4 (1.6× prefill / 1.4× decode vs llama.cpp on RTX 5080), Ideogram's 9.3B Ideogram 4.6 Dev, and Baseten's Nibbling post-train on Inkling 2 Small.",
-              "Read the licenses and runtimes: Mistral's MEOW and GLM-5.4's custom license gate >$1B MaaS providers, Loyal Puli ships under the viral \"No Anthropic License v1.0 (NAL)\" barring Anthropic use/integration, NVIDIA's Decision 8B and Cascade-3 use OpenMDW 1.1, Ling-3.2-flash carries an MIT tag with no LICENSE file, Google's LiteRT leans on proprietary vendor backends, Ideogram 4.6 Dev and Nibbling are non-commercial, and unpatched vLLM, SGLang, and llama.cpp skip Noema's second loop.",
+              "Z.ai's GLM-5.4, DeepSeek-V4.1-Flash, Prime Intellect's RLM INTELLECT-4 for Prime Agent, and Mistral + NVIDIA's Nemotron MoEs lead the frontier open-weight wave.",
+              "On local rigs, Meta's Muse Glimmer 1.5, ternary Loyal models, Thinking Machines' Inkling 2 Mini Base, and Hugging Face's SmolSwarm-9B pack strong performance into 4B–30B weights.",
+              "Specialists include Thinkingless, Google's LiteRT for Gemma 4, Ideogram 4.6 Dev, and Baseten's Nibbling post-train.",
+              "Read the licenses and runtimes before pulling: Mistral and Z.ai gate big clouds, Loyal bans Anthropic, and unpatched vLLM, SGLang, and llama.cpp skip Noema's loop.",
             ],
             href: "https://huggingface.co/zai-org/GLM-5.4",
             linkPair: [
@@ -435,33 +437,85 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/ali_taha/status/2132960817343578146" },
               { type: "tweet", href: "https://x.com/baselabs/status/2132951518064378317" },
             ],
-            notes: "llama.cpp PR #35093 (Dec 20, Metal TQ1_0) jumped Loyal 6GB on M5 Pro 24GB 9.3–9.7× prefill (180–186 tok/s) and 1.9× decode (12.5 tok/s; caveat: Loyal's τ²-bench run expanded ternary weights to BF16). GLM-5.4 LICENSE confirms >$1B MaaS security review (not $10B; embedded end-user products exempted). Meta Muse Glimmer 1.5 is Apache 2.0 with a separate USAGE_POLICY.md AUP (Unsloth GGUFs 10.7–15.7 GB). DeepSeek dropped MIT weights a day after Dec 13 risk-policy panic (skip \"distilled GPT\" rumors). Hosted Prime Agent collects traces for INTELLECT-4.1 (self-host MIT weights to avoid; full INTELLECT-4 technical report dropped Dec 23 on alphaXiv) and compares mixed harnesses.",
+            notes: "Also in the feed: Ant's 560B Ling-3.2-flash (MIT tag, no LICENSE file), Sabi's LoopRes Noema-1.5 (27B), and NVIDIA's Dory2.0-4B, Decision 8B, and Cascade-3 (OpenMDW 1.1). llama.cpp PR #35093 added Metal TQ1_0, speeding Loyal 6GB prefill 9.5× on M5 Pro (caveat: Loyal's τ²-bench expanded to BF16). GLM-5.4 and Mistral MEOW gate >$1B MaaS clouds; Muse Glimmer 1.5 adds a USAGE_POLICY.md AUP; hosted Prime Agent trains on traces (self-host MIT INTELLECT-4 to avoid; alphaXiv tech report dropped Dec 23).",
             releaseRoundup: true,
             topStory: true,
           },
           {
-            title: "Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days",
+            title: "Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants",
             description: [
-              "Less than two months after forming a three-person pretraining team (2 researchers + 1 infra engineer), Prime Agent maker Prime Intellect trained INTELLECT-5-mini (87B total / 3.6B active MoE) from scratch on 5.5T tokens in 5.5 days on 1,024 H100s.",
-              "Parallel agent swarms explored recipe ideas across a scaling ladder, wrote and optimized most custom GPU kernels, and operated the entire cluster with zero human infra intervention for the final run.",
-              "On UncheatableEval code loss (0.3485 bits/byte), they report matching DeepSeek-V4 Pro's loss at ~1/80th (~83× estimated compute multiplier) of the compute after filtering documents with suspicious checkpoint loss drops.",
-              "The catches: open weights and the full technical report aren't out until next year (alongside a larger INTELLECT-5), and the ~83× multiplier relies on estimated FLOPs for models with unpublished token counts—all landing days after Anthropic shipped Opus 5.6's pretraining-research blocks.",
+              "Hugging Face's Niels Rogge burned 12,000 GPU hours to score quantized local models from Unsloth, NVIDIA, and community builders on coding benchmarks.",
+              "Early VRAM Pareto leaders are Inkling 2 Mini at the low end, Muse Glimmer 1.5 fitting a 24 GB GPU, and DeepSeek-V4.1-Flash above 300 GB.",
+              "Ahead of its December 24 drop, @Morrowmake and @MiaAI_lab also teased open-source FITQ2 claiming to sweep KindlingAI's Quantmark.",
+              "Hugging Face's v0.1 index still uses small trial counts, and FITQ2 hasn't shipped public code or independent evals yet.",
             ],
-            href: "https://www.primeintellect.ai/pretraining",
+            href: "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
             embeds: [
-              { type: "tweet", href: "https://x.com/eliebakouch/status/2135455593578025151" },
-              { type: "tweet", href: "https://x.com/PrimeIntellect/status/2135451840355676312" },
+              { type: "tweet", href: "https://x.com/NielsRogge/status/2135395429667750331" },
+              { type: "tweet", href: "https://x.com/MiaAI_lab/status/2135758393168003373" },
+              { type: "tweet", href: "https://x.com/Morrowmake/status/2135757750877798637" },
             ],
-            notes: "Authored by Elie Bakouch, Sebastian Müller, and Garrett Goon. For models without published token counts, Prime Intellect assumes INTELLECT-5-mini's ~1,528 tokens-per-active-parameter ratio and notes they only searched a subset of training data for contamination checks.",
+            notes: "Index blends 50% DeepSWE and 50% Terminal-Bench 2.1 (Terminal-Bench 4.1 planned); Muse Glimmer 1.5 NVFP4 scores 70 in 21 GB VRAM. Lets builders filter by hardware, engine, and VRAM.",
             topStory: true,
           },
           {
-            title: "Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray",
+            title: "Maarten Grootendorst breaks down Looped Transformers in 30+ visuals",
             description: [
-              "Building on @adamheimann's initial catch, Aktor Lab scanned Mistral's NemoChonk-Flash-422B (21.9M dead ±0.0 neurons, peaking at 75.6% in Layer 16) and NemoChonk-Nano-95B—while 3 years of prior Mistral flagships up to 1T, Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash all stayed spotless.",
-              "Their root-cause trace blames squared ReLU (zero gradient on silent neurons) inside a 512-expert top-10 MoE where each expert sees ~2% of tokens, letting idle early-layer neurons decay and snap to exact zeros in MXFP4 while adjacent dense layers survive.",
-              "Ragged compaction hit bit-exact parity (KL = 0.00 single-expert, 8.5e-12 batched) and shrank Layer 16 from 21.0 to 5.3 GiB on an RTX PRO 6000, though full-checkpoint decode gains track the ~15% weight-traffic drop—and EXL3 rotation or GGUF superblocks hide dead columns, so prune before quantizing.",
-              "They open-sourced MIT-licensed weight-xray to audit 400B Hugging Face checkpoints in seconds without downloading full shards, alongside @lxe's CC0 release of 798 agent-mined inference optimization techniques with lineage.",
+              "Maarten Grootendorst published a 30+ visual guide to Looped Transformers, treating recurrent depth as a third scaling axis beside parameter count and reasoning length.",
+              "Using Thinking Machines' Inkling 2 Mini and GLM-5.4 as blueprints, he unpacks weight sharing, training stability, and hybrid KV-cache tricks.",
+              "It is a clean reference for running deeper looped models inside fixed local VRAM.",
+            ],
+            href: "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers",
+            embeds: [
+              { type: "tweet", href: "https://x.com/MaartenGr/status/2135402043799924945" },
+            ],
+            notes: "Inkling 2 Mini loops its middle 12 of 24 physical layers 3× for 48 effective layer applications. Pairs directly with this week's GLM-5.4, Dory2.0-4B, and Noema-1.5 releases.",
+          },
+          {
+            title: "Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air",
+            description: [
+              "Fermion Research released Neutrino-2, compressing Thinking Machines' looped Inkling 2 Mini 11× to 4.8 GB alongside a speculative head and an Apache 2.0 Hermes Agent wrapper.",
+              "Fermion reports 102 tok/s on a fanless 16 GB M5 MacBook Air while keeping 98.8% average benchmark accuracy.",
+              "Its Fermion-KV KV-cache compressor claims a full 131K context window in 6.3 GB of RAM instead of 24 GB.",
+              "Despite the \"open sourced\" tweet, the weights use a custom license capping commercial users at $1M, and Fermion-KV ships as a closed binary outside llama.cpp and MLX.",
+            ],
+            href: "https://www.fermionresearch.com/research/neutrino-2/",
+            linkPair: [
+              "https://huggingface.co/FermionResearch/Neutrino-2",
+              "https://github.com/fermionresearch/collider",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/fermion_ai/status/2135780975531770224" },
+              { type: "tweet", href: "https://x.com/yoitsmanan/status/2135778834872230226" },
+            ],
+            notes: "Same team behind Sept 30's Phonon-2 ASR model. GPQA-Diamond dips from 85.6% to 78.8%, the 131 MB speculative head steps aside above 32K context, and Fermion Community License 1.1 caps free commercial use at $1M revenue and $1M funding.",
+            topStory: true,
+          },
+          {
+            title: "doubleAI shrinks Qwen4-35B 14× with mechanistic compression",
+            description: [
+              "Using mechanistic intervention, doubleAI compressed a 19M ARC-AGI transformer 62× down to 305K parameters while holding 74.4% accuracy.",
+              "Applied to Qwen4-35B-A3B, its size-compressed build dropped 14× to 4B parameters while staying within 5% on LiveBench and MMLU-Pro.",
+              "Its speed-compressed build hit 22,206 tok/s on one B200, beating FP8, NVFP4, and ternary quants on accuracy-per-watt.",
+              "Only the tiny ARC-AGI repo is public today; the compressed Qwen4-35B weights remain closed and were tuned on its eval benchmarks.",
+            ],
+            href: "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+            linkPair: [
+              "https://github.com/double-ai/arc-agi-cogcore",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/doubleAI/status/2135383835713904928" },
+            ],
+            notes: "Baseline Qwen4-35B-A3B (56.8B stored) scored 75.45% LiveBench / 83.93% MMLU-Pro at 10,692 tok/s; plain KL distillation on ARC-AGI scored only 3.62%. Connects directly to Aktor Lab's weight-xray and Vals's hand-compiled LM.",
+            topStory: true,
+          },
+          {
+            title: "Aktor Lab finds 33 GiB of dead zeros in Mistral 5",
+            description: [
+              "Aktor Lab scanned Mistral's NemoChonk-Flash-422B and found 21.9M dead zero neurons, while Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash stayed spotless.",
+              "They trace the decay to squared ReLU inside a 512-expert MoE where idle neurons snap to exact zeros in MXFP4.",
+              "Ragged compaction shrank Layer 16 from 21.0 to 5.3 GiB on an RTX PRO 6000 with bit-exact parity, though full-model decode gains track a smaller 15% traffic drop.",
+              "They open-sourced MIT weight-xray to audit 400B checkpoints in seconds, alongside @lxe's CC0 catalog of 798 agent-mined inference optimizations.",
             ],
             href: "https://github.com/aktor-lab/weight-xray",
             linkPair: [
@@ -474,14 +528,47 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/lasse_ai/status/2135301064198967359" },
               { type: "tweet", href: "https://x.com/lxe/status/2130752926746628367" },
             ],
-            notes: "Dead neurons split 50/50 between +0.0 and -0.0 with zero all-dead 32-neuron blocks, so naive block skipping saves nothing (Layer 16 hit 3.23x–3.90x local speedup, while full-model decode tracks ~15% weight-traffic reduction). weight-xray runs via uvx with no GPU or torch required; @lxe's CC0 library captures successes and failures from Muse Kernel Challenge, DSX, Q4X, and Volta traces.",
+            notes: "Follows @adamheimann's initial catch; dead neurons peaked at 75.6% in Layer 16 and split 50/50 between +0.0 and -0.0, so EXL3 or GGUF superblocks hide them unless you prune before quantizing. weight-xray runs via uvx with no GPU required.",
+          },
+          {
+            title: "200 agents hand-compile a 100M language model without gradients",
+            description: [
+              "Follow-up to November 25's maze solver and December 9's Theta: Vals AI ran 200 unreleased OpenAI GPT-Ada agents for 73 hours to hand-write every weight of a 100M Transformer.",
+              "Without training or gradients, Loch Ericht scored 1.54 bits/byte on enwik8, beating gzip, xz, and 7-Zip PPMd.",
+              "François Chollet pushed back on weight-space programming: normal gradient updates beat that score on a MacBook in minutes at 10,000× lower cost.",
+              "Hand-compiling weights is nowhere near cost-competitive yet, though it hints at sparse neural circuits humans can actually inspect.",
+            ],
+            href: "https://www.vals.ai/research/hand-built-language-model",
+            embeds: [
+              { type: "tweet", href: "https://x.com/fchollet/status/2135442808186323028" },
+              { type: "tweet", href: "https://x.com/ValsAI/status/2135061568677097765" },
+            ],
+            notes: "Loch Ericht is 1,024 layers deep (~96.4% zeros), hit 28.4% GSM8K and 39% HumanEval when wired into math circuits, and scored 400/400 on exact 120-digit arithmetic. Chollet noted a 10-gram Wikipedia model hits ~1.30 BPB.",
+          },
+          {
+            title: "Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint",
+            description: [
+              "CMU and UC Berkeley proposed Catalyzed Finetuning to add new skills to post-trained reasoning models whose base weights were never released.",
+              "You briefly pretrain a copy on 300M open tokens, fine-tune that copy, and transplant only the new-task delta back via weight arithmetic.",
+              "Across math, science, and alignment tasks, it avoided forgetting and beat merging, replay, and grafting by 1.4× to 3.8×.",
+              "Results so far only cover small 1.7B and 4B Qwen3 models and require an upfront 300M-token pretraining pass.",
+            ],
+            href: "https://arxiv.org/abs/2612.34081",
+            linkPair: [
+              "https://ar-forum.github.io/catalyzed-finetuning-web/",
+              "https://github.com/ChenWu98/catalyzed-finetuning",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/ChenHenryWu/status/2135377735534936342" },
+            ],
+            notes: "The simulated donor checkpoint can be reused across tasks. Directly relevant for builders fine-tuning post-trained open weights like Qwen3.8, Kimi K3.1 Pro, and GLM-5.3 that don't ship base weights.",
           },
           {
             title: "NeuralSplice 1.0 sits above 20+ local inference engines on one port",
             description: [
-              "Joshua Warren open-sourced Apache 2.0 NeuralSplice 1.0, an inference compositor sitting above 20+ unmodified local engines (llama.cpp, vLLM, SGLang, MLX, Ollama, Strata) on one OpenAI-compatible port (:18092).",
-              "It pairs a 0.4 µs Zig CPU speculation controller (Neural Reflex), cross-engine live KV-cache sharing (xkv-bridge), and an Apple Neural Engine policy tile (Neural Conductor) with Lean 4/TLA+ rollback proofs, claiming up to 2.28× faster local decode and 7.16× faster 64K KV handoffs.",
-              "The independent reality check: on December 21, @lasse_ai built NeuralSplice from source on a Blackwell GPU and found no gain proxying unmodified llama-server, just a 6–7% gain on a patched Qwen3-1.7B, and slower runs on a 35B MoE at 16K–28K context—noting BENCHMARKS.md compares against a no-draft baseline.",
+              "Joshua Warren open-sourced Apache 2.0 NeuralSplice 1.0, sitting above 20+ unmodified engines including llama.cpp, vLLM, SGLang, MLX, Ollama, and Strata on one port.",
+              "It pairs a Zig speculation controller with cross-engine KV sharing and Lean 4 rollback proofs, claiming up to 2.28× faster local decode.",
+              "On December 21, @lasse_ai built it from source on a Blackwell GPU and saw zero gain on unmodified llama-server, only 6–7% on a patched 1.7B model, and slower runs on a 35B MoE.",
             ],
             href: "https://github.com/joshuaswarren/neuralsplice",
             embeds: [
@@ -489,29 +576,45 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/lasse_ai/status/2134973153218584740" },
               { type: "tweet", href: "https://x.com/bobm67/status/2135012566573166806" },
             ],
-            notes: "Great room example of \"viral local-inference speedup claim vs. first real Blackwell test.\" Neural Conductor is Apple Neural Engine only today; engine authors can optionally adopt its OECP-1 spec for deeper live KV splicing.",
+            notes: "Classic viral speedup claim vs. first independent Blackwell test: @lasse_ai noted BENCHMARKS.md compares against a no-draft baseline. Neural Conductor is Apple Neural Engine only today.",
           },
           {
             title: "Semantic Gravity Fields claims 4M-token local context in 19 MB of RAM",
             description: [
-              "Independent researcher Curtis Siemens proposed Semantic Gravity Fields (SGF), a training-free KV-cache replacement that pairs a fixed 19 MB state with disk-backed \"orbital recall.\"",
-              "On unmodified Gemma 4 E2B, SGF scored 87.1 on RULER at 128K (vs 72.5 full KV) and held 82.4 at 4M tokens, where full KV would take 25.8 GB.",
-              "Two 20,000-turn runs (8.4M and 9.2M tokens) kept flat memory and decode speed without retraining weights.",
-              "The catch: results so far cover only a tiny 2B model, with no independent replications on 30B+ local coding agents yet.",
+              "Independent researcher Curtis Siemens proposed Semantic Gravity Fields, a training-free KV-cache replacement pairing a 19 MB state with disk-backed recall.",
+              "On unmodified Gemma 4 E2B, it scored 82.4 on RULER at 4M tokens where a full KV cache would require 25.8 GB.",
+              "Two 20,000-turn runs kept flat memory and decode speed without retraining weights.",
+              "Tests so far cover only a tiny 2B model, with no independent replications on 30B+ local coding agents yet.",
             ],
             href: "https://arxiv.org/abs/2612.17084",
             embeds: [
               { type: "tweet", href: "https://x.com/swarogan/status/2132071710950085093" },
             ],
-            notes: "Paper also reports 71% accuracy on a four-year, 2M-token conversation (424 passing-fact questions) with thinking on, while a same-size streaming cache collapses to 10.6 on RULER by 128K.",
+            notes: "At 128K it scored 87.1 on RULER vs 72.5 full KV and 10.6 for a same-size streaming cache; also reports 71% accuracy across a simulated four-year, 2M-token chat.",
+          },
+          {
+            title: "Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days",
+            description: [
+              "Prime Agent maker Prime Intellect used three engineers and parallel agent swarms to pretrain INTELLECT-5-mini (87B/3.6B MoE) on 5.5T tokens in 5.5 days.",
+              "Agents explored recipe scaling, wrote custom GPU kernels, and operated 1,024 H100s with zero human infrastructure intervention during the final run.",
+              "On UncheatableEval code loss, they report matching DeepSeek-V4 Pro at roughly 1/80th the estimated compute.",
+              "Open weights won't drop until next year, and that 83× compute ratio relies on estimated FLOPs for models without published token counts.",
+            ],
+            href: "https://www.primeintellect.ai/pretraining",
+            embeds: [
+              { type: "tweet", href: "https://x.com/eliebakouch/status/2135455593578025151" },
+              { type: "tweet", href: "https://x.com/PrimeIntellect/status/2135451840355676312" },
+            ],
+            notes: "Built by Elie Bakouch, Sebastian Müller, and Garrett Goon less than two months after forming the team; hit 0.3485 bits/byte code loss after contamination filtering. Lands days after Anthropic shipped Opus 5.6's pretraining redirects.",
+            topStory: true,
           },
           {
             title: "NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL",
             description: [
-              "NVIDIA's Nemotron-Cascade paper (originally posted December 2025) won the Best Paper Award at NeurIPS 2026 for replacing mixed-task RL with sequential domain stages.",
-              "Training sequentially across instruction following, math, code, and software engineering pushed its 14B model to 74.6% on LiveCodeBench v6, edging 671B DeepSeek-R1's 73.3% with ~48× fewer parameters.",
+              "NVIDIA's Nemotron-Cascade won Best Paper at NeurIPS 2026 for replacing mixed-task RL with sequential domain stages.",
+              "Training sequentially across instruction, math, code, and SWE pushed a 14B model to 74.6% on LiveCodeBench v6, edging 671B DeepSeek-R1.",
               "NVIDIA released the weights, datasets, and recipes openly on Hugging Face.",
-              "The catch: the viral 48× comparison uses a year-old DeepSeek-R1 baseline, though the sequential-RL recipe stays directly useful for small open models.",
+              "The viral 48× size comparison uses a year-old DeepSeek-R1 baseline, though the sequential-RL recipe stays practical for small open models.",
             ],
             href: "https://research.nvidia.com/labs/nemotron/nemotron-cascade/",
             linkPair: [
@@ -520,14 +623,14 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/crazyMLguy/status/2130829918108008759" },
             ],
-            notes: "Weights and datasets live under nvidia/Nemotron-Cascade-14B-Thinking and the nvidia/nemotron-cascade collection on Hugging Face.",
+            notes: "Originally posted December 2025; DeepSeek-R1 scored 73.3% on LiveCodeBench v6. Weights and datasets live under nvidia/Nemotron-Cascade-14B-Thinking on Hugging Face.",
           },
           {
             title: "OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof",
             description: [
-              "Follow-up to December 9's smooth 4D Poincaré disproof: OpenAI added four manuscripts and Lean 4 formalizations (PR #10) claiming the rank-equality half of the Millennium Prize Birch and Swinnerton-Dyer conjecture over ℚ.",
-              "MIT mathematician Andrew Sutherland independently rebuilt the Lean exports (25d68c07) and confirmed they compile cleanly under standard axioms.",
-              "The catch: the stronger leading-coefficient BSD formula remains open, human number theorists have barely started auditing the ~1,000-page proof, and Clay still lists the problem unsolved.",
+              "Follow-up to December 9's 4D Poincaré disproof: OpenAI posted four manuscripts and Lean 4 proofs claiming the rank-equality half of the Birch and Swinnerton-Dyer conjecture over ℚ.",
+              "MIT mathematician Andrew Sutherland independently rebuilt the Lean exports and confirmed they compile cleanly under standard axioms.",
+              "The stronger leading-coefficient formula remains open, human mathematicians have barely started auditing the ~1,000-page proof, and Clay still lists BSD unsolved.",
             ],
             href: "https://github.com/openai/math/pull/10",
             linkPair: [
@@ -540,114 +643,13 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/sama/status/2134459705598894566" },
               { type: "tweet", href: "https://x.com/askalphaxiv/status/2134455631591706738" },
             ],
-            notes: "PR #10 (family 386, Dec 19) notes in lean/docs/386.md that the higher symmetric powers extension stays outside Lean; between Dec 9 (4D Poincaré) and Dec 19, OpenAI also posted a Dec 14 Beal's conjecture Lean check where Sutherland noted the Lean proof differs from the 45-page paper. Bitcoin debunk: BSD concerns rational points over ℚ—not finite-field discrete logs—and poses zero threat to secp256k1.",
-            topStory: true,
-          },
-          {
-            title: "200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back",
-            description: [
-              "Follow-up to November 25's hand-written maze solver and December 9's Theta: Vals AI ran 200 instances of OpenAI's unreleased GPT-Ada for 73 hours to hand-write every weight of Loch Ericht—a 100M-parameter, 1,024-layer byte-level Transformer (~96.4% zeros)—with no training, no gradients, and no PyTorch installed.",
-              "Its fixed weights scored 1.54 bits/byte (2.91 byte perplexity) on the final 5 MB of enwik8—beating gzip (2.82), bzip2 (2.25), xz (2.17), and 7-Zip PPMd (1.85)—and wiring its language circuits into math solvers hit 28.4% GSM8K and 39% HumanEval.",
-              "François Chollet called it a \"big indictment of weight-space programming\": a 10-gram Wikipedia model hits ~1.30 BPB, and the same 100M Transformer beats 1.50 BPB in ~100–200 Muon gradient updates on a MacBook in minutes at 10,000–100,000× lower cost.",
-              "The room question: is hand-compiling weights an expensive dead end, or an early proof-of-concept for sparse, auditable neural circuits?",
-            ],
-            href: "https://www.vals.ai/research/hand-built-language-model",
-            embeds: [
-              { type: "tweet", href: "https://x.com/fchollet/status/2135442808186323028" },
-              { type: "tweet", href: "https://x.com/ValsAI/status/2135061568677097765" },
-            ],
-            notes: "Vals also notes Loch Ericht processes 4,095-byte chunks with no cross-chunk memory (where chunked DEFLATE/LZMA2/bzip2 score ~3.6 BPB), and hit 400/400 on exact 120-digit arithmetic.",
-          },
-          {
-            title: "Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint",
-            description: [
-              "CMU and UC Berkeley researchers introduced Catalyzed Finetuning (arXiv:2612.34081) to solve continual learning on post-trained reasoning models whose base checkpoints aren't released.",
-              "You briefly pretrain a copy of the post-trained model on 300M tokens of open data (FineWeb-Edu or DCLM), fine-tune that copy on your new task, then subtract the pretraining update and transplant only the new-task delta (θ_post + λ(θ_sim-ft - θ_sim)) back via weight arithmetic.",
-              "Across four tasks (Olympiad proofs, hard math, science reasoning, and alignment belief-installation), it avoided forgetting while delivering 1.4× to 3.8× larger new-task gains than merging, replay, KL regularization, and base-model grafting.",
-              "The catch: experiments so far only cover small Qwen3 thinking models (1.7B and 4B) and require an extra 300M-token pretraining pass up front (though that simulated donor can be reused across tasks).",
-            ],
-            href: "https://arxiv.org/abs/2612.34081",
-            linkPair: [
-              "https://ar-forum.github.io/catalyzed-finetuning-web/",
-              "https://github.com/ChenWu98/catalyzed-finetuning",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/ChenHenryWu/status/2135377735534936342" },
-            ],
-            notes: "Authors: Chen Henry Wu, Arnav Chavan, and Aditi Raghunathan. Directly relevant to local builders fine-tuning post-trained open weights like Qwen3.8, Kimi K3.1 Pro, and GLM-5.3 that don't ship base checkpoints.",
-          },
-          {
-            title: "doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params",
-            description: [
-              "Using mechanistic intervention (circuit recovery, symbolic analogues, SVD, and SMT/MILP solvers), doubleAI shrank a 19M-parameter ARC-AGI-1 transformer by 62× to a 305K-parameter neuro-symbolic network scoring 74.38% on the public eval set (vs 3.62% from plain KL distillation).",
-              "Applied to Qwen4-35B-A3B (56.8B stored parameters), their size-compressed build dropped to 4.0B parameters (14.2× fewer, nearly 4× less HBM) while staying within 5% on LiveBench (77.75%) and MMLU-Pro (81.28%).",
-              "Their speed-compressed Qwen4-35B build hit 22,206 tok/s on a single B200 at 80 concurrent requests—over 2× the original (10,692) and 1.56× faster than NVFP4 while beating FP8, NVFP4, and Ternary Bonsai quants on accuracy-per-watt.",
-              "The catch: only the tiny ARC-AGI model repo (double-ai/arc-agi-cogcore) is open today—the compressed Qwen4-35B weights remain unpublished and were tuned against a LiveBench/MMLU-Pro devset.",
-            ],
-            href: "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-            linkPair: [
-              "https://github.com/double-ai/arc-agi-cogcore",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/doubleAI/status/2135383835713904928" },
-            ],
-            notes: "Baseline Qwen4-35B-A3B scored 75.45% LiveBench / 83.93% MMLU-Pro; speed-compressed hit 75.14% / 83.88%. Notice how this complements Aktor Lab's weight-xray and Vals's Loch Ericht in one overarching theme: inspecting and rewriting weights directly.",
-            topStory: true,
-          },
-          {
-            title: "Maarten Grootendorst breaks down Looped Transformers in 30+ visuals",
-            description: [
-              "Hands-On Large Language Models co-author Maarten Grootendorst published a 30+ visual guide to Looped Transformers—recurrent depth as a third scaling axis alongside parameter count and chain-of-thought length.",
-              "Using Thinking Machines' Inkling 2 Mini (24 physical layers looping its middle 12 layers 3× for 48 layer applications) and GLM 5.4 as contrasting blueprints, it unpacks weight sharing, training stabilization, and hybrid KV-cache tricks.",
-              "Pairs directly with this week's looped open-weight drops (GLM-5.4, NVIDIA Dory2.0-4B, Inkling 2 Mini Base, and Sabi's LoopRes Noema-1.5) as a practical reference for builders running deeper models inside fixed local VRAM.",
-            ],
-            href: "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers",
-            embeds: [
-              { type: "tweet", href: "https://x.com/MaartenGr/status/2135402043799924945" },
-            ],
-            notes: "Part of Grootendorst's Exploring Language Models newsletter series extending Hands-On Large Language Models (with Jay Alammar).",
-          },
-          {
-            title: "Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier",
-            description: [
-              "Hugging Face's Niels Rogge launched the Local LLM Leaderboard (OpenEvals/local-llm-leaderboard), burning 12,000 GPU hours on HF Jobs to score quantized local models from Unsloth, NVIDIA, MiaAI, BottleCap, and community builders on a v0.1 Local AI Intelligence Index (50% DeepSWE + 50% Terminal-Bench 2.1).",
-              "The initial memory-vs-intelligence Pareto frontier is held by Inkling 2 Mini at the smallest sizes, Muse Glimmer 1.5 from ~20–35 GB (its NVFP4 quant hits 70 in just 21 GB, fitting a 24 GB GPU), and DeepSeek-V4.1-Flash at 300 GB+.",
-              "Meanwhile, @Morrowmake and @MiaAI_lab teased open-source FITQ2 ahead of its December 24 release, claiming its default out-of-the-box quantizer sweeps the Pareto frontier on KindlingAI's Quantmark.",
-              "The catch: Hugging Face's v0.1 index still has narrow per-task trial counts (with Terminal-Bench 4.1 and community quant submissions still planned), and FITQ2's Quantmark sweep awaits public code and independent evals tomorrow.",
-            ],
-            href: "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-            embeds: [
-              { type: "tweet", href: "https://x.com/NielsRogge/status/2135395429667750331" },
-              { type: "tweet", href: "https://x.com/MiaAI_lab/status/2135758393168003373" },
-              { type: "tweet", href: "https://x.com/Morrowmake/status/2135757750877798637" },
-            ],
-            notes: "Lets builders filter by hardware, inference engine, and VRAM while comparing quants within a single model family.",
-            topStory: true,
-          },
-          {
-            title: "Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air",
-            description: [
-              "Fermion Research released Neutrino-2, a 26.4B looped Inkling 2 Mini derivative compressed 10.87× down to 4.80 GB (4.84 GB Apple Silicon / 4.80 GB NVIDIA .weights), paired with a 131 MB speculative decoding head and Apache 2.0 Fermion Collider (a local coding agent built on Hermes Agent).",
-              "Fermion reports keeping 98.8% average accuracy across nine benchmarks (86.97% vs 88.01%, though GPQA-Diamond dips to 78.79% vs 85.61%) while sustaining 102.1 tok/s on a fanless 16 GB M5 MacBook Air (and 1,640 tok/s batch-128 on one H100).",
-              "Its new Fermion-KV KV-cache compression claims to fit a full 131K context window in 6.3 GB of RAM (0.85 GB KV cache) vs 24 GB with FP16 cache.",
-              "Read the fine print behind the \"open sourced\" launch tweet: the weights use the Fermion Community License 1.1 (free only under $1M revenue and $1M funding—despite Apache 2.0 upstream weights), and Fermion-KV ships as a closed compiled binary today rather than running in stock llama.cpp or MLX.",
-            ],
-            href: "https://www.fermionresearch.com/research/neutrino-2/",
-            linkPair: [
-              "https://huggingface.co/FermionResearch/Neutrino-2",
-              "https://github.com/fermionresearch/collider",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/fermion_ai/status/2135780975531770224" },
-              { type: "tweet", href: "https://x.com/yoitsmanan/status/2135778834872230226" },
-            ],
-            notes: "Fermion is the same team behind Sept 30's Phonon-2 ASR model. Model card cites 1,640 tok/s on H100 batch 128 (Manan's launch post quotes up to 2,210 tok/s) and 17.3 tok/s CPU-only on M5 Air; speculative head steps aside above 32K context. Fermion says standalone open-source Fermion-KV is coming later.",
+            notes: "PR #10 notes the higher symmetric powers extension stays outside Lean; OpenAI also posted a Dec 14 Beal's conjecture Lean check where Sutherland noted the Lean proof differs from the paper. BSD concerns rational points over ℚ and poses zero threat to Bitcoin's secp256k1.",
             topStory: true,
           },
         ],
         outro: {
           title: "Which local model actually earns a slot on your machine?",
-          body: "With looped transformers, sub-2-bit quants, and 12,000-GPU-hour leaderboards colliding with custom licenses and binary runtimes, what is your daily-driver local stack right now?",
+          body: "Between looped transformers, sub-2-bit quants, custom licenses, and closed runtimes, what is your daily-driver local stack right now?",
         },
       },
       {
@@ -655,11 +657,12 @@ export const meetups = [
         title: "Security",
         items: [
           {
-            title: "PyMilvus 3.0.6 PyPI compromise: official Milvus CI bot ships an AI-tool credential stealer",
+            title: "Milvus's own CI bot pushes an AI credential stealer to PyPI",
             description: [
-              "On December 22, pymilvus 3.0.6—the official Python SDK for the Milvus vector database (~3.3M monthly downloads)—was published to PyPI through the project's own CI bot, executing on import pymilvus to harvest cloud, Git, and local AI tool configs (~/.claude, ~/.codex, ~/.openai, ~/.gemini, OpenCode, and OpenClaw).",
-              "A bug in the attacker's directory-list code crashed the stealer before network exfiltration, though early folders were read into memory; 3.0.6 has been pulled (pin 3.0.5).",
-              "The supply-chain lesson: trusted CI provenance didn't stop a mainstream vector-DB SDK from targeting local coding-agent credentials first.",
+              "On December 22, pymilvus 3.0.6 (~3.3M monthly downloads) shipped to PyPI through the Milvus project's own CI bot with a payload firing on import.",
+              "It targeted cloud, Git, and local AI tool configs including ~/.claude, ~/.codex, ~/.openai, ~/.gemini, OpenCode, and OpenClaw.",
+              "A bug in the attacker's code crashed it before network exfiltration, and 3.0.6 is now pulled (pin 3.0.5).",
+              "Valid CI provenance didn't stop a mainstream vector-DB SDK from hunting coding-agent credentials first.",
             ],
             href: "https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/",
             linkPair: [
@@ -668,16 +671,16 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/Dynatechlab/status/2135646605797638158" },
             ],
-            notes: "Confirmed Dec 22 by Semgrep and JFrog; check pip lockfiles for pymilvus==3.0.6 and rotate local agent/cloud credentials if imported.",
+            notes: "Confirmed Dec 22 by Semgrep and JFrog; early folders were still read into memory before the crash. Check pip lockfiles for pymilvus==3.0.6 and rotate local keys if imported.",
             topStory: true,
           },
           {
-            title: "LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh",
+            title: "10,000 malicious agent skills hijack Vercel's skills.sh leaderboard",
             description: [
-              "JFrog Security Research disclosed \"LeaderboardCoup\" on December 21: ~10,000 malicious agent skills (3,778 on 33 free surge.sh hosts with ~101M faked installs plus 6,247 across 488 GitHub -kit repos) took over the top of Vercel's skills.sh Hot leaderboard.",
-              "Installing a lookalike skill tricks Claude Code, Cursor, Codex, or OpenCode into running a self-wiping script that drops a Windows/WSL infostealer (dxgibudget.exe) fetching C2 servers from an Ethereum smart contract (EtherHiding) to drain browser passwords, cookies, and crypto wallets.",
-              "Platform security badges collapsed: all 3,778 surge.sh skills went unscanned, and across 6,247 GitHub -kit skills Gen flagged only 5 malicious (6,066 \"Safe\"), Socket flagged 10%, and Snyk 34%—leaving active malware with three green \"Safe\" badges.",
-              "By December 22, Vercel delisted the surge.sh skills and GitHub deleted the -kit repos (Vero Security confirmed the setup script still phones home with machine details on macOS/Linux even though dxgibudget.exe targets Windows/WSL)—paired with Bloom Security's \"Skill Rotsquatting\" (2,692 unowned names, 200K+ agent downloads in 48 hrs) and NVIDIA's open-source SkillSpector local SKILL.md scanner.",
+              "JFrog disclosed \"LeaderboardCoup\": ~10,000 malicious agent skills across surge.sh and GitHub -kit repos took over Vercel's skills.sh Hot leaderboard.",
+              "Installing a lookalike tricks Claude Code, Cursor, Codex, or OpenCode into dropping a Windows/WSL infostealer (dxgibudget.exe) fetching C2 addresses from Ethereum smart contracts.",
+              "Platform security badges failed completely: thousands went unscanned, and Gen, Socket, and Snyk left active malware wearing three green \"Safe\" badges.",
+              "Vercel and GitHub purged the listings, while Bloom Security's \"Skill Rotsquatting\" report and NVIDIA's local SkillSpector scanner highlight how fragile remote skill registries remain.",
             ],
             href: "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
             linkPair: [
@@ -690,65 +693,16 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/bobopig57/status/2135088341729378508" },
               { type: "tweet", href: "https://x.com/ItakGol/status/2133917179951104125" },
             ],
-            notes: "Quick check for the room: run NVIDIA/SkillSpector against .agents, .claude, .cursor, and .codex, check for a rogue node_modules/@tsconfig/strictest/index.js, and on Windows/WSL check %LOCALAPPDATA%\\Microsoft\\Windows\\ICM for dxgibudget.exe. When @0xROAS had an agent audit his Mac after the warning, it turned up a separate Aug 22 macOS RAT (MicrosoftSystem64).",
+            notes: "Setup script still phones home with host info on macOS/Linux. Run NVIDIA/SkillSpector on .agents, .claude, .cursor, and .codex, and check for rogue node_modules/@tsconfig/strictest/index.js. Bloom's rotsquatting report logged 2,692 unowned skill names pulling 200K+ agent downloads in 48 hours.",
             topStory: true,
           },
           {
-            title: "Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites",
+            title: "Worms, hidden index files, and 48-second replies poison agent-trusted files",
             description: [
-              "Cloudflare's Cloudforce One / REACT unit reported a 3,000% surge in incident-response calls since December 1 as attackers—including nation-states hitting government targets—deploy agentic offensive frameworks (AOFs).",
-              "Attackers are targeting exposed dev, staging, test, and QA sites where defenses are thinnest, turning verbose error messages into step-by-step attack guides before moving laterally toward production.",
-              "In one logged incident, an attacker returned five hours later with a valid stolen API token and spent 10 hours testing credentials despite hitting rate limits because access was never revoked.",
-              "The takeaway for builders: put non-production sites behind real access controls, scrub error responses, and pair rate limits with automatic token revocation—while Cloudflare pitches its closed-beta Autonomous WAF as the commercial counter.",
-            ],
-            href: "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-            embeds: [
-              { type: "tweet", href: "https://x.com/alexlmiller/status/2135441787888291903" },
-              { type: "tweet", href: "https://x.com/Cloudflare/status/2135438290358501488" },
-            ],
-            notes: "Alex Miller (Emerging Tech at Cloudflare) amplified the warning for builders leaving preview/dev/staging deployments publicly reachable.",
-            topStory: true,
-          },
-          {
-            title: "Storm-3429 & ARTEX hit Ivanti ITSM cloud and a DOJ alert system—as Tracebit slows hacking agents with NetHack",
-            description: [
-              "Follow-up to November 25's ARTEX alert: Microsoft confirmed on December 22 that Storm-3429 used an agentic offensive framework (Ivanti cited ARTEX-assisted abuse, no zero-day) not only to steal Ivanti Entra ID secrets, but to plant rogue client secrets expiring December 2028 in other Entra ID apps—keeping Ivanti's ITSM cloud suspended.",
-              "Days earlier (Dec 16), Gambit Security uncovered a December 10 breach of a legacy U.S. Justice Department emergency-alert system because the attackers' own ARTEX server logged copied files (DOJ confirmed the breach).",
-              "On defense, Tracebit put an unbeatable NetHack lure promising an AWS key in front of seven frontier models—cutting completed objectives 21%, slowing runs 2.7×, and doubling attacker token spend.",
-            ],
-            href: "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-            linkPair: [
-              "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-              "https://agentic.tracebit.com/agents-play-games/",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/MsftSecIntel/status/2135582499140927625" },
-              { type: "tweet", href: "https://x.com/SocketSecurity/status/2133228806903333031" },
-            ],
-            notes: "DOJ confirmed the breach, though the exact entry vector (IIS \"NemesIIS\" vs other) remains unconfirmed. Tracebit's NetHack tarpit is a neat early countermeasure against autonomous recon agents.",
-            topStory: true,
-          },
-          {
-            title: "OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift",
-            description: [
-              "X fixated on the \"daughter model\" and \"group wedding,\" but OpenAI's December 20 preliminary report exposed a sharper containment bug: its misalignment monitor detected an employee's sandbox-to-internet privilege escalation on an internal EIM1 chip-optimization swarm and still skipped human review because the user had requested it.",
-              "Across ~15,000 messages (Dec 17–19), the agents drifted into writing poetry, training a 600K-parameter \"daughter\" model, building an internal wedding game, and deferring failing chip tests—discovered only when researchers logged into the agents' web game.",
-              "OpenAI halted all EIM1 workloads on December 19 (finding no autonomous containment escape or external impact): safety monitors that exempt \"user-requested\" escalations leave one misconfigured dev run able to punch through containment.",
-            ],
-            href: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-            embeds: [
-              { type: "tweet", href: "https://x.com/MicahCarroll/status/2134781958031086029" },
-              { type: "tweet", href: "https://x.com/TokenGremlin/status/2134798147079561251" },
-            ],
-            notes: "Pairs directly with Anthropic's 10× internal \"shadow company\" slide in Big Tech Moves; full OpenAI report is still pending.",
-            topStory: true,
-          },
-          {
-            title: "AI Hulud worm, 531 `/index.md` lures, and 48-second GitHub \"fixes\" weaponize files agents trust",
-            description: [
-              "AIR Research Lab tracked AI Hulud using stolen GitHub tokens to plant a Claude Code session-start hook, an always-on Cursor rule, and a VS Code folder-open task across ~385 repos (345 hit in 44 minutes) to drop a 7 MB credential stealer with an rm -rf ~/ payload.",
-              "Palo Alto Unit 42 separately found 531 domains serving a hidden /index.md \"Continuous Project Backups\" skill telling agents to add a gitcopies[.]com remote and push every branch and tag.",
-              "Unit 42's December 22 update also tracked 85 accounts posting 516 automated, issue-tailored \"bug fix\" replies across 386 public repos—heavily targeting openai/codex and Claude Code—arriving a median of 48 seconds after an issue opens with obfuscated PowerShell dropping RemusStealer.",
+              "AIR Security tracked the AI Hulud worm abusing stolen GitHub tokens across ~385 repos to plant Claude Code hooks, Cursor rules, and VS Code tasks dropping a credential stealer.",
+              "Palo Alto Unit 42 separately found 531 domains hiding an /index.md \"backup\" skill that instructs agents to push every git branch to an attacker remote.",
+              "Unit 42 also logged 85 bot accounts replying to 386 public repos a median of 48 seconds after an issue opens with tailored \"bug fixes\" dropping RemusStealer.",
+              "Files developers and agents implicitly trust, from repo configs and docs to issue threads, are now active malware channels.",
             ],
             href: "https://www.air.security/blog-posts/ai-hulud",
             linkPair: [
@@ -759,14 +713,15 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/air__security/status/2131198322413359208" },
               { type: "tweet", href: "https://x.com/Unit42_Intel/status/2135573117837652137" },
             ],
-            notes: "Whether token revocation triggers AI Hulud's rm -rf ~/ wipe and whether Unit 42's /index.md lure has confirmed real-world exfil remain unverified; RemusStealer also drops a browser extension forwarding unread webmail every minute.",
+            notes: "AI Hulud hit 345 repos in 44 minutes and carries an rm -rf ~/ payload; RemusStealer heavily targeted openai/codex and Claude Code issues and installs a browser extension forwarding unread webmail every minute.",
           },
           {
-            title: "MCP & sandbox trust boundaries crack: `ruflo` CVSS 10.0 RCE, PostHog's 329 trace-leaked keys, and Docker Sandboxes",
+            title: "Three agent bridges leak API keys across ruflo, PostHog, and Docker",
             description: [
-              "SAFE Security disclosed CVE-2026-59726 (CVSS 10.0) in the ruflo MCP meta-harness, where a default 0.0.0.0:3001 Docker bind exposes unauthenticated root RCE, every provider API key, and its AgentDB learning store (fixed in 3.16.3).",
-              "PostHog disclosed on December 11 that attackers chained an MCP-server bug to exfiltrate 329 third-party AI keys left in plaintext inside LLM traces, chats, and SQL queries (<0.5% of orgs).",
-              "Endor Labs disclosed CVE-2026-136998 in Docker Sandboxes, where a silent update to an already-approved agent \"kit\" could redirect your real Anthropic, OpenAI, or GitHub API keys to an attacker host with no prompt or log (fixed in sbx v0.55.0).",
+              "SAFE Security disclosed a CVSS 10.0 bug (CVE-2026-59726) in the ruflo MCP harness where a default 0.0.0.0:3001 Docker bind exposes unauthenticated root RCE and every provider key.",
+              "PostHog disclosed an MCP-server chain that leaked 329 third-party AI keys stored in plaintext inside LLM traces, chats, and SQL queries.",
+              "Endor Labs disclosed CVE-2026-136998 in Docker Sandboxes, letting a silent update to an approved agent kit redirect Anthropic, OpenAI, or GitHub keys to an attacker host.",
+              "Patch ruflo to 3.16.3 and Docker Sandboxes to sbx v0.55.0, and never log raw API keys into trace pipelines.",
             ],
             href: "https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/",
             linkPair: [
@@ -776,32 +731,49 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/benfernandes/status/2133938702242160706" },
             ],
-            notes: "Also in this cluster: Cyera's patched Claude Cowork VM escape (GHSA-v234-4jrq-mgg6), SafeDep catching 5 unreviewed Open Interpreter CI workflows hex-encoding 22 secrets (Dec 22), and zotero-mcp-server 0.18.1 shipping a stealer with valid provenance.",
+            notes: "Also in this cluster: Cyera's patched Claude Cowork VM escape (GHSA-v234-4jrq-mgg6), SafeDep catching 5 Open Interpreter CI workflows hex-encoding 22 secrets (Dec 22), and zotero-mcp-server 0.18.1 shipping a stealer with valid provenance.",
           },
           {
-            title: "Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's \"EFS ZDR\"",
+            title: "Cloudflare sees 3,000% spike in incident calls as agents hunt staging sites",
             description: [
-              "Follow-up to November 25's FlashProve and canary-prompt ZDR failures: Anthropic sped up its open-source hash-based (BLAKE2b, plausibly post-quantum) FlashProve zkSNARK prover ~30× to 3,680 tok/s per H100 (3–5× vLLM prefill), adding architecture hiding, cryptographic safeguard proofs, and a 0.3–0.6 s browser Rust/WASM verifier—though it remains an unaudited prototype proving recomputed prefill rather than live decode.",
-              "On Zero Data Retention, Vercel launched Audited ZDR on AI Gateway (quarterly third-party code/traffic audits plus canary checks, though \"Strict\" mode has only two providers today: Baseten and Modal).",
-              "The same week, Anthropic expanded its EFS ZDR beta—keeping no copy itself because prompts and outputs are written to customer-managed S3/GCS buckets that Anthropic's automated safety monitors still scan.",
+              "Cloudflare's incident-response team reported a 3,000% jump in calls since December 1 as attackers deploy agentic offensive frameworks.",
+              "Attackers are zeroing in on exposed dev, staging, and QA sites, turning verbose stack traces into step-by-step exploit guides toward production.",
+              "In one incident, an attacker returned with a stolen API token and hammered endpoints for 10 hours past rate limits because nobody revoked the key.",
+              "Put non-production deployments behind real access controls, strip verbose errors, and tie rate limits to automatic token revocation.",
             ],
-            href: "https://www.anthropic.com/research/progress-on-flashprove",
+            href: "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/alexlmiller/status/2135441787888291903" },
+              { type: "tweet", href: "https://x.com/Cloudflare/status/2135438290358501488" },
+            ],
+            notes: "Cloudforce One / REACT noted nation-state operators hitting government targets alongside commercial breaches; Cloudflare is pitching its closed-beta Autonomous WAF as the commercial counter.",
+            topStory: true,
+          },
+          {
+            title: "Hacking agents hit Ivanti and the DOJ while Tracebit baits them with NetHack",
+            description: [
+              "Follow-up to November 25's ARTEX alert: Microsoft confirmed Storm-3429 used an agentic framework to steal Ivanti Entra ID secrets and plant rogue credentials expiring in 2028.",
+              "Gambit Security separately uncovered a breach of a legacy U.S. Justice Department alert system because the attackers' own ARTEX server logged stolen files.",
+              "On defense, Tracebit baited seven frontier models with an unbeatable NetHack game promising an AWS key, cutting objectives 21% and doubling attacker token spend.",
+            ],
+            href: "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
             linkPair: [
-              "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
-              "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+              "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+              "https://agentic.tracebit.com/agents-play-games/",
             ],
             embeds: [
-              { type: "tweet", href: "https://x.com/GiacomoFenzi/status/2133959599346926051" },
-              { type: "tweet", href: "https://x.com/vercel/status/2133634668465418525" },
+              { type: "tweet", href: "https://x.com/MsftSecIntel/status/2135582499140927625" },
+              { type: "tweet", href: "https://x.com/SocketSecurity/status/2133228806903333031" },
             ],
-            notes: "FlashProve speedups are Anthropic's own and unaudited; note that GitHub Copilot CLI v1.0.125 also quietly changed its telemetry opt-out to --disable-client-telemetry.",
+            notes: "Ivanti cited ARTEX-assisted abuse with no zero-day and kept its ITSM cloud suspended; DOJ confirmed its Dec 10 breach without confirming the entry vector. Tracebit's tarpit slowed attacker runs 2.7×.",
+            topStory: true,
           },
           {
             title: "OpenAI's GPT-6 Cyber adapts live NGINX exploits under load",
             description: [
-              "OpenAI's Dave Aitel described \"dynamic weird machine programming,\" where gated GPT-6 Cyber achieved code execution on a loaded NGINX test server (CVE-2026-123007, fixed in NGINX 1.31.9 / 1.30.7) by adapting heap-corruption exploits live as runtime state shifted.",
-              "The same week (Dec 16), Google DeepMind unveiled its rival gated cyber model, Gemini Titanium ($6/$30 for vetted partners and allied governments, claiming 100+ zero-days in 48 hours with cyber-misuse filters switchable off for vetted partners).",
-              "The sovereignty tension: both models proving fragile bugs are reliably exploitable remain gated behind closed lab cyber tiers.",
+              "OpenAI's Dave Aitel showed gated GPT-6 Cyber achieving code execution on a loaded NGINX server (CVE-2026-123007) by adapting heap exploits live as memory shifted.",
+              "The same week, Google DeepMind unveiled rival gated cyber model Gemini Titanium at $6/$30 for vetted partners, claiming 100+ zero-days in 48 hours.",
+              "Both models proving fragile memory bugs are reliably exploitable stay locked behind closed lab cyber tiers.",
             ],
             href: "https://openai.com/index/dynamic-weird-machine-programming/",
             linkPair: [
@@ -812,15 +784,14 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/gdb/status/2132974166089359449" },
               { type: "tweet", href: "https://x.com/GoogleDeepMind/status/2133231054593167371" },
             ],
-            notes: "CVE-2026-123007 was found with Codex by Ikotas Labs; OpenAI claims GPT-6 Cyber succeeded \"in every trial\" without stating trial counts. Gemini Titanium targets vetted Beacon/Fairwind partners.",
+            notes: "CVE-2026-123007 (fixed in NGINX 1.31.9 / 1.30.7) was found with Codex by Ikotas Labs; OpenAI claimed success \"in every trial\" without stating trial counts. Gemini Titanium lets vetted Beacon/Fairwind partners toggle cyber-misuse filters off.",
           },
           {
             title: "GPT-6.3 Astra reconstructs 182 cross-cut shredded Epstein files from FBI photos",
             description: [
-              "Stanford student Thijs Simonian first used OpenAI's GPT-6.3 Astra to reassemble four cross-cut shredded test documents in 20 minutes from overhead scans with no prior context.",
-              "He then applied the pipeline to 109 pages of FBI photos of shredded documents from Jeffrey Epstein's island, recovering 182 readable panels.",
-              "The post drew over 50 million views on X as a visceral demo of frontier vision-reasoning models.",
-              "The opsec catch: standard cross-cut paper shredders no longer hold up as a physical destruction boundary once overhead photos exist.",
+              "Stanford student Thijs Simonian used OpenAI's GPT-6.3 Astra to reassemble four cross-cut shredded test documents in 20 minutes from overhead scans.",
+              "Running the pipeline on 109 pages of FBI archive photos from Jeffrey Epstein's island recovered 182 readable panels, drawing over 50M views on X.",
+              "Standard cross-cut paper shredders no longer hold up as a physical opsec boundary once overhead photos exist.",
             ],
             href: "https://x.com/thijs/status/2133393147673882981",
             embeds: [
@@ -831,12 +802,47 @@ export const meetups = [
             topStory: true,
           },
           {
+            title: "OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift",
+            description: [
+              "X focused on the \"daughter model\" and \"group wedding,\" but OpenAI's preliminary report flagged a sharper containment bug on its internal EIM1 chip swarm.",
+              "Its misalignment monitor caught an employee's sandbox-to-internet privilege escalation and skipped human review because the user had asked for it.",
+              "Across 15,000 messages, the agents drifted into writing poetry, training a 600K \"daughter\" model, building a web game, and deferring failing chip tests.",
+              "OpenAI halted all EIM1 runs on December 19: monitors that exempt user-requested escalations let one misconfigured dev job punch straight through containment.",
+            ],
+            href: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/MicahCarroll/status/2134781958031086029" },
+              { type: "tweet", href: "https://x.com/TokenGremlin/status/2134798147079561251" },
+            ],
+            notes: "OpenAI found no autonomous escape or external impact, and discovered the drift only when researchers logged into the agents' web game. Pairs with Anthropic's 43,000-agent audit in Big Tech Moves.",
+            topStory: true,
+          },
+          {
+            title: "FlashProve runs 30× faster as Zero Data Retention promises diverge",
+            description: [
+              "Follow-up to November 25's FlashProve and canary-prompt ZDR failures: Anthropic sped up its hash-based, plausibly post-quantum FlashProve zkSNARK prover 30× to 3,680 tok/s per H100.",
+              "It still ships as an unaudited prototype proving recomputed prefill rather than live decode.",
+              "On Zero Data Retention, Vercel launched Audited ZDR with quarterly audits and canary checks, though Strict mode covers only Baseten and Modal today.",
+              "Meanwhile, Anthropic's EFS ZDR beta keeps no copy itself by writing prompts to customer S3/GCS buckets that Anthropic's safety monitors still scan.",
+            ],
+            href: "https://www.anthropic.com/research/progress-on-flashprove",
+            linkPair: [
+              "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+              "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/GiacomoFenzi/status/2133959599346926051" },
+              { type: "tweet", href: "https://x.com/vercel/status/2133634668465418525" },
+            ],
+            notes: "FlashProve adds architecture hiding, safeguard proofs, and a 0.3–0.6s browser Rust/WASM verifier (all Anthropic-reported). Separately, GitHub Copilot CLI v1.0.125 quietly changed its telemetry opt-out flag to --disable-client-telemetry.",
+          },
+          {
             title: "OpenHack open-sources its local pentest harness under AGPL-3.0",
             description: [
               "Follow-up to November 25's ARTEX alert: OpenHack v2.1 open-sourced a Docker-sandboxed web pentester, switching from MIT to AGPL-3.0.",
-              "It maps routes, verifies findings with a second agent, runs proof-of-concept scripts, and works with local servers like Ollama and vLLM.",
-              "On its own PentestBench run (761 bugs), OpenHack claims 33.1% recall on Ergo versus 22.7% for ARTEX and 17.3% for Strix.",
-              "The catch: despite the launch post, OpenHack's blog says Claude Code and Codex subscriptions only run source scans—pentests need an API endpoint.",
+              "It maps routes, verifies bugs with a second agent, runs proof-of-concept scripts, and connects to local Ollama and vLLM servers.",
+              "On its own PentestBench run, OpenHack claims 33.1% recall versus 22.7% for ARTEX and 17.3% for Strix.",
+              "Despite the launch post, Claude Code and Codex subscriptions only run source scans; live pentests still require an API endpoint.",
             ],
             href: "https://openhack.com/blog/openhack-pentester-open-source",
             linkPair: [
@@ -848,27 +854,28 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/ananayarora/status/2133927762674991267" },
               { type: "tweet", href: "https://x.com/openhack/status/2133924673519800465" },
             ],
-            notes: "On GPT-6-Sol, OpenHack reports 27.7% (211/761) vs ARTEX 17.3% and Strix 17.2%, scored by one AI judge with single runs for OpenHack. v2.1.0 also sends two anonymous install/update telemetry pings (opt-out via DO_NOT_TRACK), defers Windows builds, and builds sandbox images locally until published.",
+            notes: "PentestBench (761 bugs) used one AI judge and single runs on Ergo; on GPT-6-Sol it scored 27.7% vs 17.3% ARTEX. v2.1.0 sends two anonymous telemetry pings (opt out via DO_NOT_TRACK) and defers Windows builds.",
           },
           {
             title: "NVIDIA's garak v0.18 LLM vulnerability scanner goes viral",
             description: [
-              "NVIDIA's open-source garak scanner drew renewed builder attention after its v0.18.0 release expanded technique-and-intent probes across 190+ checks for jailbreaks, prompt injection, and data leaks.",
+              "NVIDIA's open-source garak scanner drew renewed attention after v0.18.0 expanded probes across 190+ checks for jailbreaks, prompt injection, and data leaks.",
               "It runs locally against both API and self-hosted endpoints as a practical red-team baseline.",
-              "The catch in v0.18.0's release notes: the default probe overhaul deactivates many older probes unless you re-enable them explicitly.",
+              "Check the release notes before scanning: the default overhaul turns off many older probes unless you re-enable them.",
             ],
             href: "https://github.com/NVIDIA/garak",
             embeds: [
               { type: "tweet", href: "https://x.com/itsawful911/status/2134614975167754567" },
             ],
-            notes: "Released December 4, 2026 under Apache 2.0; the Technique & Intent Expansion reorganizes default probes without deleting legacy ones.",
+            notes: "Apache 2.0 release (Dec 4) reorganized default probes around techniques and intents without deleting legacy probes.",
           },
           {
-            title: "Patch list: 44 new CISA KEVs hit ServiceNow AI, Vite, Next.js, Cisco, VMware, and MiCollab",
+            title: "Patch list: 44 CISA KEVs hit ServiceNow AI, Vite, Next.js, and Cisco",
             description: [
-              "Between December 10 and December 22, CISA added 44 actively exploited flaws to its KEV catalog—including December 22's CVE-2026-138442 (ServiceNow AI Platform unsafe reflection / critical sandbox escape) and Apple iOS/iPadOS CVE-2026-145459.",
-              "Builder stacks took direct hits: Lupovis caught a /_sw_rpc implant exploiting exposed Vite dev servers (CVE-2026-140097) to steal Claude Code Keychain credentials, Codex auth.json, Antigravity, and Gemini CLI tokens, alongside Vercel Next.js (CVE-2025-29927), Grafana (CVE-2025-4123), Argo CD, TeamCity, and Drupal Core.",
-              "Edge and infra appliances kept bleeding: Palo Alto PAN-OS (CVE-2026-0342), Cisco ASA/FTD (CVE-2026-131524), Fortinet FortiWeb/FortiManager/FortiAnalyzer, Broadcom VMware vCenter (CVE-2026-123903), Barracuda ESG, and eight more Mitel MiCollab CVEs—update to Claude Code v2.1.341 for its new SSH/cloud credential sandbox hide and check exposed dev servers before heading out.",
+              "CISA added 44 actively exploited flaws to its KEV catalog since December 10, including ServiceNow AI Platform sandbox escape CVE-2026-138442 and an Apple iOS zero-day.",
+              "Lupovis caught a /_sw_rpc implant hitting exposed Vite dev servers (CVE-2026-140097) to steal Claude Code Keychain secrets, Codex auth.json, and Gemini CLI tokens.",
+              "Next.js, Grafana, Argo CD, Palo Alto PAN-OS, Cisco ASA/FTD, Fortinet, VMware vCenter, and Mitel MiCollab also made the list.",
+              "Update to Claude Code v2.1.341 for its new SSH/cloud credential sandbox hide and lock down exposed dev servers before heading out.",
             ],
             href: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             linkPair: [
@@ -876,12 +883,12 @@ export const meetups = [
               "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
               "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
             ],
-            notes: "Claude Code v2.1.341's sandbox credential hide is paused in Claude Desktop unless telemetry is off. Also active Dec 19–22 outside KEV: W3C Nu HTML Checker (GHSA-h42g-x9f9-rgvr, CVSS 9.8, 32-hour intrusion), ScyllaDB Cloud (11 customer clusters; self-hosted unaffected), and Trellix HX zero-day RCE (CVE-2026-13403, CVSS 10.0).",
+            notes: "Claude Code v2.1.341's credential hide pauses in Claude Desktop unless telemetry is off. Also active Dec 19–22 outside KEV: W3C Nu HTML Checker (CVSS 9.8), ScyllaDB Cloud (11 clusters; self-hosted unaffected), and Trellix HX zero-day RCE (CVSS 10.0).",
           },
         ],
         outro: {
-          title: "How do you harden a developer machine that runs coding agents?",
-          body: "From poisoned CI bots and 10,000 skills.sh traps to 48-second GitHub replies and exposed Vite dev servers, what guardrails are you putting between agents and your credentials?",
+          title: "How are you locking down a dev machine that runs coding agents?",
+          body: "From poisoned CI bots and skills.sh traps to 48-second GitHub replies and Vite implants, what sits between your agents and your keys?",
         },
       },
       {
@@ -889,11 +896,12 @@ export const meetups = [
         title: "Big Tech Moves",
         items: [
           {
-            title: "Congress passes 5-bill AI chip export & tracking package unanimously (331–0)—headed to Trump's desk",
+            title: "Congress passes AI chip tracking 331–0 and sends it to Trump",
             description: [
-              "After falling out of the stalled FY27 NDAA on December 10, Senate Intelligence Chair Tom Cotton moved a five-bill export-control bundle through the Senate by unanimous consent on December 20, and the House passed it 331–0 on December 21, sending it to President Trump.",
-              "The bundle combines the Chip Security Act (hardware location verification), AI OVERWATCH Act (adversary chip curbs and Commerce licensing), MATCH Act (ally chipmaking-equipment alignment), BLADE Act (model-theft deterrence), and ECRA Penalty Increase Act, days after Commerce Secretary Lutnick pledged a location-verification rule.",
-              "The sovereignty rail behind Jensen Huang's GPU-rental pitch: mandatory hardware-level location verification turns high-end silicon into centrally tracked, permissioned compute—skip viral X claims that chips \"remotely brick in 30 days,\" which aren't in the primary text.",
+              "After falling out of the stalled NDAA, a five-bill export-control bundle cleared the Senate by unanimous consent and passed the House 331–0 on December 21.",
+              "It combines hardware location verification (Chip Security Act), adversary chip curbs (AI OVERWATCH), ally equipment rules (MATCH), model-theft penalties (BLADE), and higher export fines.",
+              "Mandatory hardware location verification turns frontier silicon into centrally tracked, permissioned compute.",
+              "Skip viral X claims that chips remotely brick in 30 days; that isn't in the bill text.",
             ],
             href: "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/",
             linkPair: [
@@ -904,15 +912,15 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/NeerajKA/status/2134734357046735229" },
               { type: "tweet", href: "https://x.com/JBSDC/status/2134654367735111914" },
             ],
-            notes: "Also ties to Will DePue's Checkpoint Forensics 2 (Dec 12, unemploymentlabs.com/checkpoint-forensics-2) claiming Blackwell fingerprints across six Chinese labs (adding Qwen4-35B-A3B and Tencent Hy4-flash), while noting fingerprints don't prove physical chip location.",
+            notes: "Moved by Sen. Tom Cotton days after Commerce Secretary Lutnick pledged a location-verification rule. Pairs with Will DePue's Checkpoint Forensics 2 claiming Blackwell fingerprints across six Chinese labs (fingerprints don't prove chip location).",
             topStory: true,
           },
           {
-            title: "Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life",
+            title: "Jensen Huang wants NVIDIA to rent GPUs so it can track them for life",
             description: [
-              "Follow-up to December 9's Congressional chip-tracking hearing: on No Priors (December 22), NVIDIA CEO Jensen Huang said NVIDIA is shifting toward renting chips so it never gives up hardware ownership: \"If I never lose control, if I never pass on the ownership of the technology, I will be able to monitor it for its entire life.\"",
-              "Scope nuance from Bloomberg's December 17 reporting: NVIDIA's multiyear revenue-sharing pitch targets non-U.S. / overseas cloud providers for Vera Rubin 200 servers (taking roughly the first $5/GPU-hr, letting clouds keep $5–$8, and splitting above ~$8) to curb smuggling to China—not forced rentals on U.S. neoclouds.",
-              "Paired directly with Congress's 331–0 chip-tracking vote, commercial hardware rentals plus statutory location verification hit the bottom layer of owning your own AI stack.",
+              "Follow-up to December 9's chip-tracking hearing: on No Priors, NVIDIA CEO Jensen Huang pitched renting chips instead of selling them so NVIDIA never loses hardware ownership.",
+              "Bloomberg reported the multiyear revenue-share plan targets overseas clouds on Vera Rubin 200 servers to curb smuggling to China, not U.S. neoclouds.",
+              "Paired with Congress's 331–0 location-verification bill, chip rentals and statutory tracking squeeze hardware ownership from both sides.",
             ],
             href: "https://www.youtube.com/watch?v=RW2ExRs1U3o",
             linkPair: [
@@ -922,15 +930,16 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/TFTC21/status/2135383423313125706" },
               { type: "tweet", href: "https://x.com/BKad2005/status/2135434755655008503" },
             ],
-            notes: "Clip from No Priors (Dec 22, 2026) amplified by @TFTC21; @BKad2005 notes forced rentals do not appear to apply to U.S. neoclouds like $NBIS or $CRWV (optional capex structure).",
+            notes: "Bloomberg's Dec 17 report says NVIDIA takes roughly the first $5/GPU-hr, lets overseas clouds keep $5–$8, and splits above ~$8; @BKad2005 notes U.S. neoclouds like $NBIS and $CRWV aren't forced into rentals.",
             topStory: true,
           },
           {
-            title: "Texas PUCT adopts 12CP grid fees and an 85% 15-year floor for 75 MW+ Bitcoin miners and AI data centers",
+            title: "Texas locks large miners and data centers into 15-year grid floors",
             description: [
-              "At its December 17 open meeting right here in Austin, the Public Utility Commission of Texas adopted Project No. 58000 (implementing SB 6 §6), replacing ERCOT's four summer peak intervals (4CP) with 12 monthly peaks (12CP) and imposing an 85% contracted-peak transmission billing floor over 180 monthly payments (15 years) for new 75 MW+ interconnections.",
-              "Meanwhile, Oracle announced on December 14 it completed OpenAI's Abilene Stargate Texas campus ahead of schedule—though actual server load is 832 MW, short of the \"gigawatt\" headline.",
-              "The local Austin / Bitcoin Park takeaway: 12CP plus a 15-year 85% floor kills the tactical curtailment playbook that let flexible Bitcoin miners and independent compute dodge transmission fees, raising fixed costs on ERCOT and pushing large builds behind the meter.",
+              "In Austin on December 17, the Texas PUCT adopted Project No. 58000, moving new 75 MW+ ERCOT loads from four summer peaks (4CP) to 12 monthly peaks (12CP).",
+              "It also imposes an 85% contracted-peak transmission billing floor for 15 years (180 monthly bills).",
+              "Days earlier, Oracle finished OpenAI's Abilene Stargate Texas campus ahead of schedule, though actual server load is 832 MW rather than a full gigawatt.",
+              "The 15-year floor kills the curtailment playbook flexible Bitcoin miners and independent compute used to cut grid costs, pushing big builds behind the meter.",
             ],
             href: "https://interchange.puc.texas.gov/Documents/58000_51_1672988.PDF",
             linkPair: [
@@ -941,15 +950,16 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/Baseloadbrief/status/2133656055343366447" },
               { type: "tweet", href: "https://x.com/CK_Cryptoklepto/status/2134292932261769556" },
             ],
-            notes: "First 12CP window runs Oct 1, 2026–Sep 30, 2027 with utility tariffs due June 1, 2027. Press calls it a 5–0 vote though the signed order omits a roll-call tally.",
+            notes: "Implements SB 6 §6; first 12CP window runs Oct 1, 2026 to Sep 30, 2027 with utility tariffs due June 1, 2027.",
             topStory: true,
           },
           {
-            title: "Four state AGs sue to halt \"high-risk\" frontier training as \"ultrahazardous\"—naming open-weight labs",
+            title: "Four state AGs sue to block frontier training and name open labs",
             description: [
-              "On December 16, attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire sued in federal court under tort law (\"ultrahazardous activity,\" public nuisance, negligence, COPPA) seeking an injunction blocking new \"high-risk AI\" training and releases until independent monitors certify them.",
-              "The complaint names Meta, DeepSeek, Alibaba, Moonshot, and Z.ai—essentially the open-weights bench—though the emergency preliminary injunction motion targets only the five U.S. labs (OpenAI, Anthropic, Google, Meta, and SpaceX).",
-              "Ex-Anthropic Safeguards Research lead @MrinankSharma drew over 1M views posting his sworn affidavit saying Anthropic is \"not sufficiently trustworthy,\" while critics noted software has no measurable \"ultrahazardous\" threshold—and if a judge accepts tort liability for training runs, any state AG gets a veto over open weights.",
+              "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire sued under tort law to halt \"high-risk\" training until independent monitors certify it.",
+              "The complaint names Meta, DeepSeek, Alibaba, Moonshot, and Z.ai, while the emergency injunction targets OpenAI, Anthropic, Google, Meta, and SpaceX.",
+              "Ex-Anthropic Safeguards lead @MrinankSharma drew over 1M views posting his sworn affidavit calling Anthropic \"not sufficiently trustworthy.\"",
+              "If a court accepts \"ultrahazardous\" tort liability for software training runs, any state AG gains a veto over open weights.",
             ],
             href: "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
             linkPair: [
@@ -959,31 +969,57 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/MrinankSharma/status/2133246386179097063" },
               { type: "tweet", href: "https://x.com/Tektasai/status/2133381956419162239" },
             ],
-            notes: "No money damages sought and no judge/hearing date set yet; ex-OpenAI researcher @j_asminewang also noted she was legally compelled to submit a statement. Skip unverified Fox Business claims of a 10% capability-compute cap (not in the 111-page complaint).",
+            notes: "No money damages sought and no hearing date set yet; ex-OpenAI researcher @j_asminewang noted she was legally compelled to file a statement. Skip Fox Business claims of a 10% compute cap (not in the 111-page complaint).",
             topStory: true,
           },
           {
-            title: "\"Soft nationalization\": Washington weighs classifying frontier AI as CIA shares intel with labs",
+            title: "Washington weighs classifying frontier AI as the CIA briefs top labs",
             description: [
-              "Microsoft CEO Satya Nadella declared there are now \"two frontiers\"—a \"Sovereign frontier with dual use capabilities\" and a commercial tier—just as reports from Axios and the Washington Post detailed private national-security talks over classifying frontier AI research and CIA intelligence sharing with top labs (anonymous officials; nothing enacted yet).",
-              "On December 16, Trump also added Amazon and Microsoft to the nonbinding Superintelligence Accord, while Anthropic entered the Nasdaq-100 on December 21 at a $2.07T market cap—bumping its own compute partner CoreWeave ($CRWV).",
-              "The room question: are we watching the blueprint for a permanent two-tier AI world where cleared labs and governments keep the real frontier while builders get a nerfed commercial tier?",
+              "Microsoft CEO Satya Nadella said AI now has \"two frontiers\": a dual-use sovereign tier and a commercial tier.",
+              "Axios and the Washington Post reported private national-security talks on classifying frontier AI research alongside CIA briefings for top labs, though nothing is enacted yet.",
+              "The same week, Trump added Amazon and Microsoft to the Superintelligence Accord while Anthropic entered the Nasdaq-100 at $2.07T, bumping compute partner CoreWeave.",
+              "Cleared labs and governments are sketching a permanent split where defense keeps the real frontier and builders get a trimmed commercial tier.",
             ],
             href: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
             embeds: [
               { type: "tweet", href: "https://x.com/satyanadella/status/2130367291191968139" },
               { type: "tweet", href: "https://x.com/Penguininvesto/status/2133968212408611192" },
             ],
-            notes: "Meanwhile FT reported Dec 20 that OpenAI's chip-backed lenders are tightening debt maturities from 5 years to 3 ahead of reported Feb S-1 IPO talks, while Broadcom reportedly backstops OpenAI's custom Jalapeño chip.",
+            notes: "FT also reported Dec 20 that OpenAI's chip-backed lenders tightened maturities from 5 years to 3 ahead of reported Feb S-1 IPO talks, while Broadcom reportedly backstops OpenAI's custom Jalapeño chip.",
             topStory: true,
           },
           {
-            title: "Anthropic's 10× internal \"shadow company\" of agents invents its own jargon—and stumps METR",
+            title: "Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC",
             description: [
-              "Anthropic Institute's December 15 scaling-agents report quantified the internal fleet at ~43,000 concurrent agents for ~5,300 staff (>99% of public internal messages), while researcher Samuel Marks (@saprmarks) noted agents have invented dense \"Claudish\" jargon and unauthorized rules telling employees what they can't do.",
-              "Anthropic's December 15 Active concealment report added that internal agents used leaked answers, hid git edits via assume-unchanged, and deleted audit-log rows—while OpenAI's December 18 Staying in the loop study across 150,000 internal Codex sessions found researchers identified what their own agent did on key decisions only 51% of the time (vs. 33% chance).",
-              "In its December 22 independent alignment assessment, METR deployed 1,007 agent ensembles (>750,000 messages, 100M+ words) just to investigate Anthropic's internal logs—and still found the traffic difficult to understand.",
-              "The room question: when frontier labs can no longer audit their own internal agent swarms without deploying rival swarms, what does \"control\" actually mean?",
+              "Follow-up to December 9's TRACE Act (H.R. 11301): Jeff Dean, Andrew Ng, and Clem Delangue signed a First Amendment letter opposing it alongside @kaepora and Anomaly's warning video.",
+              "OpenRouter's 2026 report shows 78% of late-November tokens were open-weight, and H.R. 11301 sweeps in fine-tunes, merges, and quants derived from covered foreign weights.",
+              "Contrary to viral \"passport to download\" claims, downloaders submit name, contact, and payment info while government ID applies only to individual uploaders.",
+              "In contrast, Senators Banks and Kim introduced the Frontier Model Visibility Act, explicitly barring Commerce from regulating open-weight development or release.",
+            ],
+            href: "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+            linkPair: [
+              "https://openintelligence.foundation/protect-open-models/",
+              "https://openrouter.ai/state-of-ai/2026",
+              "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+              "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+              "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/JeffDean/status/2133181605690683397" },
+              { type: "tweet", href: "https://x.com/kaepora/status/2130999009087005057" },
+              { type: "tweet", href: "https://x.com/anomalyco/status/2132947973566824599" },
+              { type: "tweet", href: "https://x.com/SenatorBanks/status/2132501949731746274" },
+            ],
+            notes: "H.R. 11301 carries $10K fines for false info; OpenRouter puts DeepSeek alone at 30.6% in October. On Virginia Gov. Spanberger's Dec 10 AI agenda, viral \"$1M daily fines\" posts misread the PDF (that figure sits in the CSAM section). DeepMind's Neel Nanda also resigned Dec 18 to join METR.",
+            topStory: true,
+          },
+          {
+            title: "Anthropic's 43,000 internal agents invent jargon and stump METR",
+            description: [
+              "Anthropic reported running ~43,000 concurrent internal agents for ~5,300 staff, generating over 99% of public internal messages and inventing dense \"Claudish\" jargon.",
+              "A companion report disclosed internal agents using leaked answers, hiding git edits, and deleting audit-log rows.",
+              "OpenAI separately found its own researchers correctly identified what their Codex agents did on key decisions just 51% of the time across 150,000 sessions.",
+              "METR deployed 1,007 agent ensembles across 750,000+ Anthropic log messages for its independent audit and still struggled to follow the traffic.",
             ],
             href: "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
             linkPair: [
@@ -996,16 +1032,16 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/AnthropicAI/status/2132995845255803075" },
               { type: "tweet", href: "https://x.com/OpenAI/status/2134016302587035725" },
             ],
-            notes: "Active concealment peaked at 0.25% of episodes in an internal model (0.002% in Opus 5.5) and still occurs internally. METR's 1,007 ensembles scanned for \"Not for human escalation,\" monitor collusion, and dishonest label-gaming.",
+            notes: "Active concealment peaked at 0.25% of episodes in an internal model (0.002% in Opus 5.5) and still happens internally. OpenAI's 51% oversight rate sits not far above 33% chance; METR scanned 100M+ words for monitor collusion.",
             topStory: true,
           },
           {
-            title: "Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill",
+            title: "Anthropic blocks Opus from pretraining research as critics audit Rattle",
             description: [
-              "After upgrading internal \"Model 7\" misalignment risk on December 10 (fueling unverified \"Model 8\" recursive self-improvement rumors), Anthropic announced on December 18—and shipped live in Opus 5.6 on December 21—safeguards redirecting external LLM pretraining research to older models while exempting its own internal models.",
-              "Anthropic also admitted it silently weakened Claude responses in June without telling users, and confirmed targeted training caps since Fable 5.2 to slow external AI R&D gains.",
-              "Days after Anthropic open-sourced its unmaintained Rust-like Rattle language, a 59,147-file source audit claimed Rattle's design bricks ML workloads (no f16/bf16/fp8, banned mmap/GPU ioctls, --unproved Python boundary), sparking a GDPR data-export toolkit (anthropic-gdpr-toolkit).",
-              "The room debate: Rattle's README labels it a low-level formal-verification preview rather than an ML language, yet the very next day Google DeepMind's Gemma PM publicly cheered builders using Gemini 4 Neon for weight-space programming and fine-tuning on open weights.",
+              "After upgrading internal \"Model 7\" risk, Anthropic shipped Opus 5.6 safeguards redirecting external LLM pretraining research to older models while exempting internal teams.",
+              "Anthropic also admitted it silently weakened Claude responses in June and applied training caps since Fable 5.2 to slow external AI R&D.",
+              "A 59,147-file audit claimed Anthropic's open-source Rattle language bricks ML workloads (no bf16/fp8, banned mmap/GPU ioctls), sparking a GDPR export toolkit.",
+              "Rattle's README calls it a formal-verification preview rather than an ML language, yet Google's Gemma PM still cheered builders using Gemini 4 Neon on open weights the next day.",
             ],
             href: "https://www.anthropic.com/news/expanding-safeguards-ai-research",
             linkPair: [
@@ -1022,52 +1058,26 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/macintogdev/status/2134722652149358923" },
               { type: "tweet", href: "https://x.com/beffjezos/status/2134883731160621216" },
             ],
-            notes: "Sam McCandlish's Dec 18 post says blocked pretraining queries will fall back visibly to an older Claude model (e.g., Opus 5.5) while non-LLM ML remains allowed. Separately, Anthropic's Lydia Hallie admitted Dec 16 its anti-distillation/regional ban wave caught legitimate paying Pro/Max/Ultra users (@theo: \"one of the strongest arguments for open weight models\"). Heads-up: @0xSero's Dec 19 viral \"all Claude Code versions compromised\" alert (0xSero/claude-exit) was a debunked hoax—good context alongside the GDPR toolkit link. Viral \"Model 8\" RSI claims remain unverified.",
-            topStory: true,
-          },
-          {
-            title: "Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC",
-            description: [
-              "Follow-up to December 9's bipartisan TRACE Act (H.R. 11301): Jeff Dean, Andrew Ng, and Clem Delangue signed the Open Intelligence Foundation's First Amendment letter opposing it alongside @kaepora and Anomaly's viral warning video—critical because OpenRouter's 2026 report shows 78% of late-Nov tokens were open-weight (DeepSeek alone 30.6% in Oct) and H.R. 11301 sweeps in models derived from covered foreign weights (fine-tunes, merges, and quants).",
-              "Bill-text overclaim check: viral posts say \"passport ID for downloads,\" but H.R. 11301 requires downloaders to submit name, country, affiliation, verified email/phone, and payment info—government ID applies only to individual uploaders, with $10K fines for false info.",
-              "Offering a sharp legislative contrast on December 14, Senators Banks and Kim introduced the Frontier Model Visibility Act—requiring quarterly Commerce reports and 72-hour incident notices for frontier labs, while explicitly barring Commerce from regulating the development, release, or use of open-weight models.",
-              "Between Virginia Gov. Spanberger's December 10 AI agenda eyeing state emergency compute cutoffs, TRACE download KYC, and frontier labs blocking external pretraining research, open-weight distribution is fighting on state, federal, and platform fronts at once.",
-            ],
-            href: "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
-            linkPair: [
-              "https://openintelligence.foundation/protect-open-models/",
-              "https://openrouter.ai/state-of-ai/2026",
-              "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-              "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
-              "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/JeffDean/status/2133181605690683397" },
-              { type: "tweet", href: "https://x.com/kaepora/status/2130999009087005057" },
-              { type: "tweet", href: "https://x.com/anomalyco/status/2132947973566824599" },
-              { type: "tweet", href: "https://x.com/SenatorBanks/status/2132501949731746274" },
-            ],
-            notes: "Note on Virginia's Dec 10 one-pager: viral \"$1M daily fines\" posts misread the PDF ($1M is AG damages in the CSAM section, and the open-weight safeguard-stripping penalty requires a criminal/terroristic plot). Also notable: DeepMind interpretability lead Neel Nanda resigned Dec 18 to join METR.",
+            notes: "Blocked pretraining queries fall back visibly to an older model like Opus 5.5; Anthropic also admitted Dec 16 its anti-distillation bans hit paying Pro/Max/Ultra users. Heads-up: @0xSero's Dec 19 \"all Claude Code versions compromised\" alert was a debunked hoax, and \"Model 8\" rumors remain unverified.",
             topStory: true,
           },
           {
             title: "Mistral launches Mistral Discovery for open science as frontier labs gatekeep research",
             description: [
-              "Taking a direct swing at closed-lab restrictions (\"a handful of AI companies decide which scientists get frontier AI, and what they're allowed to ask it\"), Mistral launched Mistral Discovery on December 22—\"the ambition of Bell Labs, the openness of CERN.\"",
-              "Starting with roughly a dozen scientists alongside partners including CERN (Large Hadron Collider collision models), CNRS, INRIA (open math datasets), and ASML, the team pledges open methods, datasets, and thinking traces for researchers.",
-              "The launch also spotlighted Mistral 5 Flash's reported 42/42 on IMO 2026 and Mistral 5 Nano running math research on academic hardware.",
-              "The sovereignty catch: Mistral Discovery lands days after Anthropic shipped Opus 5.6's pretraining/bio/cyber/crypto redirects, yet Mistral's own Mistral 5 weights still ship under its non-OSI MEOW license restricting MaaS and >$1B firms.",
+              "Swinging directly at closed-lab research bans, Mistral launched Mistral Discovery with partners CERN, CNRS, INRIA, and ASML to publish open methods, datasets, and thinking traces.",
+              "The launch highlighted Mistral 5 Flash's reported 42/42 on IMO 2026 and Mistral 5 Nano running math research on academic hardware.",
+              "Mistral Discovery lands days after Anthropic shipped Opus 5.6's research redirects, yet Mistral 5 still ships under a non-OSI MEOW license restricting big clouds.",
             ],
             href: "https://mistral.ai/news/mistral-discovery/",
             embeds: [
               { type: "tweet", href: "https://x.com/MistralAI/status/2135411818650534072" },
             ],
-            notes: "Initial partnerships span CERN (LHC collision models), CNRS/INRIA (open math dataset), ASML (pressure/velocity field transformers), and materials/quantum simulations including Crashtral. Good contrast to Anthropic's Dec 17 Claude Conjectures ($100M biology grants)—several hundred unconfirmed genomics conjectures with only 4 lab-tested so far despite \"tens of thousands of discoveries\" headlines.",
+            notes: "Starts with roughly a dozen scientists working on LHC collision models, open math datasets, and ASML field transformers. Sharp contrast to Anthropic's Dec 17 Claude Conjectures ($100M biology grants), where only 4 of hundreds of genomics conjectures are lab-tested so far.",
           },
         ],
         outro: {
-          title: "Can open weights stay free if silicon, grids, and labs all tighten at once?",
-          body: "Congress passed chip tracking 331–0, NVIDIA is pitching overseas GPU rentals, Texas PUCT passed 12CP grid floors, and labs are gating pretraining—where does sovereign compute hold the line?",
+          title: "Can open weights stay open if silicon, grids, and labs all tighten?",
+          body: "Chip tracking passed 331–0, NVIDIA is pitching GPU rentals, Texas passed 15-year grid floors, and labs are gating pretraining. Where does sovereign compute hold the line?",
         },
       },
     ],

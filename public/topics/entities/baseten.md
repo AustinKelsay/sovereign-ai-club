@@ -15,7 +15,7 @@ Club coverage tracked Baseten from early [[Speculative Decoding|DFlash]] acceler
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **FlashProve runs 30× faster as Zero Data Retention promises diverge**.
 - [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**.
 - [[Sovereign AI Club - November 25, 2026]]: **Open model releases** and **Baseten and Magnitude push open-model speed from opposite ends**.
 - [[Sovereign AI Club - May 27, 2026]]: **DFlash beats autoregressive drafting ceiling**.

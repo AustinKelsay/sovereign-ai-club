@@ -13,7 +13,7 @@ Cua builds computer-use infrastructure for agents. Cua Driver lets an agent oper
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours**.
+- [[Sovereign AI Club - December 23, 2026]]: **OpenAI's Skydive streams your desktop; open clones ship in a day**.
 - [[Sovereign AI Club - October 21, 2026]]: **Cua Spaces lets any agent bring its own computer**.
 - [[Sovereign AI Club - September 30, 2026]]: **Cua, json-render and Quail make the model pick from a menu**.
 

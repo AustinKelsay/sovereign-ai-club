@@ -20,7 +20,7 @@ In December 2026, Google added Gemini 4 Live and Live Translate, Gemini 4 Neon t
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Closed model releases** and **Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill**.
+- [[Sovereign AI Club - December 23, 2026]]: **Closed model releases** and **Anthropic blocks Opus from pretraining research as critics audit Rattle**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases** and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases** and **DeepMind proves Signal's encryption holds down to the machine code**.

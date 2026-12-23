@@ -15,7 +15,7 @@ Across 2026 meetups, Alibaba appeared in coverage of Qwen release cadences, Alib
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs**.
+- [[Sovereign AI Club - December 23, 2026]]: **Four state AGs sue to block frontier training and name open labs**.
 - [[Sovereign AI Club - September 30, 2026]]: **Open model releases**; **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.
 - [[Sovereign AI Club - August 26, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - July 22, 2026]]: **Open model releases**.

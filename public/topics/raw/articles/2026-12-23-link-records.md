@@ -61,7 +61,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/writesdavid/status/2131502805907067033
 - Post: https://x.com/Chaos2Cured/status/2131457753646497845
 
-### Hugging Face Harness Leaderboard puts Block's goose #1 overall and Oppi #1 on accuracy
+### Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy
 
 - Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 - Blog: https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har
@@ -71,7 +71,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://sakana.ai/sakana-code-release/
 - Post: https://x.com/SakanaAILabs/status/2132652765755359386
 
-### NostrFace surges past 3,000 uncensorable open models—but needs seeders
+### NostrFace passes 3,000 uncensorable open models but still needs seeders
 
 - Source: https://nostrface.co
 - Source: https://openface.co
@@ -86,7 +86,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Ldataengineer/status/2135405322789425411
 - Post: https://x.com/OnlyTerp/status/2135501295192875446
 
-### OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours
+### OpenAI's Skydive streams your desktop; open clones ship in a day
 
 - Blog: https://openai.com/index/meet-skydive/
 - Repo: https://github.com/walidboulanouar/freefall
@@ -97,13 +97,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/DrNassiriAfshar/status/2132612595001786544
 - Post: https://x.com/claudeai/status/2131090969177334183
 
-### Nous Research ships Hermes Mobile, `/rollback` checkpoints, and `Proof Finder` Lean 4 plugin
+### Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder
 
 - Source: https://hermesagent.com/mobile
 - Repo: https://github.com/NousResearch/proof-finder
 - Post: https://x.com/NousResearch/status/2133997777839604022
 
-### Sui Agent Payments (x402) launches on Mainnet beta with smart-contract spending vaults
+### Sui launches x402 agent spending vaults on Mainnet beta
 
 - Blog: https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta
 - Post: https://x.com/ChunforL/status/2133788590819917884
@@ -165,11 +165,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/onetwoval/status/2133588939709796729
 - Post: https://x.com/follistatindev/status/2133618918833152195
 - Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
 - Blog: https://research.meta.ai/blog/muse-glimmer-1-5
 - Post: https://x.com/UnslothAI/status/2134060308536914140
-- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
-- Blog: https://research.meta.ai/blog/muse-glimmer-1-5
-- Post: https://x.com/UnslothAI/status/2134060308536914140-GGUF
 - Source: https://huggingface.co/collections/meta-models/muse-glimmer-15
 - Repo: https://github.com/meta-models/muse-inference
 - Post: https://x.com/alexandr_wang/status/2134033542409601057
@@ -202,13 +200,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ali_taha/status/2132960817343578146
 - Post: https://x.com/baselabs/status/2132951518064378317
 
-### Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days
+### Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days
 
 - Blog: https://www.primeintellect.ai/pretraining
 - Post: https://x.com/eliebakouch/status/2135455593578025151
 - Post: https://x.com/PrimeIntellect/status/2135451840355676312
 
-### Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray
+### Aktor Lab finds 33 GiB of dead zeros in Mistral 5
 
 - Repo: https://github.com/aktor-lab/weight-xray
 - Repo: https://github.com/lxe/inference-optimization
@@ -246,7 +244,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/sama/status/2134459705598894566
 - Post: https://x.com/askalphaxiv/status/2134455631591706738
 
-### 200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back
+### 200 agents hand-compile a 100M language model without gradients
 
 - Source: https://www.vals.ai/research/hand-built-language-model
 - Post: https://x.com/fchollet/status/2135442808186323028
@@ -259,7 +257,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/ChenWu98/catalyzed-finetuning
 - Post: https://x.com/ChenHenryWu/status/2135377735534936342
 
-### doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params
+### doubleAI shrinks Qwen4-35B 14× with mechanistic compression
 
 - Blog: https://www.doubleai.com/research/compression-and-mechanistic-intervention
 - Repo: https://github.com/double-ai/arc-agi-cogcore
@@ -270,14 +268,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers
 - Post: https://x.com/MaartenGr/status/2135402043799924945
 
-### Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier
+### Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants
 
 - Dashboard: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
 - Post: https://x.com/NielsRogge/status/2135395429667750331
 - Post: https://x.com/MiaAI_lab/status/2135758393168003373
 - Post: https://x.com/Morrowmake/status/2135757750877798637
 
-### Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air
+### Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air
 
 - Blog: https://www.fermionresearch.com/research/neutrino-2/
 - Source: https://huggingface.co/FermionResearch/Neutrino-2
@@ -288,13 +286,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Security
 
-### PyMilvus 3.0.6 PyPI compromise: official Milvus CI bot ships an AI-tool credential stealer
+### Milvus's own CI bot pushes an AI credential stealer to PyPI
 
 - Blog: https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/
 - Blog: https://research.jfrog.com/post/pymilvus-pypi-compromise/
 - Post: https://x.com/Dynatechlab/status/2135646605797638158
 
-### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
+### 10,000 malicious agent skills hijack Vercel's skills.sh leaderboard
 
 - Blog: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 - Source: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
@@ -304,13 +302,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/bobopig57/status/2135088341729378508
 - Post: https://x.com/ItakGol/status/2133917179951104125
 
-### Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites
+### Cloudflare sees 3,000% spike in incident calls as agents hunt staging sites
 
 - Blog: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
 - Post: https://x.com/alexlmiller/status/2135441787888291903
 - Post: https://x.com/Cloudflare/status/2135438290358501488
 
-### Storm-3429 & ARTEX hit Ivanti ITSM cloud and a DOJ alert system—as Tracebit slows hacking agents with NetHack
+### Hacking agents hit Ivanti and the DOJ while Tracebit baits them with NetHack
 
 - Blog: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
 - Source: https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
@@ -324,7 +322,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/MicahCarroll/status/2134781958031086029
 - Post: https://x.com/TokenGremlin/status/2134798147079561251
 
-### AI Hulud worm, 531 `/index.md` lures, and 48-second GitHub "fixes" weaponize files agents trust
+### Worms, hidden index files, and 48-second replies poison agent-trusted files
 
 - Blog: https://www.air.security/blog-posts/ai-hulud
 - Source: https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt
@@ -332,14 +330,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/air__security/status/2131198322413359208
 - Post: https://x.com/Unit42_Intel/status/2135573117837652137
 
-### MCP & sandbox trust boundaries crack: `ruflo` CVSS 10.0 RCE, PostHog's 329 trace-leaked keys, and Docker Sandboxes
+### Three agent bridges leak API keys across ruflo, PostHog, and Docker
 
 - Blog: https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/
 - Blog: https://posthog.com/blog/posthog-attack-dec-2026
 - Blog: https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes
 - Post: https://x.com/benfernandes/status/2133938702242160706
 
-### Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"
+### FlashProve runs 30× faster as Zero Data Retention promises diverge
 
 - Blog: https://www.anthropic.com/research/progress-on-flashprove
 - Source: https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway
@@ -374,7 +372,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/NVIDIA/garak
 - Post: https://x.com/itsawful911/status/2134614975167754567
 
-### Patch list: 44 new CISA KEVs hit ServiceNow AI, Vite, Next.js, Cisco, VMware, and MiCollab
+### Patch list: 44 CISA KEVs hit ServiceNow AI, Vite, Next.js, and Cisco
 
 - Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 - Source: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
@@ -383,7 +381,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Big Tech Moves
 
-### Congress passes 5-bill AI chip export & tracking package unanimously (331–0)—headed to Trump's desk
+### Congress passes AI chip tracking 331–0 and sends it to Trump
 
 - Source: https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/
 - Source: https://ai.info/news/congress-passes-ai-chip-export-controls
@@ -393,14 +391,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/JBSDC/status/2134654367735111914
 - Post: https://x.com/willdepue/status/2131865781931753511
 
-### Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life
+### Jensen Huang wants NVIDIA to rent GPUs so it can track them for life
 
 - Video: https://www.youtube.com/watch?v=RW2ExRs1U3o
 - Source: https://www.tweaktown.com/news/115381/nvidia-wants-to-rent-out-ai-gpus-overseas-for-dollars5-an-hour-while-keeping-ownership-to-curb-smuggling-to-china/index.html
 - Post: https://x.com/TFTC21/status/2135383423313125706
 - Post: https://x.com/BKad2005/status/2135434755655008503
 
-### Texas PUCT adopts 12CP grid fees and an 85% 15-year floor for 75 MW+ Bitcoin miners and AI data centers
+### Texas locks large miners and data centers into 15-year grid floors
 
 - Source: https://interchange.puc.texas.gov/Documents/58000_51_1672988.PDF
 - Source: https://cryptogazette.com/texas-puct-ercot-grid-fees-bitcoin-miners-85-percent-15-years-december-17/
@@ -408,20 +406,20 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Baseloadbrief/status/2133656055343366447
 - Post: https://x.com/CK_Cryptoklepto/status/2134292932261769556
 
-### Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs
+### Four state AGs sue to block frontier training and name open labs
 
 - Source: https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
 - Source: https://riag.ri.gov/ai
 - Post: https://x.com/MrinankSharma/status/2133246386179097063
 - Post: https://x.com/Tektasai/status/2133381956419162239
 
-### "Soft nationalization": Washington weighs classifying frontier AI as CIA shares intel with labs
+### Washington weighs classifying frontier AI as the CIA briefs top labs
 
 - Source: https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
 - Post: https://x.com/satyanadella/status/2130367291191968139
 - Post: https://x.com/Penguininvesto/status/2133968212408611192
 
-### Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR
+### Anthropic's 43,000 internal agents invent jargon and stump METR
 
 - Blog: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
 - Blog: https://www.anthropic.com/institute/scaling-agents
@@ -431,7 +429,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/AnthropicAI/status/2132995845255803075
 - Post: https://x.com/OpenAI/status/2134016302587035725
 
-### Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill
+### Anthropic blocks Opus from pretraining research as critics audit Rattle
 
 - Blog: https://www.anthropic.com/news/expanding-safeguards-ai-research
 - Blog: https://alignment.anthropic.com/2026/pretraining-misalignment/

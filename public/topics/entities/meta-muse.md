@@ -23,7 +23,7 @@ On December 18, 2026, Meta Superintelligence Labs released Apache 2.0 `Muse-Glim
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of exact zeros in Mistral 5—and open-sources weight-xray**, and **Hugging Face burns 12,000 GPU hours on a Local LLM Leaderboard—as FITQ2 teases new quant frontier**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.
 - [[Sovereign AI Club - November 11, 2026]]: **Closed model releases**.

@@ -14,7 +14,7 @@ vLLM is an open-source inference and serving stack for large language models, in
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **Open model releases**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **NostrFace passes 3,000 uncensorable open models but still needs seeders**, **Open model releases**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **Anthropic's FlashProve and UIUC's zkTransformer push provable inference** and **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - November 11, 2026]]: **FlashState more than doubles vLLM throughput on hybrid models**.
 - [[Sovereign AI Club - October 21, 2026]]: **EAGLE-4 drafts Qwen3.8-27B 3.40× faster on four B300s** and **Specialized engines and recipes run Qwen and DeepSeek at home**.

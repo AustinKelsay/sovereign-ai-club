@@ -17,7 +17,7 @@ On December 22, 2026, doubleAI demonstrated "compression by mechanistic interven
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **doubleAI shrinks Qwen4-35B by 14×—and compresses an ARC-AGI model 62× to 305K params**.
+- [[Sovereign AI Club - December 23, 2026]]: **doubleAI shrinks Qwen4-35B 14× with mechanistic compression**.
 - [[Sovereign AI Club - December 9, 2026]]: **Plato's Key and Ridge grafting bridge models without gradients** and **Weight Space Labs ships Theta to read and write model weights**.
 - [[Sovereign AI Club - November 25, 2026]]: **Claude writes every weight of a tiny looped maze solver**.
 - [[Sovereign AI Club - November 11, 2026]]: **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**.

@@ -17,7 +17,7 @@ In December 2026 at AWS re:Invent, Amazon launched open-weight 1.1T/55B-active E
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **"Soft nationalization": Washington weighs classifying frontier AI as CIA shares intel with labs**.
+- [[Sovereign AI Club - December 23, 2026]]: **Washington weighs classifying frontier AI as the CIA briefs top labs**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, and **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**; **HashiCorp suspends HCP Terraform after CI breach—disputes key leak**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Canary prompts expose broken Zero Data Retention across AI routers**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**.

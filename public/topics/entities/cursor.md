@@ -15,7 +15,7 @@ In November 2026, Cursor traced an 11-hour marketplace-cache poisoning of [[Anth
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, **LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh**, and **AI Hulud worm, 531 `/index.md` lures, and 48-second GitHub "fixes" weaponize files agents trust**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**, and **Worms, hidden index files, and 48-second replies poison agent-trusted files**.
 - [[Sovereign AI Club - December 9, 2026]]: **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**.
 - [[Sovereign AI Club - November 25, 2026]]: **Fireworks breach cascades into a fake Claude Code inside Cursor** and **Washington squeezes Chinese open weights and overseas GPU rentals**.
 - [[Sovereign AI Club - September 9, 2026]]: **OpenAI plans to end Cursor’s model supply**.

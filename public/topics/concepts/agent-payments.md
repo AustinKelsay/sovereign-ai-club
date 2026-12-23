@@ -13,7 +13,7 @@ Agent Payments covers payment rails, spend limits, API purchasing, subscription 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Sui Agent Payments (x402) launches on Mainnet beta with smart-contract spending vaults**.
+- [[Sovereign AI Club - December 23, 2026]]: **Sui launches x402 agent spending vaults on Mainnet beta**.
 - [[Sovereign AI Club - June 24, 2026]]: **OpenAgents pays the training run in sats** and **Hermes Agent gets a Stripe wallet**.
 - [[Sovereign AI Club - June 10, 2026]]: **Claude gets its cloud-bill moment**.
 - [[Sovereign AI Club - May 27, 2026]]: **Anthropic cuts the programmatic subsidy** and **Grok API gets X Premium OAuth integration**.

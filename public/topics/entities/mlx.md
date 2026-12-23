@@ -16,7 +16,7 @@ In Sovereign AI Club meetups, MLX recurred as the main local-inference counterpa
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
+- [[Sovereign AI Club - December 23, 2026]]: **NostrFace passes 3,000 uncensorable open models but still needs seeders**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, and **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
 - [[Sovereign AI Club - October 21, 2026]]: **TensorFold vs. oMLX on an M5 Ultra Studio**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.

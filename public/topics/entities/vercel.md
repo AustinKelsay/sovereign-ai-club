@@ -15,7 +15,7 @@ In December 2026, Vercel launched Audited ZDR on AI Gateway (Dec 17, quarterly t
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh** and **Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"**.
+- [[Sovereign AI Club - December 23, 2026]]: **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard** and **FlashProve runs 30× faster as Zero Data Retention promises diverge**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms** and **Vercel Labs' screen-relay streams desktops to agents at 120 fps**.
 - [[Sovereign AI Club - September 30, 2026]]: **Cua, json-render and Quail make the model pick from a menu**.
 - [[Sovereign AI Club - May 13, 2026]]: **Vercel's Context.ai breach**.
