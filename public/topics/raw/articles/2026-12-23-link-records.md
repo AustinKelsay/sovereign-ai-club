@@ -84,13 +84,19 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://sakana.ai/sakana-code-release/
 - Post: https://x.com/SakanaAILabs/status/2132652765755359386
 
-### NostrFace passes 3,000 uncensorable open models but still needs seeders
+### NostrFace passes 4,000 open archives as torrent hubs unite
 
 - Source: https://nostrface.co
+- Repo: https://github.com/nostrface/nostrface
 - Source: https://openface.co
+- Repo: https://github.com/openface-ai/openface
 - Post: https://x.com/derekmross/status/2135741105383571816
+- Post: https://x.com/thepirateface/status/2133599520869286294
 - Post: https://x.com/openface_ai/status/2131105029839003772
+- Post: https://x.com/openface_ai/status/2134287331255603558
+- Post: https://x.com/plotarmordev/status/2131535747458928878
 - Post: https://x.com/lis1091fu/status/2132243416314679692
+- Post: https://x.com/RyanLeeMiniMax/status/2131041336115773748
 
 ### NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control
 
