@@ -68,11 +68,16 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/huggingface/oppi
 - Post: https://x.com/jack/status/2135148714008170853
 - Post: https://x.com/AlicanKiraz0/status/2134887257861665157
+- Blog: https://sakana.ai/sakana-code-release/
+- Post: https://x.com/SakanaAILabs/status/2132652765755359386
 
 ### NostrFace surges past 3,000 uncensorable open models—but needs seeders
 
 - Source: https://nostrface.co
+- Source: https://openface.co
 - Post: https://x.com/derekmross/status/2135741105383571816
+- Post: https://x.com/openface_ai/status/2131105029839003772
+- Post: https://x.com/lis1091fu/status/2132243416314679692
 
 ### NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control
 
@@ -111,6 +116,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://openrouter.ai/anthropic/claude-opus-5.6
 - Source: https://openrouter.ai/anthropic/claude-sonnet-5.6
 - Blog: https://openai.com/index/introducing-gpt-6-3-astra/
+- Source: https://deploymentsafety.openai.com/gpt-6-3-astra
+- Post: https://x.com/cognition/status/2131492670165950751
+- Post: https://x.com/Jeewaka_R/status/2135146909019041873
 - Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 - Source: https://openrouter.ai/google/gemini-helium
 - Source: https://deepmind.google/models/evals-methodology/gemini-helium
@@ -129,6 +137,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Open model releases
 
 - Source: https://huggingface.co/zai-org/GLM-5.4
+- Source: https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE
 - Post: https://x.com/ZixuanLi_/status/2135739729090117838
 - Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 - Post: https://x.com/deepseek_ai/status/2132452693746864478
@@ -145,13 +154,19 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
 - Source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
 - Repo: https://github.com/mistral/Mistral5-NemoChonk-Preview
+- Source: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/resolve/main/LICENSE.md
 - Dashboard: https://singularityindex.xyz
+- Post: https://x.com/AbuIsadotai/status/2133641300607967659
 - Post: https://x.com/MistralAI/status/2133629913743663493
 - Post: https://x.com/MistralAI/status/2133584867233268201
 - Post: https://x.com/onetwoval/status/2133588939709796729
 - Post: https://x.com/follistatindev/status/2133618918833152195
 - Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
-- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
+- Blog: https://research.meta.ai/blog/muse-glimmer-1-5
+- Post: https://x.com/UnslothAI/status/2134060308536914140
+- Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+- Blog: https://research.meta.ai/blog/muse-glimmer-1-5
+- Post: https://x.com/UnslothAI/status/2134060308536914140-GGUF
 - Source: https://huggingface.co/collections/meta-models/muse-glimmer-15
 - Repo: https://github.com/meta-models/muse-inference
 - Post: https://x.com/alexandr_wang/status/2134033542409601057
@@ -175,7 +190,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/rasbt/status/2131546655342362767
 - Source: https://loyal.ai/6gb
 - Source: https://huggingface.co/LoyalAI/loyal-6gb
+- Source: https://github.com/ggml-org/llama.cpp/pull/35093
 - Post: https://x.com/loyal/status/2133032083480355182
+- Post: https://x.com/lucky25muse/status/2134619616299409731
 - Source: https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
 - Post: https://x.com/ideogram_ai/status/2130708995627507861
 - Source: https://huggingface.co/baselabs/nibbling
@@ -201,6 +218,8 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### NeuralSplice 1.0 sits above 20+ local inference engines on one port
 
 - Repo: https://github.com/joshuaswarren/neuralsplice
+- Post: https://x.com/JoshuaSWarren/status/2134722922992353757
+- Post: https://x.com/lasse_ai/status/2134973153218584740
 - Post: https://x.com/bobm67/status/2135012566573166806
 
 ### Semantic Gravity Fields claims 4M-token local context in 19 MB of RAM
@@ -217,8 +236,11 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
 
 - Source: https://github.com/openai/math/pull/10
+- Source: https://github.com/openai/math/blob/main/lean/docs/386.md
 - Repo: https://github.com/openai/math
 - Source: https://math.mit.edu/~drew/openai-bsd/
+- Source: https://math.mit.edu/~drew/beal/
+- Post: https://x.com/sama/status/2134459705598894566
 - Post: https://x.com/askalphaxiv/status/2134455631591706738
 
 ### 200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back
@@ -273,8 +295,11 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 - Blog: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 - Source: https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
+- Blog: https://bloom.security/blog/skill-rotsquatting
+- Repo: https://github.com/NVIDIA/SkillSpector
 - Post: https://x.com/0xROAS/status/2135363642388594768
 - Post: https://x.com/bobopig57/status/2135088341729378508
+- Post: https://x.com/ItakGol/status/2133917179951104125
 
 ### Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites
 
@@ -322,8 +347,10 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### OpenAI's GPT-6 Cyber adapts live NGINX exploits under load
 
 - Blog: https://openai.com/index/dynamic-weird-machine-programming/
+- Blog: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - Post: https://x.com/OpenAI/status/2132963443158511930
 - Post: https://x.com/gdb/status/2132974166089359449
+- Post: https://x.com/GoogleDeepMind/status/2133231054593167371
 
 ### GPT-6.3 Astra reconstructs 182 cross-cut shredded Epstein files from FBI photos
 
@@ -344,9 +371,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/NVIDIA/garak
 - Post: https://x.com/itsawful911/status/2134614975167754567
 
-### Patch list: 42 new CISA KEVs hit Next.js, Vite, Cisco, VMware, and MiCollab
+### Patch list: 44 new CISA KEVs hit ServiceNow AI, Vite, Next.js, Cisco, VMware, and MiCollab
 
 - Source: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Source: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- Blog: https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity
+- Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
 
 ## Big Tech Moves
 
@@ -363,7 +393,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life
 
 - Video: https://www.youtube.com/watch?v=RW2ExRs1U3o
+- Source: https://www.tweaktown.com/news/115381/nvidia-wants-to-rent-out-ai-gpus-overseas-for-dollars5-an-hour-while-keeping-ownership-to-curb-smuggling-to-china/index.html
 - Post: https://x.com/TFTC21/status/2135383423313125706
+- Post: https://x.com/BKad2005/status/2135434755655008503
 
 ### Texas PUCT adopts 12CP grid fees and an 85% 15-year floor for 75 MW+ Bitcoin miners and AI data centers
 
@@ -389,11 +421,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR
 
 - Blog: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+- Blog: https://www.anthropic.com/institute/scaling-agents
+- Blog: https://alignment.anthropic.com/reports/active-concealment-of-information/
+- Blog: https://openai.com/index/human-oversight-of-ai-research/
 - Post: https://x.com/saprmarks/status/2135505059924656192
+- Post: https://x.com/AnthropicAI/status/2132995845255803075
+- Post: https://x.com/OpenAI/status/2134016302587035725
 
 ### Anthropic blocks Opus from LLM pretraining research—and critics audit Rattle as an ML poison pill
 
 - Blog: https://www.anthropic.com/news/expanding-safeguards-ai-research
+- Blog: https://alignment.anthropic.com/2026/pretraining-misalignment/
 - Blog: https://www.anthropic.com/news/risk-report-updates
 - Repo: https://github.com/anthropics/rattle
 - Source: https://macintog.github.io/rattle-ml-audit/
@@ -406,9 +444,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
 
+- Source: https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm
+- Source: https://openintelligence.foundation/protect-open-models/
+- Source: https://openrouter.ai/state-of-ai/2026
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
 - Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
 - Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
+- Post: https://x.com/JeffDean/status/2133181605690683397
 - Post: https://x.com/kaepora/status/2130999009087005057
 - Post: https://x.com/anomalyco/status/2132947973566824599
 - Post: https://x.com/SenatorBanks/status/2132501949731746274

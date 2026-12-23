@@ -2,6 +2,13 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-23] update | Apply Message 2 accuracy upgrades, primary sources, and Socratic track outros to December 23 board
+
+- Updated **NeuralSplice 1.0** with `@lasse_ai`'s December 21 Blackwell benchmark rebuttal (no gain on unmodified `llama-server`, 6–7% on patched Qwen3-1.7B, slower on 35B MoE) plus `@JoshuaSWarren`'s primary launch thread.
+- Updated **Patch list** from 42 to **44 CISA KEVs** (adding Dec 22's ServiceNow AI Platform `CVE-2026-138442` and Apple iOS/iPadOS `CVE-2026-145459`), Lupovis's Vite `/_sw_rpc` AI credential stealer, and Claude Code `v2.1.341`.
+- Upgraded **Jensen Huang GPU rentals** with Bloomberg's overseas-cloud scope (~$5/GPU-hr Vera Rubin 200), **Anthropic's 10× shadow company** with Anthropic's `scaling-agents` (~43,000 agents) / `Active concealment` and OpenAI's `Staying in the loop` (51% oversight accuracy), **TRACE Act** with `H.R. 11301` bill text + Jeff Dean's letter + OpenRouter's 78% open-weight share + uploader-only gov-ID clarification, **LeaderboardCoup** with Vero's macOS/Linux phone-home nuance + Bloom's Skill Rotsquatting + NVIDIA `SkillSpector`, **GPT-6 Cyber** with `CVE-2026-123007` + Google DeepMind `Gemini Titanium`, **NostrFace** with `OpenFace`, **Harness Leaderboard** with `Sakana Code`, and **Open/Closed model releases** with `llama.cpp` PR `#35093` (Metal `TQ1_0`), GLM-5.4 `LICENSE`, Mistral 5 `LICENSE.md`, Meta's Muse Glimmer blog, and GPT-6.3 Astra System Card.
+- Added Socratic `outro` discussion-prompt slides to all four December 23 tracks in `src/data.js`.
+
 ## [2026-12-23] update | Add 13 Grok-digest stories (chip tracking 331-0, Texas PUCT 12CP, 4-state AG suit, soft nationalization, PyMilvus, OpenAI EIM1, Storm-3429/ARTEX, AI Hulud/RemusStealer, ruflo/PostHog/Docker MCP, FlashProve/ZDR, Skydive, Hermes Mobile, Sui x402) + roundup folds to December 23 board
 
 - Added 13 verified Topics across `2026-12-23.md`, `src/data.js`, `raw/articles/2026-12-23-link-records.md`, and reciprocal wiki pages (now 49 authored Topics + Community Slot):
