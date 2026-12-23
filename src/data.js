@@ -664,10 +664,10 @@ export const meetups = [
           {
             title: "Aktor Lab finds 33 GiB of dead zeros in Mistral 5",
             description: [
-              "Aktor Lab scanned Mistral's NemoChonk-Flash-422B and found 21.9M dead zero neurons, while Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash stayed spotless.",
-              "They trace the decay to squared ReLU inside a 512-expert MoE where idle neurons snap to exact zeros in MXFP4.",
-              "Ragged compaction shrank Layer 16 from 21.0 to 5.3 GiB on an RTX PRO 6000 with bit-exact parity, though full-model decode gains track a smaller 15% traffic drop.",
-              "They open-sourced MIT weight-xray to audit 400B checkpoints in seconds, alongside @lxe's CC0 catalog of 798 agent-mined inference optimizations.",
+              "Aktor Lab scanned Mistral's NemoChonk-Flash-422B and found 33 GiB of literal exact zeros (21.9M dead neurons doing zero math while eating VRAM and bandwidth), whereas Muse Glimmer 1.5, Qwen4-35B, and DeepSeek V4.1-Flash came back clean.",
+              "Three factors caused it: splitting into 512 tiny MoE experts left idle neurons, squared ReLU shrank tiny activations toward zero, and 4-bit MXFP4 snapped those near-zeros all the way to exact 0.",
+              "Deleting exact zeros per expert (\"ragged compaction\") gives bit-for-bit identical answers and cut Layer 16 from 21.0 to 5.3 GiB on an RTX PRO 6000, though full-model decode gains track a ~15% memory-traffic drop rather than 4×.",
+              "They open-sourced MIT weight-xray to audit 400B checkpoints on CPU by streaming small slices from Hugging Face, alongside @lxe's CC0 catalog of 798 agent-mined inference optimizations.",
             ],
             href: "https://github.com/aktor-lab/weight-xray",
             linkPair: [
@@ -680,7 +680,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/lasse_ai/status/2135301064198967359" },
               { type: "tweet", href: "https://x.com/lxe/status/2130752926746628367" },
             ],
-            notes: "Follows @adamheimann's initial catch; dead neurons peaked at 75.6% in Layer 16 and split 50/50 between +0.0 and -0.0, so EXL3 or GGUF superblocks hide them unless you prune before quantizing. weight-xray runs via uvx with no GPU required.",
+            notes: "Follows @adamheimann's initial catch; dead neurons peaked at 75.6% in Layer 16 and split 50/50 between +0.0 and -0.0, so EXL3 or GGUF superblocks hide them unless you prune before quantizing. weight-xray runs via uvx on CPU without downloading 400B weights; NVIDIA's Cascade-3-30B came back almost spotless at 0.28% dead weight.",
           },
           {
             title: "Weight-space programming scales to 100M Loch Ericht as audits and tools catch up",
