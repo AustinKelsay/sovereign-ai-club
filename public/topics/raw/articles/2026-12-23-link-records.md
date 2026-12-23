@@ -330,14 +330,6 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/bobm67/status/2135012566573166806
 - Post: https://x.com/CerebralCoding_/status/2134919969921991090
 
-### Auditors poke huge holes in "Semantic Gravity Fields" 19 MB context claim
-
-- Paper: https://arxiv.org/abs/2612.17084
-- Post: https://x.com/swarogan/status/2132071710950085093
-- Post: https://x.com/ekryski/status/2133103358936498465
-- Post: https://x.com/themuscleai/status/2132534061906153807
-- Post: https://x.com/teortaxesTex/status/2132430108723933676
-
 ### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
 
 - Source: https://github.com/openai/math/pull/10

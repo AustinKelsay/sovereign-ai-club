@@ -752,23 +752,6 @@ export const meetups = [
             notes: "DigiAlps flagged an outside Windows RTX 5090 launch bug and noted the 2.28× headline is managed Strata; @lasse_ai saw only 6–7% on a patched 1.7B model on Blackwell and noted BENCHMARKS.md compares against a no-draft baseline. No author patch post specifically rebutting @lasse_ai's Blackwell run has landed as of Dec 23.",
           },
           {
-            title: "Auditors poke huge holes in \"Semantic Gravity Fields\" 19 MB context claim",
-            description: [
-              "SemGrav CEO Curtis Siemens drew viral attention claiming Semantic Gravity Fields (arXiv:2612.17084) runs 4M tokens on Gemma 4 E2B in 19 MB without retraining.",
-              "SemGrav released zero code (\"patent pending\"), ran no component ablations, and buried 157 MB of working buffers plus 65–95 minute 4M prefill times in the tables.",
-              "Auditing SemGrav's own transcript zip, Eric Kryski caught model think traces quoting verbatim turns injected by the disk retriever and C++ frequency helpers on RULER.",
-              "Paired with NeuralSplice's Blackwell rebuttal, it is a textbook warning to verify closed-code local AI breakthroughs against raw traces and prefill clocks.",
-            ],
-            href: "https://arxiv.org/abs/2612.17084",
-            embeds: [
-              { type: "tweet", href: "https://x.com/swarogan/status/2132071710950085093" },
-              { type: "tweet", href: "https://x.com/ekryski/status/2133103358936498465" },
-              { type: "tweet", href: "https://x.com/themuscleai/status/2132534061906153807" },
-              { type: "tweet", href: "https://x.com/teortaxesTex/status/2132430108723933676" },
-            ],
-            notes: "The viral @swarogan post (1.8K likes) repeated the 19 MB / 82.4 RULER headline without checking the tables: SGF prefills at 720–1,000 tok/s (65–95 min for 4M tokens), uses 5 samples per task past 128K, and loses to full KV on 6 of 7 unseen 8K RULER tasks. Kryski's audit of the reference zip found zero verified field-only recall when disk retrieval missed.",
-          },
-          {
             title: "Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days",
             description: [
               "Prime Agent maker Prime Intellect used three engineers and parallel agent swarms to pretrain INTELLECT-5-mini (87B/3.6B MoE) on 5.5T tokens in 5.5 days.",

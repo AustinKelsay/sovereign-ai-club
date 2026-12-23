@@ -14,7 +14,7 @@ Gemma is Google's open model family for local, edge, multimodal, and agentic wor
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Auditors poke huge holes in "Semantic Gravity Fields" 19 MB context claim**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, and **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, and **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**, **Plato's Key and Ridge grafting bridge models without gradients**, and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google open-sources gBench to test local open models**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**; **Anthropic's IoT self-replication eval**.
