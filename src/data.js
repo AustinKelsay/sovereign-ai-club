@@ -238,22 +238,28 @@ export const meetups = [
           {
             title: "Agents start building RL environments and fine-tuning specialist models",
             description: [
-              "Hugging Face's Repo2RLEnv released 13,000+ verifiable RL environments generated from PRs and Claude Code/Codex traces, with TaskSmith trying to break its own graders.",
-              "Thinking Machines launched TinkerBench to score autonomous fine-tuning agents, finding the best lift model scores 28% at roughly 1% of frontier inference cost.",
-              "Google Research's experimental Model Specializer improved foundation models in 76% of its own autonomous customization runs.",
-              "Automating post-training moves the bottleneck from hand-tuned scripts to grader integrity and compute budgets.",
+              "Hugging Face's Repo2RLEnv replays your Claude Code, Codex, or Pi sessions into containerized evals, keeping tasks only if tampering with tests scores zero.",
+              "Thinking Machines' TinkerBench gives an agent raw data and $250 to pick a small model, write evals, and fine-tune at 1% of frontier cost.",
+              "Google Research's Model Specializer pairs a coder with an Auditor agent to block train/test split leakage, lifting models in 76% of runs.",
+              "Once agents build both the evals and the fine-tunes, your real job shifts from writing scripts to auditing graders and data splits.",
             ],
             href: "https://github.com/huggingface/Repo2RLEnv",
             linkPair: [
               "https://thinkingmachines.ai/news/tinkerbench/",
+              "https://github.com/thinking-machines-lab/tinkerbench",
+              "https://artificialanalysis.ai/evaluations/tinkerbench-aa",
               "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+              "https://arxiv.org/abs/2612.25603",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/adithya_s_k/status/2130312694465237432" },
               { type: "tweet", href: "https://x.com/adithya_s_k/status/2130691571595309143" },
               { type: "tweet", href: "https://x.com/thinkymachines/status/2134054258844795086" },
+              { type: "tweet", href: "https://x.com/ArtificialAnlys/status/2134054207741387171" },
+              { type: "tweet", href: "https://x.com/ZitongYang0/status/2134079674112454862" },
               { type: "tweet", href: "https://x.com/GoogleResearch/status/2133971515557458158" },
             ],
-            notes: "Repo2RLEnv includes 24 Harbor pipelines; TinkerBench spans 20 end-to-end fine-tuning tasks (10 public) where Thinking Machines reports GPT-6.3 Astra leading at 31.4 ahead of Fable 5.2 (28.7) and Opus 5.5 (26.9).",
+            notes: "Repo2RLEnv ships 13,000+ Harbor tasks (repair, build, extend, QA) plus TaskSmith, which tries to break its own grader (telemetry is on by default since v0.9.9). In one TinkerBench SVG run, the agent checked tokenizers, built a local eval script, synthesized 24.5K icons, and cut repetition loops from 51% to 5%; GPT-6.3 Astra leads at 31.4 Pareto lift. Good floor prompt: who is already having agents build custom evals before touching fine-tuning?",
           },
           {
             title: "NostrFace passes 3,000 uncensorable open models but still needs seeders",

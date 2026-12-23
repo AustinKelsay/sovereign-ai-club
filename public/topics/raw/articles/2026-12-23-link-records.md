@@ -49,9 +49,15 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 - Repo: https://github.com/huggingface/Repo2RLEnv
 - Blog: https://thinkingmachines.ai/news/tinkerbench/
+- Repo: https://github.com/thinking-machines-lab/tinkerbench
+- Dashboard: https://artificialanalysis.ai/evaluations/tinkerbench-aa
 - Blog: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
+- Paper: https://arxiv.org/abs/2612.25603
+- Post: https://x.com/adithya_s_k/status/2130312694465237432
 - Post: https://x.com/adithya_s_k/status/2130691571595309143
 - Post: https://x.com/thinkymachines/status/2134054258844795086
+- Post: https://x.com/ArtificialAnlys/status/2134054207741387171
+- Post: https://x.com/ZitongYang0/status/2134079674112454862
 - Post: https://x.com/GoogleResearch/status/2133971515557458158
 
 ### Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter
