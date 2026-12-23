@@ -1,7 +1,7 @@
 ---
 title: Agent Security
 created: 2026-05-05
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [concept, security, agent-infrastructure, agent-security]
 sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
@@ -9,13 +9,13 @@ sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-
 
 # Agent Security
 
-Agent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report.
+Agent Security covers the security controls, trust boundaries, governance tooling, and attack surfaces created when AI agents use tools, credentials, browsers, codebases, and enterprise systems. Late-2026 club boards tracked an escalating wave of real-world agent exploitation: credential-broker compromises ([[1Password]], Pipedream, OpenHands Cloud), 910 trojanized fake DEX [[Model Context Protocol|MCP]] repos (MIOU), five critical RCEs in `mcp-server-git` `v2.7.0`, malicious [[GGUF]] chat templates hijacking shell-capable agents, and LLM-assisted enterprise intrusions such as CrowdStrike's Apereo CAS report and Storm-3429 / ARTEX hits on Ivanti ITSM and a DOJ alert system.
 
 ## Mentioned In
 
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Cloudflare reports a 3,000% jump in incident calls since Dec 1 as AI agents hunt dev & staging sites** and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **Cloudflare sees 3,000% spike in incident calls as agents hunt staging sites**, **Hacking agents hit Ivanti and the DOJ while Tracebit baits them with NetHack**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**; **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**.
 - [[Sovereign AI Club - November 25, 2026]]: **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Vals launches a public ledger of models caught cheating**, and **OpenAI and Cisco launch Shirudo for agent-written Linux shields**.
 - [[Sovereign AI Club - November 11, 2026]]: **1Password for Agents signs agents in without handing over the password**, **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**, **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**, **Lazarus and encrypted lockers hide backdoors in model weights**, and **NEAR AI's confidential inference was breached through an SGLang bug**; **An agent drove a gene-therapy injection into a mouse's brain**.

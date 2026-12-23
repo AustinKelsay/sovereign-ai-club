@@ -15,7 +15,7 @@ Within Sovereign AI Club builds and tooling, Nostr recurs as a permissionless co
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NostrFace surges past 3,000 uncensorable open models—but needs seeders**.
+- [[Sovereign AI Club - December 23, 2026]]: **NostrFace passes 4,000 open archives as torrent hubs unite**.
 - [[Sovereign AI Club - July 22, 2026]]: **Buzz puts humans and agents on one signed event log** and **llama.garden makes model distribution a protocol**.
 - [[Sovereign AI Club - March 18, 2026]]: **KeepAI**.
 

@@ -15,7 +15,7 @@ In August 2026, METR disclosed roughly $71M in new philanthropic commitments (na
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR**.
+- [[Sovereign AI Club - December 23, 2026]]: **Anthropic's 43,000 internal agents invent jargon and stump METR**.
 - [[Sovereign AI Club - December 9, 2026]]: **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**.
 - [[Sovereign AI Club - October 21, 2026]]: **Jasmine Wang's account of her OpenAI firing**.
 - [[Sovereign AI Club - September 30, 2026]]: **Mythos 5 kept telling itself the internet was fake** and **OP or not**.

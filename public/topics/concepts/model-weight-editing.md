@@ -17,7 +17,7 @@ On December 21–22, 2026, Vals AI pushed weight-space programming to 100M param
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **200 GPT-Ada agents hand-compile a 100M LM without gradients—and Chollet pushes back**, and **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**, and **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**.
 - [[Sovereign AI Club - December 9, 2026]]: **Plato's Key and Ridge grafting bridge models without gradients**, **Weight Space Labs ships Theta to read and write model weights**, and **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
 - [[Sovereign AI Club - November 25, 2026]]: **Claude writes every weight of a tiny looped maze solver**.
 - [[Sovereign AI Club - November 11, 2026]]: **Editing weights instead of retraining: Deletion Tuning, Astra, and Qwenputer**.

@@ -13,7 +13,7 @@ Compute Strategy covers how labs, cloud providers, and model teams secure the ha
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Prime Intellect's 3-person team + agent swarm pretrains INTELLECT-5-mini in 5.5 days** and **Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life**.
+- [[Sovereign AI Club - December 23, 2026]]: **Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days**, **Congress passes AI chip tracking 331–0 and sends it to Trump**, **Jensen Huang wants NVIDIA to rent GPUs so it can track them for life**, and **Texas locks large miners and data centers into 15-year grid floors**.
 - [[Sovereign AI Club - December 9, 2026]]: **AITX announces the Texas AI Summit for local builders** and **Congress presses Jensen Huang on GPU diversion as chip-tracking bills advance**.
 - [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, and **Washington squeezes Chinese open weights and overseas GPU rentals**.
 - [[Sovereign AI Club - November 11, 2026]]: **Jensen Huang admits an affair as Nvidia's board investigates spy allegations** and **Voters limited data centers in 40 of 41 local ballot measures**.

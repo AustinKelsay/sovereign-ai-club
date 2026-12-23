@@ -15,7 +15,7 @@ Club coverage tracked rapid open-weight and commercial advances across 2026: [[V
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open-source Skydive clones flood GitHub within days** and **Closed model releases**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 30, 2026]]: **Open model releases**.
