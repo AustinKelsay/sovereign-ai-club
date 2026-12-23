@@ -81,6 +81,28 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Ldataengineer/status/2135405322789425411
 - Post: https://x.com/OnlyTerp/status/2135501295192875446
 
+### OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours
+
+- Blog: https://openai.com/index/meet-skydive/
+- Repo: https://github.com/walidboulanouar/freefall
+- Repo: https://github.com/UllrAI/OpenSkydive
+- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
+- Blog: https://claude.com/changelog/claude-duet-out-of-research-preview
+- Post: https://x.com/OpenAI/status/2132557293476823050
+- Post: https://x.com/DrNassiriAfshar/status/2132612595001786544
+- Post: https://x.com/claudeai/status/2131090969177334183
+
+### Nous Research ships Hermes Mobile, `/rollback` checkpoints, and `Proof Finder` Lean 4 plugin
+
+- Source: https://hermesagent.com/mobile
+- Repo: https://github.com/NousResearch/proof-finder
+- Post: https://x.com/NousResearch/status/2133997777839604022
+
+### Sui Agent Payments (x402) launches on Mainnet beta with smart-contract spending vaults
+
+- Blog: https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta
+- Post: https://x.com/ChunforL/status/2133788590819917884
+
 ## Models & Research
 
 ### Closed model releases
@@ -98,6 +120,11 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/Kimi_Moonshot/status/2135195945151471724
 - Source: https://subq.ai
 - Post: https://x.com/TeksEdge/status/2135276655832887683
+- Blog: https://openai.com/index/introducing-gpt-live-1-2/
+- Blog: https://thinkingmachines.ai/news/inkling-interaction/
+- Post: https://x.com/Google/status/2133291707957416059
+- Post: https://x.com/thinkymachines/status/2133669793781997993
+- Post: https://x.com/OpenAI/status/2133960979360985268
 
 ### Open model releases
 
@@ -105,6 +132,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ZixuanLi_/status/2135739729090117838
 - Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 - Post: https://x.com/deepseek_ai/status/2132452693746864478
+- Source: https://huggingface.co/inclusionAI/Ling-3.2-flash
+- Source: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16
+- Source: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+- Source: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B
+- Post: https://x.com/ben_burtenshaw/status/2133593698151923881
+- Blog: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
+- Post: https://x.com/googlegemma/status/2133956601996591566
 - Blog: https://www.primeintellect.ai/blog/intellect-4
 - Source: https://huggingface.co/PrimeIntellect/INTELLECT-4
 - Blog: https://mistral.ai/news/mistral-5/
@@ -229,6 +263,12 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Security
 
+### PyMilvus 3.0.6 PyPI compromise: official Milvus CI bot ships an AI-tool credential stealer
+
+- Blog: https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/
+- Blog: https://research.jfrog.com/post/pymilvus-pypi-compromise/
+- Post: https://x.com/Dynatechlab/status/2135646605797638158
+
 ### LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh
 
 - Blog: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
@@ -241,6 +281,43 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
 - Post: https://x.com/alexlmiller/status/2135441787888291903
 - Post: https://x.com/Cloudflare/status/2135438290358501488
+
+### Storm-3429 & ARTEX hit Ivanti ITSM cloud and a DOJ alert system—as Tracebit slows hacking agents with NetHack
+
+- Blog: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+- Source: https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+- Blog: https://agentic.tracebit.com/agents-play-games/
+- Post: https://x.com/MsftSecIntel/status/2135582499140927625
+- Post: https://x.com/SocketSecurity/status/2133228806903333031
+
+### OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift
+
+- Blog: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+- Post: https://x.com/MicahCarroll/status/2134781958031086029
+- Post: https://x.com/TokenGremlin/status/2134798147079561251
+
+### AI Hulud worm, 531 `/index.md` lures, and 48-second GitHub "fixes" weaponize files agents trust
+
+- Blog: https://www.air.security/blog-posts/ai-hulud
+- Source: https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt
+- Source: https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt
+- Post: https://x.com/air__security/status/2131198322413359208
+- Post: https://x.com/Unit42_Intel/status/2135573117837652137
+
+### MCP & sandbox trust boundaries crack: `ruflo` CVSS 10.0 RCE, PostHog's 329 trace-leaked keys, and Docker Sandboxes
+
+- Blog: https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/
+- Blog: https://posthog.com/blog/posthog-attack-dec-2026
+- Blog: https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes
+- Post: https://x.com/benfernandes/status/2133938702242160706
+
+### Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"
+
+- Blog: https://www.anthropic.com/research/progress-on-flashprove
+- Source: https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway
+- Blog: https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards
+- Post: https://x.com/GiacomoFenzi/status/2133959599346926051
+- Post: https://x.com/vercel/status/2133634668465418525
 
 ### OpenAI's GPT-6 Cyber adapts live NGINX exploits under load
 
@@ -273,10 +350,41 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 
 ## Big Tech Moves
 
+### Congress passes 5-bill AI chip export & tracking package unanimously (331–0)—headed to Trump's desk
+
+- Source: https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/
+- Source: https://ai.info/news/congress-passes-ai-chip-export-controls
+- Source: https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+- Source: https://unemploymentlabs.com/checkpoint-forensics-2
+- Post: https://x.com/NeerajKA/status/2134734357046735229
+- Post: https://x.com/JBSDC/status/2134654367735111914
+- Post: https://x.com/willdepue/status/2131865781931753511
+
 ### Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life
 
 - Video: https://www.youtube.com/watch?v=RW2ExRs1U3o
 - Post: https://x.com/TFTC21/status/2135383423313125706
+
+### Texas PUCT adopts 12CP grid fees and an 85% 15-year floor for 75 MW+ Bitcoin miners and AI data centers
+
+- Source: https://interchange.puc.texas.gov/Documents/58000_51_1672988.PDF
+- Source: https://cryptogazette.com/texas-puct-ercot-grid-fees-bitcoin-miners-85-percent-15-years-december-17/
+- Source: https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/
+- Post: https://x.com/Baseloadbrief/status/2133656055343366447
+- Post: https://x.com/CK_Cryptoklepto/status/2134292932261769556
+
+### Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs
+
+- Source: https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+- Source: https://riag.ri.gov/ai
+- Post: https://x.com/MrinankSharma/status/2133246386179097063
+- Post: https://x.com/Tektasai/status/2133381956419162239
+
+### "Soft nationalization": Washington weighs classifying frontier AI as CIA shares intel with labs
+
+- Source: https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+- Post: https://x.com/satyanadella/status/2130367291191968139
+- Post: https://x.com/Penguininvesto/status/2133968212408611192
 
 ### Anthropic's 10× internal "shadow company" of agents invents its own jargon—and stumps METR
 
@@ -299,10 +407,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC
 
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+- Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
+- Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
 - Post: https://x.com/kaepora/status/2130999009087005057
 - Post: https://x.com/anomalyco/status/2132947973566824599
+- Post: https://x.com/SenatorBanks/status/2132501949731746274
 
 ### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research
 
 - Blog: https://mistral.ai/news/mistral-discovery/
+- Source: https://www.anthropic.com/conjectures
 - Post: https://x.com/MistralAI/status/2135411818650534072

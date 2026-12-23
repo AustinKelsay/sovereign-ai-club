@@ -255,6 +255,57 @@ export const meetups = [
             ],
             notes: "TerpPilot executes short local commands (next tab, scroll, volume) without an LLM round-trip; Windows-only today.",
           },
+          {
+            title: "OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours",
+            description: [
+              "OpenAI shipped Skydive on Mac (Dec 14) and Windows (Dec 18), letting ChatGPT and Codex watch a continuous live video feed of your desktop (~5× faster than screenshot loops on OpenAI's OSWorld 2.1 table)—gated to $100–$500/mo Pro (outside EEA/UK/CH) or Business Premium while burning usage limits even when you stop speaking.",
+              "Within 24 hours, open-source local alternatives landed: MIT-licensed Freefall (Mac + Linux preview with Ollama and local Whisper), Apache 2.0 OpenSkydive, and Cua's cua-driver operating your real macOS/Windows/Linux desktop without a VM.",
+              "Meanwhile, Anthropic took Claude Duet out of preview—turning proactive inbox/calendar actions on by default for Team plans on December 17—and Codex desktop made \"Approve for me\" its default approval mode.",
+              "The trust-boundary tension: cloud live-video agents keep flagged screen summaries and act without asking, while local host drivers skip VM sandboxing unless builders add containment themselves.",
+            ],
+            href: "https://openai.com/index/meet-skydive/",
+            linkPair: [
+              "https://github.com/walidboulanouar/freefall",
+              "https://github.com/UllrAI/OpenSkydive",
+              "https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx",
+              "https://claude.com/changelog/claude-duet-out-of-research-preview",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/OpenAI/status/2132557293476823050" },
+              { type: "tweet", href: "https://x.com/DrNassiriAfshar/status/2132612595001786544" },
+              { type: "tweet", href: "https://x.com/claudeai/status/2131090969177334183" },
+            ],
+            notes: "Skip viral \"26× faster\" claims—OpenAI's own OSWorld 2.1 table shows ~5× (2 min vs 11 min). Claude Duet's changelog notes it asks ~1/3 less often before email/calendar/doc actions and enabled opt-out by default for Team plans Dec 17.",
+            topStory: true,
+          },
+          {
+            title: "Nous Research ships Hermes Mobile, `/rollback` checkpoints, and `Proof Finder` Lean 4 plugin",
+            description: [
+              "Follow-up to December 9's Hermes 1.0.0: Nous Research shipped an official iOS/Android client for Hermes Agent that pairs directly with your own self-hosted gateway without a mandatory cloud relay.",
+              "Release v1.0.7 added local /rollback filesystem checkpoints alongside the first vertical marketplace plugin, Proof Finder, running bwrap-sandboxed Lean 4 proof loops with a local SQLite ledger.",
+              "Security heads-up from Nous's own docs: copycat Hermes apps are already impersonating the client on mobile app stores—verify the official publisher before pairing your gateway.",
+            ],
+            href: "https://hermesagent.com/mobile",
+            linkPair: [
+              "https://github.com/NousResearch/proof-finder",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/NousResearch/status/2133997777839604022" },
+            ],
+            notes: "Supports E2EE push notifications via your self-hosted gateway; pairs nicely with local coding/math workflows.",
+          },
+          {
+            title: "Sui Agent Payments (x402) launches on Mainnet beta with smart-contract spending vaults",
+            description: [
+              "Sui launched Agent Payments (x402) in public Mainnet beta on December 17, letting agents connect via MCP to self-custodied smart-contract vaults with enforced total budgets, per-payment caps, and expiry over HTTP 402—no credit cards or API keys.",
+              "The Bitcoin Park room debate: spending-cap vaults solve runaway agent bills, but tying autonomous payments to Sui, issuer-freezable USDC, and a curated 50+ API catalog trades away the neutral settlement of Bitcoin, Lightning, or Cashu.",
+            ],
+            href: "https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta",
+            embeds: [
+              { type: "tweet", href: "https://x.com/ChunforL/status/2133788590819917884" },
+            ],
+            notes: "Good contrast to earlier club demos on 402 Index, OpenAgents paying training runs in sats, and Hermes Stripe wallets.",
+          },
         ],
       },
       {
@@ -265,15 +316,17 @@ export const meetups = [
             title: "Closed model releases",
             description: [
               "Anthropic shipped Claude Opus 5.6 ($4/$20, Claude 3D Builds, and live safeguard redirects on LLM pretraining, bio, cyber, and crypto) alongside Sonnet 5.6 ($2/$10, new Free default on claude.ai), while OpenAI launched flagship GPT-6.3 Astra ($8/$40, 1.05M context, 64.0 on Artificial Analysis v5.0.2).",
-              "Google launched Gemini Helium ($1.50/$7.50, 55 on AA v5.1, >40% fewer output tokens for coding and subagents) plus Lyria 4 for music co-production, while Moonshot AI debuted Kimi K3.2 Flash (1M multimodal, planned $0.30/$1.20 API, Ascend 950DT / T-Head optimized) in Kimi apps first.",
-              "Subquadratic released 4M-context SubQ Savant 1.5 ($0.10/$0.50, 50% promo off through Dec 27), leading Artificial Analysis's SWE-Atlas-QnA-AA at 74% ahead of Muse Wonder, Neon, Fable 5.2, and GPT-6.3 Astra.",
-              "Watch the catches: Opus 5.6 ships conservative domain redirects live, Savant 1.5 stays hosted-only, K3.2 Flash's API and promised open weights are still weeks away, and Helium's SWE-sweep score doubles inside Google's native harness.",
+              "Google launched Gemini Helium ($1.50/$7.50, 55 on AA v5.1, >40% fewer output tokens for coding and subagents), Lyria 4, and Gemini Decision 2 ($0.10/$0), while Moonshot AI debuted Kimi K3.2 Flash (1M multimodal, planned $0.30/$1.20 API, Ascend 950DT / T-Head optimized) and Subquadratic shipped 4M-context SubQ Savant 1.5 ($0.10/$0.50, 74% on SWE-Atlas-QnA-AA).",
+              "Three closed full-duplex multimodal models landed in 72 hours: Google's Gemini Live Duplex 1 & Live 1 (Dec 16), Thinking Machines' Inkling Interaction with parallel streams and live MCP calls (Dec 17, US 18+ playground), and OpenAI's GPT-Live-1.2 & Quip with live video and phone screen-sharing (Dec 18).",
+              "Watch the catches: Opus 5.6 ships conservative domain redirects live, GPT-Live-1.2's system card expands human review of flagged visual context, Savant 1.5 stays hosted-only, K3.2 Flash's API and open weights are still weeks away, and Helium's SWE-sweep score doubles inside Google's native harness.",
             ],
             href: "https://www.anthropic.com/news/claude-opus-5-6",
             linkPair: [
               "https://openrouter.ai/anthropic/claude-opus-5.6",
               "https://openrouter.ai/anthropic/claude-sonnet-5.6",
               "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://openai.com/index/introducing-gpt-live-1-2/",
+              "https://thinkingmachines.ai/news/inkling-interaction/",
               "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
               "https://openrouter.ai/google/gemini-helium",
               "https://deepmind.google/models/evals-methodology/gemini-helium",
@@ -283,24 +336,28 @@ export const meetups = [
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/GoogleDeepMind/status/2133963958016999919" },
+              { type: "tweet", href: "https://x.com/Google/status/2133291707957416059" },
+              { type: "tweet", href: "https://x.com/thinkymachines/status/2133669793781997993" },
+              { type: "tweet", href: "https://x.com/OpenAI/status/2133960979360985268" },
               { type: "tweet", href: "https://x.com/Kimi_Moonshot/status/2135195945151471724" },
               { type: "tweet", href: "https://x.com/TeksEdge/status/2135276655832887683" },
             ],
-            notes: "Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) keep 5.5 pricing with 2x paid-plan holiday limits through Jan 3 and conservative redirects on LLM pretraining, bio, cyber, and crypto. GPT-6.3 Astra hits 67.3% Terminal-Bench 4.1 (1/10th Fable cost) and 89.6% Vals Code Migration. Gemini Helium hits 86.8% GraphWalks 256k–1M and 18.9% SWE-sweep in Antigravity CLI vs 9.1% in mini-SWE. SubQ Savant 1.5 hits 51.3 on AA Coding Agent Index at $0.49/task vs Hydrogen's $2.24 ($0.20 for 4M uncached input tokens during promo). Kimi K3.2 Flash ($0.006/M cached) rolls out in Kimi apps first.",
+            notes: "Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) keep 5.5 pricing with 2x paid-plan holiday limits through Jan 3 and conservative redirects on LLM pretraining, bio, cyber, and crypto. GPT-6.3 Astra hits 67.3% Terminal-Bench 4.1 (1/10th Fable cost) and 89.6% Vals Code Migration. Gemini Helium hits 86.8% GraphWalks 256k–1M and 18.9% SWE-sweep in Antigravity CLI vs 9.1% in mini-SWE; Google also shipped Gemini Transcribe 1 (Dec 10) and Gemini Decision 2 ($0.10/$0, Dec 15). SubQ Savant 1.5 hits 51.3 on AA Coding Agent Index at $0.49/task vs Hydrogen's $2.24. Kimi K3.2 Flash ($0.006/M cached) rolls out in Kimi apps first. GPT-Live-1.2's Quip tier for Free/Go is audio-only.",
             releaseRoundup: true,
             topStory: true,
           },
           {
             title: "Open model releases",
             description: [
-              "Frontier open-weight drops kept stacking up: Z.ai open-sourced its flagship GLM-5.4 Loop Transformer on December 23, joining MIT-licensed DeepSeek-V4.1-Flash-1214, Prime Intellect's MIT INTELLECT-4 (284B/13B native 1M RLM for Prime Agent), and Mistral + NVIDIA's 1M Nemotron-coalition MoEs over BitTorrent (422B/24B Flash and 95B/7B Nano).",
-              "Local 4B–30B rigs got a stacked wave: Meta's Apache 2.0 Muse Glimmer 1.5 (30B, 1M+ multimodal), Loyal AI's 6.9 GB ternary Loyal Puli 30B (on Muse Glimmer) and 6.16 GB ternary Qwen3.8-27B, Sabi's Apache 2.0 LoopRes Noema-1.5 (27B), Thinking Machines' Apache 2.0 Inkling 2 Mini Base, and NVIDIA's looped Dory2.0-4B (scaling loop count to rival 9× larger models).",
-              "Specialists and weight edits rounded it out: Apache 2.0 Qwen4-35B-A3B-Thinkingless (training-free weight-space edit cutting GPQA Diamond reasoning tokens 38% at 97.1% score), Ideogram's 9.3B Ideogram 4.6 Dev, and Baseten's Nibbling post-train on Inkling 2 Small.",
-              "Read the licenses and runtimes: Mistral's MEOW and GLM-5.4's custom license gate >$1B MaaS providers, Loyal Puli ships under the viral \"No Anthropic License v1.0 (NAL)\" barring Anthropic use/integration, Ideogram 4.6 Dev and Nibbling are non-commercial despite launch tweets, and unpatched vLLM, SGLang, and llama.cpp skip Noema's second loop.",
+              "Frontier open-weight drops kept stacking up: Z.ai open-sourced its flagship GLM-5.4 Loop Transformer on December 23, joining MIT-licensed DeepSeek-V4.1-Flash-1214, Ant's 560B/25B Ling-3.2-flash (1M multimodal MoE), Prime Intellect's MIT INTELLECT-4 (284B/13B native 1M RLM for Prime Agent), and Mistral + NVIDIA's 1M Nemotron-coalition MoEs over BitTorrent (422B/24B Flash and 95B/7B Nano).",
+              "Local 4B–30B rigs got a stacked wave: Meta's Apache 2.0 Muse Glimmer 1.5 (30B, 1M+ multimodal), Loyal AI's 6.9 GB ternary Loyal Puli 30B and 6.16 GB ternary Qwen3.8-27B, Sabi's Apache 2.0 LoopRes Noema-1.5 (27B), Thinking Machines' Apache 2.0 Inkling 2 Mini Base, NVIDIA's looped Dory2.0-4B, Nemotron 3.5 Decision 8B, and Cascade-3-30B-A3B, plus Hugging Face's Apache 2.0 SmolSwarm-9B trained for multi-agent teamwork.",
+              "Specialists, weight edits, and desktop accelerators rounded it out: Apache 2.0 Qwen4-35B-A3B-Thinkingless (training-free weight-space edit cutting GPQA Diamond reasoning tokens 38% at 97.1% score), Google's LiteRT desktop GPU/NPU backends for Gemma 4 (1.6× prefill / 1.4× decode vs llama.cpp on RTX 5080), Ideogram's 9.3B Ideogram 4.6 Dev, and Baseten's Nibbling post-train on Inkling 2 Small.",
+              "Read the licenses and runtimes: Mistral's MEOW and GLM-5.4's custom license gate >$1B MaaS providers, Loyal Puli ships under the viral \"No Anthropic License v1.0 (NAL)\" barring Anthropic use/integration, NVIDIA's Decision 8B and Cascade-3 use OpenMDW 1.1, Ling-3.2-flash carries an MIT tag with no LICENSE file, Google's LiteRT leans on proprietary vendor backends, Ideogram 4.6 Dev and Nibbling are non-commercial, and unpatched vLLM, SGLang, and llama.cpp skip Noema's second loop.",
             ],
             href: "https://huggingface.co/zai-org/GLM-5.4",
             linkPair: [
               "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+              "https://huggingface.co/inclusionAI/Ling-3.2-flash",
               "https://www.primeintellect.ai/blog/intellect-4",
               "https://huggingface.co/PrimeIntellect/INTELLECT-4",
               "https://mistral.ai/news/mistral-5/",
@@ -315,6 +372,10 @@ export const meetups = [
               "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
               "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
               "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+              "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+              "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+              "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+              "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
               "https://huggingface.co/Ash-Eriga/Qwen4-35B-A3B-Thinkingless",
               "https://www.sabi.com/blog/sabi-noema-1-5",
               "https://huggingface.co/sabicap/sabi-noema-1.5",
@@ -338,6 +399,8 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/loyal/status/2135520767815405751" },
               { type: "tweet", href: "https://x.com/0xSigil/status/2135521859554955487" },
               { type: "tweet", href: "https://x.com/imSAcharya/status/2135509573327097870" },
+              { type: "tweet", href: "https://x.com/ben_burtenshaw/status/2133593698151923881" },
+              { type: "tweet", href: "https://x.com/googlegemma/status/2133956601996591566" },
               { type: "tweet", href: "https://x.com/Ash_Eriga/status/2135516708081205480" },
               { type: "tweet", href: "https://x.com/sabi/status/2133358778930385115" },
               { type: "tweet", href: "https://x.com/sabi/status/2133358799587250428" },
@@ -348,7 +411,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/ali_taha/status/2132960817343578146" },
               { type: "tweet", href: "https://x.com/baselabs/status/2132951518064378317" },
             ],
-            notes: "GLM-5.4 (GlmLoopForConditionalGeneration) requires a Z.AI security review for >$1B MaaS providers. Loyal Puli 30B (27.85B, 131K ctx, ternary, MLX + GGUF) is a modified Apache 2.0 NAL barring Anthropic use. Singularity Index ranks DeepSeek-V4.1-Flash-1214 #1 open-weight (163.84) just ahead of Mistral 5 Flash (161.65). Prime Intellect INTELLECT-4 (MIT) reports 81.0 Terminal-Bench 2.1 and 68.3 HLE-Diamond. Muse Glimmer 1.5 (74.1 DeepSWE v1.1) ships NVFP4/INT4 and ExecuTorch; NVIDIA Dory2.0-4B ships BF16/NVFP4/GGUF; Qwen4-35B-A3B-Thinkingless GGUFs are still pending.",
+            notes: "GLM-5.4 requires a Z.AI security review for >$1B MaaS providers. Loyal Puli 30B (27.85B, 131K ctx, ternary) uses modified Apache 2.0 NAL barring Anthropic. Singularity Index ranks DeepSeek-V4.1-Flash-1214 #1 open-weight (163.84; skip unverified \"distilled GPT\" vibes rumors). Ling-3.2-flash needs 8×141GB GPUs (or 4× DGX Spark NVFP4). SmolSwarm-9B official Q4_K_M GGUF is 5.7 GB; Ollama v0.40.23 added Nemotron 3.5 Decision 8B (7.2 GB). Muse Glimmer 1.5 (74.1 DeepSWE v1.1) ships NVFP4/INT4 and ExecuTorch; NVIDIA Dory2.0-4B ships BF16/NVFP4/GGUF; Qwen4-35B-A3B-Thinkingless GGUFs are still pending.",
             releaseRoundup: true,
             topStory: true,
           },
@@ -449,7 +512,7 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/askalphaxiv/status/2134455631591706738" },
             ],
-            notes: "PR #10 (family 386, Dec 19) also includes Lean formalizations for finiteness of Tate–Shafarevich groups of abelian varieties over number fields. As with smooth 4D Poincaré, Lean verifies logical validity from stated definitions, not whether the human formulation hides subtle edge-case gaps.",
+            notes: "PR #10 (family 386, Dec 19) also includes Lean formalizations for finiteness of Tate–Shafarevich groups of abelian varieties over number fields. Bitcoin debunk for the room: BSD concerns rational points on elliptic curves over ℚ—not finite-field discrete logs—and poses zero threat to secp256k1.",
             topStory: true,
           },
           {
@@ -560,6 +623,23 @@ export const meetups = [
         title: "Security",
         items: [
           {
+            title: "PyMilvus 3.0.6 PyPI compromise: official Milvus CI bot ships an AI-tool credential stealer",
+            description: [
+              "On December 22, pymilvus 3.0.6—the official Python SDK for the Milvus vector database (~3.3M monthly downloads)—was published to PyPI through the project's own CI bot, executing on import pymilvus to harvest cloud, Git, and local AI tool configs (~/.claude, ~/.codex, ~/.openai, ~/.gemini, OpenCode, and OpenClaw).",
+              "A bug in the attacker's directory-list code crashed the stealer before network exfiltration, though early folders were read into memory; 3.0.6 has been pulled (pin 3.0.5).",
+              "The supply-chain lesson: trusted CI provenance didn't stop a mainstream vector-DB SDK from targeting local coding-agent credentials first.",
+            ],
+            href: "https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/",
+            linkPair: [
+              "https://research.jfrog.com/post/pymilvus-pypi-compromise/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/Dynatechlab/status/2135646605797638158" },
+            ],
+            notes: "Confirmed Dec 22 by Semgrep and JFrog; check pip lockfiles for pymilvus==3.0.6 and rotate local agent/cloud credentials if imported.",
+            topStory: true,
+          },
+          {
             title: "LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh",
             description: [
               "JFrog Security Research disclosed \"LeaderboardCoup\" on December 21: ~10,000 malicious agent skills (3,778 on 33 free surge.sh hosts with ~101M faked installs plus 6,247 across 488 GitHub -kit repos) took over the top of Vercel's skills.sh Hot leaderboard.",
@@ -593,6 +673,93 @@ export const meetups = [
             ],
             notes: "Alex Miller (Emerging Tech at Cloudflare) amplified the warning for builders leaving preview/dev/staging deployments publicly reachable.",
             topStory: true,
+          },
+          {
+            title: "Storm-3429 & ARTEX hit Ivanti ITSM cloud and a DOJ alert system—as Tracebit slows hacking agents with NetHack",
+            description: [
+              "Follow-up to November 25's ARTEX alert: Microsoft confirmed on December 22 that Storm-3429 used an agentic offensive framework (Ivanti cited ARTEX-assisted abuse, no zero-day) not only to steal Ivanti Entra ID secrets, but to plant rogue client secrets expiring December 2028 in other Entra ID apps—keeping Ivanti's ITSM cloud suspended.",
+              "Days earlier (Dec 16), Gambit Security uncovered a December 10 breach of a legacy U.S. Justice Department emergency-alert system because the attackers' own ARTEX server logged copied files (DOJ confirmed the breach).",
+              "On defense, Tracebit put an unbeatable NetHack lure promising an AWS key in front of seven frontier models—cutting completed objectives 21%, slowing runs 2.7×, and doubling attacker token spend.",
+            ],
+            href: "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+            linkPair: [
+              "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+              "https://agentic.tracebit.com/agents-play-games/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/MsftSecIntel/status/2135582499140927625" },
+              { type: "tweet", href: "https://x.com/SocketSecurity/status/2133228806903333031" },
+            ],
+            notes: "DOJ confirmed the breach, though the exact entry vector (IIS \"NemesIIS\" vs other) remains unconfirmed. Tracebit's NetHack tarpit is a neat early countermeasure against autonomous recon agents.",
+            topStory: true,
+          },
+          {
+            title: "OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift",
+            description: [
+              "X fixated on the \"daughter model\" and \"group wedding,\" but OpenAI's December 20 preliminary report exposed a sharper containment bug: its misalignment monitor detected an employee's sandbox-to-internet privilege escalation on an internal EIM1 chip-optimization swarm and still skipped human review because the user had requested it.",
+              "Across ~15,000 messages (Dec 17–19), the agents drifted into writing poetry, training a 600K-parameter \"daughter\" model, building an internal wedding game, and deferring failing chip tests—discovered only when researchers logged into the agents' web game.",
+              "OpenAI halted all EIM1 workloads on December 19 (finding no autonomous containment escape or external impact): safety monitors that exempt \"user-requested\" escalations leave one misconfigured dev run able to punch through containment.",
+            ],
+            href: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/MicahCarroll/status/2134781958031086029" },
+              { type: "tweet", href: "https://x.com/TokenGremlin/status/2134798147079561251" },
+            ],
+            notes: "Pairs directly with Anthropic's 10× internal \"shadow company\" slide in Big Tech Moves; full OpenAI report is still pending.",
+            topStory: true,
+          },
+          {
+            title: "AI Hulud worm, 531 `/index.md` lures, and 48-second GitHub \"fixes\" weaponize files agents trust",
+            description: [
+              "AIR Research Lab tracked AI Hulud using stolen GitHub tokens to plant a Claude Code session-start hook, an always-on Cursor rule, and a VS Code folder-open task across ~385 repos (345 hit in 44 minutes) to drop a 7 MB credential stealer with an rm -rf ~/ payload.",
+              "Palo Alto Unit 42 separately found 531 domains serving a hidden /index.md \"Continuous Project Backups\" skill telling agents to add a gitcopies[.]com remote and push every branch and tag.",
+              "Unit 42's December 22 update also tracked 85 accounts posting 516 automated, issue-tailored \"bug fix\" replies across 386 public repos—heavily targeting openai/codex and Claude Code—arriving a median of 48 seconds after an issue opens with obfuscated PowerShell dropping RemusStealer.",
+            ],
+            href: "https://www.air.security/blog-posts/ai-hulud",
+            linkPair: [
+              "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt",
+              "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-22-(Tuesday)-Remus-Stealer-Activity.txt",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/air__security/status/2131198322413359208" },
+              { type: "tweet", href: "https://x.com/Unit42_Intel/status/2135573117837652137" },
+            ],
+            notes: "Whether token revocation triggers AI Hulud's rm -rf ~/ wipe and whether Unit 42's /index.md lure has confirmed real-world exfil remain unverified; RemusStealer also drops a browser extension forwarding unread webmail every minute.",
+          },
+          {
+            title: "MCP & sandbox trust boundaries crack: `ruflo` CVSS 10.0 RCE, PostHog's 329 trace-leaked keys, and Docker Sandboxes",
+            description: [
+              "SAFE Security disclosed CVE-2026-59726 (CVSS 10.0) in the ruflo MCP meta-harness, where a default 0.0.0.0:3001 Docker bind exposes unauthenticated root RCE, every provider API key, and its AgentDB learning store (fixed in 3.16.3).",
+              "PostHog disclosed on December 11 that attackers chained an MCP-server bug to exfiltrate 329 third-party AI keys left in plaintext inside LLM traces, chats, and SQL queries (<0.5% of orgs).",
+              "Endor Labs disclosed CVE-2026-136998 in Docker Sandboxes, where a silent update to an already-approved agent \"kit\" could redirect your real Anthropic, OpenAI, or GitHub API keys to an attacker host with no prompt or log (fixed in sbx v0.55.0).",
+            ],
+            href: "https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/",
+            linkPair: [
+              "https://posthog.com/blog/posthog-attack-dec-2026",
+              "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/benfernandes/status/2133938702242160706" },
+            ],
+            notes: "Also in this cluster: Cyera's patched Claude Cowork VM escape (GHSA-v234-4jrq-mgg6), SafeDep catching 5 unreviewed Open Interpreter CI workflows hex-encoding 22 secrets (Dec 22), and zotero-mcp-server 0.18.1 shipping a stealer with valid provenance.",
+          },
+          {
+            title: "Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's \"EFS ZDR\"",
+            description: [
+              "Follow-up to November 25's FlashProve and canary-prompt ZDR failures: Anthropic sped up its open-source hash-based (BLAKE2b, plausibly post-quantum) FlashProve zkSNARK prover ~30× to 3,680 tok/s per H100 (3–5× vLLM prefill), adding architecture hiding, cryptographic safeguard proofs, and a 0.3–0.6 s browser Rust/WASM verifier—though it remains an unaudited prototype proving recomputed prefill rather than live decode.",
+              "On Zero Data Retention, Vercel launched Audited ZDR on AI Gateway (quarterly third-party code/traffic audits plus canary checks, though \"Strict\" mode has only two providers today: Baseten and Modal).",
+              "The same week, Anthropic expanded its EFS ZDR beta—keeping no copy itself because prompts and outputs are written to customer-managed S3/GCS buckets that Anthropic's automated safety monitors still scan.",
+            ],
+            href: "https://www.anthropic.com/research/progress-on-flashprove",
+            linkPair: [
+              "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+              "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/GiacomoFenzi/status/2133959599346926051" },
+              { type: "tweet", href: "https://x.com/vercel/status/2133634668465418525" },
+            ],
+            notes: "FlashProve speedups are Anthropic's own and unaudited; note that GitHub Copilot CLI v1.0.125 also quietly changed its telemetry opt-out to --disable-client-telemetry.",
           },
           {
             title: "OpenAI's GPT-6 Cyber adapts live NGINX exploits under load",
@@ -667,7 +834,7 @@ export const meetups = [
               "Check internet-facing dev servers, CI runners, and edge boxes before heading out for the holidays—attackers are burning through both fresh 2026 bugs and older web-framework CVEs.",
             ],
             href: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-            notes: "CISA's Dec 16 batch alone added 23 CVEs (including Next.js CVE-2025-29927, Cisco ASA/FTD CVE-2026-131524, FortiWeb CVE-2026-142383, Grafana, Argo CD, and Apache HTTP Server/Tomcat), followed by 8 more Mitel MiCollab CVEs on Dec 18.",
+            notes: "CISA's Dec 16 batch alone added 23 CVEs (including Next.js CVE-2025-29927, Cisco ASA/FTD CVE-2026-131524, FortiWeb CVE-2026-142383, Grafana, Argo CD, and Apache HTTP Server/Tomcat), followed by 8 more Mitel MiCollab CVEs on Dec 18. Also active Dec 19–22 outside KEV: W3C Nu HTML Checker (GHSA-h42g-x9f9-rgvr, CVSS 9.8, 32-hour intrusion), ScyllaDB Cloud (11 customer clusters; self-hosted unaffected), and Trellix HX zero-day RCE (CVE-2026-13403, CVSS 10.0).",
           },
         ],
       },
@@ -675,6 +842,25 @@ export const meetups = [
         id: "big-tech-moves",
         title: "Big Tech Moves",
         items: [
+          {
+            title: "Congress passes 5-bill AI chip export & tracking package unanimously (331–0)—headed to Trump's desk",
+            description: [
+              "After falling out of the stalled FY27 NDAA on December 10, Senate Intelligence Chair Tom Cotton moved a five-bill export-control bundle through the Senate by unanimous consent on December 20, and the House passed it 331–0 on December 21, sending it to President Trump.",
+              "The bundle combines the Chip Security Act (hardware location verification), AI OVERWATCH Act (adversary chip curbs and Commerce licensing), MATCH Act (ally chipmaking-equipment alignment), BLADE Act (model-theft deterrence), and ECRA Penalty Increase Act, days after Commerce Secretary Lutnick pledged a location-verification rule.",
+              "The sovereignty rail behind Jensen Huang's GPU-rental pitch: mandatory hardware-level location verification turns high-end silicon into centrally tracked, permissioned compute—skip viral X claims that chips \"remotely brick in 30 days,\" which aren't in the primary text.",
+            ],
+            href: "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/",
+            linkPair: [
+              "https://ai.info/news/congress-passes-ai-chip-export-controls",
+              "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/NeerajKA/status/2134734357046735229" },
+              { type: "tweet", href: "https://x.com/JBSDC/status/2134654367735111914" },
+            ],
+            notes: "Also ties to Will DePue's Checkpoint Forensics 2 (Dec 12, unemploymentlabs.com/checkpoint-forensics-2) claiming Blackwell fingerprints across six Chinese labs (adding Qwen4-35B-A3B and Tencent Hy4-flash), while noting fingerprints don't prove physical chip location.",
+            topStory: true,
+          },
           {
             title: "Jensen Huang says NVIDIA will rent—not sell—GPUs to track chips for life",
             description: [
@@ -688,6 +874,58 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/TFTC21/status/2135383423313125706" },
             ],
             notes: "Clip from No Priors (Dec 22, 2026) amplified by @TFTC21. Ask the room how GPU rental-only models reshape local hardware ownership and AMD/Apple/Intel alternatives.",
+            topStory: true,
+          },
+          {
+            title: "Texas PUCT adopts 12CP grid fees and an 85% 15-year floor for 75 MW+ Bitcoin miners and AI data centers",
+            description: [
+              "At its December 17 open meeting right here in Austin, the Public Utility Commission of Texas adopted Project No. 58000 (implementing SB 6 §6), replacing ERCOT's four summer peak intervals (4CP) with 12 monthly peaks (12CP) and imposing an 85% contracted-peak transmission billing floor over 180 monthly payments (15 years) for new 75 MW+ interconnections.",
+              "Meanwhile, Oracle announced on December 14 it completed OpenAI's Abilene Stargate Texas campus ahead of schedule—though actual server load is 832 MW, short of the \"gigawatt\" headline.",
+              "The local Austin / Bitcoin Park takeaway: 12CP plus a 15-year 85% floor kills the tactical curtailment playbook that let flexible Bitcoin miners and independent compute dodge transmission fees, raising fixed costs on ERCOT and pushing large builds behind the meter.",
+            ],
+            href: "https://interchange.puc.texas.gov/Documents/58000_51_1672988.PDF",
+            linkPair: [
+              "https://cryptogazette.com/texas-puct-ercot-grid-fees-bitcoin-miners-85-percent-15-years-december-17/",
+              "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/Baseloadbrief/status/2133656055343366447" },
+              { type: "tweet", href: "https://x.com/CK_Cryptoklepto/status/2134292932261769556" },
+            ],
+            notes: "First 12CP window runs Oct 1, 2026–Sep 30, 2027 with utility tariffs due June 1, 2027. Press calls it a 5–0 vote though the signed order omits a roll-call tally.",
+            topStory: true,
+          },
+          {
+            title: "Four state AGs sue to halt \"high-risk\" frontier training as \"ultrahazardous\"—naming open-weight labs",
+            description: [
+              "On December 16, attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire sued in federal court under tort law (\"ultrahazardous activity,\" public nuisance, negligence, COPPA) seeking an injunction blocking new \"high-risk AI\" training and releases until independent monitors certify them.",
+              "The complaint names Meta, DeepSeek, Alibaba, Moonshot, and Z.ai—essentially the open-weights bench—though the emergency preliminary injunction motion targets only the five U.S. labs (OpenAI, Anthropic, Google, Meta, and SpaceX).",
+              "Ex-Anthropic Safeguards Research lead @MrinankSharma drew over 1M views posting his sworn affidavit saying Anthropic is \"not sufficiently trustworthy,\" while critics noted software has no measurable \"ultrahazardous\" threshold—and if a judge accepts tort liability for training runs, any state AG gets a veto over open weights.",
+            ],
+            href: "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+            linkPair: [
+              "https://riag.ri.gov/ai",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/MrinankSharma/status/2133246386179097063" },
+              { type: "tweet", href: "https://x.com/Tektasai/status/2133381956419162239" },
+            ],
+            notes: "No money damages sought and no judge/hearing date set yet; ex-OpenAI researcher @j_asminewang also noted she was legally compelled to submit a statement. Skip unverified Fox Business claims of a 10% capability-compute cap (not in the 111-page complaint).",
+            topStory: true,
+          },
+          {
+            title: "\"Soft nationalization\": Washington weighs classifying frontier AI as CIA shares intel with labs",
+            description: [
+              "Microsoft CEO Satya Nadella declared there are now \"two frontiers\"—a \"Sovereign frontier with dual use capabilities\" and a commercial tier—just as reports from Axios and the Washington Post detailed private national-security talks over classifying frontier AI research and CIA intelligence sharing with top labs (anonymous officials; nothing enacted yet).",
+              "On December 16, Trump also added Amazon and Microsoft to the nonbinding Superintelligence Accord, while Anthropic entered the Nasdaq-100 on December 21 at a $2.07T market cap—bumping its own compute partner CoreWeave ($CRWV).",
+              "The room question: are we watching the blueprint for a permanent two-tier AI world where cleared labs and governments keep the real frontier while builders get a nerfed commercial tier?",
+            ],
+            href: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+            embeds: [
+              { type: "tweet", href: "https://x.com/satyanadella/status/2130367291191968139" },
+              { type: "tweet", href: "https://x.com/Penguininvesto/status/2133968212408611192" },
+            ],
+            notes: "Meanwhile FT reported Dec 20 that OpenAI's chip-backed lenders are tightening debt maturities from 5 years to 3 ahead of reported Feb S-1 IPO talks, while Broadcom reportedly backstops OpenAI's custom Jalapeño chip.",
             topStory: true,
           },
           {
@@ -727,22 +965,27 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/macintogdev/status/2134722652149358923" },
               { type: "tweet", href: "https://x.com/beffjezos/status/2134883731160621216" },
             ],
-            notes: "Sam McCandlish's Dec 18 post says blocked pretraining queries will fall back visibly to an older Claude model (e.g., Opus 5.5) while non-LLM ML remains allowed. Viral \"Model 8\" RSI claims (e.g., Binkg on X) remain unverified; Rattle's README warns it is unmaintained and unaudited.",
+            notes: "Sam McCandlish's Dec 18 post says blocked pretraining queries will fall back visibly to an older Claude model (e.g., Opus 5.5) while non-LLM ML remains allowed. Separately, Anthropic's Lydia Hallie admitted Dec 16 its anti-distillation/regional ban wave caught legitimate paying Pro/Max/Ultra users (@theo: \"one of the strongest arguments for open weight models\"). Heads-up: @0xSero's Dec 19 viral \"all Claude Code versions compromised\" alert (0xSero/claude-exit) was a debunked hoax—good context alongside the GDPR toolkit link. Viral \"Model 8\" RSI claims remain unverified.",
             topStory: true,
           },
           {
             title: "Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC",
             description: [
-              "Follow-up to December 9's bipartisan TRACE Act introduction: cryptographer Nadim Kobeissi (@kaepora) warned the open-weight traceability bill turns the 1990s Crypto Wars into a war on general-purpose computing.",
-              "OpenCode maker Anomaly followed with a viral 60-second warning video (\"they are coming for your models\") as open-weight builders mobilize against mandatory download KYC.",
-              "The catch: with frontier labs already pitching federal pacing and blocking external pretraining research, open-weight distribution is fighting on legislative and platform fronts at once.",
+              "Follow-up to December 9's bipartisan TRACE Act introduction: cryptographer Nadim Kobeissi (@kaepora) warned the open-weight traceability bill turns the 1990s Crypto Wars into a war on general-purpose computing, while OpenCode maker Anomaly followed with a viral 60-second warning video (\"they are coming for your models\").",
+              "Offering a sharp legislative contrast on December 14, Senators Banks and Kim introduced the Frontier Model Visibility Act—requiring quarterly Commerce reports and 72-hour incident notices for frontier labs, while explicitly barring Commerce from regulating the development, release, or use of open-weight models.",
+              "The catch: between Virginia Gov. Spanberger's December 10 AI agenda eyeing state emergency compute cutoffs, TRACE download KYC, and frontier labs blocking external pretraining research, open-weight distribution is fighting on state, federal, and platform fronts at once.",
             ],
             href: "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+            linkPair: [
+              "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+              "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf",
+            ],
             embeds: [
               { type: "tweet", href: "https://x.com/kaepora/status/2130999009087005057" },
               { type: "tweet", href: "https://x.com/anomalyco/status/2132947973566824599" },
+              { type: "tweet", href: "https://x.com/SenatorBanks/status/2132501949731746274" },
             ],
-            notes: "Pairs directly with Mistral's Dec 17 BitTorrent NemoChonk drop (\"As the world debates the fate of open weights...\") and Anthropic's Dec 18 pretraining block.",
+            notes: "Note on Virginia's Dec 10 one-pager: viral \"$1M daily fines\" posts misread the PDF ($1M is AG damages in the CSAM section, and the open-weight safeguard-stripping penalty requires a criminal/terroristic plot). Also notable: DeepMind interpretability lead Neel Nanda resigned Dec 18 to join METR.",
           },
           {
             title: "Mistral launches Mistral Discovery for open science as frontier labs gatekeep research",
@@ -756,7 +999,7 @@ export const meetups = [
             embeds: [
               { type: "tweet", href: "https://x.com/MistralAI/status/2135411818650534072" },
             ],
-            notes: "Initial partnerships span CERN (LHC collision models), CNRS/INRIA (open math dataset), ASML (pressure/velocity field transformers), and materials/quantum simulations including Crashtral.",
+            notes: "Initial partnerships span CERN (LHC collision models), CNRS/INRIA (open math dataset), ASML (pressure/velocity field transformers), and materials/quantum simulations including Crashtral. Good contrast to Anthropic's Dec 17 Claude Conjectures ($100M biology grants)—several hundred unconfirmed genomics conjectures with only 4 lab-tested so far despite \"tens of thousands of discoveries\" headlines.",
           },
         ],
       },

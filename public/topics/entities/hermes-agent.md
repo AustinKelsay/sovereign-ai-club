@@ -15,7 +15,7 @@ On December 8, 2026, Hermes Agent shipped `v1.0.0` ("The Olympus Release"), grad
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
+- [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes Mobile, `/rollback` checkpoints, and `Proof Finder` Lean 4 plugin** and **Fermion compresses Inkling 2 Mini 11× to 4.8 GB for 100+ tok/s on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons** and **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 

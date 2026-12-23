@@ -1,7 +1,7 @@
 ---
 title: Post-Quantum Cryptography
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [concept, security, models-research, cryptography]
 sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md]
@@ -15,7 +15,7 @@ After Justin Drake warned on ECDSA readiness in October 2026, December 2026 spli
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**.
+- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin** and **Provable inference & ZDR reality check: FlashProve gets 30× faster as Vercel Audited ZDR clashes with Anthropic's "EFS ZDR"**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**, and **Ethereum Foundation warns BN254 is "insecure"—with no public attack**.
 - [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.
 

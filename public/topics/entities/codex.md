@@ -16,7 +16,7 @@ At September 29 DevDay, OpenAI introduced reusable Codex Cloud environments for 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**, **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, **LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**, **NVIDIA's nano-code2video and TerpPilot push local agent skills and voice control**, **OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours**, **LeaderboardCoup: ~10,000 malicious AI skills hijack Vercel's skills.sh**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **UC pays OpenAI $1.2M a year over faculty objections**, **OpenAI and Cisco launch Shirudo for agent-written Linux shields**, and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.
 - [[Sovereign AI Club - November 11, 2026]]: **Revolut makes self-hosted GLM the default for 2,000 engineers**.

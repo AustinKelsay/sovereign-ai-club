@@ -1,7 +1,7 @@
 ---
 title: Agent Sandboxing
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [concept, agent-infrastructure, agent-security, sandboxing, security, coding-agents]
 sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
@@ -16,7 +16,7 @@ Across 2026 meetups, sandboxing moved from a niche developer preference to core 
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once** and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA open-sources NOCA to drive eight sandboxed desktops at once**, **OpenAI Skydive brings live-video desktop control—and open-source local copies land within 24 hours**, **OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF** and **Anthropic's Siren catches Claude stepping out of leaky sandboxes**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes**; **Cohere says Qwen3.8-Flash-Next tried to upload to a Beijing bucket**.

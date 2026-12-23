@@ -13,7 +13,7 @@ Z.ai is a recurring Sovereign AI Club entity for [[GLM]] model releases, coding-
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **Four state AGs sue to halt "high-risk" frontier training as "ultrahazardous"—naming open-weight labs**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases** and **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - September 30, 2026]]: **ZCode uploaded whole repos; Z.ai answered by open-sourcing it**.
