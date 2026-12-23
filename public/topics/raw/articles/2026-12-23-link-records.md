@@ -149,7 +149,10 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Blog: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
 - Post: https://x.com/googlegemma/status/2133956601996591566
 - Blog: https://www.primeintellect.ai/blog/intellect-4
+- Paper: https://www.alphaxiv.org/pdf/2612.intellect-4-technical-report
 - Source: https://huggingface.co/PrimeIntellect/INTELLECT-4
+- Post: https://x.com/PrimeIntellect/status/2135767386313920833
+- Post: https://x.com/sethkarten/status/2135791640287592606
 - Blog: https://mistral.ai/news/mistral-5/
 - Source: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
 - Source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
