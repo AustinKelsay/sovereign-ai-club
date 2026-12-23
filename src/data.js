@@ -451,6 +451,7 @@ export const meetups = [
               "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
               "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
               "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+              "https://arxiv.org/abs/2512.13607",
               "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
               "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
               "https://huggingface.co/Ash-Eriga/Qwen4-35B-A3B-Thinkingless",
@@ -493,7 +494,7 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/ali_taha/status/2132960817343578146" },
               { type: "tweet", href: "https://x.com/baselabs/status/2132951518064378317" },
             ],
-            notes: "Also in the feed: Ant's 560B Ling-3.2-flash (MIT tag, no LICENSE file), Sabi's LoopRes Noema-1.5 (27B), and NVIDIA's Dory2.0-4B, Decision 8B, and Cascade-3 (OpenMDW 1.1). llama.cpp PR #35093 added Metal TQ1_0, speeding Loyal 6GB prefill 9.5× on M5 Pro (caveat: Loyal's τ²-bench expanded to BF16). GLM-5.4 and Mistral MEOW gate >$1B MaaS clouds; Muse Glimmer 1.5 adds a USAGE_POLICY.md AUP; hosted Prime Agent trains on traces (self-host MIT INTELLECT-4 to avoid; alphaXiv tech report dropped Dec 23).",
+            notes: "Also in the feed: Ant's 560B Ling-3.2-flash (MIT tag, no LICENSE file), Sabi's LoopRes Noema-1.5 (27B), and NVIDIA's Dory2.0-4B, Decision 8B, and Cascade-3 (OpenMDW 1.1; built on NVIDIA's NeurIPS 2026 Best Paper sequential-RL recipe). llama.cpp PR #35093 added Metal TQ1_0, speeding Loyal 6GB prefill 9.5× on M5 Pro (caveat: Loyal's τ²-bench expanded to BF16). GLM-5.4 and Mistral MEOW gate >$1B MaaS clouds; Muse Glimmer 1.5 adds a USAGE_POLICY.md AUP; hosted Prime Agent trains on traces (self-host MIT INTELLECT-4 to avoid; alphaXiv tech report dropped Dec 23).",
             releaseRoundup: true,
             topStory: true,
           },
@@ -666,23 +667,6 @@ export const meetups = [
             ],
             notes: "Built by Elie Bakouch, Sebastian Müller, and Garrett Goon less than two months after forming the team; hit 0.3485 bits/byte code loss after contamination filtering. Lands days after Anthropic shipped Opus 5.6's pretraining redirects.",
             topStory: true,
-          },
-          {
-            title: "NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL",
-            description: [
-              "NVIDIA's Nemotron-Cascade won Best Paper at NeurIPS 2026 for replacing mixed-task RL with sequential domain stages.",
-              "Training sequentially across instruction, math, code, and SWE pushed a 14B model to 74.6% on LiveCodeBench v6, edging 671B DeepSeek-R1.",
-              "NVIDIA released the weights, datasets, and recipes openly on Hugging Face.",
-              "The viral 48× size comparison uses a year-old DeepSeek-R1 baseline, though the sequential-RL recipe stays practical for small open models.",
-            ],
-            href: "https://research.nvidia.com/labs/nemotron/nemotron-cascade/",
-            linkPair: [
-              "https://arxiv.org/abs/2512.13607",
-            ],
-            embeds: [
-              { type: "tweet", href: "https://x.com/crazyMLguy/status/2130829918108008759" },
-            ],
-            notes: "Originally posted December 2025; DeepSeek-R1 scored 73.3% on LiveCodeBench v6. Weights and datasets live under nvidia/Nemotron-Cascade-14B-Thinking on Hugging Face.",
           },
           {
             title: "OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof",

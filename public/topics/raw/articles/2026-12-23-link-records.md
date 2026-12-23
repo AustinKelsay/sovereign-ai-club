@@ -178,6 +178,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://huggingface.co/inclusionAI/Ling-3.2-flash
 - Source: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16
 - Source: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+- Paper: https://arxiv.org/abs/2512.13607
 - Source: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B
 - Post: https://x.com/ben_burtenshaw/status/2133593698151923881
 - Blog: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
@@ -264,12 +265,6 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ekryski/status/2133103358936498465
 - Post: https://x.com/themuscleai/status/2132534061906153807
 - Post: https://x.com/teortaxesTex/status/2132430108723933676
-
-### NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL
-
-- Source: https://research.nvidia.com/labs/nemotron/nemotron-cascade/
-- Paper: https://arxiv.org/abs/2512.13607
-- Post: https://x.com/crazyMLguy/status/2130829918108008759
 
 ### OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof
 

@@ -15,7 +15,7 @@ On December 17, 2026, NVIDIA's Nemotron Coalition co-pretrained [[Mistral]]'s 1M
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open model releases** and **NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL**.
+- [[Sovereign AI Club - December 23, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 25, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.
