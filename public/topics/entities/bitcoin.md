@@ -15,7 +15,7 @@ Club coverage tracked Loupe scanning Bitcoin open-source repositories (May), [[O
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**, **Sui launches x402 agent spending vaults on Mainnet beta**, and **Texas locks large miners and data centers into 15-year grid floors**.
+- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin** and **Texas locks large miners and data centers into 15-year grid floors**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**.
 - [[Sovereign AI Club - November 25, 2026]]: **Praxis brings general witness encryption down to 8 GB**.
 - [[Sovereign AI Club - October 21, 2026]]: **Bunker mode: Justin Drake's ECDSA warning**.

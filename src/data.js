@@ -386,19 +386,6 @@ export const meetups = [
             topStory: true,
           },
           {
-            title: "Sui launches x402 agent spending vaults on Mainnet beta",
-            description: [
-              "Sui launched Agent Payments (x402) in public Mainnet beta, connecting agents over MCP to self-custodied smart-contract vaults with total budgets, per-payment caps, and expiry.",
-              "Spending-cap vaults curb runaway agent bills without credit cards or API keys.",
-              "Tying autonomous payments to Sui, freezable USDC, and a curated API catalog trades away the neutral settlement of Bitcoin, Lightning, or Cashu.",
-            ],
-            href: "https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta",
-            embeds: [
-              { type: "tweet", href: "https://x.com/ChunforL/status/2133788590819917884" },
-            ],
-            notes: "Launches with a 50+ API catalog over HTTP 402; sharp room contrast to earlier club demos on 402 Index, OpenAgents paying training runs in sats, and Hermes wallets.",
-          },
-          {
             title: "Pure-Rust imsg reimplements the full iMessage protocol with local agents",
             description: [
               "Rasty Turek (@synopsi) released imsg, a pure-Rust clean-room reimplementation of the full Apple iMessage stack built over 1,000+ hours using local agents.",

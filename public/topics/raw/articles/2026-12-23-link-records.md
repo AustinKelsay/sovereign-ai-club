@@ -184,11 +184,6 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide
 - Post: https://x.com/NousResearch/status/2133997777839604022
 
-### Sui launches x402 agent spending vaults on Mainnet beta
-
-- Blog: https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta
-- Post: https://x.com/ChunforL/status/2133788590819917884
-
 ### Pure-Rust imsg reimplements the full iMessage protocol with local agents
 
 - Repo: https://github.com/ehmo/imsg

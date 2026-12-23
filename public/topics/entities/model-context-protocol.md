@@ -15,7 +15,7 @@ Club discussions tracked both MCP's adoption and its widening attack surface acr
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**, **Sui launches x402 agent spending vaults on Mainnet beta**, **Three agent bridges leak API keys across ruflo, PostHog, and Docker**, and **Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling**.
+- [[Sovereign AI Club - December 23, 2026]]: **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**, **Three agent bridges leak API keys across ruflo, PostHog, and Docker**, and **Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **Cloud & agent platforms hit: Pipedream, OpenHands, and Latitude.sh**.
 - [[Sovereign AI Club - November 25, 2026]]: **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**.
 - [[Sovereign AI Club - September 9, 2026]]: **AWS Postgres MCP exceeded its read-only scope**.
