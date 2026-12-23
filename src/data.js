@@ -433,10 +433,6 @@ export const meetups = [
             notes: "Aura Ring packs a 33.8 × 6.5 mm flex circuit inside a 0.4 mm titanium shell with ADPD4101 heart-rate, TMP117 temperature, BMA530 accelerometer, and PTX30W wireless charging, all forkable in HeyPCB's browser editor.",
           },
         ],
-        outro: {
-          title: "Where are you drawing the agent trust boundary?",
-          body: "Cloud desktop streaming, local harnesses, and BitTorrent weight swarms all landed in the same two weeks. Which part of your setup are you moving local next?",
-        },
       },
       {
         id: "models-research",
@@ -798,10 +794,6 @@ export const meetups = [
             topStory: true,
           },
         ],
-        outro: {
-          title: "Which local model actually earns a slot on your machine?",
-          body: "Between looped transformers, sub-2-bit quants, custom licenses, and closed runtimes, what is your daily-driver local stack right now?",
-        },
       },
       {
         id: "security",
@@ -1080,10 +1072,6 @@ export const meetups = [
             notes: "Dec 23 KEV additions (catalog 2026.12.23, 1,867 total): Quantum CatDV CVE-2026-156442/156441 and Movable Type CVE-2026-125615/144980. ServiceNow hosted instances are patched, while self-hosted/partner instances need urgent patching + forensics. Vite /_sw_rpc patches http.Server.prototype.emit; Claude Code v2.1.341's credential hide pauses in Claude Desktop unless telemetry is off.",
           },
         ],
-        outro: {
-          title: "How are you locking down a dev machine that runs coding agents?",
-          body: "From poisoned CI bots and skills.sh traps to 48-second GitHub replies and Vite implants, what sits between your agents and your keys?",
-        },
       },
       {
         id: "big-tech-moves",
@@ -1301,10 +1289,6 @@ export const meetups = [
             notes: "Starts with ~12 scientists working on LHC collision models, open math datasets, and ASML field transformers (partners haven't posted separate English X threads yet). Sharp contrast to Anthropic's Dec 17 Claude Conjectures ($100M biology grants), where only 4 of hundreds of genomics conjectures are lab-tested so far.",
           },
         ],
-        outro: {
-          title: "Can open weights stay open if silicon, grids, and labs all tighten?",
-          body: "Chip tracking passed 331–0, NVIDIA is pitching GPU rentals, Texas passed 15-year grid floors, and labs are gating pretraining. Where does sovereign compute hold the line?",
-        },
       },
     ],
   },
