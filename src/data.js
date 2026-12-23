@@ -635,18 +635,21 @@ export const meetups = [
             notes: "Classic viral speedup claim vs. first independent Blackwell test: @lasse_ai noted BENCHMARKS.md compares against a no-draft baseline. Neural Conductor is Apple Neural Engine only today.",
           },
           {
-            title: "Semantic Gravity Fields claims 4M-token local context in 19 MB of RAM",
+            title: "Auditors poke huge holes in \"Semantic Gravity Fields\" 19 MB context claim",
             description: [
-              "Independent researcher Curtis Siemens proposed Semantic Gravity Fields, a training-free KV-cache replacement pairing a 19 MB state with disk-backed recall.",
-              "On unmodified Gemma 4 E2B, it scored 82.4 on RULER at 4M tokens where a full KV cache would require 25.8 GB.",
-              "Two 20,000-turn runs kept flat memory and decode speed without retraining weights.",
-              "Tests so far cover only a tiny 2B model, with no independent replications on 30B+ local coding agents yet.",
+              "SemGrav CEO Curtis Siemens drew viral attention claiming Semantic Gravity Fields (arXiv:2612.17084) runs 4M tokens on Gemma 4 E2B in 19 MB without retraining.",
+              "SemGrav released zero code (\"patent pending\"), ran no component ablations, and buried 157 MB of working buffers plus 65–95 minute 4M prefill times in the tables.",
+              "Auditing SemGrav's own transcript zip, Eric Kryski caught model think traces quoting verbatim turns injected by the disk retriever and C++ frequency helpers on RULER.",
+              "Paired with NeuralSplice's Blackwell rebuttal, it is a textbook warning to verify closed-code local AI breakthroughs against raw traces and prefill clocks.",
             ],
             href: "https://arxiv.org/abs/2612.17084",
             embeds: [
               { type: "tweet", href: "https://x.com/swarogan/status/2132071710950085093" },
+              { type: "tweet", href: "https://x.com/ekryski/status/2133103358936498465" },
+              { type: "tweet", href: "https://x.com/themuscleai/status/2132534061906153807" },
+              { type: "tweet", href: "https://x.com/teortaxesTex/status/2132430108723933676" },
             ],
-            notes: "At 128K it scored 87.1 on RULER vs 72.5 full KV and 10.6 for a same-size streaming cache; also reports 71% accuracy across a simulated four-year, 2M-token chat.",
+            notes: "The viral @swarogan post (1.8K likes) repeated the 19 MB / 82.4 RULER headline without checking the tables: SGF prefills at 720–1,000 tok/s (65–95 min for 4M tokens), uses 5 samples per task past 128K, and loses to full KV on 6 of 7 unseen 8K RULER tasks. Kryski's audit of the reference zip found zero verified field-only recall when disk retrieval missed.",
           },
           {
             title: "Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days",

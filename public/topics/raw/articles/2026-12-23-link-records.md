@@ -257,10 +257,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/lasse_ai/status/2134973153218584740
 - Post: https://x.com/bobm67/status/2135012566573166806
 
-### Semantic Gravity Fields claims 4M-token local context in 19 MB of RAM
+### Auditors poke huge holes in "Semantic Gravity Fields" 19 MB context claim
 
 - Paper: https://arxiv.org/abs/2612.17084
 - Post: https://x.com/swarogan/status/2132071710950085093
+- Post: https://x.com/ekryski/status/2133103358936498465
+- Post: https://x.com/themuscleai/status/2132534061906153807
+- Post: https://x.com/teortaxesTex/status/2132430108723933676
 
 ### NVIDIA's 14B Nemotron-Cascade wins NeurIPS 2026 Best Paper for sequential RL
 
