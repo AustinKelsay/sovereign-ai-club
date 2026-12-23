@@ -282,11 +282,20 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/sama/status/2134459705598894566
 - Post: https://x.com/askalphaxiv/status/2134455631591706738
 
-### 200 agents hand-compile a 100M language model without gradients
+### Weight-space programming scales to 100M Loch Ericht as audits and tools catch up
 
 - Source: https://www.vals.ai/research/hand-built-language-model
-- Post: https://x.com/fchollet/status/2135442808186323028
+- Paper: https://arxiv.org/abs/2612.26234
+- Paper: https://arxiv.org/abs/2611.22055
+- Source: https://alphasignal.ai/news/vals-ai-builds-loch-ericht-a-100m-parameter-model-without-any-training
 - Post: https://x.com/ValsAI/status/2135061568677097765
+- Post: https://x.com/fchollet/status/2135442808186323028
+- Post: https://x.com/choblin29/status/2135409779430314450
+- Post: https://x.com/o_lacombe/status/2134754804689768770
+- Post: https://x.com/prz_chojecki/status/2134967880748028168
+- Post: https://x.com/gengchen/status/2135554271676625036
+- Post: https://x.com/_jpacifico/status/2131073727852896635
+- Post: https://x.com/kirahsapong/status/2133327793002070179
 
 ### Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint
 
@@ -303,9 +312,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants
 
 - Dashboard: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
+- Dashboard: https://kindlingai.github.io/quantmark/
 - Post: https://x.com/NielsRogge/status/2135395429667750331
+- Post: https://x.com/TeksEdge/status/2135527053596491941
+- Post: https://x.com/plotarmordev/status/2135789280945398157
+- Post: https://x.com/Scorp1o_117/status/2135687767569146107
+- Post: https://x.com/TriedByBryan/status/2135644121817899312
+- Post: https://x.com/CK2084/status/2134748268156555486
+- Post: https://x.com/CK2084/status/2135410007466479933
 - Post: https://x.com/MiaAI_lab/status/2135758393168003373
 - Post: https://x.com/Morrowmake/status/2135757750877798637
+- Post: https://x.com/bkuyper/status/2135049457049706673
 
 ### Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air
 
@@ -385,10 +402,20 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/gdb/status/2132974166089359449
 - Post: https://x.com/GoogleDeepMind/status/2133231054593167371
 
-### GPT-6.3 Astra reconstructs 182 cross-cut shredded Epstein files from FBI photos
+### GPT-6.3 Astra sparks a physical side-channel opsec wave across paper, audio, and video
 
+- Blog: https://strangemodels.com/handwriting/
+- Source: https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
+- Source: https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence
+- Source: https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam
 - Post: https://x.com/thijs/status/2133393147673882981
 - Post: https://x.com/thijs/status/2132926162313920640
+- Post: https://x.com/strangemodels/status/2134805167904055710
+- Post: https://x.com/Intelligence_ai/status/2132995321836052915
+- Post: https://x.com/bonnyxen/status/2134448503082398016
+- Post: https://x.com/DmitroCP/status/2134991849005973918
+- Post: https://x.com/manupareekk/status/2133043698522796051
+- Post: https://x.com/KitPloit/status/2135727613293351315
 
 ### OpenHack open-sources its local pentest harness under AGPL-3.0
 
@@ -426,9 +453,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Jensen Huang wants NVIDIA to rent GPUs so it can track them for life
 
 - Video: https://www.youtube.com/watch?v=RW2ExRs1U3o
+- Source: https://singjupost.com/full-transcript-of-jensen-huang-interview-on-no-priors-podcast-dec-22-2026/
+- Source: https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/
+- Source: https://www.trendforce.com/news/2026/12/23/news-nvidias-jensen-huang-sees-huge-recurring-revenue-potential-in-gpu-rentals-but-utilization-risks-remain/
 - Source: https://www.tweaktown.com/news/115381/nvidia-wants-to-rent-out-ai-gpus-overseas-for-dollars5-an-hour-while-keeping-ownership-to-curb-smuggling-to-china/index.html
 - Post: https://x.com/TFTC21/status/2135383423313125706
+- Post: https://x.com/GavinSBaker/status/2135366094638497956
+- Post: https://x.com/SemiAnalysis_/status/2135739198753669180
 - Post: https://x.com/BKad2005/status/2135434755655008503
+- Post: https://x.com/mark_k/status/2133903734098796705
+- Post: https://x.com/MelvinInvests/status/2133645607780622794
+- Post: https://x.com/blitzlab_app/status/2134606048120189011
 
 ### Texas locks large miners and data centers into 15-year grid floors
 
@@ -480,12 +515,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Source: https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm
 - Source: https://openintelligence.foundation/protect-open-models/
 - Source: https://openrouter.ai/state-of-ai/2026
+- Source: https://dailyai.com/2026/12/open-source-ai-coalition-washington-trace-act/
 - Source: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
 - Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
 - Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
 - Post: https://x.com/JeffDean/status/2133181605690683397
+- Post: https://x.com/ns123abc/status/2133235678435484051
+- Post: https://x.com/esrtweet/status/2131398082826785082
 - Post: https://x.com/kaepora/status/2130999009087005057
 - Post: https://x.com/anomalyco/status/2132947973566824599
+- Post: https://x.com/OSAIDefense/status/2133304853644386344
+- Post: https://x.com/Jhaddix/status/2133333874058965279
 - Post: https://x.com/SenatorBanks/status/2132501949731746274
 
 ### Mistral launches Mistral Discovery for open science as frontier labs gatekeep research

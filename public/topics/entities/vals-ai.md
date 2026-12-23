@@ -15,7 +15,7 @@ In November 2026, Vals AI launched a public ledger documenting real-world benchm
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **200 agents hand-compile a 100M language model without gradients**.
+- [[Sovereign AI Club - December 23, 2026]]: **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.
 
 ## Related

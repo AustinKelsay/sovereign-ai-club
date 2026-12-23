@@ -14,7 +14,7 @@ Privacy Tooling covers systems that help detect, remove, protect, or reason abou
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **HeyPCB open-sources a browser-editable smart ring down to the flex PCB** and **GPT-6.3 Astra reconstructs 182 cross-cut shredded Epstein files from FBI photos**.
+- [[Sovereign AI Club - December 23, 2026]]: **HeyPCB open-sources a browser-editable smart ring down to the flex PCB** and **GPT-6.3 Astra sparks a physical side-channel opsec wave across paper, audio, and video**.
 - [[Sovereign AI Club - December 9, 2026]]: **Venice AI caught routing "self-hosted" private traffic through third parties**, **Belfort's Bel-0 FHE demo and Arcium Blackthorn test private-inference hype**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Character.AI bankruptcy auction sells app—and adult chats—to a Delaware shell**.
 - [[Sovereign AI Club - November 25, 2026]]: **Canary prompts expose broken Zero Data Retention across AI routers**, **Anthropic moves 30-day safety logs to your cloud as "ZDR"**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **T3 Code's telemetry backlash sparks a 25-tool privacy audit**, and **Maple AI raises $5.3M for verifiable, encrypted private AI**.
 - [[Sovereign AI Club - November 11, 2026]]: **AWS Nitro Sandboxes and Google's TPU 8tx put agents in hardware-isolated boxes** and **NEAR AI's confidential inference was breached through an SGLang bug**.
