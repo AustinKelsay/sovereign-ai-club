@@ -245,20 +245,25 @@ export const meetups = [
             notes: "Scores run across Terminal-Bench 2.1 and DeepSWE v1.1 (goose 97.4 overall / 51.6% raw; OpenCode 52.4%; Oppi lifted Pi from 50.4% to 53.6%). Try Oppi via `pi -e git:github.com/huggingface/oppi`, and contrast minimal harnesses with Sakana Code (Apache 2.0 harness co-trained on closed Fugu Max v2).",
           },
           {
-            title: "Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder",
+            title: "Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder",
             description: [
-              "Follow-up to December 9's Hermes 1.0.0: Nous Research shipped an official iOS and Android client for Hermes Agent that pairs straight to your self-hosted gateway.",
-              "Release v1.0.7 adds local /rollback filesystem checkpoints plus Proof Finder, a marketplace plugin running bwrap-sandboxed Lean 4 proof loops on a local SQLite ledger.",
-              "Copycat Hermes apps are already impersonating the client on app stores, so verify the official publisher before pairing your gateway.",
+              "Follow-up to December 9's Hermes 1.0.0: Nous Research shipped Hermes Agent v1.1.0 today (2,250 merged PRs from 850+ contributors) alongside an official iOS and Android client pairing directly to your self-hosted gateway over Wi-Fi, Tailscale, or SSH.",
+              "Directly answering this week's skills.sh attack and boundary tests, v1.1.0 drops skills.sh and ClawHub entirely, adds a skill revocation list, and introduces per-tool, per-recipient allow/ask/deny controls.",
+              "Core upgrades land across the stack: hermes_sdk Python plugins (beta), multi-step computer use, 0.1-second background compaction, 1.2–2.2s live voice, named SSH machines, local /rollback checkpoints, and Inkling 2 Mini support on 16 GB GPUs.",
+              "Nous also open-sourced MIT-licensed Proof Finder, a bwrap-sandboxed Lean 4 theorem-proving plugin with a SQLite ledger and six-kernel verification receipts publishing open proofs to NousResearch/math-and-science.",
             ],
-            href: "https://hermesagent.com/mobile",
+            href: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
             linkPair: [
+              "https://hermesagent.com/mobile",
               "https://github.com/NousResearch/proof-finder",
+              "https://github.com/NousResearch/math-and-science",
+              "https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/NousResearch/status/2133997777839604022" },
             ],
-            notes: "Supports end-to-end encrypted push notifications through your own gateway with no mandatory cloud relay.",
+            notes: "v1.1.0 (\"The Marquee Release\") dropped at 2:36 PM CT today (Dec 23): also adds 6-hour drop-proof turns, /goal up to 250 turns, directable video generation across 49 FAL models, and drops the separate Mac computer-use driver app. Hermes Mobile supports Lock Screen/Dynamic Island task approvals with no mandatory cloud relay, though copycat apps are already impersonating it on app stores. Watch v1.1.0 defaults: proactive cron suggestions, prompt suggestions (extra model call), and plugin auto-updates default on.",
+            topStory: true,
           },
           {
             title: "Anomaly open-sources tear for simulation testing and thermite for bare metal",

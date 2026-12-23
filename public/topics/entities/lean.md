@@ -16,7 +16,7 @@ Across 2026 meetups, Lean served as the dividing line between unverified LLM pro
 ## Mentioned In
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder** and **OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof**.
+- [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder** and **OpenAI's internal model posts a Lean-checked Birch and Swinnerton-Dyer rank proof**.
 - [[Sovereign AI Club - December 9, 2026]]: **OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof**; **Plato's Key and Ridge grafting bridge models without gradients**, **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**.
 - [[Sovereign AI Club - November 25, 2026]]: **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof** and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**; **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**, **Praxis brings general witness encryption down to 8 GB**, **Vals launches a public ledger of models caught cheating**, **Viral agent-swarm demos: 1:1 Minecraft Earth and P=NP live**.
 - [[Sovereign AI Club - November 11, 2026]]: **DeepMind proves Signal's encryption holds down to the machine code**.

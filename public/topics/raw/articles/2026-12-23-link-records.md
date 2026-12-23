@@ -146,10 +146,13 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/tdinh_me/status/2135599139643969705
 - Post: https://x.com/heybackchannel/status/2135748948170051735
 
-### Nous Research ships Hermes Mobile, local rollbacks, and Proof Finder
+### Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder
 
+- Release: https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0
 - Source: https://hermesagent.com/mobile
 - Repo: https://github.com/NousResearch/proof-finder
+- Repo: https://github.com/NousResearch/math-and-science
+- Source: https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide
 - Post: https://x.com/NousResearch/status/2133997777839604022
 
 ### Sui launches x402 agent spending vaults on Mainnet beta
