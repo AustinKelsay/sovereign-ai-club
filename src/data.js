@@ -638,21 +638,26 @@ export const meetups = [
           {
             title: "Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air",
             description: [
-              "Fermion Research released Neutrino-2, compressing Thinking Machines' looped Inkling 2 Mini 11× to 4.8 GB alongside a speculative head and an Apache 2.0 Hermes Agent wrapper.",
-              "Fermion reports 102 tok/s on a fanless 16 GB M5 MacBook Air while keeping 98.8% average benchmark accuracy.",
-              "Its Fermion-KV KV-cache compressor claims a full 131K context window in 6.3 GB of RAM instead of 24 GB.",
-              "Despite the \"open sourced\" tweet, the weights use a custom license capping commercial users at $1M, and Fermion-KV ships as a closed binary outside llama.cpp and MLX.",
+              "Thinking Machines' 26.4B Inkling 2 Mini is 52 GB uncompressed (~18–20 GB at 4-bit, needing a 32 GB Mac), so Fermion Research used sub-2-bit ternary compression (Neutrino-2) to shrink it 11× to 4.8 GB while claiming 98.8% average accuracy across nine benchmarks.",
+              "Pairing the tiny file with a speculative decoding helper yields a reported ~102 tok/s on a fanless 16 GB M5 MacBook Air (~44 tok/s without drafting), leaping past femto-mini-1.0's earlier 6.2 GB / 27 tok/s attempt.",
+              "Its Fermion-KV KV-cache compressor fits a full 131K-token context window in 6.3 GB of RAM instead of 24 GB alongside the Apache 2.0 Collider wrapper for Hermes Agent.",
+              "Despite the \"open sourced\" tweet, the weights use a custom license ($1M commercial cap) and require Fermion's proprietary packed runtime outside llama.cpp and MLX, though Fermion says an open-source Fermion-KV release is days away.",
             ],
             href: "https://www.fermionresearch.com/research/neutrino-2/",
             linkPair: [
+              "https://www.fermionresearch.com/models/neutrino-2/",
+              "https://www.fermionresearch.com/research/the-neutrino-engine/",
               "https://huggingface.co/FermionResearch/Neutrino-2",
+              "https://pypi.org/project/fermion-research/",
               "https://github.com/fermionresearch/collider",
+              "https://thinkingmachines.ai/news/inkling-2-mini/",
+              "https://femto.ai/blog/inkling-mini-1p1",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/fermion_ai/status/2135780975531770224" },
               { type: "tweet", href: "https://x.com/yoitsmanan/status/2135778834872230226" },
             ],
-            notes: "Same team behind Sept 30's Phonon-2 ASR model. GPQA-Diamond dips from 85.6% to 78.8%, the 131 MB speculative head steps aside above 32K context, and Fermion Community License 1.1 caps free commercial use at $1M revenue and $1M funding.",
+            notes: "Same team behind Sept 30's Phonon-2 ASR model; run locally via `pip install -U fermion-research`. GPQA-Diamond dips from 85.6% to 78.8%, the 131 MB speculative head steps aside above 32K context, and Fermion Community License 1.1 caps free commercial use at $1M revenue and $1M funding.",
             topStory: true,
           },
           {

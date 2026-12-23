@@ -411,9 +411,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air
 
 - Blog: https://www.fermionresearch.com/research/neutrino-2/
+- Source: https://www.fermionresearch.com/models/neutrino-2/
+- Blog: https://www.fermionresearch.com/research/the-neutrino-engine/
 - Source: https://huggingface.co/FermionResearch/Neutrino-2
 - Source: https://huggingface.co/FermionResearch/Neutrino-2-Draft
+- Source: https://pypi.org/project/fermion-research/
 - Repo: https://github.com/fermionresearch/collider
+- Blog: https://thinkingmachines.ai/news/inkling-2-mini/
+- Blog: https://femto.ai/blog/inkling-mini-1p1
 - Post: https://x.com/fermion_ai/status/2135780975531770224
 - Post: https://x.com/yoitsmanan/status/2135778834872230226
 
