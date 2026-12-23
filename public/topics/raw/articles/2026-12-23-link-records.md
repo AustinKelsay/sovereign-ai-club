@@ -94,10 +94,17 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Dashboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 - Blog: https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har
 - Repo: https://github.com/huggingface/oppi
+- Post: https://x.com/joelniklaus/status/2135404270992371762
+- Post: https://x.com/joelniklaus/status/2133681706318299572
+- Post: https://x.com/TeksEdge/status/2135805137767514359
+- Post: https://x.com/yb2698/status/2133600271565820076
+- Post: https://x.com/lmstudio/status/2133979829326233969
 - Post: https://x.com/jack/status/2135148714008170853
-- Post: https://x.com/AlicanKiraz0/status/2134887257861665157
-- Blog: https://sakana.ai/sakana-code-release/
-- Post: https://x.com/SakanaAILabs/status/2132652765755359386
+- Post: https://x.com/filipbuilds/status/2133980536804929933
+- Post: https://x.com/satyanadella/status/2130105136706167114
+- Post: https://x.com/alphabatcher/status/2129613494102249613
+- Post: https://x.com/Justmepookie/status/2135495568562745616
+- Post: https://x.com/amrutavhad/status/2133439856114069605
 
 ### NostrFace passes 4,000 open archives as torrent hubs unite
 
