@@ -182,6 +182,7 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/NousResearch/proof-finder
 - Repo: https://github.com/NousResearch/math-and-science
 - Source: https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide
+- Post: https://x.com/NousResearch/status/2135839714569867529
 - Post: https://x.com/NousResearch/status/2133997777839604022
 
 ### Pure-Rust imsg reimplements the full iMessage protocol with local agents

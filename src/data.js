@@ -267,6 +267,7 @@ export const meetups = [
               "https://hermes-agent.nousresearch.com/docs/developer-guide/plugins/sdk-guide",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/NousResearch/status/2135839714569867529" },
               { type: "tweet", href: "https://x.com/NousResearch/status/2133997777839604022" },
             ],
             notes: "v1.1.0 (\"The Marquee Release\") dropped at 2:36 PM CT today (Dec 23): also adds 6-hour drop-proof turns, /goal up to 250 turns, directable video generation across 49 FAL models, and drops the separate Mac computer-use driver app. Hermes Mobile supports Lock Screen/Dynamic Island task approvals with no mandatory cloud relay, though copycat apps are already impersonating it on app stores. Watch v1.1.0 defaults: proactive cron suggestions, prompt suggestions (extra model call), and plugin auto-updates default on.",
