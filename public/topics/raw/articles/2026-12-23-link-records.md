@@ -60,12 +60,19 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/ZitongYang0/status/2134079674112454862
 - Post: https://x.com/GoogleResearch/status/2133971515557458158
 
-### Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter
+### Ollama backs Big Tech's context letter while Obsidian's CEO pushes back
+
+- Source: https://interoperable-context.org/en/letter
+- Post: https://x.com/ivanhzhao/status/2129992661776175355
+- Post: https://x.com/ollama/status/2131443943548260678
+- Post: https://x.com/kepano/status/2130033730664452365
+- Post: https://x.com/Chaos2Cured/status/2131457753646497845
+
+### Block's thou benchmark finds every bare harness forgets user boundaries
 
 - Paper: https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md
-- Source: https://interoperable-context.org/en/letter
+- Repo: https://github.com/block/thou
 - Post: https://x.com/writesdavid/status/2131502805907067033
-- Post: https://x.com/Chaos2Cured/status/2131457753646497845
 
 ### Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy
 

@@ -148,22 +148,38 @@ export const meetups = [
             notes: "nano-code2video also cut average codebase size 51.4% ahead of a teased Christmas film-crew release. TerpPilot handles short commands like tab switches and volume locally with no LLM round-trip, Windows-only today.",
           },
           {
-            title: "Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter",
+            title: "Ollama backs Big Tech's context letter while Obsidian's CEO pushes back",
             description: [
-              "OpenAI, Microsoft, NVIDIA, and Notion published an \"Interoperable Context\" letter backing shared context standards, and Ollama signed on despite lock-in pushback from local AI users.",
-              "The same day, Block's open thou project released a 9,232-trial Sovereignty Benchmark testing whether coding harnesses respect user rules after a session reset.",
-              "Every bare harness failed even with built-in memory on: frontier models crossed boundaries 11–15% in Claude Code, 44–49% in goose, and 67–72% in Codex CLI.",
-              "Portable context files don't buy much sovereignty if the harness forgets your rules on the next turn.",
+              "OpenAI, Microsoft, NVIDIA, and Notion launched an \"Interoperable Context\" working group around MCP and AGENTS.md, and Ollama signed on as a supporter.",
+              "The letter explicitly carves out conversation histories, memories, and personalization so platforms can keep internal state locked inside their own clouds.",
+              "Obsidian CEO Steph Ango pushed back, arguing real interoperability is plain local files you own offline, not permissioned API agreements between cloud silos.",
+              "Ollama's endorsement triggered immediate backlash from local AI users wary of Big Tech committees defining how local context moves.",
+            ],
+            href: "https://interoperable-context.org/en/letter",
+            embeds: [
+              { type: "tweet", href: "https://x.com/ivanhzhao/status/2129992661776175355" },
+              { type: "tweet", href: "https://x.com/ollama/status/2131443943548260678" },
+              { type: "tweet", href: "https://x.com/kepano/status/2130033730664452365" },
+              { type: "tweet", href: "https://x.com/Chaos2Cured/status/2131457753646497845" },
+            ],
+            notes: "Notion CEO Ivan Zhao launched the group Dec 7; Ollama endorsed it Dec 11 and caught a Community Note. Ango countered with \"file over app\" open formats like Markdown, JSON, CSV, and SQLite.",
+          },
+          {
+            title: "Block's thou benchmark finds every bare harness forgets user boundaries",
+            description: [
+              "Block's open thou project ran 9,232 trials testing whether coding harnesses still obey a user's standing rules after a session reset.",
+              "Every bare harness failed even with built-in memory enabled: frontier pairings crossed boundaries 11–15% in Claude Code, 44–49% in goose, and 67–72% in Codex CLI.",
+              "Smaller open-weight models crossed up to 96% of the time, while captured rules displayed at session start had zero frontier violations across 1,169 trials.",
+              "The bottleneck isn't model obedience once a rule is loaded; it's reliably capturing casual user boundaries across resets without clobbering host memory.",
             ],
             href: "https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md",
             linkPair: [
-              "https://interoperable-context.org/en/letter",
+              "https://github.com/block/thou",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/writesdavid/status/2131502805907067033" },
-              { type: "tweet", href: "https://x.com/Chaos2Cured/status/2131457753646497845" },
             ],
-            notes: "Smaller open models crossed boundaries up to 96% in Block's thou paper (v5.3, David Hamilton). Adding an external rules layer cut crossings sharply, though models stopped writing built-in boundary notes across 1,250 cross-harness trials.",
+            notes: "Led by David Hamilton (v5.3, Dec 11) across four harnesses, five models, and 374 phrasings. Installing an external MCP rules layer cut crossings sharply but displaced built-in memory (zero built-in notes written across 1,250 trials), so all 55 failures happened when capture missed casual phrasings.",
           },
           {
             title: "Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy",

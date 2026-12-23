@@ -17,7 +17,7 @@ Sovereign AI Club has built directly on this thread (including this site's own L
 
 
 
-- [[Sovereign AI Club - December 23, 2026]]: **Block benchmarks agent sovereignty while Ollama backs Big Tech's context letter**.
+- [[Sovereign AI Club - December 23, 2026]]: **Ollama backs Big Tech's context letter while Obsidian's CEO pushes back** and **Block's thou benchmark finds every bare harness forgets user boundaries**.
 - [[Sovereign AI Club - September 9, 2026]]: **WikiSkill turns agent experience into reusable skills**.
 - [[Sovereign AI Club - August 26, 2026]]: **CoSnitch turns Copilot memory into persistent attacker state**.
 - [[Sovereign AI Club - May 13, 2026]]: **Claude Managed Agents learn between runs** and **YC wants a company brain**.
