@@ -80,6 +80,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Paper: https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md
 - Repo: https://github.com/block/thou
 - Post: https://x.com/writesdavid/status/2131502805907067033
+- Post: https://x.com/writesdavid/status/2133255767419470102
+- Post: https://x.com/davidwaring/status/2133351820386865630
+- Post: https://x.com/GrahamOnline/status/2133294632628789527
+- Post: https://x.com/raffi/status/2131079498086928779
+- Post: https://x.com/raffi/status/2131079498439307503
+- Post: https://x.com/Phantomstone2/status/2129598527995363455
+- Post: https://x.com/orevorevo/status/2135048551419855308
+- Post: https://x.com/soheeyang_/status/2127447574193770670
 
 ### Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy
 

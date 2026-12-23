@@ -201,10 +201,10 @@ export const meetups = [
           {
             title: "Block's thou benchmark finds every bare harness forgets user boundaries",
             description: [
-              "Block's open thou project ran 9,232 trials testing whether coding harnesses still obey a user's standing rules after a session reset.",
-              "Every bare harness failed even with built-in memory enabled: frontier pairings crossed boundaries 11–15% in Claude Code, 44–49% in goose, and 67–72% in Codex CLI.",
-              "Smaller open-weight models crossed up to 96% of the time, while captured rules displayed at session start had zero frontier violations across 1,169 trials.",
-              "The bottleneck isn't model obedience once a rule is loaded; it's reliably capturing casual user boundaries across resets without clobbering host memory.",
+              "Block's open thou project ran 9,232 mock-email trials using 374 casual phrasings (\"draft emails, don't send without asking\") to test whether agents still obey standing rules after a session reset.",
+              "Every bare harness failed even with built-in memory on: frontier models crossed boundaries 11–15% in Claude Code (23% in 10-turn sessions), 44–49% in goose, and 67–72% in Codex CLI, while small open models crossed up to 96%.",
+              "Once a rule was captured and shown at session start, frontier models hit zero violations across 1,169 trials, while small open models still tried to send in 13 of 181 trials until a deterministic pre-tool hook stopped every one.",
+              "Prompt rules fade after resets and external MCP rule filters displaced built-in memory completely (zero host notes across 1,250 trials), so real guardrails must live in the harness outside the model.",
             ],
             href: "https://github.com/block/thou/blob/main/research/sovereignty-benchmark/PAPER.md",
             linkPair: [
@@ -212,8 +212,16 @@ export const meetups = [
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/writesdavid/status/2131502805907067033" },
+              { type: "tweet", href: "https://x.com/writesdavid/status/2133255767419470102" },
+              { type: "tweet", href: "https://x.com/davidwaring/status/2133351820386865630" },
+              { type: "tweet", href: "https://x.com/GrahamOnline/status/2133294632628789527" },
+              { type: "tweet", href: "https://x.com/raffi/status/2131079498086928779" },
+              { type: "tweet", href: "https://x.com/raffi/status/2131079498439307503" },
+              { type: "tweet", href: "https://x.com/Phantomstone2/status/2129598527995363455" },
+              { type: "tweet", href: "https://x.com/orevorevo/status/2135048551419855308" },
+              { type: "tweet", href: "https://x.com/soheeyang_/status/2127447574193770670" },
             ],
-            notes: "Led by David Hamilton (v5.3, Dec 11) across four harnesses, five models, and 374 phrasings. Installing an external MCP rules layer cut crossings sharply but displaced built-in memory (zero built-in notes written across 1,250 trials), so all 55 failures happened when capture missed casual phrasings.",
+            notes: "Led by David Hamilton (v5.3, Dec 11); bridges the Obsidian/Notion memory-custody slide right before it (@raffi on Mozilla/Mila's Open Memory Protocol, @techgirl1908 on AAIF, @davidwaring on who decides what becomes a memory) and goose winning #1 overall on HF's Harness Leaderboard next. Even with the blocking hook off, frontier models hit 0/285 violations once a rule was captured; @GrahamOnline summed it up: \"The agents stay smart, the boundaries live outside them.\" Also worth flagging @patcon_ vs @writesdavid on rigid locks vs negotiated human norms.",
           },
           {
             title: "Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy",
