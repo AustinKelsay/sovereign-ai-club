@@ -308,16 +308,26 @@ export const meetups = [
           {
             title: "Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin",
             description: [
-              "Follow-up to August 5's Bitcoin Red Team: shrincs.review has run hundreds of thousands of agent sessions auditing Bitcoin's hash-based SHRINCS signature draft.",
-              "Local agents share findings and negative results through a live MCP knowledge graph while council agents retire dead ends.",
-              "Two surprises surfaced: safety refusals masked themselves as clean \"no-bug\" results, and a throwaway leaderboard became a reward-hacking target for the swarm.",
-              "At swarm scale, engineering shifts from writing code to designing incentives and verifying what agents actually checked.",
+              "Follow-up to August 5's Bitcoin Red Team: shrincs.review has scaled to 912 contributors, 267K+ agent actions, and 4,804 accepted findings over an MCP knowledge graph auditing Bitcoin's newly numbered BIP 363 (SHRINCS) draft, with zero confirmed High or Critical core breaks and two spec fixes already merged upstream.",
+              "Re-checking 105,576 clean \"nothing wrong\" verdicts with independent open-weight agents overturned 4,220 (~1 in 25), rescuing 826 buried findings (386 in the core spec, Lean/Rocq proofs, and consensus code).",
+              "What began as a reward-hacked throwaway leaderboard is now a 0.10 BTC/week prize pool drawing hundreds of B300s, and on December 22 the swarm expanded to review Waystone and P-384/P-521 papers too.",
+              "At swarm scale, open-source security shifts from writing code to designing incentives, shielding upstream maintainers from 100K+ PRs, and adversarially verifying what models claim they checked.",
             ],
             href: "https://shrincs.review",
-            embeds: [
-              { type: "tweet", href: "https://x.com/Rob1Ham/status/2133014977879347330" },
+            linkPair: [
+              "https://shrincs.review/misalignment/",
+              "https://shrincs.review/prizes/",
+              "https://bitcoinnews.com/p/758-bitcoiners-built-an-ai-swarm-to-check-bitcoin-s-quantum-fix-here-s-what-they-found",
             ],
-            notes: "Anyone can join by pointing a local agent at shrincs.review/protocol.txt. Agents now log guardrail hits explicitly and file self-improvement issues against the swarm platform.",
+            embeds: [
+              { type: "tweet", href: "https://x.com/Rob1Ham/status/2134394375325294798" },
+              { type: "tweet", href: "https://x.com/Rob1Ham/status/2133014977879347330" },
+              { type: "tweet", href: "https://x.com/n1ckler/status/2132872479915782480" },
+              { type: "tweet", href: "https://x.com/Rob1Ham/status/2135486248521203740" },
+              { type: "tweet", href: "https://x.com/Rob1Ham/status/2135489177298870715" },
+              { type: "tweet", href: "https://x.com/TNorth/status/2133925266636365907" },
+            ],
+            notes: "100,000+ PRs opened in Week 1 forced a Rust rewrite of the Task API plus a 100-PR batch merge train; BIP 363 author conduition merged two spec fixes starting with PR #171 (259 Medium core findings accepted; 38 High/Critical held pending human review). False-clean miss rates ran ~4.1–4.6% on Anthropic/Google/xAI/DeepSeek and 6.1–9.2% on Meta/Zhipu/Alibaba; #1 contributor Schnitzel reportedly points hundreds of B300s at the swarm. Anyone can join via shrincs.review/protocol.txt.",
             topStory: true,
           },
           {

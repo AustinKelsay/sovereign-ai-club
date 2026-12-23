@@ -61,7 +61,15 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 ### Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin
 
 - Source: https://shrincs.review
+- Dashboard: https://shrincs.review/misalignment/
+- Source: https://shrincs.review/prizes/
+- Source: https://bitcoinnews.com/p/758-bitcoiners-built-an-ai-swarm-to-check-bitcoin-s-quantum-fix-here-s-what-they-found
+- Post: https://x.com/Rob1Ham/status/2134394375325294798
 - Post: https://x.com/Rob1Ham/status/2133014977879347330
+- Post: https://x.com/n1ckler/status/2132872479915782480
+- Post: https://x.com/Rob1Ham/status/2135486248521203740
+- Post: https://x.com/Rob1Ham/status/2135489177298870715
+- Post: https://x.com/TNorth/status/2133925266636365907
 
 ### Agents start building RL environments and fine-tuning specialist models
 
