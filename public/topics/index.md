@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-22 | Total pages: 263
+> Last updated: 2026-12-23 | Total pages: 270
 
 ## Meetups
 
@@ -39,7 +39,9 @@
 - [[Apple]]
 - [[Apple Container]]
 - [[ArtCraft]]
+- [[ARTEX]]
 - [[Astra]]
+- [[Baseten]]
 - [[Beam]]
 - [[Ben Carman]]
 - [[Bend 2]]
@@ -79,6 +81,7 @@
 - [[DwarfStar]]
 - [[Etched]]
 - [[Ethereum]]
+- [[Fermion Research]]
 - [[Figure AI]]
 - [[Fish Audio]]
 - [[FLUX 3]]
@@ -167,6 +170,7 @@
 - [[Pokee-Isaac]]
 - [[Prem]]
 - [[Prime Agent]]
+- [[Prime Intellect]]
 - [[PrismML]]
 - [[Pylon]]
 - [[Qwen]]
@@ -190,7 +194,9 @@
 - [[SWE-1.7]]
 - [[Tailcat]]
 - [[Tencent]]
+- [[Thinking Machines]]
 - [[TMax]]
+- [[TRACE Act]]
 - [[Tristan Buckmaster]]
 - [[TurboFieldfare]]
 - [[TurboQuant]]
@@ -198,6 +204,7 @@
 - [[Underdog]]
 - [[Unkernel]]
 - [[Unsloth]]
+- [[Vals AI]]
 - [[Venice]]
 - [[Vera Rubin]]
 - [[Vercel]]

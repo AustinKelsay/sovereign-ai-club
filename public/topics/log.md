@@ -2,6 +2,12 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-23] garden | Deep wiki gardening pass: 7 new recurring entity pages, prose compilation, and Presentation Mode spine enrichment
+
+- Created and indexed seven high-recurrence entity pages (bringing `index.md` from 263 to 270 pages) with historical `Mentioned In` backfills and `## Related` cross-links: [[Thinking Machines]] (5 meetups), [[Prime Intellect]] (3 meetups), [[Baseten]] (4 meetups), [[Fermion Research]] (2 meetups), [[Vals AI]] (2 meetups), [[ARTEX]] (2 meetups), and [[TRACE Act]] (2 meetups).
+- Wired all seven new pages plus existing [[Sakana AI]] and [[OpenRouter]] inline into `public/topics/2026-12-23.md` and `Related wiki pages:` to enrich Presentation Mode's top-right "Previously On…" chronological spine.
+- Fixed the missing `Open model releases` Dec 23 `Mentioned In` entry on [[Gemma]] and compiled durable dated December 2026 prose across [[Gemma]], [[Sakana AI]], [[OpenRouter]], [[Block]], [[Prime Agent]], [[Phonon-2]], and [[Inkling]].
+
 ## [2026-12-23] update | Apply Message 2 accuracy upgrades, primary sources, and Socratic track outros to December 23 board
 
 - Updated **NeuralSplice 1.0** with `@lasse_ai`'s December 21 Blackwell benchmark rebuttal (no gain on unmodified `llama-server`, 6–7% on patched Qwen3-1.7B, slower on 35B MoE) plus `@JoshuaSWarren`'s primary launch thread.
