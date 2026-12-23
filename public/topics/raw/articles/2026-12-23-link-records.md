@@ -25,12 +25,14 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Post: https://x.com/anomalyco/status/2131079724319506701
 - Post: https://x.com/thdxr/status/2132243345980399971
 
-### NVIDIA open-sources NOCA to drive eight sandboxed desktops at once
+### NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward
 
 - Repo: https://github.com/NVIDIA/NOCA
 - Source: https://aistify.com/nvidia-noca-open-source-computer-agent/
+- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Post: https://x.com/rynorhn/status/2133988639646286242
 - Post: https://x.com/somewheresy/status/2135763606830542982
+- Post: https://x.com/PranjalAggarw16/status/2135423674891039100
 
 ### Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps
 
@@ -126,11 +128,9 @@ Topic sources for [[Sovereign AI Club - December 23, 2026]]. Topic sources acces
 - Repo: https://github.com/walidboulanouar/freefall
 - Repo: https://github.com/UllrAI/OpenSkydive
 - Repo: https://github.com/OnlyTerp/TerpPilot
-- Repo: https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/index.mdx
 - Source: https://miniskydive.github.io
 - Post: https://x.com/WalidBou07/status/2132636600739778992
 - Post: https://x.com/sahilmdkr/status/2133971746285863237
-- Post: https://x.com/PranjalAggarw16/status/2135423674891039100
 - Post: https://x.com/OnlyTerp/status/2135501295192875446
 - Post: https://x.com/brady202406/status/2133224909644124229
 - Post: https://x.com/injaneity/status/2135735868585615475

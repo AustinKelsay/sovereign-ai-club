@@ -13,7 +13,7 @@ Cua builds computer-use infrastructure for agents. Cua Driver lets an agent oper
 
 ## Mentioned In
 
-- [[Sovereign AI Club - December 23, 2026]]: **Open-source Skydive clones flood GitHub within days**.
+- [[Sovereign AI Club - December 23, 2026]]: **NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward**.
 - [[Sovereign AI Club - October 21, 2026]]: **Cua Spaces lets any agent bring its own computer**.
 - [[Sovereign AI Club - September 30, 2026]]: **Cua, json-render and Quail make the model pick from a menu**.
 
