@@ -1,0 +1,23 @@
+---
+title: Sovereign AI Club - January 6, 2027 - Link Records
+created: 2026-12-24
+updated: 2026-12-24
+type: summary
+tags: [source-record]
+sources: []
+---
+
+# Sovereign AI Club - January 6, 2027 - Link Records
+
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+
+- Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
+
+## Big Tech Moves
+
+### Open Intelligence Foundation launches a free AI legislation tracker
+
+- Dashboard: https://legislationtracker.ai/ (OIF AI Legislation Tracker; accessed 2026-12-24; tracks 4,411 federal and state AI bills across 2017–2026 with open-source risk ratings, labeled not legal advice)
+- Dashboard: https://legislationtracker.ai/federal (Federal AI Legislation Dashboard; accessed 2026-12-24; scans 88,328 GovInfo federal bills across the 115th–119th Congresses, tracking 932 AI bills including 544 in the 119th Congress and 19 enacted laws)
+- Post: https://x.com/matthew_d_white/status/2136195141467869325 (Matt White, Open Intelligence Foundation; posted 2026-12-24; announces the free public AI legislation tracker and pledges it will remain free)
+- Post: https://x.com/open_intel_fdn/status/2136190933888872882 (Open Intelligence Foundation launch thread; posted 2026-12-24; outlines full-stack AI legislation tracking from energy and chips through open-weight models)

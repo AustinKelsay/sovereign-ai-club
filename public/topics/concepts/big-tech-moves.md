@@ -1,10 +1,10 @@
 ---
 title: Big Tech Moves
 created: 2026-06-24
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [concept, track, big-tech-moves]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Big Tech Moves
@@ -13,6 +13,7 @@ Big Tech Moves is the Sovereign AI Club track for major company strategy, comput
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Open Intelligence Foundation launches a free AI legislation tracker**.
 - [[Sovereign AI Club - December 23, 2026]]: **Congress passes AI chip tracking 331–0 and sends it to Trump**, **Jensen Huang wants NVIDIA to rent GPUs so it can track them for life**, **Texas locks large miners and data centers into 15-year grid floors**, **Four state AGs sue to block frontier training and name open labs**, **Washington weighs classifying frontier AI as the CIA briefs top labs**, **Anthropic's 43,000 internal agents invent jargon and stump METR**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**, **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**, **Sam Altman calls for a federal AI agency to cap how smart AI can get**, and **Open-source AI backers organize for a Washington fight on February 2**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **Congress presses Jensen Huang on GPU diversion as chip-tracking bills advance**, **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **NVIDIA's board reinstates Jensen Huang eleven days after he resigned**, **Will DePue's weight forensics claim Chinese labs used Blackwell GPUs**, **Washington squeezes Chinese open weights and overseas GPU rentals**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, **OpenAI claims 0.2% chain-of-thought leakage in its anti-distillation push**, **UC pays OpenAI $1.2M a year over faculty objections**, and **OpenAI pays local AI builders to onboard small businesses**.
@@ -66,3 +67,4 @@ Big Tech Moves is the Sovereign AI Club track for major company strategy, comput
 - [[Cursor Origin]]
 - [[Meta Muse]]
 - [[Salesforce]]
+- [[Open Intelligence Foundation]]
