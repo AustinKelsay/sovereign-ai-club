@@ -12,7 +12,8 @@ Start with:
 
 ## Meetups
 
-- [2026-12-23](./2026-12-23.md) - Next meetup; topic board in preparation
+- [2027-01-06](./2027-01-06.md) - Next meetup; topic board in preparation
+- [2026-12-23](./2026-12-23.md) - Sovereign AI Club meetup notes
 - [2026-12-09](./2026-12-09.md) - Sovereign AI Club meetup notes
 - [2026-11-25](./2026-11-25.md) - Sovereign AI Club meetup notes; moved from November 18
 

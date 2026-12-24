@@ -1,10 +1,10 @@
 ---
 title: Open Models
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [concept, models-research, open-source, licensing, open-models]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Open Models
@@ -15,8 +15,7 @@ On Meetup boards, the biweekly open-weight launch catalog lives under the offici
 
 ## Mentioned In
 
-
-
+- [[Sovereign AI Club - January 6, 2027]]: **Open Intelligence Foundation launches a free AI legislation tracker**.
 - [[Sovereign AI Club - December 23, 2026]]: **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **NostrFace passes 4,000 open archives as torrent hubs unite**, **Open model releases**, **Three engineers and an agent swarm pretrain INTELLECT-5-mini in 5.5 days**, **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**, **Crypto-war and coding-agent builders rally against the TRACE Act's open-weight KYC**, **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**, and **Open-source AI backers organize for a Washington fight on February 2**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Open model releases**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **CrowdStrike links Apereo CAS breaches to a reportedly GLM-based model**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Pirate Face ships a CLI to torrent open models**, **Open model releases**, **Ramp Labs translates hidden states across models to skip re-prefill**, **Uncensored models: most are repacks, and Pliny's 10-word hack misfired**, **Washington squeezes Chinese open weights and overseas GPU rentals**, and **Google open-sources gBench to test local open models**.
@@ -92,3 +91,5 @@ On Meetup boards, the biweekly open-weight launch catalog lives under the offici
 - [[DeepSpec]]
 - [[DiffusionGemma]]
 - [[Nemotron Puzzle]]
+- [[Open Intelligence Foundation]]
+- [[TRACE Act]]

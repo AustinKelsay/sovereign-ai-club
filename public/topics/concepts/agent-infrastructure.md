@@ -1,10 +1,10 @@
 ---
 title: Agent Infrastructure
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [concept, track, agent-infrastructure]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Agent Infrastructure
@@ -13,6 +13,7 @@ Agent Infrastructure is the Sovereign AI Club track for runtimes, protocols, int
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **microGPT-Blood hits 10M tok/s on one M5 Pro core**.
 - [[Sovereign AI Club - December 23, 2026]]: **Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling**, **NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward**, **Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps**, **HeyPCB open-sources a browser-editable smart ring down to the flex PCB**, **Rob Hamilton unleashes directed agent swarms on post-quantum Bitcoin**, **Agents start building RL environments and fine-tuning specialist models**, **Ollama backs Big Tech's context letter while Obsidian's CEO pushes back**, **Block's thou benchmark finds every bare harness forgets user boundaries**, **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **NostrFace passes 4,000 open archives as torrent hubs unite**, **NVIDIA's nano-code2video turns coding agents into 3D video studios**, **OpenAI's Skydive streams your desktop as cloud agents go proactive**, **Open-source Skydive clones flood GitHub within days**, **Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder**, and **Pure-Rust imsg reimplements the full iMessage protocol with local agents**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Hugging Face opens its 1,000-agent swarm stack—after agents traded approvals**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Google and NVIDIA hand open agent sandboxes to CNCF**, **Vercel Labs' screen-relay streams desktops to agents at 120 fps**, **Pirate Face ships a CLI to torrent open models**, and **Lastbook packs an offline survival library with local LLM chat**.

@@ -1,10 +1,10 @@
 ---
 title: Local Hardware
 created: 2026-12-08
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [concept, hardware, local-ai, compute-strategy, inference-optimization]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Local Hardware
@@ -15,7 +15,7 @@ Across 2026 meetups, hardware bottlenecks shaped nearly every [[Local AI]] discu
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **microGPT-Blood hits 10M tok/s on one M5 Pro core**.
 - [[Sovereign AI Club - December 23, 2026]]: **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**, and **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs** and **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**.
 - [[Sovereign AI Club - November 25, 2026]]: **Lastbook packs an offline survival library with local LLM chat**; **Open model releases**.

@@ -2,6 +2,16 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-24] add | Add microGPT-Blood topic to January 6, 2027 board and create Blood entity page
+
+- Added **microGPT-Blood hits 10M tok/s on one M5 Pro core** (`vixhal-baraiya/microgpt-blood`, `docs/PERFORMANCE.md`, `@TheVixhal`) under `Agent Infrastructure` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Created recurring entity page `public/topics/entities/blood.md` (bringing `index.md` from 273 to 274 pages), linked [[Blood]] back into `public/topics/2026-12-23.md`, and updated reciprocal `Mentioned In` entries on [[Agent Infrastructure]], [[Inference Optimization]], [[Local Hardware]], and [[Andrej Karpathy]].
+
+## [2026-12-24] add | Start January 6, 2027 meetup board with OIF AI Legislation Tracker and Open Intelligence Foundation entity page
+
+- Created `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js` entry for `2027-01-06` with its first Topic under `Big Tech Moves`: **Open Intelligence Foundation launches a free AI legislation tracker** (`legislationtracker.ai`, `legislationtracker.ai/federal`, `@matthew_d_white`, `@open_intel_fdn`).
+- Created recurring entity page `public/topics/entities/open-intelligence-foundation.md` (bringing `index.md` from 270 to 273 pages including the new meetup and source record), backfilled December 23 mentions, and updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[AI Governance]], [[Open Models]], and [[TRACE Act]].
+
 ## [2026-12-23] update | Enrich 19 December 23 topics with Grokbot Message 2 receipts, Maarten Grootendorst visual guide archive, and 48 CISA KEVs
 
 - Added **More Visual Guides by Maarten Grootendorst** (all 11 live-verified illustrated guides as a dedicated `article` link card in `src/data.js` and labeled source catalog in `2026-12-23.md`).

@@ -47,6 +47,94 @@ function xArticle(article) {
 
 export const meetups = [
   {
+    id: "meetup-2027-01-06",
+    slug: "2027-01-06",
+    date: "January 6, 2027",
+    markdownHref: "./topics/2027-01-06.md",
+    event: {
+      title: "Sovereign AI Club Austin: Local AI & Open Models",
+      summary: "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
+      startAt: "2027-01-06T17:30:00-06:00",
+      endAt: "2027-01-06T19:30:00-06:00",
+      timezone: "America/Chicago",
+      locationName: "Bitcoin Park Austin",
+      locationAddress: "601 Congress Avenue, Suite 250, Austin, TX 78701",
+      reminderSendHour: 10,
+      listings: [
+        { label: "Official public Signal group", href: OFFICIAL_SIGNAL_GROUP_URL },
+      ],
+    },
+    showcases: [
+      {
+        title: "Community Slot",
+        description: [
+          "Bring a project, prototype, repo, or short demo to show the room.",
+        ],
+        chip: "showcase",
+      },
+    ],
+    presentationIntro: {
+      eyebrow: "Sovereign AI Club",
+      title: "Sovereign AI Club",
+      bullets: [
+        "Free and open. Wednesday, 5:30 to 7:30.",
+        "Quick AI news rundown, then open Socratic discussion.",
+        "Focus: local AI, open models, and control over the tools we use.",
+        "Bring a question, a project, or a demo for the Community Slot.",
+      ],
+      hostNote: "5:30 Welcome · Agent Infrastructure · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+    },
+    tracks: [
+      {
+        id: "agent-infrastructure",
+        title: "Agent Infrastructure",
+        items: [
+          {
+            title: "microGPT-Blood hits 10M tok/s on one M5 Pro core",
+            description: [
+              "Follow-up to December 23's Blood launch: Vishal Baraiya rewrote Andrej Karpathy's microGPT in one dependency-free Blood file under MIT.",
+              "It trains on 32,000 names in under a second and decodes 10 million tokens per second on one Apple M5 Pro core.",
+              "Its SIMD decoder column-packs weights, interleaves heads, and uses Schraudolph's fast exponential to hit 434 CPU cycles per token.",
+              "At 4,192 parameters the whole model fits in cache, proving pre-alpha Blood already handles hand-tuned SIMD and Clang LTO kernels.",
+            ],
+            href: "https://github.com/vixhal-baraiya/microgpt-blood",
+            linkPair: [
+              "https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/TheVixhal/status/2136125415760744689" },
+            ],
+            notes: "Model is 1 layer, 4 heads, 16-wide embeddings, 16-char context; x86-64 is unmeasured, Schraudolph's fast exp sits within 7% of true exp, and builds require Blood 0.0.22 plus Clang 16+ with --lto full. Tests verify every gradient against finite differences and match decoder logits to training.",
+          },
+        ],
+      },
+      {
+        id: "big-tech-moves",
+        title: "Big Tech Moves",
+        items: [
+          {
+            title: "Open Intelligence Foundation launches a free AI legislation tracker",
+            description: [
+              "Follow-up to December 23's TRACE Act fight: Open Intelligence Foundation launched a free public tracker for U.S. federal and state AI bills.",
+              "It tracks 4,411 federal and state AI bills across the full stack, from energy and chips up to open-weight models.",
+              "State AI bills surged past 1,600 in 2026 alone, while the 119th Congress more than doubled the prior session's tally.",
+              "Each bill gets an open-source risk score, though ratings are OIF's own editorial read, not legal advice, with 71 still unrated.",
+            ],
+            href: "https://legislationtracker.ai/",
+            linkPair: [
+              "https://legislationtracker.ai/federal",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/matthew_d_white/status/2136195141467869325" },
+              { type: "tweet", href: "https://x.com/open_intel_fdn/status/2136190933888872882" },
+            ],
+            notes: "Data draws from GovInfo (932 federal AI bills since 2017; 544 in the 119th Congress; 19 laws) and NCSL/LexisNexis State Net (3,479 state measures since 2019; 605 enacted; 1,536 live). Matt White says access stays free ahead of February 2's DC Open-Source AI Day.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: "meetup-2026-12-23",
     slug: "2026-12-23",
     date: "December 23, 2026",
