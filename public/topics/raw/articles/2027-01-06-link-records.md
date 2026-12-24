@@ -13,6 +13,14 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
+## Agent Infrastructure
+
+### microGPT-Blood hits 10M tok/s on one M5 Pro core
+
+- Repo: https://github.com/vixhal-baraiya/microgpt-blood (Vishal Baraiya; MIT-licensed single-file dependency-free Blood implementation of Andrej Karpathy's 4,192-parameter microGPT; accessed 2026-12-24)
+- Source: https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md (Performance breakdown; accessed 2026-12-24; documents 10,036,060 tok/s median across 9 runs, ~434 cycles/token on one Apple M5 Pro thread, column-packed weights, interleaved heads, prefix table, Schraudolph's fast exp within 7%, and `--lto full` on Blood 0.0.22 + Clang 16+)
+- Post: https://x.com/TheVixhal/status/2136125415760744689 (Vishal Baraiya; posted 2026-12-24; announces microGPT in pure Blood hitting 10M tok/s on one Apple M5 Pro core with demo video)
+
 ## Big Tech Moves
 
 ### Open Intelligence Foundation launches a free AI legislation tracker

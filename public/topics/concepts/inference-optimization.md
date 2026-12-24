@@ -1,10 +1,10 @@
 ---
 title: Inference Optimization
 created: 2026-06-24
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [concept, models-research, agent-infrastructure, local-ai]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Inference Optimization
@@ -15,6 +15,7 @@ In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **microGPT-Blood hits 10M tok/s on one M5 Pro core**.
 - [[Sovereign AI Club - December 23, 2026]]: **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 25, 2026]]: **Baseten and Magnitude push open-model speed from opposite ends**, **Ramp Labs translates hidden states across models to skip re-prefill**, and **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**.
@@ -67,3 +68,4 @@ In December 2026, flash/SSD offloading went mainstream around [[Qwen|Qwen4-35B-A
 - [[MiniMax M3]]
 - [[DiffusionGemma]]
 - [[Nemotron Puzzle]]
+- [[Blood]]

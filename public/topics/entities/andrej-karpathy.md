@@ -1,10 +1,10 @@
 ---
 title: Andrej Karpathy
 created: 2026-05-27
-updated: 2026-12-08
+updated: 2026-12-24
 type: entity
 tags: [entity, person, models-research, big-tech-moves, agent-memory]
-sources: [raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Andrej Karpathy
@@ -13,6 +13,7 @@ Andrej Karpathy is a recurring Sovereign AI Club entity for AI research leadersh
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **microGPT-Blood hits 10M tok/s on one M5 Pro core**.
 - [[Sovereign AI Club - August 5, 2026]]: **Karpathy replaces pelican-SVG with a $10 Middle-earth world**.
 - [[Sovereign AI Club - June 10, 2026]]: **AI Twitter advice has a six-month half-life** via the Karpathy-filter thread.
 - [[Sovereign AI Club - May 27, 2026]]: **Karpathy joins Anthropic for recursive AI research**.
@@ -24,3 +25,4 @@ Andrej Karpathy is a recurring Sovereign AI Club entity for AI research leadersh
 - [[Open Models]]
 - [[Models & Research]]
 - [[Security]]
+- [[Blood]]

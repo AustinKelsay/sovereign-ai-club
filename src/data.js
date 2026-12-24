@@ -82,9 +82,32 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Bring a question, a project, or a demo for the Community Slot.",
       ],
-      hostNote: "5:30 Welcome · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · Agent Infrastructure · Big Tech Moves · Community Slot · 7:30 Wrap-up",
     },
     tracks: [
+      {
+        id: "agent-infrastructure",
+        title: "Agent Infrastructure",
+        items: [
+          {
+            title: "microGPT-Blood hits 10M tok/s on one M5 Pro core",
+            description: [
+              "Follow-up to December 23's Blood launch: Vishal Baraiya rewrote Andrej Karpathy's microGPT in one dependency-free Blood file under MIT.",
+              "It trains on 32,000 names in under a second and decodes 10 million tokens per second on one Apple M5 Pro core.",
+              "Its SIMD decoder column-packs weights, interleaves heads, and uses Schraudolph's fast exponential to hit 434 CPU cycles per token.",
+              "At 4,192 parameters the whole model fits in cache, proving pre-alpha Blood already handles hand-tuned SIMD and Clang LTO kernels.",
+            ],
+            href: "https://github.com/vixhal-baraiya/microgpt-blood",
+            linkPair: [
+              "https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/TheVixhal/status/2136125415760744689" },
+            ],
+            notes: "Model is 1 layer, 4 heads, 16-wide embeddings, 16-char context; x86-64 is unmeasured, Schraudolph's fast exp sits within 7% of true exp, and builds require Blood 0.0.22 plus Clang 16+ with --lto full. Tests verify every gradient against finite differences and match decoder logits to training.",
+          },
+        ],
+      },
       {
         id: "big-tech-moves",
         title: "Big Tech Moves",
