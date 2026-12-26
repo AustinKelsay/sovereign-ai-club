@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-26] add | Open January 6, 2027 Open model releases with Inkling-2-Mini-Thinkingless and address PR review notes
+
+- Opened `Models & Research` -> **Open model releases** on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with Ash Eriga's Apache 2.0 `Inkling-2-Mini-Thinkingless` (`Ash-Eriga/Inkling-2-Mini-Thinkingless`, `@Ash_Eriga`) and updated reciprocal `Mentioned In` entries on [[Models & Research]], [[Open Models]], [[Model Weight Editing]], [[Inkling]], and [[Thinking Machines]].
+- Addressed CodeRabbit review notes on `microGPT-Blood` (attributed training/decode timings to the author, clarified 20,000 steps on 32,000 names and `--lto full`) and [[Blood]] (identified Kit Langton as Blood's creator rather than Anomaly's leader).
+
 ## [2026-12-24] add | Add microGPT-Blood topic to January 6, 2027 board and create Blood entity page
 
 - Added **microGPT-Blood hits 10M tok/s on one M5 Pro core** (`vixhal-baraiya/microgpt-blood`, `docs/PERFORMANCE.md`, `@TheVixhal`) under `Agent Infrastructure` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.

@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-24 | Total pages: 274
+> Last updated: 2026-12-26 | Total pages: 274
 
 ## Meetups
 

@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - January 6, 2027 - Link Records
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 type: summary
 tags: [source-record]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Sovereign AI Club - January 6, 2027 - Link Records
 
-Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–26, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
@@ -20,6 +20,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Repo: https://github.com/vixhal-baraiya/microgpt-blood (Vishal Baraiya; MIT-licensed single-file dependency-free Blood implementation of Andrej Karpathy's 4,192-parameter microGPT; accessed 2026-12-24)
 - Source: https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md (Performance breakdown; accessed 2026-12-24; documents 10,036,060 tok/s median across 9 runs, ~434 cycles/token on one Apple M5 Pro thread, column-packed weights, interleaved heads, prefix table, Schraudolph's fast exp within 7%, and `--lto full` on Blood 0.0.22 + Clang 16+)
 - Post: https://x.com/TheVixhal/status/2136125415760744689 (Vishal Baraiya; posted 2026-12-24; announces microGPT in pure Blood hitting 10M tok/s on one Apple M5 Pro core with demo video)
+
+## Models & Research
+
+### Open model releases
+
+- Source: https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless (Ash Eriga; Apache 2.0 drop-in merged checkpoint and 9.4 MB F32 rank-1 LoRA patching 5 BF16 `attn.wo_ud` layers of Thinking Machines' Inkling-2-Mini; accessed 2026-12-26; reports -35% GPQA thinking tokens at high effort and 80.6% LiveCodeBench v6 at xhigh on single-seed Tinker LoRA evals, with merged GPU re-benchmarks and GGUFs pending)
+- Post: https://x.com/Ash_Eriga/status/2136820864939147516 (Ash Eriga; posted 2026-12-26; announces Inkling 2 Mini Thinkingless with demo video and notes GGUFs coming soon)
 
 ## Big Tech Moves
 

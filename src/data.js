@@ -82,7 +82,7 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Bring a question, a project, or a demo for the Community Slot.",
       ],
-      hostNote: "5:30 Welcome · Agent Infrastructure · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · Agent Infrastructure · Models & Research · Big Tech Moves · Community Slot · 7:30 Wrap-up",
     },
     tracks: [
       {
@@ -93,7 +93,7 @@ export const meetups = [
             title: "microGPT-Blood hits 10M tok/s on one M5 Pro core",
             description: [
               "Follow-up to December 23's Blood launch: Vishal Baraiya rewrote Andrej Karpathy's microGPT in one dependency-free Blood file under MIT.",
-              "It trains on 32,000 names in under a second and decodes 10 million tokens per second on one Apple M5 Pro core.",
+              "The author reports 20,000 steps on 32,000 names in under a second and 10M tok/s with --lto full on one M5 Pro core.",
               "Its SIMD decoder column-packs weights, interleaves heads, and uses Schraudolph's fast exponential to hit 434 CPU cycles per token.",
               "At 4,192 parameters the whole model fits in cache, proving pre-alpha Blood already handles hand-tuned SIMD and Clang LTO kernels.",
             ],
@@ -105,6 +105,27 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/TheVixhal/status/2136125415760744689" },
             ],
             notes: "Model is 1 layer, 4 heads, 16-wide embeddings, 16-char context; x86-64 is unmeasured, Schraudolph's fast exp sits within 7% of true exp, and builds require Blood 0.0.22 plus Clang 16+ with --lto full. Tests verify every gradient against finite differences and match decoder logits to training.",
+          },
+        ],
+      },
+      {
+        id: "models-and-research",
+        title: "Models & Research",
+        items: [
+          {
+            title: "Open model releases",
+            description: [
+              "Ash Eriga released Apache 2.0 Inkling-2-Mini-Thinkingless, a zero-training weight-space edit of Thinking Machines' 26.4B looped open-weight model.",
+              "A closed-form rank-1 patch on five attention layers leaves MoE experts untouched and ships as a merged build or 9.4 MB LoRA.",
+              "On his Tinker evals, it cuts high-effort GPQA thinking tokens 35% and pushes xhigh LiveCodeBench v6 to 80.6% with 22% fewer tokens.",
+              "Those scores come from a single-seed LoRA eval on Tinker, the merged checkpoint isn't GPU-benchmarked yet, and GGUFs are still pending.",
+            ],
+            href: "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+            embeds: [
+              { type: "tweet", href: "https://x.com/Ash_Eriga/status/2136820864939147516" },
+            ],
+            notes: "Follow-up to Dec 23's Qwen4 Thinkingless: patches 5 BF16 attn.wo_ud layers across Inkling 2 Mini's 3-pass loop, with an orthogonal control showing zero reduction. High-effort accuracy matches base (p=0.455) while truncations drop 32 to 20; low-effort dipped slightly (74.5% vs 76.1%).",
+            releaseRoundup: true,
           },
         ],
       },
