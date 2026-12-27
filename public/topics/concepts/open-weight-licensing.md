@@ -1,10 +1,10 @@
 ---
 title: Open-Weight Licensing
 created: 2026-12-08
-updated: 2026-12-23
+updated: 2026-12-27
 type: concept
 tags: [concept, open-models, open-source, licensing, ai-governance, big-tech-moves]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Open-Weight Licensing
@@ -15,8 +15,7 @@ Sovereign AI Club evaluates every major "open" launch through this lens—from [
 
 ## Mentioned In
 
-
-
+- [[Sovereign AI Club - January 6, 2027]]: **Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC**.
 - [[Sovereign AI Club - December 23, 2026]]: **NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward**, **Open-source Skydive clones flood GitHub within days**, **Open model releases**, **NeuralSplice 1.0 sits above 20+ local inference engines on one port**, **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**, **OpenHack open-sources its local pentest harness under AGPL-3.0**, **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**, and **Pure-Rust imsg reimplements the full iMessage protocol with local agents**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases** and **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**; **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hermes Agent 1.0.0 turns local bots into always-on daemons**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, **Weight Space Labs ships Theta to read and write model weights**, **Ben Carman live demo: Spellbreaker & surgical uncensoring**.
 - [[Sovereign AI Club - November 25, 2026]]: **Washington squeezes Chinese open weights and overseas GPU rentals** and **Open model releases**; **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Vercel ships a shared message board for agent swarms**, **Baseten and Magnitude push open-model speed from opposite ends**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Google open-sources gBench to test local open models**; **Lastbook packs an offline survival library with local LLM chat**.
@@ -38,3 +37,4 @@ Sovereign AI Club evaluates every major "open" launch through this lens—from [
 - [[Qwen]]
 - [[DeepSeek]]
 - [[Meta]]
+- [[Eric S. Raymond]]

@@ -1,10 +1,10 @@
 ---
 title: Local AI
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-27
 type: concept
 tags: [concept, local-builds, open-source, privacy]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Local AI
@@ -13,8 +13,7 @@ Local AI covers models, tools, laptops, desktop apps, and privacy-preserving wor
 
 ## Mentioned In
 
-
-
+- [[Sovereign AI Club - January 6, 2027]]: **Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC**.
 - [[Sovereign AI Club - December 23, 2026]]: **Farbood pitches Violet Phone, a $99 seL4 handset built for AI-modded apps**, **Ollama backs Big Tech's context letter while Obsidian's CEO pushes back**, **Open-source Skydive clones flood GitHub within days**, **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**, and **Pure-Rust imsg reimplements the full iMessage protocol with local agents**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **AITX announces the Texas AI Summit for local builders**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Lumine 2 finishes full AAA storylines from the screen, and can run on one RTX 5090**, **Heretic creator Philipp Weidmann (p-e-w) dies after archiving the repo**, and **Alex Gladstein frames open weights as the second Crypto War**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ben Carman uncensors Inkling 2 Mini without breaking tool calling**, **Firecrawl Local rebuilds scraping in Rust at 11 MB idle**, **Lastbook packs an offline survival library with local LLM chat**, **Open model releases**, **Baseten and Magnitude push open-model speed from opposite ends**, **UC pays OpenAI $1.2M a year over faculty objections**, and **Google open-sources gBench to test local open models**; **OpenAI pays local AI builders to onboard small businesses**.

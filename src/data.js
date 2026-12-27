@@ -117,14 +117,14 @@ export const meetups = [
             description: [
               "Ash Eriga released Apache 2.0 Inkling-2-Mini-Thinkingless, a zero-training weight-space edit of Thinking Machines' 26.4B looped open-weight model.",
               "A closed-form rank-1 patch on five attention layers leaves MoE experts untouched and ships as a merged build or 9.4 MB LoRA.",
-              "On his Tinker evals, it cuts high-effort GPQA thinking tokens 35% and pushes xhigh LiveCodeBench v6 to 80.6% with 22% fewer tokens.",
+              "On his Tinker evals, high-effort GPQA uses 35% fewer tokens while xhigh hits 80.6% on LiveCodeBench v6 and cuts combined tokens 22%.",
               "Those scores come from a single-seed LoRA eval on Tinker, the merged checkpoint isn't GPU-benchmarked yet, and GGUFs are still pending.",
             ],
             href: "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
             embeds: [
               { type: "tweet", href: "https://x.com/Ash_Eriga/status/2136820864939147516" },
             ],
-            notes: "Follow-up to Dec 23's Qwen4 Thinkingless: patches 5 BF16 attn.wo_ud layers across Inkling 2 Mini's 3-pass loop, with an orthogonal control showing zero reduction. High-effort accuracy matches base (p=0.455) while truncations drop 32 to 20; low-effort dipped slightly (74.5% vs 76.1%).",
+            notes: "Follow-up to Dec 23's Qwen4 Thinkingless: patches 5 BF16 attn.wo_ud layers across Inkling 2 Mini's 3-pass loop, with an orthogonal control showing zero reduction. High-effort accuracy matches base (p=0.455) while truncations drop 32 to 20; xhigh LiveCodeBench mean drops 23.4k to 19.0k (~19%), and low-effort dipped slightly (74.5% vs 76.1%).",
             releaseRoundup: true,
           },
         ],
@@ -150,6 +150,26 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/open_intel_fdn/status/2136190933888872882" },
             ],
             notes: "Data draws from GovInfo (932 federal AI bills since 2017; 544 in the 119th Congress; 19 laws) and NCSL/LexisNexis State Net (3,479 state measures since 2019; 605 enacted; 1,536 live). Matt White says access stays free ahead of February 2's DC Open-Source AI Day.",
+          },
+          {
+            title: "Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC",
+            description: [
+              "Open Source Initiative co-founder Eric S. Raymond laid out a plan to fight Anthropic's regulatory push, arguing safety bills threaten open-source AI.",
+              "He founded grassroots group OSAI Defense (osaidefense.org) for lobbying and a future First Amendment legal fund, alongside open build-chain project OpenWALDO.",
+              "Raymond bets cheap, local open-weight models can undercut closed frontier subscriptions faster than Washington can lock the ecosystem down.",
+              "He rejects viral MIT-NC licenses, warning they break Open Source Definition Clauses 5 and 6 without stopping Anthropic.",
+            ],
+            href: "https://osaidefense.org/",
+            linkPair: [
+              "https://openwaldo.org/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136972234971394399" },
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136972240801423529" },
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136786257153868116" },
+              { type: "tweet", href: "https://x.com/sysxplore/status/2137108708911890453" },
+            ],
+            notes: "OSAI Defense isn't taking donations yet; Raymond says the planned legal fund would take AI restrictions to the Supreme Court on First Amendment grounds. MITNC creator Mladen Lotar reports 17,000+ repos (270k stars) adopted MITNC and shipped v1.1, which Raymond says adds an OSD Clause 6 field-of-endeavor violation.",
           },
         ],
       },

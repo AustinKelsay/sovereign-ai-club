@@ -1,10 +1,10 @@
 ---
 title: Anthropic
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-27
 type: entity
 tags: [entity, company, big-tech-moves, compute-strategy, ai-governance, licensing]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Anthropic
@@ -19,7 +19,7 @@ Later in December 2026, Anthropic updated its August Risk Report (Dec 10) to rai
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC**.
 - [[Sovereign AI Club - December 23, 2026]]: **OpenAI's Skydive streams your desktop as cloud agents go proactive**, **Closed model releases**, **FlashProve runs 30× faster as Zero Data Retention promises diverge**, **Four state AGs sue to block frontier training and name open labs**, **Washington weighs classifying frontier AI as the CIA briefs top labs**, **Anthropic's 43,000 internal agents invent jargon and stump METR**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**, **Pure-Rust imsg reimplements the full iMessage protocol with local agents**, and **Open-source AI backers organize for a Washington fight on February 2**.
 - [[Sovereign AI Club - December 9, 2026]]: **Anthropic's AI-found quantum lattice papers spark weekend panic—and CIRG cool-down**, **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**, **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**, **Anthropic, OpenAI, and Microsoft pitch federal AI caps—and cloud KYC**, **Bipartisan SAFE AI Act draft and Anthropic's 10^25 FLOP push spark open-weights revolt**, **Critics scrutinize Anthropic's PAC money, evaluator ties, and NYT disclosures**, and **OpenAI and Anthropic both Lean-verify a smooth 4D Poincaré disproof**.
 - [[Sovereign AI Club - November 25, 2026]]: **Levent Alpöge and Claude produce a Lean-verified Riemann Hypothesis proof**, **Anthropic's FlashProve and UIUC's zkTransformer push provable inference**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **Anthropic moves 30-day safety logs to your cloud as "ZDR"**, **Anthropic's Siren catches Claude stepping out of leaky sandboxes**, **Ninety AI figures sign "MisAnthropic" letter on Anthropic's IPO day**, and **Anthropic and OpenAI post unchecked VP ≠ VNP proofs**.
@@ -55,3 +55,4 @@ Later in December 2026, Anthropic updated its August Risk Report (Dec 10) to rai
 - [[Post-Quantum Cryptography]]
 - [[NVIDIA]]
 - [[Salesforce]]
+- [[Eric S. Raymond]]

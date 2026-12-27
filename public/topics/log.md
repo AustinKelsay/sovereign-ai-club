@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-27] add | Add Eric S. Raymond OSAI Defense & MIT-NC topic to January 6 board and create Eric S. Raymond entity page
+
+- Added **Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC** (`osaidefense.org`, `openwaldo.org`, `@esrtweet` 1/2 & 2/2 + MITNC 1.1 OSD post, `@sysxplore`) under `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Created recurring entity page `public/topics/entities/eric-s-raymond.md` (bringing `index.md` from 274 to 275 pages), backfilled December 9 and December 23 mentions, updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[Anthropic]], [[AI Governance]], [[Open Models]], [[Open-Weight Licensing]], and [[Local AI]], and folded in PR #74 accuracy notes on `Inkling-2-Mini-Thinkingless` combined vs. LCB token drops and [[Blood]] creator/compiler-check scoping.
+
 ## [2026-12-26] add | Open January 6, 2027 Open model releases with Inkling-2-Mini-Thinkingless and address PR review notes
 
 - Opened `Models & Research` -> **Open model releases** on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with Ash Eriga's Apache 2.0 `Inkling-2-Mini-Thinkingless` (`Ash-Eriga/Inkling-2-Mini-Thinkingless`, `@Ash_Eriga`) and updated reciprocal `Mentioned In` entries on [[Models & Research]], [[Open Models]], [[Model Weight Editing]], [[Inkling]], and [[Thinking Machines]].

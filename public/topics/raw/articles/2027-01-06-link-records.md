@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - January 6, 2027 - Link Records
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-27
 type: summary
 tags: [source-record]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Sovereign AI Club - January 6, 2027 - Link Records
 
-Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–26, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–27, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
@@ -36,3 +36,12 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Dashboard: https://legislationtracker.ai/federal (Federal AI Legislation Dashboard; accessed 2026-12-24; scans 88,328 GovInfo federal bills across the 115th–119th Congresses, tracking 932 AI bills including 544 in the 119th Congress and 19 enacted laws)
 - Post: https://x.com/matthew_d_white/status/2136195141467869325 (Matt White, Open Intelligence Foundation; posted 2026-12-24; announces the free public AI legislation tracker and pledges it will remain free)
 - Post: https://x.com/open_intel_fdn/status/2136190933888872882 (Open Intelligence Foundation launch thread; posted 2026-12-24; outlines full-stack AI legislation tracking from energy and chips through open-weight models)
+
+### Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC
+
+- Source: https://osaidefense.org/ (OSAI Defense; accessed 2026-12-27; grassroots open-weight AI advocacy coalition and policy tracker founded by Eric S. Raymond)
+- Source: https://openwaldo.org/ (OpenWALDO; accessed 2026-12-27; open-source AI build-chain project highlighted by Eric S. Raymond)
+- Post: https://x.com/esrtweet/status/2136972234971394399 (Eric S. Raymond, part 1/2; posted 2026-12-26; "A plan for defeating Anthropic" criticizing Anthropic's regulatory push and dismissing the MIT-NC license)
+- Post: https://x.com/esrtweet/status/2136972240801423529 (Eric S. Raymond, part 2/2; posted 2026-12-26; outlines OSAI Defense lobbying, planned First Amendment legal fund, local open-weight disruption, and OpenWALDO)
+- Post: https://x.com/esrtweet/status/2136786257153868116 (Eric S. Raymond; posted 2026-12-26; argues MITNC 1.1 violates Open Source Definition Clauses 5 and 6 while quoting MITNC creator Mladen Lotar's 17k+ repo adoption tally)
+- Post: https://x.com/sysxplore/status/2137108708911890453 (sysxplore; posted 2026-12-27; summarizes Eric S. Raymond's anti-Anthropic plan, legal fund, and MIT-NC rejection)

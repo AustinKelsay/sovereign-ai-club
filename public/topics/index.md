@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-26 | Total pages: 274
+> Last updated: 2026-12-27 | Total pages: 275
 
 ## Meetups
 
@@ -81,6 +81,7 @@
 - [[DiffusionGemma]]
 - [[Dots]]
 - [[DwarfStar]]
+- [[Eric S. Raymond]]
 - [[Etched]]
 - [[Ethereum]]
 - [[Fermion Research]]
