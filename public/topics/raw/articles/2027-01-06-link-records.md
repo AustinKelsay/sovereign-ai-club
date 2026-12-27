@@ -44,6 +44,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/matthew_d_white/status/2136195141467869325 (Matt White, Open Intelligence Foundation; posted 2026-12-24; announces the free public AI legislation tracker and pledges it will remain free)
 - Post: https://x.com/open_intel_fdn/status/2136190933888872882 (Open Intelligence Foundation launch thread; posted 2026-12-24; outlines full-stack AI legislation tracking from energy and chips through open-weight models)
 
+### Anthropic staffer deletes "government to rule over you" reply
+
+- Post: https://x.com/mgrczyk/status/2136567667167309981 (Michael Graczyk, Anthropic employee; posted 2026-12-25; 1.37M views; quotes Nous Research's "No" to Sam Altman and attributes open-source anti-regulation stances to "sub-frontier" selection bias)
+- Post: https://x.com/mgrczyk/status/2136950301697425592 (Michael Graczyk; posted 2026-12-26; replies to Jeremy Howard and Nathan Lambert clarifying he wasn't dismissing outside experience)
+- Post: https://x.com/FracSlap/status/2136982705506324757 (Collin McLelland; posted 2026-12-27; shares screenshot of Graczyk's subsequently deleted Dec 25 reply to Ben Carman stating "I want the government to rule over you")
+- Post: https://x.com/benthecarman/status/2137092372907598281 (Ben Carman; posted 2026-12-27; follow-up arguing citizens are supposed to rule over the government, not vice versa)
+
 ### Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC
 
 - Source: https://osaidefense.org/ (OSAI Defense; accessed 2026-12-27; grassroots open-weight AI advocacy coalition and policy tracker founded by Eric S. Raymond)

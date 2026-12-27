@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-27] add | Add Anthropic employee regulation clash with Ben Carman to January 6 Big Tech Moves
+
+- Added **Anthropic staffer deletes "government to rule over you" reply** (`@mgrczyk`, `@FracSlap`, `@benthecarman`) under `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, and updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[AI Governance]], [[Open Models]], [[Anthropic]], [[Ben Carman]], and [[Nous Research]].
+
 ## [2026-12-27] add | Add Mistral Vibe cloud sandbox intrusion to January 6 Security track
 
 - Opened `Security` on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with **Mistral discloses Vibe cloud sandbox intrusion seven weeks later** (`cyberattaque.org`, `@CyberattaqueOrg`) and updated reciprocal `Mentioned In` entries on [[Security]], [[Agent Security]], [[Agent Sandboxing]], [[AI SaaS Supply Chain]], [[Coding Agents]], and [[Mistral]].

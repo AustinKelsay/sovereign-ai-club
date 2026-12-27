@@ -172,6 +172,23 @@ export const meetups = [
             notes: "Data draws from GovInfo (932 federal AI bills since 2017; 544 in the 119th Congress; 19 laws) and NCSL/LexisNexis State Net (3,479 state measures since 2019; 605 enacted; 1,536 live). Matt White says access stays free ahead of February 2's DC Open-Source AI Day.",
           },
           {
+            title: "Anthropic staffer deletes \"government to rule over you\" reply",
+            description: [
+              "Follow-up to December 23's federal AI agency pitch: after Nous Research told Sam Altman \"No\", Anthropic employee Michael Graczyk drew 1.37M views.",
+              "He argued open-source labs oppose regulation from \"sub-frontier\" selection bias, drawing pushback from Jeremy Howard and Nathan Lambert.",
+              "When club member Ben Carman replied \"Regulation is people ruling over us,\" Graczyk answered \"I want the government to rule over you.\"",
+              "Graczyk quickly deleted the reply and his bio disclaims speaking for Anthropic, yet the screenshot became fresh fuel for open-weight backlash.",
+            ],
+            href: "https://x.com/mgrczyk/status/2136567667167309981",
+            embeds: [
+              { type: "tweet", href: "https://x.com/mgrczyk/status/2136567667167309981" },
+              { type: "tweet", href: "https://x.com/mgrczyk/status/2136950301697425592" },
+              { type: "tweet", href: "https://x.com/FracSlap/status/2136982705506324757" },
+              { type: "tweet", href: "https://x.com/benthecarman/status/2137092372907598281" },
+            ],
+            notes: "Graczyk's original Dec 25 post remains live; he later clarified he wasn't calling outsiders dumb after Jeremy Howard's critique. Ben Carman followed up that citizens are supposed to rule over the government, not vice versa, as screenshots of the deleted reply spread via Collin McLelland (@FracSlap) and @coinjoined.",
+          },
+          {
             title: "Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC",
             description: [
               "Open Source Initiative co-founder Eric S. Raymond laid out a plan to fight Anthropic's regulatory push, arguing safety bills threaten open-source AI.",
