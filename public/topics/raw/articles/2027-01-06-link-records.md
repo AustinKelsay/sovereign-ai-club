@@ -28,6 +28,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Source: https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless (Ash Eriga; Apache 2.0 drop-in merged checkpoint and 9.4 MB F32 rank-1 LoRA patching 5 BF16 `attn.wo_ud` layers of Thinking Machines' Inkling-2-Mini; accessed 2026-12-26; reports -35% GPQA thinking tokens at high effort and 80.6% LiveCodeBench v6 at xhigh on single-seed Tinker LoRA evals, with merged GPU re-benchmarks and GGUFs pending)
 - Post: https://x.com/Ash_Eriga/status/2136820864939147516 (Ash Eriga; posted 2026-12-26; announces Inkling 2 Mini Thinkingless with demo video and notes GGUFs coming soon)
 
+## Security
+
+### Mistral discloses Vibe cloud sandbox intrusion seven weeks later
+
+- Source: https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/ (Cyberattaque.org exclusive; published 2026-12-27; quotes Mistral AI's December 24 user notification confirming unauthorized access to a limited number of Vibe Code / Vibe Work cloud sandboxes created November 3–4, 2026, inability to confirm exact copied contents, and undisclosed victim count)
+- Post: https://x.com/CyberattaqueOrg/status/2137152677259719017 (Cyberattaque.org; posted 2026-12-27; summarizes Mistral AI's December 24 Vibe intrusion notice covering potentially exposed GitHub repos, confidential files, chat histories, and API keys/tokens)
+
 ## Big Tech Moves
 
 ### Open Intelligence Foundation launches a free AI legislation tracker

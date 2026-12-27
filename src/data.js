@@ -82,7 +82,7 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Bring a question, a project, or a demo for the Community Slot.",
       ],
-      hostNote: "5:30 Welcome · Agent Infrastructure · Models & Research · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · Agent Infrastructure · Models & Research · Security · Big Tech Moves · Community Slot · 7:30 Wrap-up",
     },
     tracks: [
       {
@@ -126,6 +126,26 @@ export const meetups = [
             ],
             notes: "Follow-up to Dec 23's Qwen4 Thinkingless: patches 5 BF16 attn.wo_ud layers across Inkling 2 Mini's 3-pass loop, with an orthogonal control showing zero reduction. High-effort accuracy matches base (p=0.455) while truncations drop 32 to 20; xhigh LiveCodeBench mean drops 23.4k to 19.0k (~19%), and low-effort dipped slightly (74.5% vs 76.1%).",
             releaseRoundup: true,
+          },
+        ],
+      },
+      {
+        id: "security",
+        title: "Security",
+        items: [
+          {
+            title: "Mistral discloses Vibe cloud sandbox intrusion seven weeks later",
+            description: [
+              "In a December 24 email reported by Cyberattaque.org, Mistral confirmed unauthorized access to Vibe Code and Vibe Work cloud sandboxes.",
+              "The intrusion hit sandboxes created November 3 and 4, potentially exposing GitHub repos, documents, chats, and stored API keys or tokens.",
+              "Mistral says it revoked access and secured its infrastructure, but cannot confirm what sat inside each sandbox or what was copied.",
+              "Waiting 50 days to notify users leaves live credentials inside hosted coding-agent workspaces exposed to downstream compromise without a victim count.",
+            ],
+            href: "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/CyberattaqueOrg/status/2137152677259719017" },
+            ],
+            notes: "Mistral sent bilingual French/English notices on Christmas Eve (50–51 days after Nov 3–4) urging users to rotate exposed secrets; reports surfaced from Spain and Reddit. Affected user count, attacker identity, detection date, and technical root cause remain undisclosed, though Mistral says data shared after Nov 4 wasn't impacted.",
           },
         ],
       },
