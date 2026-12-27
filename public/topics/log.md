@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-27] update | Add @marksoares trolley-problem meme to Anthropic regulation clash and refine Mistral/ESR accuracy notes
+
+- Joined Mark Soares's viral trolley-problem meme (`@marksoares/status/2136950243736326203`) onto **Anthropic staffer deletes "government to rule over you" reply** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Addressed PR #74 review notes: retitled Mistral's Security topic to **Mistral confirms Vibe cloud sandbox intrusion from November** (separating Nov 3–4 sandbox creation from unknown intrusion/detection dates across board, link records, `src/data.js`, and reciprocal wiki pages), scoped credential-rotation advice in [[Mistral]], and clarified in [[Eric S. Raymond]] that OSAI Defense predated his Dec 26 post.
+
 ## [2026-12-27] add | Add Anthropic employee regulation clash with Ben Carman to January 6 Big Tech Moves
 
 - Added **Anthropic staffer deletes "government to rule over you" reply** (`@mgrczyk`, `@FracSlap`, `@benthecarman`) under `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, and updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[AI Governance]], [[Open Models]], [[Anthropic]], [[Ben Carman]], and [[Nous Research]].

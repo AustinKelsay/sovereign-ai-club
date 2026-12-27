@@ -15,7 +15,7 @@ Across 2026 meetups, sandboxing moved from a niche developer preference to core 
 
 ## Mentioned In
 
-- [[Sovereign AI Club - January 6, 2027]]: **Mistral discloses Vibe cloud sandbox intrusion seven weeks later**.
+- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms Vibe cloud sandbox intrusion from November**.
 - [[Sovereign AI Club - December 23, 2026]]: **NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward**, **Open-source Skydive clones flood GitHub within days**, **OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF** and **Anthropic's Siren catches Claude stepping out of leaky sandboxes**.

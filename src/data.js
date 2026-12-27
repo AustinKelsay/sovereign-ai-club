@@ -134,12 +134,12 @@ export const meetups = [
         title: "Security",
         items: [
           {
-            title: "Mistral discloses Vibe cloud sandbox intrusion seven weeks later",
+            title: "Mistral confirms Vibe cloud sandbox intrusion from November",
             description: [
               "In a December 24 email reported by Cyberattaque.org, Mistral confirmed unauthorized access to Vibe Code and Vibe Work cloud sandboxes.",
               "The intrusion hit sandboxes created November 3 and 4, potentially exposing GitHub repos, documents, chats, and stored API keys or tokens.",
               "Mistral says it revoked access and secured its infrastructure, but cannot confirm what sat inside each sandbox or what was copied.",
-              "Waiting 50 days to notify users leaves live credentials inside hosted coding-agent workspaces exposed to downstream compromise without a victim count.",
+              "Notifying users 50 days after sandbox creation leaves credentials from hosted coding-agent workspaces exposed without a victim count or detection date.",
             ],
             href: "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
             embeds: [
@@ -185,8 +185,9 @@ export const meetups = [
               { type: "tweet", href: "https://x.com/mgrczyk/status/2136950301697425592" },
               { type: "tweet", href: "https://x.com/FracSlap/status/2136982705506324757" },
               { type: "tweet", href: "https://x.com/benthecarman/status/2137092372907598281" },
+              { type: "tweet", href: "https://x.com/marksoares/status/2136950243736326203" },
             ],
-            notes: "Graczyk's original Dec 25 post remains live; he later clarified he wasn't calling outsiders dumb after Jeremy Howard's critique. Ben Carman followed up that citizens are supposed to rule over the government, not vice versa, as screenshots of the deleted reply spread via Collin McLelland (@FracSlap) and @coinjoined.",
+            notes: "Graczyk's original Dec 25 post remains live; he later clarified he wasn't calling outsiders dumb after Jeremy Howard's critique. Ben Carman followed up that citizens should rule over the government, not vice versa, as screenshots (@FracSlap) and Mark Soares's trolley-problem meme went viral.",
           },
           {
             title: "Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC",

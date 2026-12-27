@@ -19,11 +19,11 @@ On December 17, 2026, Mistral and [[NVIDIA]]'s [[Nemotron]] Coalition released M
 
 On December 22, 2026, Mistral launched Mistral Discovery—an open-science research team partnering with CERN, CNRS, INRIA, and ASML to share methods, datasets, and thinking traces—positioning itself against closed-lab research restrictions even as Mistral 5 remains under its non-OSI MEOW license.
 
-In a December 24, 2026 user notification reported by Cyberattaque.org on December 27, Mistral confirmed unauthorized third-party access to a limited number of Vibe Code and Vibe Work cloud [[Agent Sandboxing|sandboxes]] created on November 3–4, 2026—warning users to rotate potentially exposed GitHub repos, documents, chats, and API keys/tokens while noting it could not confirm exact copied contents and leaving the affected user count undisclosed.
+In a December 24, 2026 user notification reported by Cyberattaque.org on December 27, Mistral confirmed unauthorized third-party access to a limited number of Vibe Code and Vibe Work cloud [[Agent Sandboxing|sandboxes]] created on November 3–4, 2026—noting that GitHub repos, documents, chats, and API keys/tokens may have been exposed, urging users to rotate exposed credentials, and stating it could not confirm exact copied contents while leaving the affected user count undisclosed.
 
 ## Mentioned In
 
-- [[Sovereign AI Club - January 6, 2027]]: **Mistral discloses Vibe cloud sandbox intrusion seven weeks later**.
+- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms Vibe cloud sandbox intrusion from November**.
 - [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.

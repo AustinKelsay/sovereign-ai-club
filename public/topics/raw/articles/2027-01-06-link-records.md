@@ -30,7 +30,7 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 
 ## Security
 
-### Mistral discloses Vibe cloud sandbox intrusion seven weeks later
+### Mistral confirms Vibe cloud sandbox intrusion from November
 
 - Source: https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/ (Cyberattaque.org exclusive; published 2026-12-27; quotes Mistral AI's December 24 user notification confirming unauthorized access to a limited number of Vibe Code / Vibe Work cloud sandboxes created November 3–4, 2026, inability to confirm exact copied contents, and undisclosed victim count)
 - Post: https://x.com/CyberattaqueOrg/status/2137152677259719017 (Cyberattaque.org; posted 2026-12-27; summarizes Mistral AI's December 24 Vibe intrusion notice covering potentially exposed GitHub repos, confidential files, chat histories, and API keys/tokens)
@@ -50,6 +50,7 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/mgrczyk/status/2136950301697425592 (Michael Graczyk; posted 2026-12-26; replies to Jeremy Howard and Nathan Lambert clarifying he wasn't dismissing outside experience)
 - Post: https://x.com/FracSlap/status/2136982705506324757 (Collin McLelland; posted 2026-12-27; shares screenshot of Graczyk's subsequently deleted Dec 25 reply to Ben Carman stating "I want the government to rule over you")
 - Post: https://x.com/benthecarman/status/2137092372907598281 (Ben Carman; posted 2026-12-27; follow-up arguing citizens are supposed to rule over the government, not vice versa)
+- Post: https://x.com/marksoares/status/2136950243736326203 (Mark Soares; posted 2026-12-26; viral trolley-problem meme contrasting frontier-lab longtermist safety framing ("theoretical people") against real users)
 
 ### Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC
 
