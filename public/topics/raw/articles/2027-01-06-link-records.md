@@ -13,6 +13,15 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
+## Local Builds & Projects
+
+### Austin builder open-sources 46 MB speech model Peel Listen 1
+
+- Source: https://huggingface.co/BananaPeelLabs/peel-listen-1 (BananaPeelLabs / Jacob Kuchinsky; Apache 2.0 65M Zipformer speech-to-text model fine-tuned from SpeedASR-v1-65M in ~2h on one DGX Spark into 46 MB 4-bit and 71 MB 8-bit sherpa-onnx builds; accessed 2026-12-28)
+- Source: https://huggingface.co/spaces/BananaPeelLabs/peel-listen-1 (Live in-browser local WebAssembly/ONNX demo downloading 61 MB; accessed 2026-12-28)
+- Source: https://peel.bot/ (Peel local-first voice home assistant product page; accessed 2026-12-28)
+- Post: https://x.com/jacob_thebanana/status/2137388184409391244 (Jacob Kuchinsky, Austin TX; posted 2026-12-28; announces Peel Listen 1 with 93.2% self-run accuracy across seven public Open ASR English tests at 46 MB and ~0.2s per 10s CPU audio)
+
 ## Agent Infrastructure
 
 ### microGPT-Blood hits 10M tok/s on one M5 Pro core

@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-28] add | Open Jan 6 Local Builds & Projects with Austin builder's Peel Listen 1
+
+- Opened `Local Builds & Projects` on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with **Austin builder open-sources 46 MB speech model Peel Listen 1** (`BananaPeelLabs/peel-listen-1`, live HF Space demo, `peel.bot`, `@jacob_thebanana`) and updated reciprocal `Mentioned In` entries on [[Local Builds & Projects]], [[Voice & Speech AI]], [[Local AI]], [[Open Models]], and [[DGX Spark]].
+
 ## [2026-12-28] add | Add Claude Desktop Umber Finch scanner to Jan 6 Security track and refine Mistral Vibe title
 
 - Added **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** (`LiteLoaderCC/claude-risk-control-report`, `@addyosmani`, `@LuminaBench`, `@WildVariable01`) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Privacy Tooling]], [[Anthropic]], and [[Claude Code]].

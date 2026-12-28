@@ -82,9 +82,33 @@ export const meetups = [
         "Focus: local AI, open models, and control over the tools we use.",
         "Bring a question, a project, or a demo for the Community Slot.",
       ],
-      hostNote: "5:30 Welcome · Agent Infrastructure · Models & Research · Security · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+      hostNote: "5:30 Welcome · Local Builds & Projects · Agent Infrastructure · Models & Research · Security · Big Tech Moves · Community Slot · 7:30 Wrap-up",
     },
     tracks: [
+      {
+        id: "local-builds-projects",
+        title: "Local Builds & Projects",
+        items: [
+          {
+            title: "Austin builder open-sources 46 MB speech model Peel Listen 1",
+            description: [
+              "Austin builder Jacob Kuchinsky open-sourced Apache 2.0 Peel Listen 1, a 65M-parameter speech-to-text model built for his local-first Peel assistant.",
+              "Trained in two hours on one DGX Spark, the 46 MB ONNX build transcribes 10 seconds of audio in 0.2s on CPU.",
+              "On his run of seven public Open ASR English tests, he reports 93.2% accuracy against Whisper large-v3's 92.2% at 3.1 GB.",
+              "It's English-only and skips the leaderboard's two private splits, yet shows an Austin indie training competitive open ASR on one desk box.",
+            ],
+            href: "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+            linkPair: [
+              "https://huggingface.co/spaces/BananaPeelLabs/peel-listen-1",
+              "https://peel.bot/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/jacob_thebanana/status/2137388184409391244" },
+            ],
+            notes: "Fine-tuned from Apache 2.0 SpeedASR-v1-65M (Zipformer) on ~600h speech into 4-bit (46 MB) and 8-bit (71 MB, 93.5% reported) sherpa-onnx builds, with a 61 MB in-browser HF Space demo. Model card flags that the 81.9% noise test matches its synthetic command domain and baselines weren't 4-bit compressed.",
+          },
+        ],
+      },
       {
         id: "agent-infrastructure",
         title: "Agent Infrastructure",
