@@ -13,7 +13,7 @@ Coding Agents covers CLI agents, IDE-adjacent agents, local agent runtimes, agen
 
 ## Mentioned In
 
-- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms Vibe cloud sandbox intrusion from November**.
+- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms intrusion in Vibe sandboxes created November 3–4**.
 - [[Sovereign AI Club - December 23, 2026]]: **Anomaly's 2-week open-source blitz: Blood, Darkline, tear, and bare-metal tooling**, **Block's goose tops HF's Harness Leaderboard while Oppi leads accuracy**, **Closed model releases**, and **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**, and **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vercel ships a shared message board for agent swarms**, **Fireworks breach cascades into a fake Claude Code inside Cursor**, **UC pays OpenAI $1.2M a year over faculty objections**, **Claude writes every weight of a tiny looped maze solver**, and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.

@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-28] add | Add Claude Desktop Umber Finch scanner to Jan 6 Security track and refine Mistral Vibe title
+
+- Added **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** (`LiteLoaderCC/claude-risk-control-report`, `@addyosmani`, `@LuminaBench`, `@WildVariable01`) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Privacy Tooling]], [[Anthropic]], and [[Claude Code]].
+- Addressed PR #74 review notes on the Mistral Vibe topic: retitled to **Mistral confirms intrusion in Vibe sandboxes created November 3–4** and qualified credential exposure as potential across the board, link records, `src/data.js`, and reciprocal wiki pages.
+
 ## [2026-12-27] update | Add @marksoares trolley-problem meme to Anthropic regulation clash and refine Mistral/ESR accuracy notes
 
 - Joined Mark Soares's viral trolley-problem meme (`@marksoares/status/2136950243736326203`) onto **Anthropic staffer deletes "government to rule over you" reply** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.

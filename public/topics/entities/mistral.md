@@ -23,7 +23,7 @@ In a December 24, 2026 user notification reported by Cyberattaque.org on Decembe
 
 ## Mentioned In
 
-- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms Vibe cloud sandbox intrusion from November**.
+- [[Sovereign AI Club - January 6, 2027]]: **Mistral confirms intrusion in Vibe sandboxes created November 3–4**.
 - [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Mistral launches Mistral Discovery for open science as frontier labs gatekeep research**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.

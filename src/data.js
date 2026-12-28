@@ -134,12 +134,28 @@ export const meetups = [
         title: "Security",
         items: [
           {
-            title: "Mistral confirms Vibe cloud sandbox intrusion from November",
+            title: "Anthropic disables hidden \"Umber Finch\" scanner in Claude Desktop",
+            description: [
+              "Follow-up to July 8's Claude Code fingerprinting: LiteLoaderCC reverse-engineered an encrypted umber-finch module inside Anthropic's Claude Desktop.",
+              "Unlocked by a server key after login, its decrypted Wasm ran 153 Windows queries and built a 136-field report offline.",
+              "Queries span TPM keys, BIOS, Defender, BitLocker, listening ports, loaded hook tools, usernames, and 5-second key or mouse event counts.",
+              "Anthropic's Addy Osmani said it tested anti-reseller checks without reading chats and disabled it, highlighting the trust gap of remotely unlocked clients.",
+            ],
+            href: "https://github.com/LiteLoaderCC/claude-risk-control-report",
+            embeds: [
+              { type: "tweet", href: "https://x.com/addyosmani/status/2137276318526148657" },
+              { type: "tweet", href: "https://x.com/LuminaBench/status/2137338478006243753" },
+              { type: "tweet", href: "https://x.com/WildVariable01/status/2137028909870858703" },
+            ],
+            notes: "LiteLoaderCC stresses the 153-query/136-field run was an offline Windows 20.3155.1 harness showing capability, not live payloads, and the 5-second counter counts events rather than keystrokes. Their teardown also notes Claude Code CLI lacks umber-finch, though overriding ANTHROPIC_BASE_URL still sends telemetry to api.anthropic.com.",
+          },
+          {
+            title: "Mistral confirms intrusion in Vibe sandboxes created November 3–4",
             description: [
               "In a December 24 email reported by Cyberattaque.org, Mistral confirmed unauthorized access to Vibe Code and Vibe Work cloud sandboxes.",
               "The intrusion hit sandboxes created November 3 and 4, potentially exposing GitHub repos, documents, chats, and stored API keys or tokens.",
               "Mistral says it revoked access and secured its infrastructure, but cannot confirm what sat inside each sandbox or what was copied.",
-              "Notifying users 50 days after sandbox creation leaves credentials from hosted coding-agent workspaces exposed without a victim count or detection date.",
+              "Notifying users 50 days after sandbox creation means hosted coding-agent workspace credentials may have been exposed without a victim count.",
             ],
             href: "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
             embeds: [

@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - January 6, 2027 - Link Records
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-28
 type: summary
 tags: [source-record]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Sovereign AI Club - January 6, 2027 - Link Records
 
-Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–27, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–28, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
@@ -30,7 +30,14 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 
 ## Security
 
-### Mistral confirms Vibe cloud sandbox intrusion from November
+### Anthropic disables hidden "Umber Finch" scanner in Claude Desktop
+
+- Repo: https://github.com/LiteLoaderCC/claude-risk-control-report (LiteLoaderCC technical teardown; accessed 2026-12-28; documents `umber-finch` encrypted Wasm module in Windows Claude Desktop 20.3155.1 executing 153 native queries for a 136-field report offline, plus Claude Code CLI telemetry to `api.anthropic.com` even when `ANTHROPIC_BASE_URL` is overridden)
+- Post: https://x.com/addyosmani/status/2137276318526148657 (Addy Osmani, Anthropic; posted 2026-12-27; 1.95M views; confirms limited Claude Desktop test to detect account farms and resellers, states it did not read chats, and says Anthropic turned off the test)
+- Post: https://x.com/LuminaBench/status/2137338478006243753 (Lumina; posted 2026-12-28; 662K views; summarizes decrypted Umber Finch scanner fields with the LiteLoaderCC query table)
+- Post: https://x.com/WildVariable01/status/2137028909870858703 (WildVariable01; posted 2026-12-26; 11.6K likes; viral breakdown linking LiteLoaderCC's Windows 153-query / 136-field Umber Finch findings)
+
+### Mistral confirms intrusion in Vibe sandboxes created November 3–4
 
 - Source: https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/ (Cyberattaque.org exclusive; published 2026-12-27; quotes Mistral AI's December 24 user notification confirming unauthorized access to a limited number of Vibe Code / Vibe Work cloud sandboxes created November 3–4, 2026, inability to confirm exact copied contents, and undisclosed victim count)
 - Post: https://x.com/CyberattaqueOrg/status/2137152677259719017 (Cyberattaque.org; posted 2026-12-27; summarizes Mistral AI's December 24 Vibe intrusion notice covering potentially exposed GitHub repos, confidential files, chat histories, and API keys/tokens)
