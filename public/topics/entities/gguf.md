@@ -1,10 +1,10 @@
 ---
 title: GGUF
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-28
 type: entity
 tags: [entity, protocol, open-source, local-ai, open-models, supply-chain, agent-security, security]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-05-27-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 
 # GGUF
@@ -15,6 +15,7 @@ While GGUF eliminated pickle-deserialization risks common in legacy PyTorch chec
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Open model releases**.
 - [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates** and **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.
 - [[Sovereign AI Club - August 26, 2026]]: **Flash-Next 125B does 250k context on a 24GB 4090**.

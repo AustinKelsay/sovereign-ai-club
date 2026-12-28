@@ -1,10 +1,10 @@
 ---
 title: Supply Chain Security
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-28
 type: concept
 tags: [concept, security, agent-infrastructure, agent-security, supply-chain]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Supply Chain Security
@@ -15,6 +15,7 @@ On December 21–22, 2026, JFrog disclosed "LeaderboardCoup" (~10,000 malicious 
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Year-old root backdoor uncovered in Debian's anacron package**.
 - [[Sovereign AI Club - December 23, 2026]]: **Milvus's own CI bot pushes an AI credential stealer to PyPI** and **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**.
 - [[Sovereign AI Club - December 9, 2026]]: **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**, **Fake DEX MCP servers (MIOU) hijack coding agents before the first tool call**, **Official mcp-server-git patches 5 critical RCE advisories in v2.7.0**, and **HashiCorp suspends HCP Terraform after CI breach—disputes key leak**.
 - [[Sovereign AI Club - November 25, 2026]]: **Fireworks breach cascades into a fake Claude Code inside Cursor**, **1Password discloses a CI/CD backend breach—vaults stayed encrypted**, **Optimizely signup flaw injects malware across 178 major websites**, and **Patch list: nginx2root, Java4Shell, PHP, MySQL, and Microsoft PyPI**.

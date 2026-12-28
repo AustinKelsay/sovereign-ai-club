@@ -1,10 +1,10 @@
 ---
 title: Speculative Decoding
 created: 2026-05-27
-updated: 2026-12-23
+updated: 2026-12-28
 type: concept
 tags: [concept, models-research, inference-optimization]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md]
 ---
 
 # Speculative Decoding
@@ -13,6 +13,7 @@ Speculative decoding is a recurring Sovereign AI Club concept for accelerating L
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB**.
 - [[Sovereign AI Club - December 23, 2026]]: **Fermion shrinks Inkling 2 Mini 11× to run on a MacBook Air**.
 - [[Sovereign AI Club - September 30, 2026]]: **Splash vs mlx-serve: rival benchmarks, real fixes**.
 - [[Sovereign AI Club - August 26, 2026]]: **Adaptive DFlash hits 65.6 tps on Qwen3.8-27B Strix Halo**.

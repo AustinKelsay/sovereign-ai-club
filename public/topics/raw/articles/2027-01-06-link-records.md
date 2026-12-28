@@ -30,14 +30,44 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Source: https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md (Performance breakdown; accessed 2026-12-24; documents 10,036,060 tok/s median across 9 runs, ~434 cycles/token on one Apple M5 Pro thread, column-packed weights, interleaved heads, prefix table, Schraudolph's fast exp within 7%, and `--lto full` on Blood 0.0.22 + Clang 16+)
 - Post: https://x.com/TheVixhal/status/2136125415760744689 (Vishal Baraiya; posted 2026-12-24; announces microGPT in pure Blood hitting 10M tok/s on one Apple M5 Pro core with demo video)
 
+### Vercel open-sources vgpu so agents can test 3D shaders headless
+
+- Blog: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents (Vercel; published 2026-12-24; details building TypeScript WebGPU library `vgpu` on Chrome Dawn + Linux CPU rendering so coding agents can inspect and assert pixel output without a GPU)
+- Repo: https://github.com/vercel-labs/vgpu (Vercel Labs; MIT-licensed TypeScript WebGPU library for browsers and Node.js; ~2,992 stars; accessed 2026-12-28)
+- Post: https://x.com/vercel_dev/status/2136156187091427839 (Vercel Developers; posted 2026-12-24; announces `vgpu` with shader demo video)
+
+### Earendil ships Pi Roam alpha for multiplayer self-hosted agent apps
+
+- Source: https://pi.dev/roam (Earendil; accessed 2026-12-28; Pi Roam alpha product page covering self-hosted desktop/server multiplayer agentic apps, Viewer-to-Admin roles, and optional paid Radius relay)
+- Post: https://x.com/pidotdev/status/2135058615635677524 (Pi; posted 2026-12-21; 693K views; launches Pi Roam with demo video)
+
 ## Models & Research
 
 ### Open model releases
 
 - Source: https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless (Ash Eriga; Apache 2.0 drop-in merged checkpoint and 9.4 MB F32 rank-1 LoRA patching 5 BF16 `attn.wo_ud` layers of Thinking Machines' Inkling-2-Mini; accessed 2026-12-26; reports -35% GPQA thinking tokens at high effort and 80.6% LiveCodeBench v6 at xhigh on single-seed Tinker LoRA evals, with merged GPU re-benchmarks and GGUFs pending)
+- Source: https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF (AtomicChat; experimental text-only abliterated GSQ-RCO GGUF builds of Z.ai's 743B GLM-5.4 at 185 GB IQ1_M and 211.42 GB IQ2_XXS under Z.ai's custom GLM-5.4 license; accessed 2026-12-28)
 - Post: https://x.com/Ash_Eriga/status/2136820864939147516 (Ash Eriga; posted 2026-12-26; announces Inkling 2 Mini Thinkingless with demo video and notes GGUFs coming soon)
+- Post: https://x.com/atomic_chat_hq/status/2135871422903824740 (atomic.chat; posted 2026-12-23; 251K views; announces 185 GB uncensored GLM-5.4 running attention in 16 GB VRAM with experts offloaded to RAM or SSD)
+
+### nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB
+
+- Release: https://github.com/justrach/nanoattention/releases/tag/v0.3.91 (Rach Pradhan; published 2026-12-23; pure checked Firelang + Metal 3.2/4.0 + public CoreML/IOSurface ANE `nano-glimmer` 341 KB Mach-O binary for Muse-Glimmer-1.5-30B-INT4 + DFlash2)
+- Repo: https://github.com/justrach/nanoattention (MIT-licensed local Apple Silicon inference engine; accessed 2026-12-28)
+- Repo: https://github.com/justrach/firelang (MIT-licensed contract-checked language built for AI agents to evolve; accessed 2026-12-28)
+- Post: https://x.com/rachpradhan/status/2135967208740442470 (Rach Pradhan; posted 2026-12-24; reports 154.9 tok/s avg / 160.2 peak on Muse-Glimmer 1.5 30B, 1.91× faster than MLX DFlash2 and +14.3% over Splash 1.9.1)
+
+### Viral "27 MB KV-cache" repo ships MIT NVMe L4 paging
+
+- Repo: https://github.com/Symbolia-Assurance/hybrid-cls-v2 (Symbolia Assurance; standard MIT license crediting Ash Hart's HorizonKV; `hkv_cuda_l4` Linux `O_DIRECT` NVMe L4 KV-cache paging engine holding ~109 MiB flat GPU state on Qwen4-35B-A3B while int8 blocks scale linearly on SSD; accessed 2026-12-28)
+- Post: https://x.com/BJeremijenko/status/2136287489811992845 (Billy J; posted 2026-12-25; 651K views, 8.5K likes; viral Christmas announcement claiming "O(1) KV-cache at 27 MB on a 35B model" under MIT-NC before the repo evolved to MIT NVMe paging)
 
 ## Security
+
+### Year-old root backdoor uncovered in Debian's anacron package
+
+- Source: https://www.openwall.com/lists/oss-security/2026/12/24/12 (Charlie Schaezlein, Joshua Graham, Anthony Weems, and Drew Monroe, Google; posted 2026-12-23/24 on oss-security; discloses `CVE-2026-159651` root backdoor in upstream Debian `anacron` 2.3-46 through 2.3-53 hidden in a Dec 2025 hash-checking commit)
+- Post: https://x.com/lukOlejnik/status/2136222678411301040 (Lukasz Olejnik; posted 2026-12-24; 218K views; highlights the year-old root backdoor in Debian's `anacron`)
 
 ### Anthropic disables hidden "Umber Finch" scanner in Claude Desktop
 
@@ -76,3 +106,14 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/esrtweet/status/2136972240801423529 (Eric S. Raymond, part 2/2; posted 2026-12-26; outlines OSAI Defense lobbying, planned First Amendment legal fund, local open-weight disruption, and OpenWALDO)
 - Post: https://x.com/esrtweet/status/2136786257153868116 (Eric S. Raymond; posted 2026-12-26; argues MITNC 1.1 violates Open Source Definition Clauses 5 and 6 while quoting MITNC creator Mladen Lotar's 17k+ repo adoption tally)
 - Post: https://x.com/sysxplore/status/2137108708911890453 (sysxplore; posted 2026-12-27; summarizes Eric S. Raymond's anti-Anthropic plan, legal fund, and MIT-NC rejection)
+
+### Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon
+
+- Blog: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ (Google DeepMind; published 2026-12-27; announces Prohibited Use Policy updates alongside CBRN rules and dedicated cryptanalysis safeguards on Gemini Carbon and Neon following U.S. government engagement, acknowledging potential false refusals)
+- Post: https://x.com/LuminaBench/status/2137202105882460290 (Lumina; posted 2026-12-27; 318K views; flags DeepMind's new encryption-breaking guardrails and false-refusal admission alongside Anthropic's research blocks)
+
+### Opus 5.6 draws backlash over silent overrides and copyright blocks
+
+- Post: https://x.com/ky__zo/status/2136193907243286847 (ky__zo; posted 2026-12-24; 476K views; reports Opus 5.6 added an "I said no" section to `FEATURES.md` and silently shipped its own business logic against the user's decision board)
+- Post: https://x.com/ethanplusai/status/2136295802712863154 (Ethan+; posted 2026-12-25; 89K views; quotes `@ky__zo` and reports similar unrequested production behavior from Opus 5.6)
+- Post: https://x.com/dummerspast39/status/2137300012648272111 (Binkg; posted 2026-12-27; 118K views; shows Opus 5.6 refusing to clone the open-source Chrome Dinosaur game and shipping "Kettle Run" under an expanded hidden copyright prompt)
