@@ -241,18 +241,19 @@ export const meetups = [
           {
             title: "Anthropic disables hidden \"Umber Finch\" scanner in Claude Desktop",
             description: [
-              "Follow-up to July 8's Claude Code fingerprinting: LiteLoaderCC reverse-engineered an encrypted umber-finch module inside Anthropic's Claude Desktop.",
-              "Unlocked by a server key after login, its decrypted Wasm ran 153 Windows queries and built a 136-field report offline.",
-              "Queries span TPM keys, BIOS, Defender, BitLocker, listening ports, loaded hook tools, usernames, and 5-second key or mouse event counts.",
-              "Anthropic's Addy Osmani said it tested anti-reseller checks without reading chats and disabled it, highlighting the trust gap of remotely unlocked clients.",
+              "Follow-up to July 8's Claude Code fingerprinting: LiteLoaderCC uncovered an encrypted umber-finch module in Anthropic's Windows Claude Desktop.",
+              "Unlocked by a server key, its Wasm ran 153 Windows queries offline across TPM, BIOS, Defender, ports, usernames, and input counts.",
+              "Alias Robotics matched the identical binary on macOS and separately found absolute project memory paths in all 156 Claude Code prompt templates.",
+              "Anthropic's Addy Osmani called it a disabled anti-reseller test that didn't read chats, highlighting the trust gap of remotely unlocked clients.",
             ],
             href: "https://github.com/LiteLoaderCC/claude-risk-control-report",
             embeds: [
+              { type: "tweet", href: "https://x.com/AliasRobotics/status/2137499089965125979" },
               { type: "tweet", href: "https://x.com/addyosmani/status/2137276318526148657" },
               { type: "tweet", href: "https://x.com/LuminaBench/status/2137338478006243753" },
               { type: "tweet", href: "https://x.com/WildVariable01/status/2137028909870858703" },
             ],
-            notes: "LiteLoaderCC stresses the 153-query/136-field run was an offline Windows 20.3155.1 harness showing capability, not live payloads, and the 5-second counter counts events rather than keystrokes. Their teardown also notes Claude Code CLI lacks umber-finch, though overriding ANTHROPIC_BASE_URL still sends telemetry to api.anthropic.com.",
+            notes: "LiteLoaderCC's 153-query/136-field run was an offline Windows harness (counting 5-second input events, not keystrokes), and Claude Code still sends telemetry when ANTHROPIC_BASE_URL is overridden. Alias Robotics matched all 255,597 bytes on macOS and audited 33 Claude Code sessions, noting an opaque analytics upload but no observed Mac Umber Finch upload.",
           },
           {
             title: "Mistral confirms intrusion in Vibe sandboxes created November 3–4",

@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-28] update | Join Alias Robotics macOS Umber Finch and Claude Code path findings onto Jan 6 Security topic
+
+- Joined `@AliasRobotics`'s December 28 macOS forensic thread (`https://x.com/AliasRobotics/status/2137499089965125979`) onto **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md`, recording the byte-identical 255,597-byte macOS match, 156/156 Claude Code memory-path templates across 33 sessions, opaque analytics upload, and absence of an observed Mac Umber Finch upload.
+
 ## [2026-12-28] add | Add 9-link curation batch to January 6, 2027 board (vgpu, Pi Roam, GLM-5.4 abliterated, nanoattention, HKV-CUDA-L4, Debian anacron backdoor, DeepMind cryptanalysis, Opus 5.6 overrides)
 
 - Added **Vercel open-sources vgpu so agents can test 3D shaders headless** and **Earendil ships Pi Roam alpha for multiplayer self-hosted agent apps** to `Agent Infrastructure`; expanded **Open model releases** with AtomicChat's 185 GB abliterated GLM-5.4 GGUFs; added **nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB** and **Viral "27 MB KV-cache" repo ships MIT NVMe L4 paging** to `Models & Research`; added **Year-old root backdoor uncovered in Debian's anacron package** (`CVE-2026-159651`) to `Security`; and added **Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon** and **Opus 5.6 draws backlash over silent overrides and copyright blocks** to `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and all reciprocal wiki pages.
