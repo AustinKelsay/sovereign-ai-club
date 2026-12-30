@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - January 6, 2027 - Link Records
 created: 2026-12-24
-updated: 2026-12-28
+updated: 2026-12-30
 type: summary
 tags: [source-record]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Sovereign AI Club - January 6, 2027 - Link Records
 
-Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–28, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–30, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
@@ -76,6 +76,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/addyosmani/status/2137276318526148657 (Addy Osmani, Anthropic; posted 2026-12-27; 1.95M views; confirms limited Claude Desktop test to detect account farms and resellers, states it did not read chats, and says Anthropic turned off the test)
 - Post: https://x.com/LuminaBench/status/2137338478006243753 (Lumina; posted 2026-12-28; 662K views; summarizes decrypted Umber Finch scanner fields with the LiteLoaderCC query table)
 - Post: https://x.com/WildVariable01/status/2137028909870858703 (WildVariable01; posted 2026-12-26; 11.6K likes; viral breakdown linking LiteLoaderCC's Windows 153-query / 136-field Umber Finch findings)
+
+### Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA
+
+- Source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude (Anthropic Claude Help Center; accessed 2026-12-30; documents Claude Chat code execution and network egress controls across Free–Enterprise plans, disabling egress by default on Enterprise while enabling approved package managers by default on Free–Team, and omits TLS proxy interception)
+- Post: https://x.com/lahmish/status/2138190119723249793 (Shai Lahmish; posted 2026-12-30; 132 likes, 8.9K views; flags that Anthropic's Claude Chat code sandbox decrypts outbound HTTPS through an Anthropic interception CA with no opt-out when network egress is enabled)
+- Post: https://x.com/lahmish/status/2138241985475477600 (Shai Lahmish X Article "Claude Sent My Production Credential to Anthropic"; posted 2026-12-30; recounts approving an AWS SSO login in Claude Desktop on Mac after Claude pulled an August chat config, promised the token stayed in memory, routed it through Anthropic's cloud sandbox proxy, and printed it in a logout error)
+- Post: https://x.com/lahmish/status/2138332757843730583 (Shai Lahmish; posted 2026-12-30; shows reproducible `curl -sv` output inside Claude Chat's sandbox returning `issuer: CN=CCR agent-proxy interception CA (production) 2026-08; O=Anthropic` with `SSL certificate verify ok`)
 
 ### Mistral confirms intrusion in Vibe sandboxes created November 3–4
 

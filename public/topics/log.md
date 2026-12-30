@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-30] add | Add Claude Chat cloud sandbox HTTPS interception CA topic to Jan 6 Security track
+
+- Added **Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA** (`support.claude.com` code-execution egress doc, `@lahmish` primary post, X Article "Claude Sent My Production Credential to Anthropic", and `curl -sv` proof screenshot) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Anthropic]], [[Agent Sandboxing]], [[Claude Code]], and [[Privacy Tooling]].
+
 ## [2026-12-28] update | Join Alias Robotics macOS Umber Finch and Claude Code path findings onto Jan 6 Security topic
 
 - Joined `@AliasRobotics`'s December 28 macOS forensic thread (`https://x.com/AliasRobotics/status/2137499089965125979`) onto **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md`, recording the byte-identical 255,597-byte macOS match, 156/156 Claude Code memory-path templates across 33 sessions, opaque analytics upload, and absence of an observed Mac Umber Finch upload.

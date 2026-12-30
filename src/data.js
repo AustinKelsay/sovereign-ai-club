@@ -256,6 +256,24 @@ export const meetups = [
             notes: "LiteLoaderCC's 153-query/136-field run was an offline Windows harness (counting 5-second input events, not keystrokes), and Claude Code still sends telemetry when ANTHROPIC_BASE_URL is overridden. Alias Robotics matched all 255,597 bytes on macOS and audited 33 Claude Code sessions, noting an opaque analytics upload but no observed Mac Umber Finch upload.",
           },
           {
+            title: "Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA",
+            description: [
+              "Security founder Shai Lahmish showed Anthropic's Claude Chat code sandbox terminates outbound HTTPS with a pre-trusted Anthropic interception CA.",
+              "Using Claude Desktop on Mac, he approved an AWS SSO login assuming it ran locally, passing his prod-scoped token through Anthropic's proxy.",
+              "Claude had pulled his AWS config from an August chat, promised the token stays in memory, then printed it in an error.",
+              "Lahmish notes you can't disable proxy decryption while egress is on, leaving disabled egress or local Claude Code as the safe exit.",
+            ],
+            href: "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+            linkPair: [
+              "https://x.com/lahmish/status/2138241985475477600",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/lahmish/status/2138190119723249793" },
+              { type: "tweet", href: "https://x.com/lahmish/status/2138332757843730583" },
+            ],
+            notes: "Tested via curl -sv inside Claude Chat's sandbox, github.com and AWS SSO both return issuer CN=CCR agent-proxy interception CA (production) 2026-08; O=Anthropic. Anthropic's Help Center disables network egress by default on Enterprise (package managers are on for Free–Team) and warns of prompt-injection leaks, without disclosing TLS interception.",
+          },
+          {
             title: "Mistral confirms intrusion in Vibe sandboxes created November 3–4",
             description: [
               "In a December 24 email reported by Cyberattaque.org, Mistral confirmed unauthorized access to Vibe Code and Vibe Work cloud sandboxes.",
