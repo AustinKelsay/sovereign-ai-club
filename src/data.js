@@ -247,13 +247,35 @@ export const meetups = [
               "Anthropic's Addy Osmani called it a disabled anti-reseller test that didn't read chats, highlighting the trust gap of remotely unlocked clients.",
             ],
             href: "https://github.com/LiteLoaderCC/claude-risk-control-report",
+            linkPair: [
+              "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+            ],
             embeds: [
               { type: "tweet", href: "https://x.com/AliasRobotics/status/2137499089965125979" },
               { type: "tweet", href: "https://x.com/addyosmani/status/2137276318526148657" },
               { type: "tweet", href: "https://x.com/LuminaBench/status/2137338478006243753" },
               { type: "tweet", href: "https://x.com/WildVariable01/status/2137028909870858703" },
             ],
-            notes: "LiteLoaderCC's 153-query/136-field run was an offline Windows harness (counting 5-second input events, not keystrokes), and Claude Code still sends telemetry when ANTHROPIC_BASE_URL is overridden. Alias Robotics matched all 255,597 bytes on macOS and audited 33 Claude Code sessions, noting an opaque analytics upload but no observed Mac Umber Finch upload.",
+            notes: "Anthropic's Help Center now confirms the Dec 15–27 test hit <10% of Free–Ultra desktop and mobile accounts (\"broader than required\"), shipped removal build 20.3155.2, and is deleting data. LiteLoaderCC ran its 153-query harness offline on Windows; Alias Robotics matched all 255,597 bytes on macOS with no observed Mac upload.",
+          },
+          {
+            title: "Claude Desktop sent private chat titles to third-party tracker Sift",
+            description: [
+              "Researcher David Bellamy audited macOS Claude Desktop cache files showing Anthropic cloaked third-party fraud tracker Sift behind s-cdn.anthropic.com.",
+              "Live DNS resolves s-cdn.anthropic.com to Sift's b-0.hexagon-cdn.com, whose beacons carried account UUIDs, ~75 fingerprint fields, chat URLs, and plaintext titles.",
+              "Enterprise users reported similar 79-field beacons, while Tony Davis sent legal notices after finding 49 Sift requests, including five post-deletion login beacons.",
+              "Anthropic lists Sift as an anti-fraud subprocessor, yet CNAME-cloaked tracking leaking personal health titles pushes users toward local clients.",
+            ],
+            href: "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            linkPair: [
+              "https://trust.anthropic.com/subprocessors",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/DavidRBellamy/status/2138458339247833340" },
+              { type: "tweet", href: "https://x.com/tony_davis_x/status/2138671954911527152" },
+              { type: "tweet", href: "https://x.com/vkpriyesh/status/2138512777958621219" },
+            ],
+            notes: "Bellamy's raw cache files show no message bodies were sent, only URLs, UUIDs, fingerprints, and page titles like a B12 health query. Anthropic's subprocessor page lists Sift for fraud detection on all products except Claude for Government; Davis kept his API Console keys when deleting his consumer account in September.",
           },
           {
             title: "Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA",

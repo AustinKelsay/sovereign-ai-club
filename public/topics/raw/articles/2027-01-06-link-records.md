@@ -1,7 +1,7 @@
 ---
 title: Sovereign AI Club - January 6, 2027 - Link Records
 created: 2026-12-24
-updated: 2026-12-30
+updated: 2026-12-31
 type: summary
 tags: [source-record]
 sources: []
@@ -9,7 +9,7 @@ sources: []
 
 # Sovereign AI Club - January 6, 2027 - Link Records
 
-Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–30, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
+Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accessed and verified December 24–31, 2026. X post text was read through FxTwitter and verified against the live dashboard and JSON metadata feeds (`data/meta.json` and `data/states-meta.json`); canonical URLs are preserved. Open-source risk ratings remain attributed to the Open Intelligence Foundation as non-legal editorial assessments. No full third-party text is archived.
 
 - Official public Signal group: https://signal.group/#CjQKIIM2H4OE6vOvrGqi5aMPOgQWPRU6boBJvVhJVhbb2N-pEhC1hNgAqbQ9Tc_7g5KeE3XR
 
@@ -72,10 +72,19 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 ### Anthropic disables hidden "Umber Finch" scanner in Claude Desktop
 
 - Repo: https://github.com/LiteLoaderCC/claude-risk-control-report (LiteLoaderCC technical teardown; accessed 2026-12-28; documents `umber-finch` encrypted Wasm module in Windows Claude Desktop 20.3155.1 executing 153 native queries for a 136-field report offline, plus Claude Code CLI telemetry to `api.anthropic.com` even when `ANTHROPIC_BASE_URL` is overridden)
+- Source: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude (Anthropic Claude Help Center; accessed 2026-12-31; confirms Dec 15–27 fraud-prevention test reached <10% of Free–Ultra desktop and mobile accounts, admits code was "broader than the test required", ships removal build `20.3155.2`, and pledges to delete collected data)
 - Post: https://x.com/AliasRobotics/status/2137499089965125979 (Alias Robotics; posted 2026-12-28; 4-post macOS forensic thread matching all 255,597 bytes of Umber Finch on macOS, reporting absolute project memory paths in 156/156 Claude Code system prompt templates across 33 sessions, and noting an opaque analytics upload while explicitly finding no evidence of a Mac Umber Finch upload during the observed window)
 - Post: https://x.com/addyosmani/status/2137276318526148657 (Addy Osmani, Anthropic; posted 2026-12-27; 1.95M views; confirms limited Claude Desktop test to detect account farms and resellers, states it did not read chats, and says Anthropic turned off the test)
 - Post: https://x.com/LuminaBench/status/2137338478006243753 (Lumina; posted 2026-12-28; 662K views; summarizes decrypted Umber Finch scanner fields with the LiteLoaderCC query table)
 - Post: https://x.com/WildVariable01/status/2137028909870858703 (WildVariable01; posted 2026-12-26; 11.6K likes; viral breakdown linking LiteLoaderCC's Windows 153-query / 136-field Umber Finch findings)
+
+### Claude Desktop sent private chat titles to third-party tracker Sift
+
+- Repo: https://github.com/DavidBellamy/claude-sift-beacon-evidence (David Bellamy; accessed 2026-12-31; raw SHA-256-verified macOS Claude Desktop Chromium Simple Cache files proving CNAME cloaking `s-cdn.anthropic.com` → `b-0.hexagon-cdn.com` with Sift Science DigiCert TLS cert chain, sending account UUIDs, chat URLs, ~75 fingerprint fields, and plaintext private chat titles without message bodies)
+- Source: https://trust.anthropic.com/subprocessors (Anthropic Trust Center; accessed 2026-12-31; publicly lists Sift for fraud and abuse detection across all products except Claude for Government)
+- Post: https://x.com/DavidRBellamy/status/2138458339247833340 (David Bellamy; posted 2026-12-31; 2.39M views, 23.6K likes; discloses macOS cache evidence showing Claude Desktop sent plaintext health-query chat titles, URLs, account IDs, and Mac fingerprints to Sift Science via `s-cdn.anthropic.com`)
+- Post: https://x.com/tony_davis_x/status/2138671954911527152 (Tony Davis; posted 2026-12-31; 13.2K views; shares formal legal disclosure/preservation notices to Anthropic and Sift after finding 49 Sift requests on his Mac—9 on Sept 9 with private chat titles/URLs prior to Sept 28 confirmed consumer-account deletion while preserving Console/API keys, plus 5 on Nov 4 and Dec 19 from login-page contexts with new browser/session IDs)
+- Post: https://x.com/vkpriyesh/status/2138512777958621219 (Priyesh; posted 2026-12-31; 104K views, 1.1K likes; reports 79-parameter Sift beacons including readable private chat titles on Claude Enterprise accounts too, with no evidence of message bodies)
 
 ### Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA
 

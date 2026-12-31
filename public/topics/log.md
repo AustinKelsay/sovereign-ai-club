@@ -2,6 +2,11 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-31] add | Add Claude Desktop Sift CNAME-cloaked tracking topic and Anthropic Umber Finch Help Center notice
+
+- Added **Claude Desktop sent private chat titles to third-party tracker Sift** (`DavidBellamy/claude-sift-beacon-evidence`, `trust.anthropic.com/subprocessors`, `@DavidRBellamy`, `@tony_davis_x`, `@vkpriyesh`) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Anthropic]], [[Privacy Tooling]], and [[Local AI]].
+- Linked Anthropic's official Help Center disclosure (`19289096-removing-a-fraud-prevention-test-from-claude`) on **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop**.
+
 ## [2026-12-30] add | Add Claude Chat cloud sandbox HTTPS interception CA topic to Jan 6 Security track
 
 - Added **Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA** (`support.claude.com` code-execution egress doc, `@lahmish` primary post, X Article "Claude Sent My Production Credential to Anthropic", and `curl -sv` proof screenshot) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Anthropic]], [[Agent Sandboxing]], [[Claude Code]], and [[Privacy Tooling]].
