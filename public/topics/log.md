@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2026-12-31] update | Join @bread_ Claude Code OAuth browser Sift findings and broaden Sift topic title
+
+- Joined `@bread_`'s December 31 report (`https://x.com/bread_/status/2138674869294477327`) showing CLI-only Claude Code users still hit `s-cdn.anthropic.com` Sift beacons in their browsers via `claude.ai` OAuth and Omarchy's auto-installed Claude extension, retitling the `Security` topic to **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and all reciprocal `Mentioned In` pages ([[Security]], [[Anthropic]], [[Claude Code]], [[Privacy Tooling]], and [[Local AI]]).
+
 ## [2026-12-31] add | Add OpenAI Codex Desktop raw Git diff opt-out bypass to Jan 6 Security track
 
 - Added **OpenAI admits Codex Desktop sent raw Git diffs despite opt-out** (`openai/codex#71902`, `NeHumorist/codex-local-audit`, `@thsottiaux` primary confirmation and deletion follow-up) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[OpenAI]], [[Codex]], [[Privacy Tooling]], and [[Coding Agents]].

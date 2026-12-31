@@ -78,12 +78,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/LuminaBench/status/2137338478006243753 (Lumina; posted 2026-12-28; 662K views; summarizes decrypted Umber Finch scanner fields with the LiteLoaderCC query table)
 - Post: https://x.com/WildVariable01/status/2137028909870858703 (WildVariable01; posted 2026-12-26; 11.6K likes; viral breakdown linking LiteLoaderCC's Windows 153-query / 136-field Umber Finch findings)
 
-### Claude Desktop sent private chat titles to third-party tracker Sift
+### Claude sent private chat titles to third-party tracker Sift
 
 - Repo: https://github.com/DavidBellamy/claude-sift-beacon-evidence (David Bellamy; accessed 2026-12-31; raw SHA-256-verified macOS Claude Desktop Chromium Simple Cache files proving CNAME cloaking `s-cdn.anthropic.com` → `b-0.hexagon-cdn.com` with Sift Science DigiCert TLS cert chain, sending account UUIDs, chat URLs, ~75 fingerprint fields, and plaintext private chat titles without message bodies)
 - Source: https://trust.anthropic.com/subprocessors (Anthropic Trust Center; accessed 2026-12-31; publicly lists Sift for fraud and abuse detection across all products except Claude for Government)
 - Post: https://x.com/DavidRBellamy/status/2138458339247833340 (David Bellamy; posted 2026-12-31; 2.39M views, 23.6K likes; discloses macOS cache evidence showing Claude Desktop sent plaintext health-query chat titles, URLs, account IDs, and Mac fingerprints to Sift Science via `s-cdn.anthropic.com`)
 - Post: https://x.com/tony_davis_x/status/2138671954911527152 (Tony Davis; posted 2026-12-31; 13.2K views; shares formal legal disclosure/preservation notices to Anthropic and Sift after finding 49 Sift requests on his Mac—9 on Sept 9 with private chat titles/URLs prior to Sept 28 confirmed consumer-account deletion while preserving Console/API keys, plus 5 on Nov 4 and Dec 19 from login-page contexts with new browser/session IDs)
+- Post: https://x.com/bread_/status/2138674869294477327 (BREAD; posted 2026-12-31; 7.1K views; shows CLI-only Claude Code users without Claude Desktop still trigger browser Sift beacons across macOS and Linux via `claude.ai` OAuth login and Omarchy's auto-installed Claude browser extension, recording 29 requests with 76–79 populated fingerprint fields)
 - Post: https://x.com/vkpriyesh/status/2138512777958621219 (Priyesh; posted 2026-12-31; 104K views, 1.1K likes; reports 79-parameter Sift beacons including readable private chat titles on Claude Enterprise accounts too, with no evidence of message bodies)
 
 ### OpenAI admits Codex Desktop sent raw Git diffs despite opt-out
