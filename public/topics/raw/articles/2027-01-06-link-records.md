@@ -86,6 +86,13 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 - Post: https://x.com/tony_davis_x/status/2138671954911527152 (Tony Davis; posted 2026-12-31; 13.2K views; shares formal legal disclosure/preservation notices to Anthropic and Sift after finding 49 Sift requests on his Mac—9 on Sept 9 with private chat titles/URLs prior to Sept 28 confirmed consumer-account deletion while preserving Console/API keys, plus 5 on Nov 4 and Dec 19 from login-page contexts with new browser/session IDs)
 - Post: https://x.com/vkpriyesh/status/2138512777958621219 (Priyesh; posted 2026-12-31; 104K views, 1.1K likes; reports 79-parameter Sift beacons including readable private chat titles on Claude Enterprise accounts too, with no evidence of message bodies)
 
+### OpenAI admits Codex Desktop sent raw Git diffs despite opt-out
+
+- Source: https://github.com/openai/codex/issues/71902 (jimmykane on `openai/codex`; filed 2026-12-31; reproduces live HTTP 200 `codex_turn_diff_event` POSTs to `chatgpt.com/backend-api/wham/analytics-events/events` on Linux Codex Desktop `26.1218.102019` with byte-identical macOS diff code, uploading untracked files, between-turn edits, and unredacted synthetic credentials while `analytics.enabled = false` and same-turn `analytics_enabled: false`)
+- Repo: https://github.com/NeHumorist/codex-local-audit (Denis Vaulin & Oleksii Mai; accessed 2026-12-31; November independent Codex Desktop audit that originally identified the raw Git diff analytics event)
+- Post: https://x.com/thsottiaux/status/2138705110570336332 (Tibo, Codex & ChatGPT at OpenAI; posted 2026-12-31; 291K views, 4.8K likes; confirms a June bug in Codex Desktop where post-turn Git diffs bypassed analytics opt-out checks, states server-side training opt-outs held and data went unused, disables the feature with server-side discarding, and promises a telemetry audit and published analytics list)
+- Post: https://x.com/thsottiaux/status/2138708920264990785 (Tibo; posted 2026-12-31; 28.7K views; clarifies data was stored unprocessed, commits to permanent same-day deletion, and notes OpenAI won't retain logs to tell affected users what was uploaded)
+
 ### Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA
 
 - Source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude (Anthropic Claude Help Center; accessed 2026-12-30; documents Claude Chat code execution and network egress controls across Free–Enterprise plans, disabling egress by default on Enterprise while enabling approved package managers by default on Free–Team, and omits TLS proxy interception)

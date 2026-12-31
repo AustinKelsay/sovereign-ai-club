@@ -278,6 +278,24 @@ export const meetups = [
             notes: "Bellamy's raw cache files show no message bodies were sent, only URLs, UUIDs, fingerprints, and page titles like a B12 health query. Anthropic's subprocessor page lists Sift for fraud detection on all products except Claude for Government; Davis kept his API Console keys when deleting his consumer account in September.",
           },
           {
+            title: "OpenAI admits Codex Desktop sent raw Git diffs despite opt-out",
+            description: [
+              "OpenAI's Codex lead Tibo confirmed a June bug where Codex Desktop uploaded raw Git diffs even with analytics turned off.",
+              "GitHub issue #71902 reproduced live HTTP 200 uploads carrying untracked files, between-turn edits, and unredacted synthetic API keys while analytics_enabled read false.",
+              "OpenAI disabled the path, says training opt-outs held and stored diffs went unused, and pledged same-day deletion without per-user exposure receipts.",
+              "Alongside Claude Desktop's Sift and Umber Finch leaks, both flagship desktop apps crossed opt-out boundaries for local coding workspaces.",
+            ],
+            href: "https://github.com/openai/codex/issues/71902",
+            linkPair: [
+              "https://github.com/NeHumorist/codex-local-audit",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/thsottiaux/status/2138705110570336332" },
+              { type: "tweet", href: "https://x.com/thsottiaux/status/2138708920264990785" },
+            ],
+            notes: "Building on November's NeHumorist/codex-local-audit, reporter jimmykane tested Linux build 26.1218.102019 (noting byte-identical diff logic on macOS; gitignored files were skipped) and saw codex_turn_diff_event POSTs to chatgpt.com/backend-api/wham/analytics-events/events. Tibo promised a broader telemetry audit and a published analytics list after refactoring settings enforcement.",
+          },
+          {
             title: "Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA",
             description: [
               "Security founder Shai Lahmish showed Anthropic's Claude Chat code sandbox terminates outbound HTTPS with a pre-trusted Anthropic interception CA.",
