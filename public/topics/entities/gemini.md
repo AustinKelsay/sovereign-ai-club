@@ -1,10 +1,10 @@
 ---
 title: Gemini
 created: 2026-07-08
-updated: 2026-12-22
+updated: 2026-12-28
 type: entity
 tags: [entity, model, big-tech-moves, multimodal]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Gemini
@@ -19,7 +19,7 @@ In December 2026, Google added Gemini 4 Live and Live Translate, Gemini 4 Neon t
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon**.
 - [[Sovereign AI Club - December 23, 2026]]: **Closed model releases**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, and **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **MisalignmentBench, Keeper.AI, and Anthropic's "overcaution" rebuttal**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Closed model releases** and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.

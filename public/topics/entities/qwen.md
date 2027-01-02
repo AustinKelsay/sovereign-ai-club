@@ -1,10 +1,10 @@
 ---
 title: Qwen
 created: 2026-05-05
-updated: 2026-12-22
+updated: 2026-12-28
 type: entity
 tags: [entity, model, models-research, open-source, open-models]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md, raw/articles/2026-09-09-link-records.md]
 ---
 
 # Qwen
@@ -17,7 +17,7 @@ In December 2026, Alibaba released Apache 2.0 `Qwen4-35B-A3B` with 1M context, w
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Viral "27 MB KV-cache" repo ships MIT NVMe L4 paging**.
 - [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Catalyzed Finetuning unlocks continual learning on reasoning models without a base checkpoint**.
 - [[Sovereign AI Club - December 9, 2026]]: **Ben Carman releases Spellbreaker and uncensors Qwen4-35B-A3B down to 0.6% refusals**, **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses**, **Open model releases**, **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, and **Malicious GGUFs on Hugging Face hide Windows stealers and agent-hijacking templates**.
 - [[Sovereign AI Club - November 25, 2026]]: **Ted replaces Claude with free cloud credits and local Qwen**, **Closed model releases**, and **Open model releases**.

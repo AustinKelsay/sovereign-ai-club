@@ -1,10 +1,10 @@
 ---
 title: Meta Muse
 created: 2026-07-08
-updated: 2026-12-23
+updated: 2026-12-28
 type: entity
 tags: [entity, model, models-research, coding-agents, licensing, image-video]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Meta Muse
@@ -23,6 +23,7 @@ On December 18, 2026, Meta Superintelligence Labs released Apache 2.0 `Muse-Glim
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB**.
 - [[Sovereign AI Club - December 23, 2026]]: **Open model releases**, **Aktor Lab finds 33 GiB of dead zeros in Mistral 5**, and **Hugging Face launches a Local LLM Leaderboard as FITQ2 teases new quants**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**.
 - [[Sovereign AI Club - November 25, 2026]]: **Vals launches a public ledger of models caught cheating**.

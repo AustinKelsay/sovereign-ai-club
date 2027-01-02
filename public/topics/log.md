@@ -2,6 +2,81 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2027-01-01] update | Add Arcee AI Neo-Flash-Base and Neo-Lite-Base to Jan 6 Open model releases
+
+- Added Arcee AI's permissive OpenMDW base models **Neo-Flash-Base** (426B looped ultra-sparse MoE, 13.19B activations/tok, 512K context) and **Neo-Lite-Base** (206B / 4.07B active, 65T tokens) (`arcee.ai` blog, Hugging Face repos, `@arcee_ai` announcement) to `Models & Research` → **Open model releases** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+
+## [2027-01-01] update | Add Anthropic's 30-month Sift admission and Sift data-request link to Jan 6 Security topic
+
+- Updated **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md` with Anthropic's January 1 Help Center admission (`19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` covering June 2024–December 2026 titles, Console URLs, and Sept 2025–July 2026 mobile location data), Sift's `https://sift.com/data-request/` portal, and `@danielspoynter`'s post (`2139091753680380265`).
+
+## [2026-12-31] update | Join @bread_ Claude Code OAuth browser Sift findings and broaden Sift topic title
+
+- Joined `@bread_`'s December 31 report (`https://x.com/bread_/status/2138674869294477327`) showing CLI-only Claude Code users still hit `s-cdn.anthropic.com` Sift beacons in their browsers via `claude.ai` OAuth and Omarchy's auto-installed Claude extension, retitling the `Security` topic to **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and all reciprocal `Mentioned In` pages ([[Security]], [[Anthropic]], [[Claude Code]], [[Privacy Tooling]], and [[Local AI]]).
+
+## [2026-12-31] add | Add OpenAI Codex Desktop raw Git diff opt-out bypass to Jan 6 Security track
+
+- Added **OpenAI admits Codex Desktop sent raw Git diffs despite opt-out** (`openai/codex#71902`, `NeHumorist/codex-local-audit`, `@thsottiaux` primary confirmation and deletion follow-up) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[OpenAI]], [[Codex]], [[Privacy Tooling]], and [[Coding Agents]].
+
+## [2026-12-31] add | Add Claude Desktop Sift CNAME-cloaked tracking topic and Anthropic Umber Finch Help Center notice
+
+- Added **Claude Desktop sent private chat titles to third-party tracker Sift** (`DavidBellamy/claude-sift-beacon-evidence`, `trust.anthropic.com/subprocessors`, `@DavidRBellamy`, `@tony_davis_x`, `@vkpriyesh`) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Anthropic]], [[Privacy Tooling]], and [[Local AI]].
+- Linked Anthropic's official Help Center disclosure (`19289096-removing-a-fraud-prevention-test-from-claude`) on **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop**.
+
+## [2026-12-30] add | Add Claude Chat cloud sandbox HTTPS interception CA topic to Jan 6 Security track
+
+- Added **Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA** (`support.claude.com` code-execution egress doc, `@lahmish` primary post, X Article "Claude Sent My Production Credential to Anthropic", and `curl -sv` proof screenshot) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Anthropic]], [[Agent Sandboxing]], [[Claude Code]], and [[Privacy Tooling]].
+
+## [2026-12-28] update | Join Alias Robotics macOS Umber Finch and Claude Code path findings onto Jan 6 Security topic
+
+- Joined `@AliasRobotics`'s December 28 macOS forensic thread (`https://x.com/AliasRobotics/status/2137499089965125979`) onto **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md`, recording the byte-identical 255,597-byte macOS match, 156/156 Claude Code memory-path templates across 33 sessions, opaque analytics upload, and absence of an observed Mac Umber Finch upload.
+
+## [2026-12-28] add | Add 9-link curation batch to January 6, 2027 board (vgpu, Pi Roam, GLM-5.4 abliterated, nanoattention, HKV-CUDA-L4, Debian anacron backdoor, DeepMind cryptanalysis, Opus 5.6 overrides)
+
+- Added **Vercel open-sources vgpu so agents can test 3D shaders headless** and **Earendil ships Pi Roam alpha for multiplayer self-hosted agent apps** to `Agent Infrastructure`; expanded **Open model releases** with AtomicChat's 185 GB abliterated GLM-5.4 GGUFs; added **nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB** and **Viral "27 MB KV-cache" repo ships MIT NVMe L4 paging** to `Models & Research`; added **Year-old root backdoor uncovered in Debian's anacron package** (`CVE-2026-159651`) to `Security`; and added **Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon** and **Opus 5.6 draws backlash over silent overrides and copyright blocks** to `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and all reciprocal wiki pages.
+
+## [2026-12-28] add | Open Jan 6 Local Builds & Projects with Austin builder's Peel Listen 1
+
+- Opened `Local Builds & Projects` on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with **Austin builder open-sources 46 MB speech model Peel Listen 1** (`BananaPeelLabs/peel-listen-1`, live HF Space demo, `peel.bot`, `@jacob_thebanana`) and updated reciprocal `Mentioned In` entries on [[Local Builds & Projects]], [[Voice & Speech AI]], [[Local AI]], [[Open Models]], and [[DGX Spark]].
+
+## [2026-12-28] add | Add Claude Desktop Umber Finch scanner to Jan 6 Security track and refine Mistral Vibe title
+
+- Added **Anthropic disables hidden "Umber Finch" scanner in Claude Desktop** (`LiteLoaderCC/claude-risk-control-report`, `@addyosmani`, `@LuminaBench`, `@WildVariable01`) under `Security` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, updating reciprocal `Mentioned In` entries on [[Security]], [[Privacy Tooling]], [[Anthropic]], and [[Claude Code]].
+- Addressed PR #74 review notes on the Mistral Vibe topic: retitled to **Mistral confirms intrusion in Vibe sandboxes created November 3–4** and qualified credential exposure as potential across the board, link records, `src/data.js`, and reciprocal wiki pages.
+
+## [2026-12-27] update | Add @marksoares trolley-problem meme to Anthropic regulation clash and refine Mistral/ESR accuracy notes
+
+- Joined Mark Soares's viral trolley-problem meme (`@marksoares/status/2136950243736326203`) onto **Anthropic staffer deletes "government to rule over you" reply** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Addressed PR #74 review notes: retitled Mistral's Security topic to **Mistral confirms Vibe cloud sandbox intrusion from November** (separating Nov 3–4 sandbox creation from unknown intrusion/detection dates across board, link records, `src/data.js`, and reciprocal wiki pages), scoped credential-rotation advice in [[Mistral]], and clarified in [[Eric S. Raymond]] that OSAI Defense predated his Dec 26 post.
+
+## [2026-12-27] add | Add Anthropic employee regulation clash with Ben Carman to January 6 Big Tech Moves
+
+- Added **Anthropic staffer deletes "government to rule over you" reply** (`@mgrczyk`, `@FracSlap`, `@benthecarman`) under `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`, and updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[AI Governance]], [[Open Models]], [[Anthropic]], [[Ben Carman]], and [[Nous Research]].
+
+## [2026-12-27] add | Add Mistral Vibe cloud sandbox intrusion to January 6 Security track
+
+- Opened `Security` on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with **Mistral discloses Vibe cloud sandbox intrusion seven weeks later** (`cyberattaque.org`, `@CyberattaqueOrg`) and updated reciprocal `Mentioned In` entries on [[Security]], [[Agent Security]], [[Agent Sandboxing]], [[AI SaaS Supply Chain]], [[Coding Agents]], and [[Mistral]].
+
+## [2026-12-27] add | Add Eric S. Raymond OSAI Defense & MIT-NC topic to January 6 board and create Eric S. Raymond entity page
+
+- Added **Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC** (`osaidefense.org`, `openwaldo.org`, `@esrtweet` 1/2 & 2/2 + MITNC 1.1 OSD post, `@sysxplore`) under `Big Tech Moves` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Created recurring entity page `public/topics/entities/eric-s-raymond.md` (bringing `index.md` from 274 to 275 pages), backfilled December 9 and December 23 mentions, updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[Anthropic]], [[AI Governance]], [[Open Models]], [[Open-Weight Licensing]], and [[Local AI]], and folded in PR #74 accuracy notes on `Inkling-2-Mini-Thinkingless` combined vs. LCB token drops and [[Blood]] creator/compiler-check scoping.
+
+## [2026-12-26] add | Open January 6, 2027 Open model releases with Inkling-2-Mini-Thinkingless and address PR review notes
+
+- Opened `Models & Research` -> **Open model releases** on `2027-01-06` (`public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`) with Ash Eriga's Apache 2.0 `Inkling-2-Mini-Thinkingless` (`Ash-Eriga/Inkling-2-Mini-Thinkingless`, `@Ash_Eriga`) and updated reciprocal `Mentioned In` entries on [[Models & Research]], [[Open Models]], [[Model Weight Editing]], [[Inkling]], and [[Thinking Machines]].
+- Addressed CodeRabbit review notes on `microGPT-Blood` (attributed training/decode timings to the author, clarified 20,000 steps on 32,000 names and `--lto full`) and [[Blood]] (identified Kit Langton as Blood's creator rather than Anomaly's leader).
+
+## [2026-12-24] add | Add microGPT-Blood topic to January 6, 2027 board and create Blood entity page
+
+- Added **microGPT-Blood hits 10M tok/s on one M5 Pro core** (`vixhal-baraiya/microgpt-blood`, `docs/PERFORMANCE.md`, `@TheVixhal`) under `Agent Infrastructure` across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+- Created recurring entity page `public/topics/entities/blood.md` (bringing `index.md` from 273 to 274 pages), linked [[Blood]] back into `public/topics/2026-12-23.md`, and updated reciprocal `Mentioned In` entries on [[Agent Infrastructure]], [[Inference Optimization]], [[Local Hardware]], and [[Andrej Karpathy]].
+
+## [2026-12-24] add | Start January 6, 2027 meetup board with OIF AI Legislation Tracker and Open Intelligence Foundation entity page
+
+- Created `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js` entry for `2027-01-06` with its first Topic under `Big Tech Moves`: **Open Intelligence Foundation launches a free AI legislation tracker** (`legislationtracker.ai`, `legislationtracker.ai/federal`, `@matthew_d_white`, `@open_intel_fdn`).
+- Created recurring entity page `public/topics/entities/open-intelligence-foundation.md` (bringing `index.md` from 270 to 273 pages including the new meetup and source record), backfilled December 23 mentions, and updated reciprocal `Mentioned In` entries on [[Big Tech Moves]], [[AI Governance]], [[Open Models]], and [[TRACE Act]].
+
 ## [2026-12-23] update | Enrich 19 December 23 topics with Grokbot Message 2 receipts, Maarten Grootendorst visual guide archive, and 48 CISA KEVs
 
 - Added **More Visual Guides by Maarten Grootendorst** (all 11 live-verified illustrated guides as a dedicated `article` link card in `src/data.js` and labeled source catalog in `2026-12-23.md`).

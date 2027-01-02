@@ -1,10 +1,10 @@
 ---
 title: DGX Spark
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-28
 type: entity
 tags: [entity, product, hardware, local-ai, compute-strategy, inference-optimization]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-22-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-07-22-link-records.md]
 ---
 
 # DGX Spark
@@ -15,7 +15,7 @@ Club milestones on DGX Spark include Austin's live PersonaPlex 7B full-duplex [[
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Austin builder open-sources 46 MB speech model Peel Listen 1**.
 - [[Sovereign AI Club - December 9, 2026]]: **llama.cpp, Magnitude, and MiniMax MFlashKV push LLM inference onto SSDs**.
 - [[Sovereign AI Club - November 11, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - September 30, 2026]]: **Ben Carman fits 309B MiMo-V2.6-Flash on one DGX Spark**.

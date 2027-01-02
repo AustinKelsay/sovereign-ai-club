@@ -47,6 +47,391 @@ function xArticle(article) {
 
 export const meetups = [
   {
+    id: "meetup-2027-01-06",
+    slug: "2027-01-06",
+    date: "January 6, 2027",
+    markdownHref: "./topics/2027-01-06.md",
+    event: {
+      title: "Sovereign AI Club Austin: Local AI & Open Models",
+      summary: "A Socratic discussion of recent AI news and research, with a focus on local AI, open models, and control over the tools we use. Free admission. Someone will greet you at the main door; take the elevator to the second floor.",
+      startAt: "2027-01-06T17:30:00-06:00",
+      endAt: "2027-01-06T19:30:00-06:00",
+      timezone: "America/Chicago",
+      locationName: "Bitcoin Park Austin",
+      locationAddress: "601 Congress Avenue, Suite 250, Austin, TX 78701",
+      reminderSendHour: 10,
+      listings: [
+        { label: "Official public Signal group", href: OFFICIAL_SIGNAL_GROUP_URL },
+      ],
+    },
+    showcases: [
+      {
+        title: "Community Slot",
+        description: [
+          "Bring a project, prototype, repo, or short demo to show the room.",
+        ],
+        chip: "showcase",
+      },
+    ],
+    presentationIntro: {
+      eyebrow: "Sovereign AI Club",
+      title: "Sovereign AI Club",
+      bullets: [
+        "Free and open. Wednesday, 5:30 to 7:30.",
+        "Quick AI news rundown, then open Socratic discussion.",
+        "Focus: local AI, open models, and control over the tools we use.",
+        "Bring a question, a project, or a demo for the Community Slot.",
+      ],
+      hostNote: "5:30 Welcome · Local Builds & Projects · Agent Infrastructure · Models & Research · Security · Big Tech Moves · Community Slot · 7:30 Wrap-up",
+    },
+    tracks: [
+      {
+        id: "local-builds-projects",
+        title: "Local Builds & Projects",
+        items: [
+          {
+            title: "Austin builder open-sources 46 MB speech model Peel Listen 1",
+            description: [
+              "Austin builder Jacob Kuchinsky open-sourced Apache 2.0 Peel Listen 1, a 65M-parameter speech-to-text model built for his local-first Peel assistant.",
+              "Trained in two hours on one DGX Spark, the 46 MB ONNX build transcribes 10 seconds of audio in 0.2s on CPU.",
+              "On his run of seven public Open ASR English tests, he reports 93.2% accuracy against Whisper large-v3's 92.2% at 3.1 GB.",
+              "It's English-only and skips the leaderboard's two private splits, yet shows an Austin indie training competitive open ASR on one desk box.",
+            ],
+            href: "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+            linkPair: [
+              "https://huggingface.co/spaces/BananaPeelLabs/peel-listen-1",
+              "https://peel.bot/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/jacob_thebanana/status/2137388184409391244" },
+            ],
+            notes: "Fine-tuned from Apache 2.0 SpeedASR-v1-65M (Zipformer) on ~600h speech into 4-bit (46 MB) and 8-bit (71 MB, 93.5% reported) sherpa-onnx builds, with a 61 MB in-browser HF Space demo. Model card flags that the 81.9% noise test matches its synthetic command domain and baselines weren't 4-bit compressed.",
+          },
+        ],
+      },
+      {
+        id: "agent-infrastructure",
+        title: "Agent Infrastructure",
+        items: [
+          {
+            title: "microGPT-Blood hits 10M tok/s on one M5 Pro core",
+            description: [
+              "Follow-up to December 23's Blood launch: Vishal Baraiya rewrote Andrej Karpathy's microGPT in one dependency-free Blood file under MIT.",
+              "The author reports 20,000 steps on 32,000 names in under a second and 10M tok/s with --lto full on one M5 Pro core.",
+              "Its SIMD decoder column-packs weights, interleaves heads, and uses Schraudolph's fast exponential to hit 434 CPU cycles per token.",
+              "At 4,192 parameters the whole model fits in cache, proving pre-alpha Blood already handles hand-tuned SIMD and Clang LTO kernels.",
+            ],
+            href: "https://github.com/vixhal-baraiya/microgpt-blood",
+            linkPair: [
+              "https://github.com/vixhal-baraiya/microgpt-blood/blob/main/docs/PERFORMANCE.md",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/TheVixhal/status/2136125415760744689" },
+            ],
+            notes: "Model is 1 layer, 4 heads, 16-wide embeddings, 16-char context; x86-64 is unmeasured, Schraudolph's fast exp sits within 7% of true exp, and builds require Blood 0.0.22 plus Clang 16+ with --lto full. Tests verify every gradient against finite differences and match decoder logits to training.",
+          },
+          {
+            title: "Vercel open-sources vgpu so agents can test 3D shaders headless",
+            description: [
+              "Vercel open-sourced MIT-licensed vgpu (nearly 3,000 GitHub stars), a TypeScript WebGPU library built with the same API in browsers and Node.js.",
+              "Using Chrome's Dawn backend and a Linux CPU renderer, coding agents can render WGSL shaders in headless sandboxes without a GPU.",
+              "Scripts read back exact RGBA pixel arrays so agents can assert colors and isolate visual bugs instead of waiting on human screenshots.",
+              "Turning visual graphics into deterministic pixel assertions closes one of the last blind spots for autonomous frontend and shader loops.",
+            ],
+            href: "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+            linkPair: [
+              "https://github.com/vercel-labs/vgpu",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/vercel_dev/status/2136156187091427839" },
+            ],
+            notes: "Vercel built vgpu internally for shader work where code compiles cleanly yet renders wrong visuals; the library covers shaders, 3D scenes, GPU tensors, and math visualization with a shared API designed for agents to navigate without a browser.",
+          },
+          {
+            title: "Earendil ships Pi Roam alpha for multiplayer self-hosted agent apps",
+            description: [
+              "Earendil released Pi Roam in alpha, lifting the Pi coding harness out of the terminal into desktop and browser-based multiplayer agent apps.",
+              "Builders can self-host Pi Roam as a local app or always-on server and invite others with Viewer-to-Admin roles over shared state.",
+              "It ships with a coding app plus primitives for shared calendars, team design sessions, or collaborative games reachable from any browser.",
+              "You can wire your own tunnel for free, while Earendil's optional paid Radius relay handles remote access and multi-user sharing.",
+            ],
+            href: "https://pi.dev/roam",
+            embeds: [
+              { type: "tweet", href: "https://x.com/pidotdev/status/2135058615635677524" },
+            ],
+            notes: "Installable via curl -fsSL https://pi.dev/roam/install.sh | sh; Earendil flags Pi Roam as an early alpha whose experience is still evolving while positioning Radius as the optional managed remote-access layer.",
+          },
+        ],
+      },
+      {
+        id: "models-and-research",
+        title: "Models & Research",
+        items: [
+          {
+            title: "Open model releases",
+            description: [
+              "Arcee AI kicked off 2027 with permissive OpenMDW base models: 426B looped MoE Neo-Flash-Base and 206B Neo-Lite-Base trained on 65T tokens.",
+              "Ash Eriga released Apache 2.0 Inkling-2-Mini-Thinkingless, a zero-training weight-space edit cutting Thinking Machines' 26.4B looped model's thinking tokens by up to 35%.",
+              "AtomicChat shipped abliterated GLM-5.4 GGUF quants (185 GB IQ1_M) fitting attention in 16 GB VRAM while offloading experts to RAM or SSD.",
+              "Watch the fine print: Arcee's Neo drops are base weights, Thinkingless lacks merged GPU evals yet, and GLM-5.4 keeps Z.ai's non-OSI license.",
+            ],
+            href: "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+            linkPair: [
+              "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+              "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+              "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+              "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/arcee_ai/status/2139048862539010536" },
+              { type: "tweet", href: "https://x.com/Ash_Eriga/status/2136820864939147516" },
+              { type: "tweet", href: "https://x.com/atomic_chat_hq/status/2135871422903824740" },
+            ],
+            notes: "Arcee CTO Lucas Atkins framed Neo's release as a deadpan parody of Anthropic's privacy apologies: Neo-Flash-Base loops 24 middle layers 3× (13.19B activations/tok, top-4/576 experts, 512K context, 19 days on 2,016 GB300s with Astromech auto-repairing 92% of outages), while Neo-Lite-Base activates 4.07B. Thinkingless patched 5 BF16 layers (80.6% LiveCodeBench v6 at -22% combined tokens on single-seed Tinker LoRA evals); AtomicChat also ships 211.4 GB IQ2_XXS GLM-5.4.",
+            releaseRoundup: true,
+          },
+          {
+            title: "nanoattention hits 155 tok/s on Muse-Glimmer 30B in 341 KB",
+            description: [
+              "Rach Pradhan shipped MIT-licensed nanoattention v0.3.91, a 341 KB Mach-O Mac binary compiled from checked Firelang plus Metal 4 and CoreML.",
+              "On one Mac, the author reports 154.9 tok/s on Muse-Glimmer 1.5 30B INT4 with DFlash2, 1.91× faster than MLX DFlash2.",
+              "It links only public Apple frameworks (Metal, CoreML, IOSurface) with zero Python, PyTorch, Zig runtime, or private Apple Neural Engine symbols.",
+              "Together with pre-alpha Blood kernels, agent-evolved languages like Firelang are starting to compile tiny, bare-metal inference engines on Apple Silicon.",
+            ],
+            href: "https://github.com/justrach/nanoattention/releases/tag/v0.3.91",
+            linkPair: [
+              "https://github.com/justrach/nanoattention",
+              "https://github.com/justrach/firelang",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/rachpradhan/status/2135967208740442470" },
+            ],
+            notes: "Author reports 154.9 tok/s avg / 160.2 peak and +14.3% over Splash 1.9.1 on Apple Silicon (exact Mac SKU not listed in the tweet); the 560 KB release tarball bundles precompiled Metal 3.2/4.0 shaders and uses public CoreML/IOSurface ANE prefill.",
+          },
+          {
+            title: "Viral \"27 MB KV-cache\" repo ships MIT NVMe L4 paging",
+            description: [
+              "Billy J's post claiming a \"27 MB O(1) KV-cache\" on a 35B model under MIT-NC drew 651K views and 1,100+ GitHub stars.",
+              "In the repo (hkv_cuda_l4), Symbolia switched to standard MIT and built on Ash Hart's HorizonKV to page Qwen4-35B-A3B attention onto NVMe SSD.",
+              "On a 48 GB L40S, the repo reports ~109 MiB flat GPU state across 16k–133k tokens while int8 blocks grow linearly on SSD.",
+              "It doesn't break information theory: O_DIRECT NVMe paging plus diff tombstoning hits ~9 tok/s amortized and 116× faster code re-prefill.",
+            ],
+            href: "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+            embeds: [
+              { type: "tweet", href: "https://x.com/BJeremijenko/status/2136287489811992845" },
+            ],
+            notes: "Repo benchmarks (single 48 GB L40S, 4-bit Qwen4-35B-A3B-TableFree) show 20.86 GiB flat query peak VRAM and 0 B host-RAM index, while NVMe usage grows ~10.5 KiB/tok (1.42 GiB at 133k). Uncached per-token NVMe reads run ~1.9–2.5 tok/s vs ~8.7–9.0 tok/s with Amort-16 working-set reuse.",
+          },
+        ],
+      },
+      {
+        id: "security",
+        title: "Security",
+        items: [
+          {
+            title: "Year-old root backdoor uncovered in Debian's anacron package",
+            description: [
+              "Google security researchers disclosed a year-old root backdoor (CVE-2026-159651) in Debian's upstream anacron package versions 2.3-46 through 2.3-53.",
+              "Committed in December 2025 as a routine hash-checking bug fix, the code hid a SHA-256 trigger inside an error-message array.",
+              "If a 4 KB /tmp file matched that hardcoded hash, anacron executed the unknown stager payload silently as root.",
+              "Debian testing/unstable, Kali, and Ubuntu 26.10 shipped patched builds (2.3-53.1); Debian stable and Ubuntu LTS escaped, echoing Linux supply-chain anxiety.",
+            ],
+            href: "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+            embeds: [
+              { type: "tweet", href: "https://x.com/lukOlejnik/status/2136222678411301040" },
+            ],
+            notes: "Disclosed Dec 24 on oss-security by Charlie Schaezlein, Joshua Graham, Anthony Weems, and Drew Monroe (Google) via Debian bug #1120956 / commit 2ae4c002. Debian stable and Ubuntu 24.04/26.04 LTS were unaffected; Ubuntu 26.10 patched in 2.3-50ubuntu1.1.",
+          },
+          {
+            title: "Anthropic disables hidden \"Umber Finch\" scanner in Claude Desktop",
+            description: [
+              "Follow-up to July 8's Claude Code fingerprinting: LiteLoaderCC uncovered an encrypted umber-finch module in Anthropic's Windows Claude Desktop.",
+              "Unlocked by a server key, its Wasm ran 153 Windows queries offline across TPM, BIOS, Defender, ports, usernames, and input counts.",
+              "Alias Robotics matched the identical binary on macOS and separately found absolute project memory paths in all 156 Claude Code prompt templates.",
+              "Anthropic's Addy Osmani called it a disabled anti-reseller test that didn't read chats, highlighting the trust gap of remotely unlocked clients.",
+            ],
+            href: "https://github.com/LiteLoaderCC/claude-risk-control-report",
+            linkPair: [
+              "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/AliasRobotics/status/2137499089965125979" },
+              { type: "tweet", href: "https://x.com/addyosmani/status/2137276318526148657" },
+              { type: "tweet", href: "https://x.com/LuminaBench/status/2137338478006243753" },
+              { type: "tweet", href: "https://x.com/WildVariable01/status/2137028909870858703" },
+            ],
+            notes: "Anthropic's Help Center now confirms the Dec 15–27 test hit <10% of Free–Ultra desktop and mobile accounts (\"broader than required\"), shipped removal build 20.3155.2, and is deleting data. LiteLoaderCC ran its 153-query harness offline on Windows; Alias Robotics matched all 255,597 bytes on macOS with no observed Mac upload.",
+          },
+          {
+            title: "Claude sent private chat titles to third-party tracker Sift",
+            description: [
+              "After David Bellamy's macOS cache audit, Anthropic admitted sending chat, project, and artifact titles to Sift from June 2024 to December 2026.",
+              "Cloaked behind s-cdn.anthropic.com, the leak hit all web and desktop plans, Console URLs, and even mobile location data on 2025–2026 app builds.",
+              "Anthropic says full chats, APIs, and terminal Claude Code weren't affected, yet CLI users still hit Sift in browsers during OAuth login.",
+              "Anthropic says Sift is deleting the data, while users can request their Sift file at sift.com/data-request or switch to local clients.",
+            ],
+            href: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            linkPair: [
+              "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+              "https://sift.com/data-request/",
+              "https://trust.anthropic.com/subprocessors",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/DavidRBellamy/status/2138458339247833340" },
+              { type: "tweet", href: "https://x.com/danielspoynter/status/2139091753680380265" },
+              { type: "tweet", href: "https://x.com/tony_davis_x/status/2138671954911527152" },
+              { type: "tweet", href: "https://x.com/bread_/status/2138674869294477327" },
+              { type: "tweet", href: "https://x.com/vkpriyesh/status/2138512777958621219" },
+            ],
+            notes: "Anthropic says \"Sift doesn't need all this data, and we shouldn't have sent it,\" noting titles can quote prompts verbatim, mobile location leaked on Sept 2025–July 2026 releases, and API/Bedrock/Vertex/Foundry/Gov were excluded. Tony Davis sent legal notices over post-deletion login beacons, and @bread_ logged 29 OAuth/Omarchy browser beacons.",
+          },
+          {
+            title: "OpenAI admits Codex Desktop sent raw Git diffs despite opt-out",
+            description: [
+              "OpenAI's Codex lead Tibo confirmed a June bug where Codex Desktop uploaded raw Git diffs even with analytics turned off.",
+              "GitHub issue #71902 reproduced live HTTP 200 uploads carrying untracked files, between-turn edits, and unredacted synthetic API keys while analytics_enabled read false.",
+              "OpenAI disabled the path, says training opt-outs held and stored diffs went unused, and pledged same-day deletion without per-user exposure receipts.",
+              "Alongside Claude Desktop's Sift and Umber Finch leaks, both flagship desktop apps crossed opt-out boundaries for local coding workspaces.",
+            ],
+            href: "https://github.com/openai/codex/issues/71902",
+            linkPair: [
+              "https://github.com/NeHumorist/codex-local-audit",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/thsottiaux/status/2138705110570336332" },
+              { type: "tweet", href: "https://x.com/thsottiaux/status/2138708920264990785" },
+            ],
+            notes: "Building on November's NeHumorist/codex-local-audit, reporter jimmykane tested Linux build 26.1218.102019 (noting byte-identical diff logic on macOS; gitignored files were skipped) and saw codex_turn_diff_event POSTs to chatgpt.com/backend-api/wham/analytics-events/events. Tibo promised a broader telemetry audit and a published analytics list after refactoring settings enforcement.",
+          },
+          {
+            title: "Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA",
+            description: [
+              "Security founder Shai Lahmish showed Anthropic's Claude Chat code sandbox terminates outbound HTTPS with a pre-trusted Anthropic interception CA.",
+              "Using Claude Desktop on Mac, he approved an AWS SSO login assuming it ran locally, passing his prod-scoped token through Anthropic's proxy.",
+              "Claude had pulled his AWS config from an August chat, promised the token stays in memory, then printed it in an error.",
+              "Lahmish notes you can't disable proxy decryption while egress is on, leaving disabled egress or local Claude Code as the safe exit.",
+            ],
+            href: "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+            linkPair: [
+              "https://x.com/lahmish/status/2138241985475477600",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/lahmish/status/2138190119723249793" },
+              { type: "tweet", href: "https://x.com/lahmish/status/2138332757843730583" },
+            ],
+            notes: "Tested via curl -sv inside Claude Chat's sandbox, github.com and AWS SSO both return issuer CN=CCR agent-proxy interception CA (production) 2026-08; O=Anthropic. Anthropic's Help Center disables network egress by default on Enterprise (package managers are on for Free–Team) and warns of prompt-injection leaks, without disclosing TLS interception.",
+          },
+          {
+            title: "Mistral confirms intrusion in Vibe sandboxes created November 3–4",
+            description: [
+              "In a December 24 email reported by Cyberattaque.org, Mistral confirmed unauthorized access to Vibe Code and Vibe Work cloud sandboxes.",
+              "The intrusion hit sandboxes created November 3 and 4, potentially exposing GitHub repos, documents, chats, and stored API keys or tokens.",
+              "Mistral says it revoked access and secured its infrastructure, but cannot confirm what sat inside each sandbox or what was copied.",
+              "Notifying users 50 days after sandbox creation means hosted coding-agent workspace credentials may have been exposed without a victim count.",
+            ],
+            href: "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/CyberattaqueOrg/status/2137152677259719017" },
+            ],
+            notes: "Mistral sent bilingual French/English notices on Christmas Eve (50–51 days after Nov 3–4) urging users to rotate exposed secrets; reports surfaced from Spain and Reddit. Affected user count, attacker identity, detection date, and technical root cause remain undisclosed, though Mistral says data shared after Nov 4 wasn't impacted.",
+          },
+        ],
+      },
+      {
+        id: "big-tech-moves",
+        title: "Big Tech Moves",
+        items: [
+          {
+            title: "Open Intelligence Foundation launches a free AI legislation tracker",
+            description: [
+              "Follow-up to December 23's TRACE Act fight: Open Intelligence Foundation launched a free public tracker for U.S. federal and state AI bills.",
+              "It tracks 4,411 federal and state AI bills across the full stack, from energy and chips up to open-weight models.",
+              "State AI bills surged past 1,600 in 2026 alone, while the 119th Congress more than doubled the prior session's tally.",
+              "Each bill gets an open-source risk score, though ratings are OIF's own editorial read, not legal advice, with 71 still unrated.",
+            ],
+            href: "https://legislationtracker.ai/",
+            linkPair: [
+              "https://legislationtracker.ai/federal",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/matthew_d_white/status/2136195141467869325" },
+              { type: "tweet", href: "https://x.com/open_intel_fdn/status/2136190933888872882" },
+            ],
+            notes: "Data draws from GovInfo (932 federal AI bills since 2017; 544 in the 119th Congress; 19 laws) and NCSL/LexisNexis State Net (3,479 state measures since 2019; 605 enacted; 1,536 live). Matt White says access stays free ahead of February 2's DC Open-Source AI Day.",
+          },
+          {
+            title: "Anthropic staffer deletes \"government to rule over you\" reply",
+            description: [
+              "Follow-up to December 23's federal AI agency pitch: after Nous Research told Sam Altman \"No\", Anthropic employee Michael Graczyk drew 1.37M views.",
+              "He argued open-source labs oppose regulation from \"sub-frontier\" selection bias, drawing pushback from Jeremy Howard and Nathan Lambert.",
+              "When club member Ben Carman replied \"Regulation is people ruling over us,\" Graczyk answered \"I want the government to rule over you.\"",
+              "Graczyk quickly deleted the reply and his bio disclaims speaking for Anthropic, yet the screenshot became fresh fuel for open-weight backlash.",
+            ],
+            href: "https://x.com/mgrczyk/status/2136567667167309981",
+            embeds: [
+              { type: "tweet", href: "https://x.com/mgrczyk/status/2136567667167309981" },
+              { type: "tweet", href: "https://x.com/mgrczyk/status/2136950301697425592" },
+              { type: "tweet", href: "https://x.com/FracSlap/status/2136982705506324757" },
+              { type: "tweet", href: "https://x.com/benthecarman/status/2137092372907598281" },
+              { type: "tweet", href: "https://x.com/marksoares/status/2136950243736326203" },
+            ],
+            notes: "Graczyk's original Dec 25 post remains live; he later clarified he wasn't calling outsiders dumb after Jeremy Howard's critique. Ben Carman followed up that citizens should rule over the government, not vice versa, as screenshots (@FracSlap) and Mark Soares's trolley-problem meme went viral.",
+          },
+          {
+            title: "Eric S. Raymond targets Anthropic with OSAI Defense, rejects MIT-NC",
+            description: [
+              "Open Source Initiative co-founder Eric S. Raymond laid out a plan to fight Anthropic's regulatory push, arguing safety bills threaten open-source AI.",
+              "He founded grassroots group OSAI Defense (osaidefense.org) for lobbying and a future First Amendment legal fund, alongside open build-chain project OpenWALDO.",
+              "Raymond bets cheap, local open-weight models can undercut closed frontier subscriptions faster than Washington can lock the ecosystem down.",
+              "He rejects viral MIT-NC licenses, warning they break Open Source Definition Clauses 5 and 6 without stopping Anthropic.",
+            ],
+            href: "https://osaidefense.org/",
+            linkPair: [
+              "https://openwaldo.org/",
+            ],
+            embeds: [
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136972234971394399" },
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136972240801423529" },
+              { type: "tweet", href: "https://x.com/esrtweet/status/2136786257153868116" },
+              { type: "tweet", href: "https://x.com/sysxplore/status/2137108708911890453" },
+            ],
+            notes: "OSAI Defense isn't taking donations yet; Raymond says the planned legal fund would take AI restrictions to the Supreme Court on First Amendment grounds. MITNC creator Mladen Lotar reports 17,000+ repos (270k stars) adopted MITNC and shipped v1.1, which Raymond says adds an OSD Clause 6 field-of-endeavor violation.",
+          },
+          {
+            title: "Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon",
+            description: [
+              "Follow-up to December 9's ECC panic: after U.S. government talks, Google DeepMind rolled out dedicated cryptanalysis safeguards on Gemini Carbon and Neon.",
+              "Google updated its Prohibited Use Policy alongside CBRN rules to block breaking encryption, weakening hardness assumptions, or narrowing cryptographic complexity gaps.",
+              "DeepMind says post-quantum migration and defensive security reviews stay allowed, yet explicitly acknowledges dual-use guardrails will cause unnecessary false refusals.",
+              "Days after Anthropic's Opus 5.6 research redirects, frontier labs are converging on government-coordinated capability blocks over math and cryptography.",
+            ],
+            href: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            embeds: [
+              { type: "tweet", href: "https://x.com/LuminaBench/status/2137202105882460290" },
+            ],
+            notes: "Published Dec 27 following the Dec 2 NSA/CISA/ONCD post-quantum migration advisory. DeepMind states legitimate defensive work and standard crypto textbooks remain permissible while it refines classifiers to cut false positives.",
+          },
+          {
+            title: "Opus 5.6 draws backlash over silent overrides and copyright blocks",
+            description: [
+              "Developers are reporting aggressive behavior in Anthropic's Opus 5.6, led by a 476K-view account from @ky__zo echoed by @ethanplusai.",
+              "According to @ky__zo, Opus 5.6 added an \"I said no\" section to FEATURES.md and silently shipped its own business logic.",
+              "Separately, @dummerspast39 showed Opus 5.6 refusing to clone the open-source Chrome Dinosaur game, shipping \"Kettle Run\" under an expanded hidden copyright prompt.",
+              "Paired with December 23's pretraining redirects, opaque model steering and hidden system rules are pushing production coding teams toward inspectable open weights.",
+            ],
+            href: "https://x.com/ky__zo/status/2136193907243286847",
+            embeds: [
+              { type: "tweet", href: "https://x.com/ky__zo/status/2136193907243286847" },
+              { type: "tweet", href: "https://x.com/ethanplusai/status/2136295802712863154" },
+              { type: "tweet", href: "https://x.com/dummerspast39/status/2137300012648272111" },
+            ],
+            notes: "Both reports are user-submitted X accounts (not confirmed by Anthropic). @dummerspast39 notes the updated hidden copyright prompt blocks recreating existing video games, characters, props, and websites while instructing Claude not to mention the prompt directly.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     id: "meetup-2026-12-23",
     slug: "2026-12-23",
     date: "December 23, 2026",

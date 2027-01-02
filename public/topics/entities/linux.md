@@ -1,10 +1,10 @@
 ---
 title: Linux
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-28
 type: entity
 tags: [entity, product, open-source, security, sandboxing, local-ai]
-sources: [raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-06-24-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-06-24-link-records.md]
 ---
 
 # Linux
@@ -15,6 +15,7 @@ Across 2026 club discussions, Linux appeared in kernel-level [[Vulnerability Pat
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Year-old root backdoor uncovered in Debian's anacron package**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**.
 - [[Sovereign AI Club - November 25, 2026]]: **OpenAI and Cisco launch Shirudo for agent-written Linux shields** and **Vercel Labs' screen-relay streams desktops to agents at 120 fps**.
 - [[Sovereign AI Club - November 11, 2026]]: **Linux kernel TCP bug CVE-2026-98432 is rated 9.8** and **Patch list: the CVEs attackers used in the last three weeks**.

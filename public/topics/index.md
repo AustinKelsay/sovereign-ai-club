@@ -1,10 +1,11 @@
 # Wiki Index
 
 > Content catalog for the Sovereign AI Club Markdown Archive and LLM Wiki.
-> Last updated: 2026-12-23 | Total pages: 270
+> Last updated: 2026-12-28 | Total pages: 275
 
 ## Meetups
 
+- [[Sovereign AI Club - January 6, 2027]]
 - [[Sovereign AI Club - December 23, 2026]]
 - [[Sovereign AI Club - December 9, 2026]]
 - [[Sovereign AI Club - November 25, 2026]]
@@ -48,6 +49,7 @@
 - [[Berd]]
 - [[Bitcoin]]
 - [[Block]]
+- [[Blood]]
 - [[Brain2Qwerty]]
 - [[Broadcom]]
 - [[BTL-3]]
@@ -79,6 +81,7 @@
 - [[DiffusionGemma]]
 - [[Dots]]
 - [[DwarfStar]]
+- [[Eric S. Raymond]]
 - [[Etched]]
 - [[Ethereum]]
 - [[Fermion Research]]
@@ -158,6 +161,7 @@
 - [[OpenAI Presence]]
 - [[OpenClaw]]
 - [[OpenCode]]
+- [[Open Intelligence Foundation]]
 - [[OpenRouter]]
 - [[OpenRouter Fusion]]
 - [[OpenTunnel]]
@@ -264,6 +268,7 @@
 
 ## Source Records
 
+- [January 6, 2027 source records](./raw/articles/2027-01-06-link-records.md)
 - [December 23, 2026 source records](./raw/articles/2026-12-23-link-records.md)
 - [December 9, 2026 source records](./raw/articles/2026-12-09-link-records.md)
 - [November 25, 2026 source records](./raw/articles/2026-11-25-link-records.md)

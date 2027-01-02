@@ -1,21 +1,21 @@
 ---
 title: Codex
 created: 2026-07-08
-updated: 2026-12-23
+updated: 2026-12-31
 type: entity
 tags: [entity, product, coding-agents, agent-infrastructure, local-builds, security, mcp]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-04-01-link-records.md, raw/articles/2026-03-18-link-records.md]
 ---
 
 # Codex
 
 Codex is OpenAI's coding-agent product. In August 2026 OpenAI started pitching the App, CLI, and IDE as front doors on one open-source harness (`codex exec`, SDK, and app-server) that a host product can embed with its own tools and approvals. Session logs that include encrypted thinking blocks were also a public leak surface that month.
 
-At September 29 DevDay, OpenAI introduced reusable Codex Cloud environments for tasks that continue while a user's local computer is asleep, alongside a refreshed CLI for voice and parallel agent work. In November 2026, the University of California signed a $1.2M/year deal for systemwide ChatGPT Edu and Codex access over faculty objections, OpenAI and [[Cisco]] demonstrated Codex writing live signed eBPF Java4Shell shields via Shirudo, T3 Code stripped telemetry reads of `~/.codex/auth.json` after backlash, and Zach Miller's 25-tool privacy audit rated OpenAI Codex CLI `D` for default-on app-server analytics.
+At September 29 DevDay, OpenAI introduced reusable Codex Cloud environments for tasks that continue while a user's local computer is asleep, alongside a refreshed CLI for voice and parallel agent work. In November 2026, the University of California signed a $1.2M/year deal for systemwide ChatGPT Edu and Codex access over faculty objections, OpenAI and [[Cisco]] demonstrated Codex writing live signed eBPF Java4Shell shields via Shirudo, T3 Code stripped telemetry reads of `~/.codex/auth.json` after backlash, and Zach Miller's 25-tool privacy audit rated OpenAI Codex CLI `D` for default-on app-server analytics. On December 31, Codex lead Tibo confirmed (`openai/codex#71902`) a June bug where Codex Desktop sent raw Git diffs—including untracked files and unredacted synthetic credentials in testing—even with `analytics.enabled = false`, disabling the path and committing to same-day deletion of the stored events.
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **OpenAI admits Codex Desktop sent raw Git diffs despite opt-out**.
 - [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Block's thou benchmark finds every bare harness forgets user boundaries**, **NVIDIA's nano-code2video turns coding agents into 3D video studios**, **OpenAI's Skydive streams your desktop as cloud agents go proactive**, **10,000 malicious agent skills hijack Vercel's skills.sh leaderboard**, **OpenHack open-sources its local pentest harness under AGPL-3.0**, and **Patch list: 48 CISA KEVs hit ServiceNow AI, Vite, Node.js, and Movable Type**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hugging Face RL-tunes Inkling 2 Mini and Qwen4 across six coding harnesses** and **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **UC pays OpenAI $1.2M a year over faculty objections**, **OpenAI and Cisco launch Shirudo for agent-written Linux shields**, and **T3 Code's telemetry backlash sparks a 25-tool privacy audit**.

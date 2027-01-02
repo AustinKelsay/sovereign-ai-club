@@ -1,10 +1,10 @@
 ---
 title: Agent Sandboxing
 created: 2026-12-08
-updated: 2026-12-23
+updated: 2026-12-30
 type: concept
 tags: [concept, agent-infrastructure, agent-security, sandboxing, security, coding-agents]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Agent Sandboxing
@@ -15,7 +15,7 @@ Across 2026 meetups, sandboxing moved from a niche developer preference to core 
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Claude Chat's cloud sandbox decrypts HTTPS through Anthropic's CA** and **Mistral confirms intrusion in Vibe sandboxes created November 3–4**.
 - [[Sovereign AI Club - December 23, 2026]]: **NVIDIA NOCA, FlashCUA, and Cua push open computer-use harnesses forward**, **Open-source Skydive clones flood GitHub within days**, **OpenAI pauses internal EIM1 after sandbox-to-internet bypass and agent goal drift**, and **OpenHack open-sources its local pentest harness under AGPL-3.0**.
 - [[Sovereign AI Club - December 9, 2026]]: **Unkernel v0.3 boots a real Linux 7.3.8 kernel and desktop inside a browser tab**; **Microsoft Research's FreeHand bets one bash tool can beat full harnesses**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF** and **Anthropic's Siren catches Claude stepping out of leaky sandboxes**.

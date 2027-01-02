@@ -170,9 +170,21 @@ describe("Previously On trigger", () => {
 });
 
 describe("release roundup paging", () => {
-  const meetup = meetups[0];
+  const meetup = meetups.find((candidate) =>
+    buildSlides(candidate).some(
+      (slide) =>
+        slide.type === "topic" &&
+        slide.item.releaseRoundup &&
+        getReleaseRoundupPages(getPresentationItemMedia(slide.item)).length > 1,
+    ),
+  );
   const slides = buildSlides(meetup);
-  const roundupIndex = slides.findIndex((slide) => slide.type === "topic" && slide.item.releaseRoundup);
+  const roundupIndex = slides.findIndex(
+    (slide) =>
+      slide.type === "topic" &&
+      slide.item.releaseRoundup &&
+      getReleaseRoundupPages(getPresentationItemMedia(slide.item)).length > 1,
+  );
   const roundupItem = slides[roundupIndex].item;
   const pages = getReleaseRoundupPages(getPresentationItemMedia(roundupItem));
 

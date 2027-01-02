@@ -1,10 +1,10 @@
 ---
 title: Google
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-28
 type: entity
 tags: [entity, company, model, big-tech-moves, ai-governance]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-25-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-09-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md, raw/articles/2026-06-10-link-records.md, raw/articles/2026-05-27-link-records.md, raw/articles/2026-05-13-link-records.md, raw/articles/2026-04-15-link-records.md, raw/articles/2026-04-01-link-records.md]
 ---
 
 # Google
@@ -17,7 +17,7 @@ December 2026 coverage spans [[Gemini|Gemini 4 Live / Live Translate]], GA Nano 
 
 ## Mentioned In
 
-
+- [[Sovereign AI Club - January 6, 2027]]: **Google DeepMind adds cryptanalysis blocks to Gemini Carbon and Neon**.
 - [[Sovereign AI Club - December 23, 2026]]: **Agents start building RL environments and fine-tuning specialist models**, **Closed model releases**, **Open model releases**, **OpenAI's GPT-6 Cyber adapts live NGINX exploits under load**, **Four state AGs sue to block frontier training and name open labs**, **Anthropic blocks Opus from pretraining research as critics audit Rattle**, and **Weight-space programming scales to 100M Loch Ericht as audits and tools catch up**.
 - [[Sovereign AI Club - December 9, 2026]]: **Closed model releases**, **Open model releases**, **Google Cloud sells GLM 5.2 distillation—and Clem Delangue cheers it on**, **UIUC breaks six TEE attestation stacks—then ships formally verified ZDR**, and **Unproven AI crypto warnings trigger P-256 cutoffs and Claude bans**; **HashiCorp suspends HCP Terraform after CI breach—disputes key leak**.
 - [[Sovereign AI Club - November 25, 2026]]: **Google and NVIDIA hand open agent sandboxes to CNCF**, **Closed model releases**, **FBI warns on ARTEX while defenders build AI decoy mazes**, **Google open-sources gBench to test local open models**, and **Google's Cogentic drops factoring papers amid Aaronson's crypto rumors**.

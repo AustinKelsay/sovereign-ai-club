@@ -1,10 +1,10 @@
 ---
 title: Nous Research
 created: 2026-06-16
-updated: 2026-12-23
+updated: 2026-12-27
 type: entity
 tags: [entity, company, agent-infrastructure, open-source, open-models]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-11-11-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-06-24-link-records.md]
 ---
 
 # Nous Research
@@ -13,6 +13,7 @@ Nous Research is an open AI research collective known for the Hermes model famil
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Anthropic staffer deletes "government to rule over you" reply**.
 - [[Sovereign AI Club - December 23, 2026]]: **Nous Research ships Hermes v1.1.0, Hermes Mobile, and Proof Finder**.
 - [[Sovereign AI Club - December 9, 2026]]: **Hermes Agent 1.0.0 turns local bots into always-on daemons**.
 - [[Sovereign AI Club - November 11, 2026]]: **Nous's Arete-27B strips CCP talking points from Qwen3.8-27B**.

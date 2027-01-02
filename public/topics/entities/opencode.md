@@ -30,3 +30,4 @@ OpenCode is the coding-agent harness from the Anomaly team. On October 17, 2026 
 - [[Privacy Tooling]]
 - [[Unkernel]]
 - [[Hugging Face]]
+- [[Blood]]

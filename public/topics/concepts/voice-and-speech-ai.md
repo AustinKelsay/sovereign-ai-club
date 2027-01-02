@@ -1,10 +1,10 @@
 ---
 title: Voice & Speech AI
 created: 2026-12-08
-updated: 2026-12-23
+updated: 2026-12-28
 type: concept
 tags: [concept, models-research, voice-speech, multimodal, local-ai, open-models]
-sources: [raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
+sources: [raw/articles/2027-01-06-link-records.md, raw/articles/2026-12-23-link-records.md, raw/articles/2026-12-09-link-records.md, raw/articles/2026-10-21-link-records.md, raw/articles/2026-09-30-link-records.md, raw/articles/2026-08-26-link-records.md, raw/articles/2026-08-05-link-records.md, raw/articles/2026-07-22-link-records.md, raw/articles/2026-07-08-link-records.md, raw/articles/2026-04-15-link-records.md]
 ---
 
 # Voice & Speech AI
@@ -15,6 +15,7 @@ Club coverage tracked rapid open-weight and commercial advances across 2026: [[V
 
 ## Mentioned In
 
+- [[Sovereign AI Club - January 6, 2027]]: **Austin builder open-sources 46 MB speech model Peel Listen 1**.
 - [[Sovereign AI Club - December 23, 2026]]: **Open-source Skydive clones flood GitHub within days** and **Closed model releases**.
 - [[Sovereign AI Club - December 9, 2026]]: **Open model releases**.
 - [[Sovereign AI Club - October 21, 2026]]: **Open model releases**.
