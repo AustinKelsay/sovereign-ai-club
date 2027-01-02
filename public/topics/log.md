@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2027-01-01] update | Add Anthropic's 30-month Sift admission and Sift data-request link to Jan 6 Security topic
+
+- Updated **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md` with Anthropic's January 1 Help Center admission (`19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` covering June 2024–December 2026 titles, Console URLs, and Sept 2025–July 2026 mobile location data), Sift's `https://sift.com/data-request/` portal, and `@danielspoynter`'s post (`2139091753680380265`).
+
 ## [2026-12-31] update | Join @bread_ Claude Code OAuth browser Sift findings and broaden Sift topic title
 
 - Joined `@bread_`'s December 31 report (`https://x.com/bread_/status/2138674869294477327`) showing CLI-only Claude Code users still hit `s-cdn.anthropic.com` Sift beacons in their browsers via `claude.ai` OAuth and Omarchy's auto-installed Claude extension, retitling the `Security` topic to **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and all reciprocal `Mentioned In` pages ([[Security]], [[Anthropic]], [[Claude Code]], [[Privacy Tooling]], and [[Local AI]]).

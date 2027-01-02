@@ -261,22 +261,25 @@ export const meetups = [
           {
             title: "Claude sent private chat titles to third-party tracker Sift",
             description: [
-              "Researcher David Bellamy audited macOS Claude Desktop caches showing Anthropic cloaked third-party tracker Sift behind s-cdn.anthropic.com (b-0.hexagon-cdn.com).",
-              "Sift's beacons carried account UUIDs, ~75 fingerprint fields, chat URLs, and plaintext private titles across personal and enterprise accounts.",
-              "CLI-only Claude Code users hit Sift in browsers during OAuth, while Tony Davis sent legal notices over post-deletion login beacons.",
-              "Anthropic lists Sift as an anti-fraud subprocessor, yet CNAME-cloaked tracking leaking personal health titles pushes users toward local clients.",
+              "After David Bellamy's macOS cache audit, Anthropic admitted sending chat, project, and artifact titles to Sift from June 2024 to December 2026.",
+              "Cloaked behind s-cdn.anthropic.com, the leak hit all web and desktop plans, Console URLs, and even mobile location data on 2025–2026 app builds.",
+              "Anthropic says full chats, APIs, and terminal Claude Code weren't affected, yet CLI users still hit Sift in browsers during OAuth login.",
+              "Anthropic says Sift is deleting the data, while users can request their Sift file at sift.com/data-request or switch to local clients.",
             ],
-            href: "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            href: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
             linkPair: [
+              "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+              "https://sift.com/data-request/",
               "https://trust.anthropic.com/subprocessors",
             ],
             embeds: [
               { type: "tweet", href: "https://x.com/DavidRBellamy/status/2138458339247833340" },
+              { type: "tweet", href: "https://x.com/danielspoynter/status/2139091753680380265" },
               { type: "tweet", href: "https://x.com/tony_davis_x/status/2138671954911527152" },
               { type: "tweet", href: "https://x.com/bread_/status/2138674869294477327" },
               { type: "tweet", href: "https://x.com/vkpriyesh/status/2138512777958621219" },
             ],
-            notes: "Bellamy's raw cache files show no message bodies were sent, only URLs, UUIDs, fingerprints, and page titles like a B12 health query. Because Sift lives on claude.ai, @bread_ saw 29 browser beacons across Mac/Linux via Claude Code OAuth and Omarchy's auto-installed extension; Anthropic lists Sift for all non-Government products.",
+            notes: "Anthropic says \"Sift doesn't need all this data, and we shouldn't have sent it,\" noting titles can quote prompts verbatim, mobile location leaked on Sept 2025–July 2026 releases, and API/Bedrock/Vertex/Foundry/Gov were excluded. Tony Davis sent legal notices over post-deletion login beacons, and @bread_ logged 29 OAuth/Omarchy browser beacons.",
           },
           {
             title: "OpenAI admits Codex Desktop sent raw Git diffs despite opt-out",
