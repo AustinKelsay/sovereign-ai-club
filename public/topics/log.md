@@ -2,6 +2,10 @@
 
 > Chronological record of Sovereign AI Club wiki actions.
 
+## [2027-01-01] update | Add Arcee AI Neo-Flash-Base and Neo-Lite-Base to Jan 6 Open model releases
+
+- Added Arcee AI's permissive OpenMDW base models **Neo-Flash-Base** (426B looped ultra-sparse MoE, 13.19B activations/tok, 512K context) and **Neo-Lite-Base** (206B / 4.07B active, 65T tokens) (`arcee.ai` blog, Hugging Face repos, `@arcee_ai` announcement) to `Models & Research` → **Open model releases** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, and `src/data.js`.
+
 ## [2027-01-01] update | Add Anthropic's 30-month Sift admission and Sift data-request link to Jan 6 Security topic
 
 - Updated **Claude sent private chat titles to third-party tracker Sift** across `public/topics/2027-01-06.md`, `public/topics/raw/articles/2027-01-06-link-records.md`, `src/data.js`, and `public/topics/entities/anthropic.md` with Anthropic's January 1 Help Center admission (`19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` covering June 2024–December 2026 titles, Console URLs, and Sept 2025–July 2026 mobile location data), Sift's `https://sift.com/data-request/` portal, and `@danielspoynter`'s post (`2139091753680380265`).

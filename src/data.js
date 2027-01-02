@@ -170,20 +170,24 @@ export const meetups = [
           {
             title: "Open model releases",
             description: [
-              "Ash Eriga released Apache 2.0 Inkling-2-Mini-Thinkingless, a zero-training weight-space edit of Thinking Machines' 26.4B looped open-weight model.",
-              "On single-seed Tinker LoRA evals, high-effort GPQA uses 35% fewer tokens and xhigh hits 80.6% LiveCodeBench v6 with 22% fewer combined tokens.",
-              "AtomicChat shipped abliterated GLM-5.4 GGUF quants (185 GB IQ1_M) putting attention in 16 GB VRAM while offloading experts to RAM or SSD.",
-              "Watch the fine print: Thinkingless's merged checkpoint isn't GPU-benchmarked yet with GGUFs pending, while GLM-5.4 keeps Z.ai's custom non-OSI license.",
+              "Arcee AI kicked off 2027 with permissive OpenMDW base models: 426B looped MoE Neo-Flash-Base and 206B Neo-Lite-Base trained on 65T tokens.",
+              "Ash Eriga released Apache 2.0 Inkling-2-Mini-Thinkingless, a zero-training weight-space edit cutting Thinking Machines' 26.4B looped model's thinking tokens by up to 35%.",
+              "AtomicChat shipped abliterated GLM-5.4 GGUF quants (185 GB IQ1_M) fitting attention in 16 GB VRAM while offloading experts to RAM or SSD.",
+              "Watch the fine print: Arcee's Neo drops are base weights, Thinkingless lacks merged GPU evals yet, and GLM-5.4 keeps Z.ai's non-OSI license.",
             ],
-            href: "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+            href: "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
             linkPair: [
+              "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+              "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+              "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
               "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
             ],
             embeds: [
+              { type: "tweet", href: "https://x.com/arcee_ai/status/2139048862539010536" },
               { type: "tweet", href: "https://x.com/Ash_Eriga/status/2136820864939147516" },
               { type: "tweet", href: "https://x.com/atomic_chat_hq/status/2135871422903824740" },
             ],
-            notes: "Inkling-2-Mini-Thinkingless patches 5 BF16 attn.wo_ud layers across the 3-pass loop (xhigh LiveCodeBench mean drops 23.4k to 19.0k, ~19%; orthogonal control shows zero reduction; low-effort dipped slightly 74.5% vs 76.1%). AtomicChat's text-only GLM-5.4 GSQ-RCO builds ship as 5-part 185 GB IQ1_M and 6-part 211.4 GB IQ2_XXS (which removes fewer refusals).",
+            notes: "Arcee CTO Lucas Atkins framed Neo's release as a deadpan parody of Anthropic's privacy apologies: Neo-Flash-Base loops 24 middle layers 3× (13.19B activations/tok, top-4/576 experts, 512K context, 19 days on 2,016 GB300s with Astromech auto-repairing 92% of outages), while Neo-Lite-Base activates 4.07B. Thinkingless patched 5 BF16 layers (80.6% LiveCodeBench v6 at -22% combined tokens on single-seed Tinker LoRA evals); AtomicChat also ships 211.4 GB IQ2_XXS GLM-5.4.",
             releaseRoundup: true,
           },
           {

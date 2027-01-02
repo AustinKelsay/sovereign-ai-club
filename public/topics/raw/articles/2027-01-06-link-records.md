@@ -45,8 +45,12 @@ Topic sources for [[Sovereign AI Club - January 6, 2027]]. Topic sources accesse
 
 ### Open model releases
 
+- Blog: https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base (Arcee AI; published 2027-01-01; details 426B looped ultra-sparse MoE Neo-Flash-Base with 7.04B single-pass / 13.19B looped activations, top-4 of 576 experts, 512K context, trained on 18T tokens in ~19 days across 2,016 GB300s with Astromech auto-repairing 92% of outages, plus 206B / 4.07B-active Neo-Lite-Base trained on 65T tokens)
+- Source: https://huggingface.co/arcee-ai/Neo-Flash-Base (Arcee AI; OpenMDW permissive license; 426B looped ultra-sparse MoE base model; accessed 2027-01-01)
+- Source: https://huggingface.co/arcee-ai/Neo-Lite-Base (Arcee AI; OpenMDW permissive license; 206B / 4.07B-active MoE base model trained on 65T tokens; accessed 2027-01-01)
 - Source: https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless (Ash Eriga; Apache 2.0 drop-in merged checkpoint and 9.4 MB F32 rank-1 LoRA patching 5 BF16 `attn.wo_ud` layers of Thinking Machines' Inkling-2-Mini; accessed 2026-12-26; reports -35% GPQA thinking tokens at high effort and 80.6% LiveCodeBench v6 at xhigh on single-seed Tinker LoRA evals, with merged GPU re-benchmarks and GGUFs pending)
 - Source: https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF (AtomicChat; experimental text-only abliterated GSQ-RCO GGUF builds of Z.ai's 743B GLM-5.4 at 185 GB IQ1_M and 211.42 GB IQ2_XXS under Z.ai's custom GLM-5.4 license; accessed 2026-12-28)
+- Post: https://x.com/arcee_ai/status/2139048862539010536 (Arcee AI / CTO Lucas Atkins; posted 2027-01-01; 249.8K views, 1.3K likes; announces OpenMDW release of Neo-Lite-Base and Neo-Flash-Base via a deadpan parody apology for "withholding weights")
 - Post: https://x.com/Ash_Eriga/status/2136820864939147516 (Ash Eriga; posted 2026-12-26; announces Inkling 2 Mini Thinkingless with demo video and notes GGUFs coming soon)
 - Post: https://x.com/atomic_chat_hq/status/2135871422903824740 (atomic.chat; posted 2026-12-23; 251K views; announces 185 GB uncensored GLM-5.4 running attention in 16 GB VRAM with experts offloaded to RAM or SSD)
 
